@@ -35,6 +35,28 @@ def _crop_jpeg(src: Path, dst: Path, center_y: float, height: int = 420) -> bool
     return True
 
 
+def page_pixels(src: Path, ss: dict) -> dict | None:
+    """Pixels that differ between the two engines' screenshots of the frozen page, inside the
+    union of the element's two boxes (both screenshots use the same scroll offset)."""
+    from .png import decode, region_diff
+
+    c, l = ss.get("chrome", {}), ss.get("ladybird", {})
+    if "box" not in c or "box" not in l or abs(c["scroll_y"] - l["scroll_y"]) > 1:
+        return None
+    try:
+        a = decode((src / "site-chrome.png").read_bytes())
+        b = decode((src / "site-ladybird.png").read_bytes())
+    except (OSError, ValueError):
+        return None
+    bc, bl = c["box"], l["box"]
+    x0, y0 = min(bc[0], bl[0]), min(bc[1], bl[1]) - c["scroll_y"]
+    x1 = max(bc[0] + bc[2], bl[0] + bl[2])
+    y1 = max(bc[1] + bc[3], bl[1] + bl[3]) - c["scroll_y"]
+    diff, total = region_diff(a, b, (x0, y0, max(1, x1 - x0), max(1, y1 - y0)))
+    return {"differing": diff, "compared": total,
+            "visible": diff >= 20 and diff >= 0.01 * max(total, 1)}
+
+
 def export(repro_root: Path, out: Path, votes: dict | None = None) -> list[dict]:
     clusters = gallery.load_cluster_dirs(repro_root)
     votes = votes or {}
@@ -58,6 +80,7 @@ def export(repro_root: Path, out: Path, votes: dict | None = None) -> list[dict]
                     top = int(max(0, min(800 - 420, cy - 210)))
                     crops[eng] = {"top": top, "box": [s["box"][0], s["box"][1] - s["scroll_y"] - top,
                                                       s["box"][2], s["box"][3]]}
+        entry_pixels = page_pixels(src, ss)
         fp = fingerprint((src / "reduced.html").read_text(), info["symptom"]["axis"])
         v = votes.get(c["id"])
         entry = {
@@ -68,6 +91,7 @@ def export(repro_root: Path, out: Path, votes: dict | None = None) -> list[dict]
             "oracle_calls": info.get("oracle_calls"), "status": info.get("status"),
             "fingerprint": sorted(fp), "crops": crops,
             "draws": visible({"chrome": info.get("chrome"), "ladybird": info.get("ladybird")}),
+            "page_pixels": entry_pixels,
         }
         if v:
             entry["firefox"], entry["webkit"] = v.get("firefox"), v.get("webkit")

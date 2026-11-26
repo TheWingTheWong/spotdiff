@@ -80,13 +80,15 @@ SCROLL_TO_JS = "(function(y){window.scrollTo(0, Math.max(0, y - 300)); return sc
 
 
 def site_shots(chrome, ladybird, url: str, a, b, index: int, out_dir: Path) -> dict:
-    """Screenshots of the replayed page in both engines, scrolled to the differing element."""
+    """Screenshots of the replayed page in both engines, both scrolled to the same offset (300 px
+    above the element's top in Chrome), so the two images can be compared pixel for pixel."""
     shots = {}
+    y_target = float(a.boxes[index][1])
     for name, eng, g in (("chrome", chrome, a), ("ladybird", ladybird, b)):
         try:
             eng.load(url, settle=0.3)
             eng.geometry()  # waits for the block font
-            y = eng.eval(f"{SCROLL_TO_JS}({float(g.boxes[index][1])})")
+            y = eng.eval(f"{SCROLL_TO_JS}({y_target})")
             eng.screenshot(out_dir / f"site-{name}.png")
             shots[name] = {"scroll_y": y, "box": g.boxes[index][:4]}
         except Exception as e:  # noqa: BLE001 - a missing screenshot is not fatal

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.publish.json
+runs/
+*.mhtml
+.DS_Store
+/tmp/

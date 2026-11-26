@@ -1,0 +1,16 @@
+[project]
+name = "spotdiff"
+version = "0.1.0"
+description = "Find where Ladybird lays out a real page differently from Chrome, and reduce it to a minimal repro"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+spotdiff = "spotdiff.cli:main"
+
+[tool.setuptools]
+packages = ["spotdiff"]
+
+[tool.setuptools.package-data]
+spotdiff = ["assets/*"]

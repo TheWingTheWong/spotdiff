@@ -1,0 +1,101 @@
+"""A common face for the two engines: load a URL, wait for fonts, measure, screenshot."""
+from __future__ import annotations
+
+import base64
+import json
+import time
+from pathlib import Path
+
+from .chrome import Chrome
+from .geometry import GEOMETRY_JS, STYLE_KEY_JS, Geometry
+from .ladybird import Ladybird
+from .snapshot import NORMALISE_CSS
+
+AHEM_B64 = base64.b64encode((Path(__file__).parent / "assets/SpotdiffBlock.ttf").read_bytes()).decode()
+
+# Injected into a live page (scripts still running) so live and replay are normalised alike.
+LIVE_NORMALISE_JS = (
+    "(function(){const s=document.createElement('style');s.id='spotdiff-normalise';"
+    "s.textContent=" + json.dumps(NORMALISE_CSS.replace(
+        "url(/__spotdiff/SpotdiffBlock.ttf)", f"url(data:font/ttf;base64,{AHEM_B64})")) + ";"
+    "(document.head||document.documentElement).prepend(s);return 1})()"
+)
+
+FONTS_READY_JS = (
+    "(function(){if(!document.fonts)return 'n/a';"
+    "const f=[...document.fonts].filter(x=>x.family.replace(/\"/g,'')==='SpotdiffBlock');"
+    "f.forEach(x=>{try{x.load()}catch(e){}});"
+    "return f.length&&f.every(x=>x.status==='loaded')?'loaded':document.fonts.status})()"
+)
+
+
+def wait_fonts(evaluate, timeout: float = 5.0) -> str:
+    deadline = time.monotonic() + timeout
+    status = ""
+    while time.monotonic() < deadline:
+        status = evaluate(FONTS_READY_JS)
+        if status in ("loaded", "n/a"):
+            return status
+        time.sleep(0.05)
+    return status or "timeout"
+
+
+class ChromeEngine:
+    name = "chrome"
+
+    def __init__(self, width: int = 1280, height: int = 800):
+        self.width, self.height = width, height
+        self.c = Chrome(width, height)
+
+    def load(self, url: str, settle: float = 0.1) -> None:
+        self.c.navigate(url, timeout=30, settle=settle)
+
+    def eval(self, expr: str):
+        return self.c.evaluate(expr)
+
+    def geometry(self) -> Geometry:
+        fonts = wait_fonts(self.eval)
+        g = Geometry.from_json(self.c.evaluate(GEOMETRY_JS))
+        g.fonts = fonts
+        return g
+
+    def style_key(self, index: int):
+        return self.c.evaluate(f"{STYLE_KEY_JS}({int(index)})")
+
+    def screenshot(self, path) -> None:
+        self.c.screenshot(path)
+
+    def close(self) -> None:
+        self.c.close()
+
+
+class LadybirdEngine:
+    name = "ladybird"
+
+    def __init__(self, width: int = 1280, height: int = 800):
+        self.width, self.height = width, height
+        self.lb = Ladybird(width, height)
+
+    def load(self, url: str, settle: float = 0.1) -> None:
+        self.lb.navigate(url, settle=settle)
+
+    def eval(self, expr: str):
+        return self.lb.evaluate("return " + expr)
+
+    def geometry(self) -> Geometry:
+        fonts = wait_fonts(self.eval)
+        g = Geometry.from_json(self.lb.evaluate("return " + GEOMETRY_JS))
+        g.fonts = fonts
+        return g
+
+    def style_key(self, index: int):
+        return self.lb.evaluate(f"return {STYLE_KEY_JS}({int(index)})")
+
+    def screenshot(self, path) -> None:
+        self.lb.screenshot(path)
+
+    def restart(self) -> None:
+        self.lb.restart()
+
+    def close(self) -> None:
+        self.lb.close()

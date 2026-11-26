@@ -56,6 +56,23 @@ def sensitivity(verdicts: list[dict]) -> dict:
     return res
 
 
+def layout_verdict(v: dict) -> str | None:
+    """match/differs for any site whose engines were compared (also unfaithful snapshots)."""
+    if "match_share" not in v:
+        return None
+    return "layout-match" if not v.get("author_roots") and v["match_share"] >= MATCH_SHARE_MIN else "layout-differs"
+
+
+def fidelity_sensitivity(pop: list[dict]) -> dict:
+    out = {}
+    for thr in (0.0, 0.8, 0.9, 0.95, 0.99):
+        comp = [v for v in pop if layout_verdict(v) and v.get("fidelity", 0) >= thr]
+        m = sum(1 for v in comp if layout_verdict(v) == "layout-match")
+        out[str(thr)] = {"comparable": len(comp), "match": m,
+                         "share": round(m / len(comp), 4) if comp else None}
+    return out
+
+
 def summarize(run: Path, first_n: int = 1000) -> dict:
     verdicts = load_verdicts(run)
     loaded = [v for v in verdicts if v["bucket"] != "crawl-failed"]
@@ -90,6 +107,7 @@ def summarize(run: Path, first_n: int = 1000) -> dict:
                                               and c["ladybird_vs_ladybird"]["comparable"]),
         },
         "sensitivity": sensitivity(pop),
+        "fidelity_sensitivity": fidelity_sensitivity(pop),
         "ua_baseline": json.loads((run / "ua-baseline.json").read_text())
         if (run / "ua-baseline.json").exists() else {},
     }
@@ -113,3 +131,28 @@ def write(run: Path, out: Path, first_n: int = 1000) -> dict:
     s = summarize(run, first_n)
     (out / "summary.json").write_text(json.dumps(s, indent=1))
     return s
+
+
+AXIS = {"x": 0, "y": 1, "width": 2, "height": 3}
+
+
+def vote(entry: dict, tol: float = 2.0) -> str:
+    """Who is the odd engine out on the symptom's axis, given Chrome, Ladybird, Firefox, WebKit.
+
+    ladybird-only: Firefox and WebKit both agree with Chrome (within tol) -> likely a Ladybird bug
+    chrome-only:   Firefox and WebKit both agree with Ladybird -> Chrome is the outlier
+    split:         anything else (engines disagree among themselves)
+    """
+    i = AXIS[entry["symptom"]["axis"]]
+    c, l, f, w = (entry.get(k) for k in ("chrome", "ladybird", "firefox", "webkit"))
+    if not all((c, l, f, w)):
+        return "unknown"
+
+    def near(a, b):
+        return abs(a[i] - b[i]) <= tol
+
+    if near(f, c) and near(w, c) and not near(l, c):
+        return "ladybird-only"
+    if near(f, l) and near(w, l) and not near(l, c):
+        return "chrome-only"
+    return "split"

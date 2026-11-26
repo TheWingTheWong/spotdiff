@@ -35,5 +35,20 @@ class ClusterTest(unittest.TestCase):
         self.assertEqual(choose_representative(ms)["elements"], 300)
 
 
+
+class VoteTest(unittest.TestCase):
+    def test_votes(self):
+        from spotdiff.report import vote
+        sym = {"axis": "height"}
+        self.assertEqual(vote({"symptom": sym, "chrome": [0, 0, 0, 0], "ladybird": [0, 0, 0, 16],
+                               "firefox": [0, 0, 0, 0], "webkit": [0, 0, 0, 1]}), "ladybird-only")
+        self.assertEqual(vote({"symptom": sym, "chrome": [0, 0, 0, 0], "ladybird": [0, 0, 0, 16],
+                               "firefox": [0, 0, 0, 17], "webkit": [0, 0, 0, 16]}), "chrome-only")
+        self.assertEqual(vote({"symptom": sym, "chrome": [0, 0, 0, 0], "ladybird": [0, 0, 0, 16],
+                               "firefox": [0, 0, 0, 8], "webkit": [0, 0, 0, 0]}), "split")
+        self.assertEqual(vote({"symptom": sym, "chrome": None, "ladybird": [0, 0, 0, 1],
+                               "firefox": [0, 0, 0, 8], "webkit": [0, 0, 0, 0]}), "unknown")
+
+
 if __name__ == "__main__":
     unittest.main()

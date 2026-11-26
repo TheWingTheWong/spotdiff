@@ -61,6 +61,43 @@ def cmd_reduce_all(a) -> int:
     return 0
 
 
+def cmd_report(a) -> int:
+    import json
+
+    from . import charts, gallery, report
+
+    run, out = Path(a.run), Path(a.out)
+    s = report.write(run, out, first_n=a.first)
+    b = s["buckets"]
+    (out / "buckets.svg").write_text(charts.hbars(
+        [("Layout matches Chrome", b["layout-match"], ""),
+         ("Layout differs", b["layout-differs"], ""),
+         ("Snapshot not faithful", b["snapshot-unfaithful"], "excluded"),
+         ("Parsers built different DOMs", b["dom-differs"], ""),
+         ("Ladybird crashed", b["ladybird-crash"], ""),
+         ("Ladybird timed out", b["ladybird-timeout"], "")],
+        f"{s['population']} top sites, frozen and rendered in Chrome and Ladybird",
+        f"Ladybird {s['meta'].get('ladybird', '?')} vs {s['meta'].get('chrome', '?')}; boxes compared within "
+        f"{s['tolerance_px']:g} px, fonts normalised"))
+    shares = [v["match_share"] for v in report.load_verdicts(run)
+              if report.layout_verdict(v) and v.get("fidelity", 0) >= report.FIDELITY_MIN
+              and v.get("bucket") != "crawl-failed"][: s["comparable"]]
+    (out / "match-share.svg").write_text(charts.histogram(
+        shares, [0, 0.5, 0.8, 0.9, 0.95, 0.98, 0.99, 0.999, 1.0001],
+        "How much of each page lands in the same place",
+        "Share of the first three screens covered by boxes that match Chrome within 2 px, per site",
+        "matching area (bin lower bound)"))
+    repro_root = Path(a.repros) if a.repros else run / "repros"
+    if repro_root.exists():
+        cl = gallery.load_cluster_dirs(repro_root)
+        (out / "clusters.json").write_text(json.dumps(
+            [{k: c[k] for k in ("id", "key", "sites")} | {"info": c["info"]} for c in cl], indent=1))
+    print(json.dumps({k: s[k] for k in ("population", "buckets", "comparable", "layout_match",
+                                        "layout_match_share", "visually_equivalent_share", "control")},
+                     indent=1))
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(prog="spotdiff", description=__doc__)
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -88,6 +125,12 @@ def main(argv: list[str] | None = None) -> int:
     r.add_argument("--limit", type=int, default=None, help="reduce at most N clusters this time")
     r.add_argument("--min-sites", type=int, default=1, help="skip clusters seen on fewer sites")
     r.set_defaults(fn=cmd_reduce_all)
+    rp = sub.add_parser("report", help="summary.json and charts from a census run")
+    rp.add_argument("--run", default="runs/census")
+    rp.add_argument("--out", default="results")
+    rp.add_argument("--repros", default=None)
+    rp.add_argument("--first", type=int, default=1000, help="population: first N sites that loaded")
+    rp.set_defaults(fn=cmd_report)
     a = p.parse_args(argv)
     return a.fn(a)
 

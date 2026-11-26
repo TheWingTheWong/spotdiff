@@ -1,0 +1,7 @@
+{
+  "name": "spotdiff-vote",
+  "private": true,
+  "type": "module",
+  "description": "Optional: check reduced repros in Firefox and WebKit",
+  "dependencies": { "playwright-core": "^1.65.1" }
+}

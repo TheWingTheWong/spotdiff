@@ -138,7 +138,8 @@ def reduce_all(run: Path, out: Path, seconds: float = 1200, max_clusters: int | 
     from .replay import ReplayServer
 
     groups = collect(run)
-    order = sorted(groups.items(), key=lambda kv: (-len(kv[1]), kv[0]))
+    # visible differences first, then by how many sites show them
+    order = sorted(groups.items(), key=lambda kv: (kv[0].endswith("|invisible"), -len(kv[1]), kv[0]))
     out.mkdir(parents=True, exist_ok=True)
     (out / "preclusters.json").write_text(json.dumps(
         [{"key": k, "sites": [m["site"] for m in ms]} for k, ms in order], indent=1))

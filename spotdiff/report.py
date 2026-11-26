@@ -93,6 +93,12 @@ def summarize(run: Path, first_n: int = 1000) -> dict:
         "ua_baseline": json.loads((run / "ua-baseline.json").read_text())
         if (run / "ua-baseline.json").exists() else {},
     }
+    from .cluster import visible
+    vis_match = [v for v in comparable
+                 if not any(not r.get("ua") and visible(r) for r in v.get("roots", []))
+                 and v.get("match_share", 0) >= MATCH_SHARE_MIN]
+    s["visually_equivalent"] = len(vis_match)
+    s["visually_equivalent_share"] = round(len(vis_match) / len(comparable), 4) if comparable else None
     roots = Counter()
     for v in comparable:
         for r in v.get("roots", []):

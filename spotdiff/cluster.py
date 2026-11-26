@@ -10,9 +10,17 @@ from . import htmltree as ht
 from .reduce import CSS_ID, TARGET_ATTR
 
 
+def visible(root: dict) -> bool:
+    """False when the element draws no area in either engine (zero width or zero height in both):
+    its box differs, but nothing on screen does at that element."""
+    c, l = root.get("chrome") or [0, 0, 0, 0], root.get("ladybird") or [0, 0, 0, 0]
+    return not ((c[2] <= 0 and l[2] <= 0) or (c[3] <= 0 and l[3] <= 0))
+
+
 def pre_key(root: dict) -> str:
-    """Cheap key computed in the census: tag, display, position, float, parent display, axis."""
-    return "|".join(str(x) for x in root.get("key", []))
+    """Cheap key computed in the census: tag, display, position, float, parent display, axis,
+    plus whether the element is visible at all."""
+    return "|".join(str(x) for x in root.get("key", [])) + ("" if visible(root) else "|invisible")
 
 
 def collect(run: Path, buckets=("layout-differs", "snapshot-unfaithful")) -> dict[str, list[dict]]:

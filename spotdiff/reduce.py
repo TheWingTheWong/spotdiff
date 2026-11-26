@@ -34,7 +34,7 @@ CSS_ID = "spotdiff-css"
 
 # Measures the target and hashes the rendered element sequence (so a DOM mismatch is caught).
 TARGET_JS = r"""(function () {
-  const SKIP = new Set(['head', 'script', 'style', 'link', 'meta', 'template', 'noscript', 'base', 'title']);
+  const SKIP = new Set(['head', 'script', 'style', 'link', 'meta', 'template', 'noscript', 'base', 'title', 'defs', 'clipPath', 'clippath', 'mask', 'pattern', 'symbol', 'marker', 'linearGradient', 'lineargradient', 'radialGradient', 'radialgradient', 'filter', 'metadata', 'desc']);
   let h = 0, n = 0;
   const walk = (el, d) => { if (SKIP.has(el.localName)) return; n++;
     const s = d + el.localName; for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) | 0;

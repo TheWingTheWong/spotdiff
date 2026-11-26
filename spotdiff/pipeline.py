@@ -89,7 +89,7 @@ def fidelity(live: Geometry, replay: Geometry, tol: float = 2.0) -> float:
 # -- preparing a reduction -------------------------------------------------------------------
 
 MARK_JS = r"""(function (index) {
-  const SKIP = new Set(['head', 'script', 'style', 'link', 'meta', 'template', 'noscript', 'base', 'title']);
+  const SKIP = new Set(['head', 'script', 'style', 'link', 'meta', 'template', 'noscript', 'base', 'title', 'defs', 'clipPath', 'clippath', 'mask', 'pattern', 'symbol', 'marker', 'linearGradient', 'lineargradient', 'radialGradient', 'radialgradient', 'filter', 'metadata', 'desc']);
   const els = [];
   const walk = (el) => { if (SKIP.has(el.localName)) return; els.push(el);
     for (let c = el.firstElementChild; c; c = c.nextElementSibling) walk(c); };

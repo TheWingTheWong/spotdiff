@@ -17,10 +17,13 @@ GEOMETRY_JS = r"""(function () {
   const root = document.documentElement;
   if (!root) return out;
   const sx = scrollX, sy = scrollY;
-  const SKIP = new Set(['head', 'script', 'style', 'link', 'meta', 'template', 'noscript', 'base', 'title']);
+  const SKIP = new Set(['head', 'script', 'style', 'link', 'meta', 'template', 'noscript', 'base', 'title', 'defs', 'clipPath', 'clippath', 'mask', 'pattern', 'symbol', 'marker', 'linearGradient', 'lineargradient', 'radialGradient', 'radialgradient', 'filter', 'metadata', 'desc']);
   const walk = (el, depth) => {
     const name = el.localName;
-    if (SKIP.has(name)) return;  // never rendered, and differs between live and frozen pages
+    // Never rendered as boxes: document metadata, and SVG resources (<clipPath>, <mask>,
+    // <defs>, gradients...) whose children are referenced, not laid out. Engines disagree on what
+    // getBoundingClientRect() reports for those, which is an API quirk, not layout.
+    if (SKIP.has(name)) return;
     out.tags.push(depth + ' ' + name);
     const r = el.getBoundingClientRect();
     let vis = 0;
@@ -40,7 +43,7 @@ GEOMETRY_JS = r"""(function () {
 # Style facts used as the cheap pre-cluster key of a difference.
 STYLE_KEY_JS = r"""(function (i) {
   const els = [];
-  const SKIP = new Set(['head', 'script', 'style', 'link', 'meta', 'template', 'noscript', 'base', 'title']);
+  const SKIP = new Set(['head', 'script', 'style', 'link', 'meta', 'template', 'noscript', 'base', 'title', 'defs', 'clipPath', 'clippath', 'mask', 'pattern', 'symbol', 'marker', 'linearGradient', 'lineargradient', 'radialGradient', 'radialgradient', 'filter', 'metadata', 'desc']);
   const walk = (el) => { if (SKIP.has(el.localName)) return; els.push(el);
     for (let c = el.firstElementChild; c; c = c.nextElementSibling) walk(c); };
   walk(document.documentElement);

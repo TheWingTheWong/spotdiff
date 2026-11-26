@@ -152,7 +152,7 @@ def process_site(site: str, out: Path, ce: ChromeEngine, le: LadybirdEngine, ser
 
 
 def run(sites: list[str], run_dir: Path, control_first: int = 0, limit: int | None = None,
-        log=print) -> None:
+        log=print, shard: tuple[int, int] = (0, 1)) -> None:
     sites_dir = run_dir / "sites"
     sites_dir.mkdir(parents=True, exist_ok=True)
     meta_path = run_dir / "meta.json"
@@ -177,6 +177,8 @@ def run(sites: list[str], run_dir: Path, control_first: int = 0, limit: int | No
         for n, site in enumerate(sites):
             if limit is not None and done >= limit:
                 break
+            if n % shard[1] != shard[0]:
+                continue
             d = sites_dir / site
             if (d / "verdict.json").exists():
                 continue

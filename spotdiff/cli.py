@@ -12,8 +12,9 @@ def cmd_census(a) -> int:
     sites = [s.strip() for s in Path(a.sites).read_text().split() if s.strip()]
     if a.start:
         sites = sites[a.start:]
+    k, n = (int(x) for x in a.shard.split("/"))
     census.run(sites, Path(a.run), control_first=a.control, limit=a.limit,
-               log=lambda m: print(m, flush=True))
+               log=lambda m: print(m, flush=True), shard=(k, n))
     return 0
 
 
@@ -154,6 +155,7 @@ def main(argv: list[str] | None = None) -> int:
     c.add_argument("--control", type=int, default=0, help="noise-floor control on the first N sites")
     c.add_argument("--limit", type=int, default=None, help="process at most N new sites")
     c.add_argument("--start", type=int, default=0, help="skip the first N entries")
+    c.add_argument("--shard", default="0/1", help="k/n: process every n-th site starting at k")
     c.set_defaults(fn=cmd_census)
     k = sub.add_parser("check", help="compare one page and write report.html")
     k.add_argument("url", help="URL or domain")

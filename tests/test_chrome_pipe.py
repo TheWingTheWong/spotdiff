@@ -11,7 +11,7 @@ class PipeTest(unittest.TestCase):
         r2, w2 = os.pipe()
         ours = Pipe(w1, r2)          # we write on w1, read on r2
         peer_w = os.fdopen(w2, "wb", buffering=0)
-        peer_w.write(json.dumps({"id": 1}).encode() + b"\0" + json.dumps({"id": 2, "x": "a\\u0000b"}).encode())
+        peer_w.write(json.dumps({"id": 1}).encode() + b"\0" + json.dumps({"id": 2, "x": "a\x00b"}).encode())
         self.assertEqual(ours.recv(timeout=1), {"id": 1})
         with self.assertRaises(TimeoutError):
             ours.recv(timeout=0.05)  # second message is incomplete (no NUL yet)

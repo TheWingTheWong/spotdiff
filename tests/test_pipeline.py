@@ -29,5 +29,25 @@ class FidelityTest(unittest.TestCase):
         self.assertLess(fidelity(live, rep), 0.6)
 
 
+
+class StableTest(unittest.TestCase):
+    def test_waits_until_two_measurements_agree(self):
+        from spotdiff.engines import stable_geometry
+        seq = iter([10, 20, 30, 30, 30])
+
+        def measure():
+            return g(["0 html"], [(0, 0, 1280, next(seq))])
+
+        out = stable_geometry(measure, lambda e: True, pause=0)
+        self.assertTrue(out.stable)
+        self.assertEqual(out.boxes[0][3], 30)
+
+    def test_flags_never_stable(self):
+        from spotdiff.engines import stable_geometry
+        n = iter(range(100))
+        out = stable_geometry(lambda: g(["0 html"], [(0, 0, 1280, next(n))]), lambda e: True, pause=0)
+        self.assertFalse(out.stable)
+
+
 if __name__ == "__main__":
     unittest.main()

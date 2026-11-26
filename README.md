@@ -6,6 +6,32 @@ spotdiff freezes a real web page, renders the identical bytes in Chrome and in t
 [Ladybird](https://ladybird.org) alpha, compares the position and size of every element, and then
 shrinks the page, automatically, to the smallest HTML file that still shows the same difference.
 
+## Quickstart
+
+Needs Python 3.11+, Google Chrome, and the Ladybird alpha
+([download](https://ladybird.org/#download); on macOS put `Ladybird.app` in `/Applications` or
+point `SPOTDIFF_LADYBIRD` at it). No Python dependencies.
+
+```sh
+git clone https://github.com/TheWingTheWong/spotdiff && cd spotdiff
+python3 -m spotdiff check https://www.rfc-editor.org/ --reduce 1
+open spotdiff-report/report.html
+```
+
+`check` freezes the page, renders it in both engines, prints the root differences and writes a
+side-by-side report; `--reduce N` shrinks the N biggest ones to standalone `repro.html` files you
+can open in any browser or attach to a bug report.
+
+To rerun the census (hours; resumable, one directory per site):
+
+```sh
+python3 -m spotdiff census data/tranco-947P2-top1600.txt --run runs/census --control 60
+python3 -m spotdiff reduce-all --run runs/census          # one reduction per difference cluster
+(cd tools/vote && npm install && npx playwright-core install firefox webkit \
+  && node vote.mjs ../../runs/census/repros > ../../results/votes.json)
+python3 -m spotdiff export && python3 -m spotdiff report && python3 -m spotdiff site
+```
+
 ## How it works
 
 1. **Freeze.** Chrome loads the live page with scripts on, scrolls it to trigger lazy loading, and

@@ -91,8 +91,16 @@ def headline(info: dict) -> str:
 
 def card(cid: str, info: dict, sites: list[str], src: str, rel: str, label: str = "") -> str:
     c, l = info.get("chrome") or [0, 0, 0, 0], info.get("ladybird") or [0, 0, 0, 0]
-    shots = (_crop(f"{rel}/chrome.png", c, l, "Chrome", "c")
-             + _crop(f"{rel}/ladybird.png", c, l, "Ladybird", "l"))
+    shots = (_crop(f"{rel}/chrome.png", c, l, "Chrome, repro", "c")
+             + _crop(f"{rel}/ladybird.png", c, l, "Ladybird, repro", "l"))
+    ss = info.get("site_shots") or {}
+    if all("box" in ss.get(k, {}) for k in ("chrome", "ladybird")):
+        sc = list(ss["chrome"]["box"])
+        sl = list(ss["ladybird"]["box"])
+        sc[1] -= ss["chrome"]["scroll_y"]
+        sl[1] -= ss["ladybird"]["scroll_y"]
+        shots += (_crop(f"{rel}/site-chrome.png", sc, sl, f"Chrome, {info.get('site', '')}", "c")
+                  + _crop(f"{rel}/site-ladybird.png", sc, sl, f"Ladybird, {info.get('site', '')}", "l"))
     site_list = ", ".join(html.escape(s) for s in sites[:8]) + (f" and {len(sites) - 8} more" if len(sites) > 8 else "")
     lab = f'<span class="pill">{html.escape(label)}</span>' if label else ""
     return f"""<section class="card" id="{cid}">
@@ -111,7 +119,8 @@ def build(clusters: list[dict], out: Path, title: str, lede: str, stats: list[tu
     for c in clusters:
         dst = out / "repros" / c["id"]
         dst.mkdir(parents=True, exist_ok=True)
-        for f in ("repro.html", "chrome.png", "ladybird.png", "repro.json"):
+        for f in ("repro.html", "chrome.png", "ladybird.png", "repro.json", "site-chrome.png",
+                  "site-ladybird.png"):
             if (Path(c["dir"]) / f).exists():
                 shutil.copy(Path(c["dir"]) / f, dst / f)
         src = repro_source((Path(c["dir"]) / "reduced.html").read_text())

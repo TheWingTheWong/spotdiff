@@ -76,6 +76,24 @@ def verify(chrome, ladybird, server, markup: str, symptom: Symptom, tol: float =
     return {"verified": ok, "chrome": c and c["t"], "ladybird": lb and lb["t"]}
 
 
+SCROLL_TO_JS = "(function(y){window.scrollTo(0, Math.max(0, y - 300)); return scrollY})"
+
+
+def site_shots(chrome, ladybird, url: str, a, b, index: int, out_dir: Path) -> dict:
+    """Screenshots of the replayed page in both engines, scrolled to the differing element."""
+    shots = {}
+    for name, eng, g in (("chrome", chrome, a), ("ladybird", ladybird, b)):
+        try:
+            eng.load(url, settle=0.3)
+            eng.geometry()  # waits for the block font
+            y = eng.eval(f"{SCROLL_TO_JS}({float(g.boxes[index][1])})")
+            eng.screenshot(out_dir / f"site-{name}.png")
+            shots[name] = {"scroll_y": y, "box": g.boxes[index][:4]}
+        except Exception as e:  # noqa: BLE001 - a missing screenshot is not fatal
+            shots[name] = {"error": str(e)[:200]}
+    return shots
+
+
 def reduce_site_root(site_dir: Path, root_index: int, out_dir: Path, chrome, ladybird, server,
                      seconds: float = 1200, log=None) -> dict:
     """Reduce difference `root_index` (element index) of a censused site. Writes repro files."""
@@ -98,6 +116,7 @@ def reduce_site_root(site_dir: Path, root_index: int, out_dir: Path, chrome, lad
         return info
     info["symptom"] = sym.__dict__
     info["tag"] = a.tags[root_index].split(" ", 1)[1]
+    info["site_shots"] = site_shots(chrome, ladybird, url, a, b, root_index, out_dir)
     markup = prepare_reduction(chrome, server, url, root_index)
     if markup is None:
         info["status"] = "prepare-failed"

@@ -123,8 +123,13 @@ def reduce_site_root(site_dir: Path, root_index: int, out_dir: Path, chrome, lad
         return info
     oracle = Oracle(chrome, ladybird, server, sym)
     doc = build_doc(markup)
-    if not oracle(doc.render()):
+    start = doc.render()
+    if not oracle(start):
         info["status"] = "start-not-interesting"
+        return info
+    oracle.cache.clear()
+    if not oracle(start):  # a difference that comes and goes would mislead every later step
+        info["status"] = "flaky"
         return info
     try:
         res = reduce(doc, oracle, seconds=seconds, log=log,
@@ -134,6 +139,8 @@ def reduce_site_root(site_dir: Path, root_index: int, out_dir: Path, chrome, lad
         return info
     final = standalone(res.markup, fontgen.PATH.read_bytes())
     v = verify(chrome, ladybird, server, final, sym)
+    if not v["verified"]:
+        v = verify(chrome, ladybird, server, final, sym)  # one retry: a cold image cache can lag
     (out_dir / "repro.html").write_text(final)
     (out_dir / "reduced.html").write_text(res.markup)  # same, font by local path (smaller)
     chrome.load(server.add_html("shot", final))

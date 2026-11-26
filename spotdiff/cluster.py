@@ -51,7 +51,7 @@ def choose_representative(members: list[dict]) -> dict:
         i = {"x": 0, "y": 1, "width": 2, "height": 3}.get(m["kind"], 0)
         return abs(m["delta"][i])
 
-    clear = [m for m in members if axis_delta(m) >= 3] or members
+    clear = [m for m in members if 3 <= axis_delta(m) <= 400] or members
     return min(clear, key=lambda m: (m["elements"], -axis_delta(m)))
 
 

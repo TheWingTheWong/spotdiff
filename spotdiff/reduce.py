@@ -43,7 +43,8 @@ TARGET_JS = r"""(function () {
   const t = document.querySelector('[data-spotdiff-target]');
   const f = [...(document.fonts || [])].filter(x => x.family.replace(/"/g, '') === 'SpotdiffBlock');
   f.forEach(x => { try { x.load() } catch (e) {} });
-  const fontsOk = f.length === 0 || f.every(x => x.status === 'loaded');
+  const fontsOk = (f.length === 0 || f.every(x => x.status === 'loaded'))
+    && [...document.images].every(i => i.complete);
   if (!t) return {h, n, fontsOk, t: null};
   const r = t.getBoundingClientRect();
   return {h, n, fontsOk, t: [r.left + scrollX, r.top + scrollY, r.width, r.height]};
@@ -203,6 +204,41 @@ def _remove_nodes_test(doc: Doc, nodes: list[ht.Node], oracle) -> callable:
     return keeps
 
 
+def pass_skeleton(doc: Doc, oracle, budget: Budget) -> int:
+    """Cheap probes before delta debugging: most differences are local, so first try keeping only
+    the target's ancestors and subtree, then dropping everything after it, then everything before
+    it. One oracle call each; on real pages the first probe often removes 99% of the DOM."""
+    removed = 0
+    t = doc.target
+    chain = {id(t)} | {id(a) for a in t.ancestors()}
+    prot = _protected(doc)
+    in_target = {id(n) for n in t.walk()}
+
+    def order_of(n):
+        return n.path()
+
+    tpath = order_of(t)
+    every = [n for n in doc.root.walk() if n.parent is not None and id(n) not in prot
+             and id(n) not in in_target and n.tag != "#doctype" and id(n.parent) in chain]
+    probes = [
+        every,
+        [n for n in every if order_of(n) > tpath],
+        [n for n in every if order_of(n) < tpath],
+    ]
+    for group in probes:
+        group = [n for n in group if n.parent is not None]
+        if not group or not budget.spend():
+            continue
+        keeps = _remove_nodes_test(doc, group, oracle)
+        if keeps([]):
+            for n in group:
+                if n.parent is not None:
+                    n.parent.children.remove(n)
+                    n.parent = None
+                    removed += 1
+    return removed
+
+
 def pass_dom(doc: Doc, oracle, budget: Budget) -> int:
     """HDD: for each depth, ddmin over that level's removable nodes."""
     removed_total = 0
@@ -220,6 +256,7 @@ def pass_dom(doc: Doc, oracle, budget: Budget) -> int:
             for n in cands:
                 if id(n) not in kept_ids:
                     n.parent.children.remove(n)
+                    n.parent = None
                     removed_total += 1
         depth += 1
         if budget.exhausted:
@@ -461,6 +498,8 @@ def reduce(doc: Doc, oracle, seconds: float = 1200, log=None, prune_hint=None) -
     while changed and not budget.exhausted:
         rounds += 1
         changed = False
+        if rounds == 1:
+            run("skeleton", pass_skeleton)
         changed |= run("dom", pass_dom)
         changed |= run("css-rules", pass_css_rules)
         changed |= run("declarations", pass_declarations)

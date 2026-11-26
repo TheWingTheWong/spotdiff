@@ -64,6 +64,7 @@ class Geometry:
     doc_w: float = 0
     doc_h: float = 0
     fonts: str = ""
+    stable: bool = True
 
     @classmethod
     def from_json(cls, d: dict) -> "Geometry":

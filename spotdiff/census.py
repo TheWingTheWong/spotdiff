@@ -25,7 +25,7 @@ FIDELITY_MIN = 0.90     # Chrome-live vs Chrome-replay below this: the snapshot 
 MATCH_SHARE_MIN = 0.99  # area share for the "layout match" verdict on the sensitivity table
 TOL = 2.0
 
-BUCKETS = ["crawl-failed", "snapshot-unfaithful", "ladybird-crash", "ladybird-timeout",
+BUCKETS = ["crawl-failed", "render-unstable", "snapshot-unfaithful", "ladybird-crash", "ladybird-timeout",
            "dom-differs", "layout-match", "layout-differs"]
 
 
@@ -106,6 +106,7 @@ def process_site(site: str, out: Path, ce: ChromeEngine, le: LadybirdEngine, ser
         return v
     save_geom(out / "ladybird.json.gz", b)
     v["fonts"] = [a.fonts, b.fonts]
+    v["stable"] = [a.stable, b.stable]
 
     if control:
         # Noise floor: the same engine twice on the same bytes.
@@ -121,7 +122,9 @@ def process_site(site: str, out: Path, ce: ChromeEngine, le: LadybirdEngine, ser
                                      "match_share": round(cb.match_share, 5)},
         }
 
-    if v["fidelity"] < FIDELITY_MIN:
+    if not (a.stable and b.stable):
+        v["bucket"] = "render-unstable"  # the page kept changing in one engine; not comparable
+    elif v["fidelity"] < FIDELITY_MIN:
         v["bucket"] = "snapshot-unfaithful"
     d = compare(a, b, TOL)
     if not d.comparable:

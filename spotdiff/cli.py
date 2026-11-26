@@ -74,6 +74,7 @@ def cmd_report(a) -> int:
         [("Layout matches Chrome", b["layout-match"], ""),
          ("Layout differs", b["layout-differs"], ""),
          ("Snapshot not faithful", b["snapshot-unfaithful"], "excluded"),
+         ("Layout never settled", b["render-unstable"], "excluded"),
          ("Parsers built different DOMs", b["dom-differs"], ""),
          ("Ladybird crashed", b["ladybird-crash"], ""),
          ("Ladybird timed out", b["ladybird-timeout"], "")],

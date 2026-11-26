@@ -29,6 +29,27 @@ FONTS_READY_JS = (
 )
 
 
+IMAGES_READY_JS = "[...document.images].every(i => i.complete)"
+
+
+def stable_geometry(measure, evaluate, tries: int = 4, pause: float = 0.25) -> Geometry:
+    """Measure until two consecutive measurements agree (images decoding, late reflows).
+    Sets .stable = False if they never do."""
+    deadline = time.monotonic() + 5
+    while time.monotonic() < deadline and not evaluate(IMAGES_READY_JS):
+        time.sleep(0.1)
+    prev = measure()
+    for _ in range(tries):
+        time.sleep(pause)
+        cur = measure()
+        if cur.tags == prev.tags and cur.boxes == prev.boxes:
+            cur.stable = True
+            return cur
+        prev = cur
+    prev.stable = False
+    return prev
+
+
 def wait_fonts(evaluate, timeout: float = 5.0) -> str:
     deadline = time.monotonic() + timeout
     status = ""
@@ -55,7 +76,7 @@ class ChromeEngine:
 
     def geometry(self) -> Geometry:
         fonts = wait_fonts(self.eval)
-        g = Geometry.from_json(self.c.evaluate(GEOMETRY_JS))
+        g = stable_geometry(lambda: Geometry.from_json(self.c.evaluate(GEOMETRY_JS)), self.eval)
         g.fonts = fonts
         return g
 
@@ -84,7 +105,8 @@ class LadybirdEngine:
 
     def geometry(self) -> Geometry:
         fonts = wait_fonts(self.eval)
-        g = Geometry.from_json(self.lb.evaluate("return " + GEOMETRY_JS))
+        g = stable_geometry(lambda: Geometry.from_json(self.lb.evaluate("return " + GEOMETRY_JS)),
+                            self.eval)
         g.fonts = fonts
         return g
 

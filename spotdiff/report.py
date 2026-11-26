@@ -58,7 +58,7 @@ def sensitivity(verdicts: list[dict]) -> dict:
 
 def layout_verdict(v: dict) -> str | None:
     """match/differs for any site whose engines were compared (also unfaithful snapshots)."""
-    if "match_share" not in v:
+    if "match_share" not in v or v.get("bucket") in ("render-unstable", "dom-differs"):
         return None
     return "layout-match" if not v.get("author_roots") and v["match_share"] >= MATCH_SHARE_MIN else "layout-differs"
 
@@ -164,6 +164,7 @@ def markdown(s: dict) -> str:
     pop = s["population"]
     lines = ["| Outcome | Sites | Share |", "|---|---:|---:|"]
     names = {"layout-match": "Every box within 2 px of Chrome", "layout-differs": "At least one box differs",
+             "render-unstable": "Layout kept changing between measurements (excluded)",
              "snapshot-unfaithful": "Frozen copy did not match the live page (excluded)",
              "dom-differs": "Parsers built different DOM trees from the same bytes",
              "ladybird-crash": "Ladybird crashed", "ladybird-timeout": "Ladybird timed out"}

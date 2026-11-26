@@ -124,6 +124,9 @@ CSP_META = re.compile(r"<meta\b[^>]*http-equiv\s*=\s*[\"']?content-security-poli
 BASE_TAG = re.compile(r"<base\b[^>]*>", re.I)
 EVENT_ATTR = re.compile(r"""\s+on[a-z]+\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+)""", re.I)
 PRELOAD = re.compile(r"<link\b[^>]*rel\s*=\s*[\"']?(?:preload|modulepreload|prefetch|preconnect|dns-prefetch)[^>]*>", re.I)
+# Lazy images and iframes load at a moment that depends on timing and viewport heuristics, so
+# the same page measured twice can differ. Replay makes them eager in both engines.
+LAZY = re.compile(r"""\s+loading\s*=\s*(["']?)lazy\1""", re.I)
 JS_URL = re.compile(r"""(href|src|action)\s*=\s*(["'])\s*javascript:[^"']*\2""", re.I)
 
 NORMALISE_CSS = """@layer spotdiff-normalise {
@@ -167,6 +170,7 @@ def clean_html(text: str, base: str, normalise: bool = True) -> str:
     text = BASE_TAG.sub("", text)
     text = PRELOAD.sub("", text)
     text = EVENT_ATTR.sub("", text)
+    text = LAZY.sub("", text)
     text = JS_URL.sub(r'\1=\2#\2', text)
     text = rewrite_urls(text, base)
     if normalise:

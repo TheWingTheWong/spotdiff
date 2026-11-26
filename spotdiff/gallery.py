@@ -188,8 +188,8 @@ def entry_card(e: dict, repro_dir: Path, rel: str) -> str:
         pills += '<span class="pill">quirks mode (the site has no doctype)</span>'
     px = e.get("page_pixels")
     if px is not None:
-        pills += ('<span class="pill">changes pixels on the page</span>' if px["visible"]
-                  else '<span class="pill">box only: no pixel change on the page</span>')
+        pills += ('<span class="pill">on the site, pixels around it differ</span>' if px["visible"]
+                  else '<span class="pill">on the site, pixels around it are identical (box only)</span>')
     return f"""<section class="card" id="{e['id']}">
 <h2>{headline(info)}</h2>
 <div class="meta">{pills}<br>seen on {len(sites)} site{'s' if len(sites) != 1 else ''} ({site_list}) &middot;

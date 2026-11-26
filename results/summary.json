@@ -1,0 +1,626 @@
+{
+ "meta": {
+  "started": "2026-11-26T13:14:40",
+  "ladybird": "2026.47.8",
+  "chrome": "Chrome/158.0.8127.37",
+  "viewport": [
+   1280,
+   800
+  ],
+  "tolerance_px": 2.0,
+  "fidelity_min": 0.9,
+  "match_share_min": 0.99
+ },
+ "sites_attempted": 381,
+ "population": 266,
+ "buckets": {
+  "render-unstable": 0,
+  "snapshot-unfaithful": 86,
+  "ladybird-crash": 0,
+  "ladybird-timeout": 5,
+  "dom-differs": 0,
+  "layout-match": 38,
+  "layout-differs": 137
+ },
+ "crawl_failed_before_population_filled": 115,
+ "comparable": 175,
+ "layout_match": 38,
+ "layout_match_share": 0.2171,
+ "fidelity_min": 0.9,
+ "tolerance_px": 2.0,
+ "match_share_min": 0.99,
+ "median_match_share_of_differing": 0.9919,
+ "median_author_roots_of_differing": 7,
+ "control": {
+  "sites": 41,
+  "chrome_vs_chrome_exact": 41,
+  "ladybird_vs_ladybird_exact": 41
+ },
+ "sensitivity": {
+  "1.0": {
+   "sites": 175,
+   "match": 33,
+   "share": 0.1886
+  },
+  "2.0": {
+   "sites": 175,
+   "match": 38,
+   "share": 0.2171
+  },
+  "5.0": {
+   "sites": 175,
+   "match": 53,
+   "share": 0.3029
+  },
+  "area_share_thresholds": {
+   "0.95": {
+    "sites": 175,
+    "at_least": 134,
+    "share": 0.7657
+   },
+   "0.99": {
+    "sites": 175,
+    "at_least": 112,
+    "share": 0.64
+   },
+   "0.999": {
+    "sites": 175,
+    "at_least": 85,
+    "share": 0.4857
+   }
+  }
+ },
+ "fidelity_sensitivity": {
+  "0.0": {
+   "comparable": 257,
+   "match": 54,
+   "share": 0.2101
+  },
+  "0.8": {
+   "comparable": 191,
+   "match": 38,
+   "share": 0.199
+  },
+  "0.9": {
+   "comparable": 175,
+   "match": 38,
+   "share": 0.2171
+  },
+  "0.95": {
+   "comparable": 167,
+   "match": 37,
+   "share": 0.2216
+  },
+  "0.99": {
+   "comparable": 141,
+   "match": 34,
+   "share": 0.2411
+  }
+ },
+ "ua_baseline": {
+  "input[text]": {
+   "differs": false,
+   "kind": "none"
+  },
+  "input[checkbox]": {
+   "differs": false,
+   "kind": "none"
+  },
+  "input[radio]": {
+   "differs": false,
+   "kind": "none"
+  },
+  "input[button]": {
+   "differs": false,
+   "kind": "none"
+  },
+  "input[submit]": {
+   "differs": false,
+   "kind": "none"
+  },
+  "input[reset]": {
+   "differs": false,
+   "kind": "none"
+  },
+  "input[search]": {
+   "differs": false,
+   "kind": "none"
+  },
+  "input[email]": {
+   "differs": false,
+   "kind": "none"
+  },
+  "input[password]": {
+   "differs": false,
+   "kind": "none"
+  },
+  "input[number]": {
+   "differs": false,
+   "kind": "none"
+  },
+  "input[range]": {
+   "differs": false,
+   "kind": "none"
+  },
+  "input[color]": {
+   "differs": false,
+   "kind": "none"
+  },
+  "input[date]": {
+   "differs": true,
+   "kind": "width",
+   "chrome": [
+    8,
+    18,
+    188.33,
+    21.33
+   ],
+   "ladybird": [
+    8,
+    18,
+    276.56,
+    20
+   ]
+  },
+  "input[file]": {
+   "differs": true,
+   "kind": "width",
+   "chrome": [
+    8,
+    18,
+    454,
+    21
+   ],
+   "ladybird": [
+    8,
+    18,
+    435.17,
+    20
+   ]
+  },
+  "input[image]": {
+   "differs": true,
+   "kind": "width",
+   "chrome": [
+    8,
+    20,
+    29.34,
+    16
+   ],
+   "ladybird": [
+    8,
+    20,
+    13.33,
+    14
+   ]
+  },
+  "input[tel]": {
+   "differs": false,
+   "kind": "none"
+  },
+  "input[url]": {
+   "differs": false,
+   "kind": "none"
+  },
+  "input[hidden]": {
+   "differs": false,
+   "kind": "none"
+  },
+  "button": {
+   "differs": false,
+   "kind": "none"
+  },
+  "select": {
+   "differs": true,
+   "kind": "width",
+   "chrome": [
+    8,
+    18,
+    58,
+    18
+   ],
+   "ladybird": [
+    8,
+    18,
+    77.98,
+    20
+   ]
+  },
+  "select[multiple]": {
+   "differs": true,
+   "kind": "width",
+   "chrome": [
+    8,
+    18,
+    46,
+    70
+   ],
+   "ladybird": [
+    8,
+    18,
+    49.98,
+    67.97
+   ]
+  },
+  "textarea": {
+   "differs": true,
+   "kind": "width",
+   "chrome": [
+    8,
+    18,
+    289,
+    34
+   ],
+   "ladybird": [
+    8,
+    18,
+    272.56,
+    34
+   ]
+  },
+  "progress": {
+   "differs": false,
+   "kind": "none"
+  },
+  "meter": {
+   "differs": false,
+   "kind": "none"
+  },
+  "details": {
+   "differs": false,
+   "kind": "none"
+  },
+  "summary": {
+   "differs": false,
+   "kind": "none"
+  },
+  "fieldset": {
+   "differs": false,
+   "kind": "none"
+  },
+  "legend": {
+   "differs": false,
+   "kind": "none"
+  },
+  "img": {
+   "differs": false,
+   "kind": "none"
+  },
+  "img[alt]": {
+   "differs": true,
+   "kind": "width",
+   "chrome": [
+    8,
+    18,
+    144,
+    16
+   ],
+   "ladybird": [
+    8,
+    18,
+    128,
+    16
+   ]
+  },
+  "video": {
+   "differs": false,
+   "kind": "none"
+  },
+  "audio": {
+   "differs": true,
+   "kind": "height",
+   "chrome": [
+    8,
+    18,
+    300,
+    54
+   ],
+   "ladybird": [
+    8,
+    18,
+    300,
+    43
+   ]
+  },
+  "iframe": {
+   "differs": false,
+   "kind": "none"
+  },
+  "canvas": {
+   "differs": false,
+   "kind": "none"
+  },
+  "svg": {
+   "differs": false,
+   "kind": "none"
+  },
+  "hr": {
+   "differs": false,
+   "kind": "none"
+  },
+  "ul": {
+   "differs": false,
+   "kind": "none"
+  },
+  "ol": {
+   "differs": false,
+   "kind": "none"
+  },
+  "li": {
+   "differs": false,
+   "kind": "none"
+  },
+  "table": {
+   "differs": false,
+   "kind": "none"
+  },
+  "td": {
+   "differs": false,
+   "kind": "none"
+  },
+  "th": {
+   "differs": false,
+   "kind": "none"
+  },
+  "caption": {
+   "differs": false,
+   "kind": "none"
+  },
+  "dialog": {
+   "differs": false,
+   "kind": "none"
+  },
+  "marquee": {
+   "differs": true,
+   "kind": "width",
+   "chrome": [
+    8,
+    18,
+    1264,
+    16
+   ],
+   "ladybird": [
+    8,
+    18,
+    16,
+    16
+   ]
+  },
+  "object": {
+   "differs": true,
+   "kind": "width",
+   "chrome": [
+    8,
+    18,
+    300,
+    150
+   ],
+   "ladybird": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "embed": {
+   "differs": true,
+   "kind": "height",
+   "chrome": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ladybird": [
+    8,
+    18,
+    0,
+    16
+   ]
+  },
+  "output": {
+   "differs": false,
+   "kind": "none"
+  },
+  "ruby": {
+   "differs": true,
+   "kind": "width",
+   "chrome": [
+    8,
+    18,
+    27,
+    16
+   ],
+   "ladybird": [
+    8,
+    18,
+    64,
+    16
+   ]
+  },
+  "rt": {
+   "differs": true,
+   "kind": "width",
+   "chrome": [
+    8,
+    9,
+    27,
+    9
+   ],
+   "ladybird": [
+    24,
+    18,
+    48,
+    16
+   ]
+  },
+  "sub": {
+   "differs": false,
+   "kind": "none"
+  },
+  "sup": {
+   "differs": false,
+   "kind": "none"
+  },
+  "small": {
+   "differs": false,
+   "kind": "none"
+  },
+  "big": {
+   "differs": false,
+   "kind": "none"
+  },
+  "h1": {
+   "differs": false,
+   "kind": "none"
+  },
+  "h2": {
+   "differs": false,
+   "kind": "none"
+  },
+  "pre": {
+   "differs": false,
+   "kind": "none"
+  },
+  "blockquote": {
+   "differs": false,
+   "kind": "none"
+  },
+  "figure": {
+   "differs": false,
+   "kind": "none"
+  },
+  "dl": {
+   "differs": false,
+   "kind": "none"
+  },
+  "dd": {
+   "differs": false,
+   "kind": "none"
+  },
+  "p": {
+   "differs": false,
+   "kind": "none"
+  },
+  "div": {
+   "differs": false,
+   "kind": "none"
+  },
+  "span": {
+   "differs": false,
+   "kind": "none"
+  },
+  "a": {
+   "differs": false,
+   "kind": "none"
+  },
+  "br": {
+   "differs": false,
+   "kind": "none"
+  },
+  "wbr": {
+   "differs": true,
+   "kind": "height",
+   "chrome": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ladybird": [
+    8,
+    18,
+    0,
+    16
+   ]
+  },
+  "math": {
+   "differs": false,
+   "kind": "none"
+  }
+ },
+ "visually_equivalent": 49,
+ "visually_equivalent_share": 0.28,
+ "author_root_tags": [
+  [
+   "path",
+   156
+  ],
+  [
+   "span",
+   135
+  ],
+  [
+   "a",
+   104
+  ],
+  [
+   "source",
+   102
+  ],
+  [
+   "use",
+   73
+  ],
+  [
+   "br",
+   64
+  ],
+  [
+   "div",
+   63
+  ],
+  [
+   "svg",
+   25
+  ],
+  [
+   "li",
+   23
+  ],
+  [
+   "img",
+   19
+  ],
+  [
+   "p",
+   17
+  ],
+  [
+   "body",
+   16
+  ],
+  [
+   "b",
+   13
+  ],
+  [
+   "gu-island",
+   12
+  ],
+  [
+   "strong",
+   7
+  ],
+  [
+   "picture",
+   6
+  ],
+  [
+   "h2",
+   6
+  ],
+  [
+   "i",
+   5
+  ],
+  [
+   "aside",
+   5
+  ],
+  [
+   "ul",
+   5
+  ]
+ ]
+}

@@ -1,5 +1,148 @@
 [
  {
+  "id": "k040a724e0c",
+  "key": "div|block|static|none|flex|height",
+  "sites": [
+   "azure.com",
+   "b-cdn.net",
+   "kaspersky.com",
+   "nic.ru"
+  ],
+  "site": "nic.ru",
+  "tag": "div",
+  "symptom": {
+   "axis": "height",
+   "sign": -1,
+   "delta": -6
+  },
+  "chrome": [
+   8,
+   8,
+   1264,
+   23
+  ],
+  "ladybird": [
+   8,
+   8,
+   1264,
+   20
+  ],
+  "initial_bytes": 1197837,
+  "final_bytes": 810,
+  "seconds": 422.7,
+  "oracle_calls": 116,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:height",
+   "display:inline",
+   "font-size",
+   "line-height",
+   "tag:div",
+   "tag:h2",
+   "target:div"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 239,
+    "box": [
+     270,
+     61,
+     200,
+     299
+    ]
+   },
+   "ladybird": {
+    "top": 234,
+    "box": [
+     270,
+     63.5,
+     200,
+     293
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 4752,
+   "compared": 62424,
+   "visible": true
+  },
+  "quirks": false,
+  "group": "g000"
+ },
+ {
+  "id": "k0d3e79b6a7",
+  "key": "div|block|static|none|block|height",
+  "sites": [
+   "lencr.org",
+   "t.me",
+   "telegram.org",
+   "windows.com"
+  ],
+  "site": "lencr.org",
+  "tag": "div",
+  "symptom": {
+   "axis": "height",
+   "sign": -1,
+   "delta": -5
+  },
+  "chrome": [
+   8,
+   8,
+   1264,
+   170.5
+  ],
+  "ladybird": [
+   8,
+   8,
+   1264,
+   168
+  ],
+  "initial_bytes": 200959,
+  "final_bytes": 941,
+  "seconds": 425.3,
+  "oracle_calls": 208,
+  "status": "reduced",
+  "fingerprint": [
+   "at:@layer",
+   "axis:height",
+   "font-size",
+   "line-height",
+   "tag:code",
+   "tag:div",
+   "tag:p",
+   "target:div"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 380,
+    "box": [
+     170,
+     -129,
+     940,
+     1677
+    ]
+   },
+   "ladybird": {
+    "top": 380,
+    "box": [
+     170,
+     -129,
+     940,
+     1672
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 35476,
+   "compared": 520144,
+   "visible": true
+  },
+  "quirks": false,
+  "group": "g001"
+ },
+ {
   "id": "k1071f020d8",
   "key": "body|block|static|none|block|height",
   "sites": [
@@ -66,6 +209,7 @@
    "compared": 1006792,
    "visible": true
   },
+  "quirks": true,
   "firefox": [
    8,
    8,
@@ -79,7 +223,7 @@
    776
   ],
   "vote": "split",
-  "group": "g000"
+  "group": "g002"
  },
  {
   "id": "k110151de6c",
@@ -151,6 +295,7 @@
    "compared": 412902,
    "visible": true
   },
+  "quirks": false,
   "firefox": [
    8,
    27.600006103515625,
@@ -164,7 +309,7 @@
    16
   ],
   "vote": "ladybird-only",
-  "group": "g001"
+  "group": "g003"
  },
  {
   "id": "k2b77cfa9ac",
@@ -228,6 +373,7 @@
    "compared": 16884,
    "visible": false
   },
+  "quirks": false,
   "firefox": [
    120,
    76,
@@ -241,7 +387,7 @@
    16
   ],
   "vote": "split",
-  "group": "g002"
+  "group": "g004"
  },
  {
   "id": "k30f2aaade1",
@@ -307,6 +453,7 @@
    "compared": 30222,
    "visible": true
   },
+  "quirks": false,
   "firefox": [
    8,
    8,
@@ -320,7 +467,7 @@
    16
   ],
   "vote": "ladybird-only",
-  "group": "g003"
+  "group": "g005"
  },
  {
   "id": "k461149e48b",
@@ -398,6 +545,7 @@
    "compared": 1155,
    "visible": true
   },
+  "quirks": false,
   "firefox": [
    45.19999694824219,
    17.600006103515625,
@@ -411,7 +559,7 @@
    25.800006866455078
   ],
   "vote": "ladybird-only",
-  "group": "g004"
+  "group": "g006"
  },
  {
   "id": "k8ac47bc6e9",
@@ -482,6 +630,7 @@
    "compared": 298690,
    "visible": true
   },
+  "quirks": false,
   "firefox": [
    640,
    8,
@@ -495,7 +644,7 @@
    81.59375
   ],
   "vote": "chrome-only",
-  "group": "g005"
+  "group": "g007"
  },
  {
   "id": "ka854408aa9",
@@ -571,6 +720,7 @@
    "compared": 0,
    "visible": false
   },
+  "quirks": false,
   "firefox": [
    8,
    10.216659545898438,
@@ -584,7 +734,7 @@
    16
   ],
   "vote": "chrome-only",
-  "group": "g006"
+  "group": "g008"
  },
  {
   "id": "kba0e416e3d",
@@ -649,6 +799,7 @@
    "compared": 29440,
    "visible": true
   },
+  "quirks": false,
   "firefox": [
    120,
    76,
@@ -662,7 +813,7 @@
    16
   ],
   "vote": "split",
-  "group": "g007"
+  "group": "g009"
  },
  {
   "id": "kbba911aa4e",
@@ -734,6 +885,7 @@
    "compared": 784,
    "visible": false
   },
+  "quirks": false,
   "firefox": [
    8,
    8,
@@ -747,7 +899,7 @@
    0
   ],
   "vote": "split",
-  "group": "g008"
+  "group": "g010"
  },
  {
   "id": "kc49bfe3f7e",
@@ -813,6 +965,7 @@
    "compared": 85560,
    "visible": false
   },
+  "quirks": false,
   "firefox": [
    8,
    8,
@@ -826,7 +979,7 @@
    32
   ],
   "vote": "ladybird-only",
-  "group": "g009"
+  "group": "g011"
  },
  {
   "id": "kc70847f5e3",
@@ -892,6 +1045,7 @@
   },
   "draws": false,
   "page_pixels": null,
+  "quirks": true,
   "firefox": [
    8,
    8,
@@ -905,7 +1059,7 @@
    0
   ],
   "vote": "ladybird-only",
-  "group": "g010"
+  "group": "g012"
  },
  {
   "id": "kcd120ebc04",
@@ -980,6 +1134,7 @@
    "compared": 604408,
    "visible": true
   },
+  "quirks": false,
   "firefox": [
    8,
    8,
@@ -993,7 +1148,79 @@
    62.328125
   ],
   "vote": "ladybird-only",
-  "group": "g011"
+  "group": "g013"
+ },
+ {
+  "id": "kcffe393fbd",
+  "key": "ul|block|static|none|block|height",
+  "sites": [
+   "azureedge.net",
+   "azurefd.net",
+   "mit.edu",
+   "nist.gov",
+   "zoom.us"
+  ],
+  "site": "azureedge.net",
+  "tag": "ul",
+  "symptom": {
+   "axis": "height",
+   "sign": -1,
+   "delta": -5.11
+  },
+  "chrome": [
+   8,
+   16,
+   1264,
+   34.8125
+  ],
+  "ladybird": [
+   8,
+   16,
+   1264,
+   32
+  ],
+  "initial_bytes": 269120,
+  "final_bytes": 769,
+  "seconds": 190.0,
+  "oracle_calls": 85,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:height",
+   "tag:a",
+   "tag:li",
+   "tag:span",
+   "tag:ul",
+   "target:ul",
+   "vertical-align:middle"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 167,
+    "box": [
+     80,
+     141,
+     700,
+     138.61
+    ]
+   },
+   "ladybird": {
+    "top": 164,
+    "box": [
+     80,
+     144,
+     700,
+     133.5
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 1866,
+   "compared": 100672,
+   "visible": true
+  },
+  "quirks": false,
+  "group": "g014"
  },
  {
   "id": "kdf638ecc89",
@@ -1080,6 +1307,7 @@
    "compared": 676,
    "visible": false
   },
+  "quirks": false,
   "firefox": [
    8.98333740234375,
    8.98333740234375,
@@ -1093,7 +1321,7 @@
    22.210851669311523
   ],
   "vote": "ladybird-only",
-  "group": "g004"
+  "group": "g006"
  },
  {
   "id": "ke05fd5b240",
@@ -1166,6 +1394,7 @@
    "compared": 9204,
    "visible": true
   },
+  "quirks": false,
   "firefox": [
    8,
    8,
@@ -1179,6 +1408,85 @@
    0
   ],
   "vote": "ladybird-only",
-  "group": "g010"
+  "group": "g012"
+ },
+ {
+  "id": "kefca30e0d4",
+  "key": "span|inline|static|none|block|width",
+  "sites": [
+   "f5.com",
+   "mail.ru",
+   "shopify.com",
+   "stripe.com",
+   "twitch.tv",
+   "ubuntu.com"
+  ],
+  "site": "f5.com",
+  "tag": "span",
+  "symptom": {
+   "axis": "width",
+   "sign": -1,
+   "delta": -20
+  },
+  "chrome": [
+   38,
+   8,
+   320,
+   48
+  ],
+  "ladybird": [
+   38,
+   8,
+   272,
+   64
+  ],
+  "initial_bytes": 481673,
+  "final_bytes": 3320,
+  "seconds": 937.3,
+  "oracle_calls": 282,
+  "status": "partial",
+  "fingerprint": [
+   "at:@layer",
+   "at:@media",
+   "axis:width",
+   "box-sizing:border-box",
+   "display:flex",
+   "max-width",
+   "padding-inline",
+   "tag:a",
+   "tag:div",
+   "tag:main",
+   "tag:span",
+   "target:span",
+   "width"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 137,
+    "box": [
+     479.98,
+     162.73000000000002,
+     320,
+     95
+    ]
+   },
+   "ladybird": {
+    "top": 150,
+    "box": [
+     479.98,
+     150.49562500000002,
+     300,
+     120
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 11098,
+   "compared": 40950,
+   "visible": true
+  },
+  "quirks": false,
+  "group": "g015"
  }
 ]

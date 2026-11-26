@@ -90,11 +90,6 @@ def cmd_report(a) -> int:
         "How much of each page lands in the same place",
         "Share of the first three screens covered by boxes that match Chrome within 2 px, per site",
         "matching area (bin lower bound)"))
-    repro_root = Path(a.repros) if a.repros else run / "repros"
-    if repro_root.exists():
-        cl = gallery.load_cluster_dirs(repro_root)
-        (out / "clusters.json").write_text(json.dumps(
-            [{k: c[k] for k in ("id", "key", "sites")} | {"info": c["info"]} for c in cl], indent=1))
     print(json.dumps({k: s[k] for k in ("population", "buckets", "comparable", "layout_match",
                                         "layout_match_share", "visually_equivalent_share", "control")},
                      indent=1))
@@ -177,7 +172,6 @@ def main(argv: list[str] | None = None) -> int:
     rp = sub.add_parser("report", help="summary.json and charts from a census run")
     rp.add_argument("--run", default="runs/census")
     rp.add_argument("--out", default="results")
-    rp.add_argument("--repros", default=None)
     rp.add_argument("--first", type=int, default=1000, help="population: first N sites that loaded")
     rp.set_defaults(fn=cmd_report)
     ex = sub.add_parser("export", help="copy verified repros into results/ and group them")

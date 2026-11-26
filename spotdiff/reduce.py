@@ -44,7 +44,7 @@ TARGET_JS = r"""(function () {
   const f = [...(document.fonts || [])].filter(x => x.family.replace(/"/g, '') === 'SpotdiffBlock');
   f.forEach(x => { try { x.load() } catch (e) {} });
   const fontsOk = (f.length === 0 || f.every(x => x.status === 'loaded'))
-    && [...document.images].every(i => i.complete);
+    && [...document.images].every(i => i.complete || i.loading === 'lazy');
   if (!t) return {h, n, fontsOk, t: null};
   const r = t.getBoundingClientRect();
   return {h, n, fontsOk, t: [r.left + scrollX, r.top + scrollY, r.width, r.height]};
@@ -81,14 +81,13 @@ class Oracle:
         self.stats = OracleStats()
         self._n = 0
 
-    def measure(self, engine, url: str):
+    def measure(self, engine, url: str, wait: float = 3.0):
         engine.load(url, settle=0.0)
-        r = None
-        for _ in range(60):
+        deadline = time.monotonic() + wait
+        r = engine.eval(TARGET_JS)
+        while not (r and r.get("fontsOk")) and time.monotonic() < deadline:
+            time.sleep(0.05)
             r = engine.eval(TARGET_JS)
-            if r and r.get("fontsOk"):
-                break
-            time.sleep(0.03)
         return r
 
     def __call__(self, markup: str) -> bool:
@@ -220,8 +219,32 @@ def pass_skeleton(doc: Doc, oracle, budget: Budget) -> int:
     tpath = order_of(t)
     every = [n for n in doc.root.walk() if n.parent is not None and id(n) not in prot
              and id(n) not in in_target and n.tag != "#doctype" and id(n.parent) in chain]
+    # Smallest ancestor whose subtree alone (with the ancestor chain) still shows the
+    # difference, by binary search over the chain (assumes containment is monotone; the oracle
+    # confirms every step, so a wrong assumption only costs a missed shortcut).
+    chain_list = [t] + [a for a in t.ancestors() if a.parent is not None]
+    lo, hi, best = 0, len(chain_list) - 1, None
+    while lo <= hi and budget.spend():
+        mid = (lo + hi) // 2
+        keep_ids = {id(n) for n in chain_list[mid].walk()}
+        outside = [n for n in every if id(n) not in keep_ids]
+        if not outside:
+            best = mid
+            hi = mid - 1
+            continue
+        if _remove_nodes_test(doc, outside, oracle)([]):
+            best, hi = mid, mid - 1
+        else:
+            lo = mid + 1
+    if best is not None:
+        keep_ids = {id(n) for n in chain_list[best].walk()}
+        for n in every:
+            if id(n) not in keep_ids and n.parent is not None:
+                n.parent.children.remove(n)
+                n.parent = None
+                removed += 1
+        every = [n for n in every if n.parent is not None]
     probes = [
-        every,
         [n for n in every if order_of(n) > tpath],
         [n for n in every if order_of(n) < tpath],
     ]
@@ -500,8 +523,8 @@ def reduce(doc: Doc, oracle, seconds: float = 1200, log=None, prune_hint=None) -
         changed = False
         if rounds == 1:
             run("skeleton", pass_skeleton)
-        changed |= run("dom", pass_dom)
         changed |= run("css-rules", pass_css_rules)
+        changed |= run("dom", pass_dom)
         changed |= run("declarations", pass_declarations)
         changed |= run("attributes", pass_attributes)
         changed |= run("unwrap", pass_unwrap)

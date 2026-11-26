@@ -65,6 +65,31 @@ and the boxes drift apart. `spotdiff/fontgen.py` generates a 2 KB TrueType font 
 format 13 subtable maps all 1.1 million code points to three glyphs (square, blank, zero-width).
 Both engines then lay out any script with identical metrics.
 
+## Design decisions
+
+- **Same bytes, not same URL.** Loading a live URL twice gives two different pages (ads,
+  experiments, consent banners, personalised content). Comparing engines on a frozen copy served
+  from localhost is the only way a difference can be blamed on the engine. The price is that the
+  frozen copy must be faithful; that is measured per site (Chrome live vs Chrome replay) rather
+  than assumed.
+- **Boxes, not pixels, to find differences.** Pixel diffs drown in antialiasing and subpixel
+  positioning. Border boxes from `getBoundingClientRect()` are exact numbers that both engines
+  report for the same element, so the diff can say *which* element moved and by how much.
+  Pixels are used afterwards, to tell differences that change what the page looks like from
+  differences that only change a reported box.
+- **Deterministic measurement.** Lazy loading is turned off in replay, custom elements are
+  defined (scripts are gone, and many sites hide undefined elements with `:not(:defined)`), and
+  each engine is measured until two passes agree. A control run renders the first 60 sites twice
+  in each engine to show the noise floor.
+- **Delta debugging with a two-engine oracle.** Every candidate costs one render in each engine,
+  so the reducer leans on cheap moves first: a Chrome-only pass drops CSS rules whose selectors
+  match nothing, then a binary search over the target's ancestors finds the smallest subtree that
+  still shows the difference, then rules, DOM levels (HDD), declarations, attributes, unwrapping
+  and text. A real page goes from megabytes to a few hundred bytes in one or two minutes.
+- **No dependencies.** Chrome is driven over `--remote-debugging-pipe` (NUL-delimited JSON on
+  file descriptors 3 and 4), Ladybird over its W3C WebDriver server, PNGs are decoded with
+  `zlib`, charts are hand-written SVG. The Firefox/WebKit vote is the one optional Node tool.
+
 ## Limitations
 
 - Fonts are forced to a block font, so text-shaping and font bugs are deliberately out of scope;

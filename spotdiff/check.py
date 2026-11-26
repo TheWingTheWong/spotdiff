@@ -43,6 +43,13 @@ def _boxes(roots: list[dict], which: str, vw: int, vh: int) -> str:
     return "".join(out)
 
 
+def _origin(r: dict) -> str:
+    from .cluster import visible
+
+    o = r["ua"] or "author"
+    return o if visible(r) else o + " (draws nothing)"
+
+
 def write_report(out: Path, v: dict, vw: int = 1280, vh: int = 800) -> Path:
     roots = v.get("roots", [])
     verdict = v["bucket"]
@@ -50,7 +57,7 @@ def write_report(out: Path, v: dict, vw: int = 1280, vh: int = 800) -> Path:
     rows = "".join(
         f"<tr><td>{r['index']}</td><td>&lt;{html.escape(r['tag'])}&gt;</td><td>{r['kind']}</td>"
         f"<td>{', '.join(f'{x:+g}' for x in r['delta'])}</td><td>{r['chrome']}</td>"
-        f"<td>{r['ladybird']}</td><td>{r['ua'] or 'author'}</td></tr>" for r in roots)
+        f"<td>{r['ladybird']}</td><td>{_origin(r)}</td></tr>" for r in roots)
     repros = "".join(
         f'<li><a href="{html.escape(p)}">{html.escape(p)}</a></li>' for p in v.get("repros", []))
     page = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><title>spotdiff: {html.escape(v['site'])}</title>

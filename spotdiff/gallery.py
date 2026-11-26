@@ -132,7 +132,7 @@ def build(clusters: list[dict], out: Path, title: str, lede: str, stats: list[tu
 
 def load_cluster_dirs(repro_root: Path) -> list[dict]:
     out = []
-    for rf in sorted(repro_root.glob("c*/result.json")):
+    for rf in sorted(repro_root.glob("k*/result.json")):
         r = json.loads(rf.read_text())
         res = r.get("result") or {}
         if res.get("status") not in ("reduced", "partial") or not res.get("verified"):

@@ -28,7 +28,8 @@ def cmd_check(a) -> int:
         if k in v:
             print(f"  {k:12s} {v[k]}")
     for r in v.get("roots", [])[:8]:
-        origin = r["ua"] or "author"
+        from .cluster import visible
+        origin = (r["ua"] or "author") + ("" if visible(r) else ", draws nothing")
         print(f"  <{r['tag']}> {r['kind']:6s} delta {r['delta']}  ({origin})")
     print(f"  report       {out / 'report.html'}")
     return 0 if v["bucket"] == "layout-match" else 1

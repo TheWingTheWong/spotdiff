@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import gzip
+import hashlib
 import json
 import time
 from pathlib import Path
@@ -151,8 +152,12 @@ def reduce_all(run: Path, out: Path, seconds: float = 1200, max_clusters: int | 
                 break
             if len(members) < min_sites:
                 break
-            d = out / f"c{ci:04d}"
+            d = out / ("k" + hashlib.sha1(key.encode()).hexdigest()[:10])
             if (d / "result.json").exists():
+                # already reduced: refresh the member list (the census may have grown since)
+                prev = json.loads((d / "result.json").read_text())
+                prev.update(sites=len(members), members=[m["site"] for m in members])
+                (d / "result.json").write_text(json.dumps(prev, indent=1))
                 continue
             tried = []
             # try up to 3 members: a difference can vanish when the page is replayed again
@@ -171,13 +176,13 @@ def reduce_all(run: Path, out: Path, seconds: float = 1200, max_clusters: int | 
                 tried.append({k: v for k, v in info.items() if k != "passes"})
                 if info.get("status") in ("reduced", "partial"):
                     break
-            res = {"cluster": ci, "key": key, "sites": len(members), "members": [m["site"] for m in members],
+            res = {"cluster": d.name, "key": key, "sites": len(members), "members": [m["site"] for m in members],
                    "attempts": tried, "result": tried[-1] if tried else None}
             d.mkdir(parents=True, exist_ok=True)
             (d / "result.json").write_text(json.dumps(res, indent=1))
             done += 1
             r = res["result"] or {}
-            log(f"c{ci:04d} {len(members):4d} sites  {key[:60]:60s} {r.get('status')} "
+            log(f"{d.name} {len(members):4d} sites  {key[:60]:60s} {r.get('status')} "
                 f"{r.get('initial_bytes', '-')}->{r.get('final_bytes', '-')}B {r.get('seconds', '-')}s "
                 f"verified={r.get('verified')}")
     finally:

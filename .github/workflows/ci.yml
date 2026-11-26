@@ -1,0 +1,22 @@
+name: ci
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+        python: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Unit and property tests (stdlib only)
+        env:
+          SPOTDIFF_CHROME_FLAGS: ${{ matrix.os == 'ubuntu-latest' && '--no-sandbox' || '' }}
+        run: python -m unittest discover -s tests -v
+      # tests/test_browsers.py is part of the run above: its Chrome half runs wherever Chrome is
+      # installed (GitHub's Ubuntu and macOS images ship it); the Ladybird half skips in CI.

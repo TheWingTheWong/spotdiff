@@ -69,5 +69,22 @@ class GeometryTest(unittest.TestCase):
             self.assertEqual(d.roots, [i])
 
 
+
+
+class BigLeafTest(unittest.TestCase):
+    def test_page_sized_leaf_counts_only_the_changed_strip(self):
+        tags = ["0 html", "1 body", "2 svg", "3 rect", "2 p"]
+        a = [(0, 0, 1280, 3000), (0, 0, 1280, 3000), (0, 0, 1280, 3000), (0, 0, 1280, 3000), (0, 10, 100, 20)]
+        b = [list(x) for x in a]
+        b[3][3] -= 16  # background rect 16px shorter at the bottom, far below the measured depth
+        d = compare(geo(tags, a), geo(tags, b), depth=2400)
+        self.assertEqual(d.match_share, 1.0)
+        b[3][3] = a[3][3]
+        b[3][1] += 16  # moved down: two thin strips differ
+        d = compare(geo(tags, a), geo(tags, b), depth=2400)
+        self.assertGreater(d.match_share, 0.98)
+        self.assertLess(d.match_share, 1.0)
+
+
 if __name__ == "__main__":
     unittest.main()

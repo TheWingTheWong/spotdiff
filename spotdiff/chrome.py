@@ -97,6 +97,8 @@ class Chrome:
         res_r, res_w = os.pipe()  # chrome writes fd 4, we read res_r
         flags = BASE_FLAGS + [f"--user-data-dir={self.profile}", f"--window-size={width},{height}"]
         flags += extra_flags or []
+        # e.g. "--no-sandbox" on CI hosts whose kernel forbids Chrome's user-namespace sandbox
+        flags += os.environ.get("SPOTDIFF_CHROME_FLAGS", "").split()
 
         def child_setup():
             # Move both ends out of the way first: either may already sit on fd 3 or 4.

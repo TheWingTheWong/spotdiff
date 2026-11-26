@@ -169,8 +169,22 @@ def compare(a: Geometry, b: Geometry, tol: float = 2.0, depth: float | None = No
                 if has_diff_desc[i]:
                     continue  # ancestors of a difference are not counted as covered area
                 paint(covered, box)
+    big = 0.25 * width * (a.vh or 800)
     for i in leaves:
-        for box in (a.boxes[i], b.boxes[i]):
+        ba, bb = a.boxes[i], b.boxes[i]
+        if ba[2] * ba[3] > big and bb[2] * bb[3] > big:
+            # A page-sized leaf (a background rect, an overlay) that changed size because the
+            # page did: only the area covered by exactly one of its two boxes is wrong.
+            ca, cb = bytearray(gw * gh), bytearray(gw * gh)
+            paint(ca, ba)
+            paint(cb, bb)
+            for k in range(gw * gh):
+                if ca[k] != cb[k]:
+                    bad[k] = 1
+                if ca[k] or cb[k]:
+                    covered[k] = 1
+            continue
+        for box in (ba, bb):
             if box[4] and box[2] > 0 and box[3] > 0:
                 paint(bad, box)
                 paint(covered, box)

@@ -128,3 +128,60 @@ def reduce_site_root(site_dir: Path, root_index: int, out_dir: Path, chrome, lad
     )
     (out_dir / "repro.json").write_text(json.dumps(info, indent=1))
     return info
+
+
+def reduce_all(run: Path, out: Path, seconds: float = 1200, max_clusters: int | None = None,
+               min_sites: int = 1, log=print) -> None:
+    """Reduce one representative per pre-cluster, biggest clusters first. Resumable."""
+    from .cluster import choose_representative, collect
+    from .engines import ChromeEngine, LadybirdEngine
+    from .replay import ReplayServer
+
+    groups = collect(run)
+    order = sorted(groups.items(), key=lambda kv: (-len(kv[1]), kv[0]))
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "preclusters.json").write_text(json.dumps(
+        [{"key": k, "sites": [m["site"] for m in ms]} for k, ms in order], indent=1))
+    ce, le, server = ChromeEngine(), LadybirdEngine(), ReplayServer()
+    try:
+        done = 0
+        for ci, (key, members) in enumerate(order):
+            if max_clusters is not None and done >= max_clusters:
+                break
+            if len(members) < min_sites:
+                break
+            d = out / f"c{ci:04d}"
+            if (d / "result.json").exists():
+                continue
+            tried = []
+            # try up to 3 members: a difference can vanish when the page is replayed again
+            for m in sorted(members, key=lambda m: m is not choose_representative(members))[:3]:
+                try:
+                    info = reduce_site_root(run / "sites" / m["site"], m["index"], d, ce, le, server,
+                                            seconds=seconds)
+                except Exception as e:  # noqa: BLE001
+                    info = {"site": m["site"], "root": m["index"], "status": "error: " + repr(e)[:200]}
+                    for eng in (ce, le):
+                        try:
+                            eng.close()
+                        except Exception:
+                            pass
+                    ce, le = ChromeEngine(), LadybirdEngine()
+                tried.append({k: v for k, v in info.items() if k != "passes"})
+                if info.get("status") in ("reduced", "partial"):
+                    break
+            res = {"cluster": ci, "key": key, "sites": len(members), "members": [m["site"] for m in members],
+                   "attempts": tried, "result": tried[-1] if tried else None}
+            d.mkdir(parents=True, exist_ok=True)
+            (d / "result.json").write_text(json.dumps(res, indent=1))
+            done += 1
+            r = res["result"] or {}
+            log(f"c{ci:04d} {len(members):4d} sites  {key[:60]:60s} {r.get('status')} "
+                f"{r.get('initial_bytes', '-')}->{r.get('final_bytes', '-')}B {r.get('seconds', '-')}s "
+                f"verified={r.get('verified')}")
+    finally:
+        for x in (ce, le, server):
+            try:
+                x.close()
+            except Exception:
+                pass

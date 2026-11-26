@@ -184,6 +184,8 @@ def entry_card(e: dict, repro_dir: Path, rel: str) -> str:
     sites = e["sites"]
     site_list = ", ".join(html.escape(x) for x in sites[:6]) + (f" +{len(sites) - 6}" if len(sites) > 6 else "")
     pills = f'<span class="pill">{html.escape(VOTE_LABEL.get(e.get("vote", "unknown"), ""))}</span>'
+    if e.get("quirks"):
+        pills += '<span class="pill">quirks mode (the site has no doctype)</span>'
     px = e.get("page_pixels")
     if px is not None:
         pills += ('<span class="pill">changes pixels on the page</span>' if px["visible"]

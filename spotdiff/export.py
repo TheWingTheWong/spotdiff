@@ -92,6 +92,7 @@ def export(repro_root: Path, out: Path, votes: dict | None = None) -> list[dict]
             "fingerprint": sorted(fp), "crops": crops,
             "draws": visible({"chrome": info.get("chrome"), "ladybird": info.get("ladybird")}),
             "page_pixels": entry_pixels,
+            "quirks": not (src / "repro.html").read_text()[:200].lstrip().lower().startswith("<!doctype"),
         }
         if v:
             entry["firefox"], entry["webkit"] = v.get("firefox"), v.get("webkit")

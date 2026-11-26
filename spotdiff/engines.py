@@ -121,3 +121,25 @@ class LadybirdEngine:
 
     def close(self) -> None:
         self.lb.close()
+
+
+def start_engines(tries: int = 4):
+    """A fresh (ChromeEngine, LadybirdEngine) pair, retrying: under load either can be slow to
+    come up, and a long unattended run should not die on one slow start."""
+    last = None
+    for k in range(tries):
+        ce = le = None
+        try:
+            ce = ChromeEngine()
+            le = LadybirdEngine()
+            return ce, le
+        except Exception as e:  # noqa: BLE001
+            last = e
+            for x in (ce, le):
+                if x is not None:
+                    try:
+                        x.close()
+                    except Exception:
+                        pass
+            time.sleep(5 * (k + 1))
+    raise RuntimeError(f"could not start the browsers: {last}")

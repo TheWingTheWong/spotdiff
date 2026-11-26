@@ -163,7 +163,7 @@ def reduce_all(run: Path, out: Path, seconds: float = 1200, max_clusters: int | 
                min_sites: int = 1, log=print) -> None:
     """Reduce one representative per pre-cluster, biggest clusters first. Resumable."""
     from .cluster import choose_representative, collect
-    from .engines import ChromeEngine, LadybirdEngine
+    from .engines import ChromeEngine, LadybirdEngine, start_engines
     from .replay import ReplayServer
 
     groups = collect(run)
@@ -172,7 +172,7 @@ def reduce_all(run: Path, out: Path, seconds: float = 1200, max_clusters: int | 
     out.mkdir(parents=True, exist_ok=True)
     (out / "preclusters.json").write_text(json.dumps(
         [{"key": k, "sites": [m["site"] for m in ms]} for k, ms in order], indent=1))
-    ce, le, server = ChromeEngine(), LadybirdEngine(), ReplayServer()
+    (ce, le), server = start_engines(), ReplayServer()
     try:
         done = 0
         for ci, (key, members) in enumerate(order):
@@ -200,7 +200,7 @@ def reduce_all(run: Path, out: Path, seconds: float = 1200, max_clusters: int | 
                             eng.close()
                         except Exception:
                             pass
-                    ce, le = ChromeEngine(), LadybirdEngine()
+                    ce, le = start_engines()
                 tried.append({k: v for k, v in info.items() if k != "passes"})
                 if info.get("status") in ("reduced", "partial"):
                     break

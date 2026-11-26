@@ -15,7 +15,7 @@ import traceback
 from pathlib import Path
 
 from .baseline import ALWAYS_UA, ua_key
-from .engines import ChromeEngine, LadybirdEngine
+from .engines import ChromeEngine, LadybirdEngine, start_engines
 from .geometry import Geometry, box_delta, compare, diff_kind
 from .ladybird import LadybirdCrash, LadybirdError, LadybirdTimeout
 from .pipeline import capture, fidelity
@@ -157,7 +157,7 @@ def run(sites: list[str], run_dir: Path, control_first: int = 0, limit: int | No
     sites_dir.mkdir(parents=True, exist_ok=True)
     meta_path = run_dir / "meta.json"
     ua_path = run_dir / "ua-baseline.json"
-    ce, le, server = ChromeEngine(), LadybirdEngine(), ReplayServer()
+    (ce, le), server = start_engines(), ReplayServer()
     try:
         if not ua_path.exists():
             from . import baseline
@@ -193,7 +193,7 @@ def run(sites: list[str], run_dir: Path, control_first: int = 0, limit: int | No
                         eng.close()
                     except Exception:
                         pass
-                ce, le = ChromeEngine(), LadybirdEngine()
+                ce, le = start_engines()
             v["rank"] = n + 1
             (d / "verdict.json").write_text(json.dumps(v, indent=1))
             done += 1

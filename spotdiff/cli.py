@@ -111,6 +111,39 @@ def cmd_export(a) -> int:
     return 0
 
 
+def gallery_order(items: list[dict]) -> list[dict]:
+    """Pixel-visible, Ladybird-only differences first, then by how many sites show them."""
+    return sorted(items, key=lambda e: (not (e.get("page_pixels") or {}).get("visible"),
+                                        e.get("vote") != "ladybird-only", -len(e["sites"]), e["id"]))
+
+
+def cmd_site(a) -> int:
+    import json
+
+    from . import gallery
+
+    results = Path(a.results)
+    items = gallery_order(json.loads((results / "clusters.json").read_text()))
+    s = json.loads((results / "summary.json").read_text())
+    groups = {e["group"] for e in items}
+    lb_only = {e["group"] for e in items if e.get("vote") == "ladybird-only"}
+    stats = [
+        ("top sites compared", str(s["comparable"])),
+        ("with every box within 2 px of Chrome", f"{100 * (s['layout_match_share'] or 0):.0f}%"),
+        ("reduced, verified repros", str(len(items))),
+        ("distinct differences", str(len(groups))),
+        ("where Firefox and WebKit side with Chrome", str(len(lb_only))),
+    ]
+    lede = ("Each card is a difference between Chrome and the Ladybird alpha found on a real top site, "
+            "reduced automatically to a minimal HTML file that still shows it. Text is drawn in a block "
+            "font so that only layout differs. The pill says which engine is the odd one out when the "
+            "same file is also rendered in Firefox and WebKit.")
+    p = gallery.build_site(results, Path(a.out), "spotdiff: Ladybird vs Chrome on the top sites", lede,
+                           stats, items)
+    print(p)
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(prog="spotdiff", description=__doc__)
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -149,6 +182,10 @@ def main(argv: list[str] | None = None) -> int:
     ex.add_argument("--out", default="results")
     ex.add_argument("--votes", default="results/votes.json")
     ex.set_defaults(fn=cmd_export)
+    st = sub.add_parser("site", help="build the gallery page from results/")
+    st.add_argument("--results", default="results")
+    st.add_argument("--out", default="site")
+    st.set_defaults(fn=cmd_site)
     a = p.parse_args(argv)
     return a.fn(a)
 

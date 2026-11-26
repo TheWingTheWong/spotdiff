@@ -150,3 +150,64 @@ def load_cluster_dirs(repro_root: Path) -> list[dict]:
         out.append({"id": rf.parent.name, "dir": str(rf.parent), "info": info, "sites": r["members"],
                     "key": r["key"]})
     return out
+
+
+VOTE_LABEL = {
+    "ladybird-only": "Ladybird is the odd one out (Chrome, Firefox and WebKit agree)",
+    "chrome-only": "Chrome is the odd one out (Ladybird, Firefox and WebKit agree)",
+    "split": "engines disagree among themselves",
+    "unknown": "not voted",
+}
+
+
+def _site_crop(rel: str, eng: str, crop: dict, label: str) -> str:
+    x, y, w, h = crop["box"]
+    cls = "c" if eng == "chrome" else "l"
+    return (f'<div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;'
+            f'background-image:url({rel}/site-{eng}.jpg);background-size:100% auto;">'
+            f'<div class="box {cls}" style="left:{100 * x / 1280:.2f}%;top:{100 * y / 420:.2f}%;'
+            f'width:{max(0.4, 100 * w / 1280):.2f}%;height:{max(0.6, 100 * h / 420):.2f}%"></div></div>'
+            f'<div class="tag"><b>{html.escape(label)}</b></div></div>')
+
+
+def entry_card(e: dict, repro_dir: Path, rel: str) -> str:
+    src = repro_source((repro_dir / "repro.html").read_text())
+    src = re.sub(r"url\(data:font/ttf;base64,[^)]*\)", "url(SpotdiffBlock.ttf)", src)
+    info = {"chrome": e["chrome"], "ladybird": e["ladybird"], "symptom": e["symptom"], "tag": e["tag"]}
+    c, l = e["chrome"] or [0, 0, 0, 0], e["ladybird"] or [0, 0, 0, 0]
+    shots = (_crop(f"{rel}/chrome.png", c, l, "Chrome, repro", "c")
+             + _crop(f"{rel}/ladybird.png", c, l, "Ladybird, repro", "l"))
+    crops = e.get("crops") or {}
+    if "chrome" in crops and "ladybird" in crops:
+        shots += (_site_crop(rel, "chrome", crops["chrome"], f"Chrome on {e['site']} (frozen, block font)")
+                  + _site_crop(rel, "ladybird", crops["ladybird"], f"Ladybird on {e['site']}"))
+    sites = e["sites"]
+    site_list = ", ".join(html.escape(x) for x in sites[:6]) + (f" +{len(sites) - 6}" if len(sites) > 6 else "")
+    pills = f'<span class="pill">{html.escape(VOTE_LABEL.get(e.get("vote", "unknown"), ""))}</span>'
+    if not e.get("draws", True):
+        pills += '<span class="pill">box only: the element draws nothing</span>'
+    return f"""<section class="card" id="{e['id']}">
+<h2>{headline(info)}</h2>
+<div class="meta">{pills}<br>seen on {len(sites)} site{'s' if len(sites) != 1 else ''} ({site_list}) &middot;
+reduced from {e.get('initial_bytes') or 0:,} to {e.get('final_bytes') or 0:,} bytes in {e.get('seconds') or 0:g} s with
+{e.get('oracle_calls') or 0} two-engine renders &middot; <a href="{rel}/repro.html">repro.html</a></div>
+<div class="grid"><pre>{html.escape(src)}</pre><div class="shots">{shots}</div></div>
+</section>"""
+
+
+def build_site(results: Path, site: Path, title: str, lede: str, stats: list[tuple[str, str]],
+               order: list[dict]) -> Path:
+    site.mkdir(parents=True, exist_ok=True)
+    cards = "".join(entry_card(e, results / "repros" / e["id"], f"repros/{e['id']}") for e in order)
+    stat_html = "".join(f'<div class="stat"><b>{html.escape(v)}</b><span>{html.escape(k)}</span></div>'
+                        for k, v in stats)
+    page = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>{html.escape(title)}</title>
+<style>{CARD_CSS}</style></head><body><main>
+<h1>{html.escape(title)}</h1><p class="lede">{lede}</p>
+<div class="stats">{stat_html}</div>
+{cards}
+</main></body></html>"""
+    p = site / "index.html"
+    p.write_text(page)
+    return p

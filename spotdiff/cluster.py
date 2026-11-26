@@ -101,14 +101,21 @@ def jaccard(a: frozenset, b: frozenset) -> float:
     return len(a & b) / len(a | b) if a or b else 1.0
 
 
+FRAME = ("axis:", "target:", "display:", "position:", "float:", "writing-mode:")
+
+
+def _frame(fp: frozenset) -> frozenset:
+    """Features that must agree exactly: the axis, target tag and the layout modes involved."""
+    return frozenset(f for f in fp if f.startswith(FRAME))
+
+
 def group_fingerprints(items: list[tuple[str, frozenset]], threshold: float = 0.8) -> list[list[str]]:
-    """Single-linkage grouping: exact fingerprints first, then merge groups above the threshold
-    (only within the same axis and target tag)."""
+    """Greedy grouping: a repro joins the first group with the same frame (axis, target tag,
+    layout modes) whose fingerprint is at least `threshold` similar (Jaccard)."""
     groups: list[tuple[frozenset, list[str]]] = []
     for name, fp in items:
         for g in groups:
-            same_frame = ({f for f in g[0] if f.startswith(("axis:", "target:"))}
-                          == {f for f in fp if f.startswith(("axis:", "target:"))})
+            same_frame = _frame(g[0]) == _frame(fp)
             if same_frame and jaccard(g[0], fp) >= threshold:
                 g[1].append(name)
                 break

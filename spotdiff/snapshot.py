@@ -93,7 +93,11 @@ def from_local(path: str, query: str = "") -> str | None:
     return url + "?" + query if query else url
 
 
-ABS_URL = re.compile(r"""(?:https?:)?//[A-Za-z0-9.-]+(?::\d+)?[^\s"'()<>\\]*|cid:[^\s"'()<>\\]+""")
+# Only where a URL can start: after a quote, paren, '=', ',' or whitespace. This keeps the regex
+# out of data: URIs, whose base64 payload can contain "//".
+ABS_URL = re.compile(
+    r"""(?<=[\s"'(=,])(?:(?:https?:)?//[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+(?::\d+)?[^\s"'()<>\\]*|cid:[^\s"'()<>\\]+)"""
+)
 
 
 def rewrite_urls(text: str, base: str) -> str:

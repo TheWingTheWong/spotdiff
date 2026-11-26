@@ -36,7 +36,8 @@ def capture(chrome_engine, site: str, settle: float = 2.0) -> Capture:
     c = chrome_engine.c
     c.call("Page.setBypassCSP", enabled=True)
     last = None
-    for url in (f"https://{site}/", f"https://www.{site}/"):
+    urls = [site] if "://" in site else [f"https://{site}/", f"https://www.{site}/"]
+    for url in urls:
         try:
             c.events.clear()
             r = c.call("Page.navigate", url=url, timeout=40)

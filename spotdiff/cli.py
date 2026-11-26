@@ -99,6 +99,18 @@ def cmd_report(a) -> int:
     return 0
 
 
+def cmd_export(a) -> int:
+    import json
+
+    from .export import export
+
+    votes = json.loads(Path(a.votes).read_text()) if a.votes and Path(a.votes).exists() else {}
+    items = export(Path(a.repros), Path(a.out), votes)
+    groups = {e["group"] for e in items}
+    print(f"{len(items)} verified repros in {len(groups)} groups -> {a.out}/clusters.json")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(prog="spotdiff", description=__doc__)
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -132,6 +144,11 @@ def main(argv: list[str] | None = None) -> int:
     rp.add_argument("--repros", default=None)
     rp.add_argument("--first", type=int, default=1000, help="population: first N sites that loaded")
     rp.set_defaults(fn=cmd_report)
+    ex = sub.add_parser("export", help="copy verified repros into results/ and group them")
+    ex.add_argument("--repros", default="runs/census/repros")
+    ex.add_argument("--out", default="results")
+    ex.add_argument("--votes", default="results/votes.json")
+    ex.set_defaults(fn=cmd_export)
     a = p.parse_args(argv)
     return a.fn(a)
 

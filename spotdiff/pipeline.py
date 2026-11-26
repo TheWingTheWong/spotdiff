@@ -28,6 +28,7 @@ class Capture:
     snap: Snapshot
     live: Geometry
     mhtml_bytes: int
+    mhtml: str = ""
 
 
 def capture(chrome_engine, site: str, settle: float = 2.0) -> Capture:
@@ -58,7 +59,7 @@ def capture(chrome_engine, site: str, settle: float = 2.0) -> Capture:
     live = chrome_engine.geometry()
     data = c.mhtml()
     snap = parse_mhtml(data)
-    return Capture(url, final_url, snap, live, len(data))
+    return Capture(url, final_url, snap, live, len(data), data)
 
 
 def fidelity(live: Geometry, replay: Geometry, tol: float = 2.0) -> float:

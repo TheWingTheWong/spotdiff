@@ -46,7 +46,9 @@ STYLE_KEY_JS = r"""(function (i) {
   walk(document.documentElement);
   const el = els[i]; if (!el) return null;
   const cs = getComputedStyle(el), p = el.parentElement ? getComputedStyle(el.parentElement) : null;
-  return [el.localName, cs.display, cs.position, cs.cssFloat, p ? p.display : ''];
+  return [el.localName, cs.display, cs.position, cs.cssFloat, p ? p.display : '',
+          el.getAttribute('type') || '', el.getAttribute('alt') || '', el.hasAttribute('multiple'),
+          el.namespaceURI === 'http://www.w3.org/2000/svg' ? 'svg' : ''];
 })"""
 
 
@@ -182,26 +184,29 @@ def root_causes(a: Geometry, b: Geometry, par: list[int], differs: list[bool],
                 has_diff_desc: list[bool], size_diff: list[int], tol: float) -> list[int]:
     """Elements that look like the origin of a difference, biggest effect first.
 
-    A size difference with no differing descendant is a root (its own layout is wrong). A pure
-    move is a root only if its parent box matches and no earlier sibling differs (otherwise the
-    move is just a consequence of something before it).
+    A size difference is a root if no descendant's size differs (descendants that merely moved
+    are consequences). A pure move is a root only if its parent's box matches and no earlier
+    sibling differs; otherwise the move is explained by something before it.
     """
+    n = len(differs)
     size_set = set(size_diff)
-    prev_sib_differs: dict[int, bool] = {}
-    roots = []
-    for i in range(len(differs)):
+    has_size_desc = [False] * n
+    for i in range(n - 1, -1, -1):
         p = par[i]
-        if not differs[i]:
-            if p >= 0 and has_diff_desc[i]:
-                prev_sib_differs[p] = True
-            continue
-        if i in size_set:
-            if not has_diff_desc[i]:
+        if p >= 0 and (i in size_set or has_size_desc[i]):
+            has_size_desc[p] = True
+    sib_differs: dict[int, bool] = {}
+    roots = []
+    for i in range(n):
+        p = par[i]
+        if differs[i]:
+            if i in size_set:
+                if not has_size_desc[i]:
+                    roots.append(i)
+            elif p >= 0 and not differs[p] and not sib_differs.get(p):
                 roots.append(i)
-        elif not has_diff_desc[i] and p >= 0 and not differs[p] and not prev_sib_differs.get(p):
-            roots.append(i)
-        if p >= 0:
-            prev_sib_differs[p] = True
+        if p >= 0 and (differs[i] or has_diff_desc[i]):
+            sib_differs[p] = True
 
     def weight(i: int) -> float:
         dx, dy, dw, dh = box_delta(a.boxes[i], b.boxes[i])

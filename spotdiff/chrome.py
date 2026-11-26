@@ -8,6 +8,7 @@ from __future__ import annotations
 import base64
 import json
 import os
+import select
 import shutil
 import subprocess
 import tempfile
@@ -70,8 +71,14 @@ class Pipe:
     def send(self, msg: dict) -> None:
         self.w.write(json.dumps(msg).encode() + b"\0")
 
-    def recv(self) -> dict | None:
+    def recv(self, timeout: float | None = None) -> dict | None:
+        """Next message; None if Chrome closed the pipe. Raises TimeoutError after `timeout` s."""
+        deadline = None if timeout is None else time.monotonic() + timeout
         while b"\0" not in self._buf:
+            if deadline is not None:
+                left = deadline - time.monotonic()
+                if left <= 0 or not select.select([self.r], [], [], left)[0]:
+                    raise TimeoutError("no message from Chrome")
             chunk = self.r.read(1 << 16)
             if not chunk:
                 return None
@@ -146,7 +153,10 @@ class Chrome:
             while True:
                 if time.monotonic() > deadline:
                     raise CDPError(f"timeout waiting for {method}")
-                m = self.pipe.recv()
+                try:
+                    m = self.pipe.recv(timeout=max(0.0, deadline - time.monotonic()))
+                except TimeoutError:
+                    raise CDPError(f"timeout waiting for {method}") from None
                 if m is None:
                     raise CDPError("chrome exited")
                 if m.get("id") == mid:

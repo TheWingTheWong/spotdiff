@@ -190,6 +190,10 @@ def main(argv: list[str] | None = None) -> int:
     st.add_argument("--out", default="site")
     st.set_defaults(fn=cmd_site)
     a = p.parse_args(argv)
+    # Turn SIGTERM into SystemExit so `finally` blocks close Chrome and Ladybird (Ladybird's
+    # WebDriver runs in its own process group and would otherwise outlive us).
+    import signal
+    signal.signal(signal.SIGTERM, lambda *_: sys.exit(143))
     return a.fn(a)
 
 

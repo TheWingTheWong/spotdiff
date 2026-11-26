@@ -156,3 +156,27 @@ def vote(entry: dict, tol: float = 2.0) -> str:
     if near(f, l) and near(w, l) and not near(l, c):
         return "chrome-only"
     return "split"
+
+
+def markdown(s: dict) -> str:
+    """Tables for the README, all numbers from summary.json."""
+    b = s["buckets"]
+    pop = s["population"]
+    lines = ["| Outcome | Sites | Share |", "|---|---:|---:|"]
+    names = {"layout-match": "Every box within 2 px of Chrome", "layout-differs": "At least one box differs",
+             "snapshot-unfaithful": "Frozen copy did not match the live page (excluded)",
+             "dom-differs": "Parsers built different DOM trees from the same bytes",
+             "ladybird-crash": "Ladybird crashed", "ladybird-timeout": "Ladybird timed out"}
+    for k, label in names.items():
+        lines.append(f"| {label} | {b.get(k, 0)} | {100 * b.get(k, 0) / pop:.1f}% |")
+    lines.append(f"| **Total** (first {pop} Tranco sites that served a page) | **{pop}** | |")
+    sens = s["sensitivity"]
+    lines += ["", "| Tolerance | Sites with no author-CSS difference |", "|---|---:|"]
+    for tol in ("1.0", "2.0", "5.0"):
+        r = sens[tol]
+        lines.append(f"| {float(tol):g} px | {r['match']} of {r['sites']} ({100 * (r['share'] or 0):.1f}%) |")
+    fs = s["fidelity_sensitivity"]
+    lines += ["", "| Snapshot fidelity threshold | Sites compared | Layout matches |", "|---|---:|---:|"]
+    for thr, r in fs.items():
+        lines.append(f"| {thr} | {r['comparable']} | {r['match']} ({100 * (r['share'] or 0):.1f}%) |")
+    return "\n".join(lines) + "\n"

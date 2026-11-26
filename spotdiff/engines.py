@@ -123,7 +123,7 @@ class LadybirdEngine:
         self.lb.close()
 
 
-def start_engines(tries: int = 4):
+def start_engines(tries: int = 8):
     """A fresh (ChromeEngine, LadybirdEngine) pair, retrying: under load either can be slow to
     come up, and a long unattended run should not die on one slow start."""
     last = None

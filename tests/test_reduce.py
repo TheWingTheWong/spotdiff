@@ -79,5 +79,17 @@ class ReduceTest(unittest.TestCase):
         self.assertTrue(o(r.markup))
 
 
+
+class PreludeTest(unittest.TestCase):
+    def test_unwrap_never_touches_our_script(self):
+        from spotdiff.reduce import pass_unwrap
+        from spotdiff.ddmin import Budget
+        doc = build_doc(page(2, random.Random(3)))
+        pass_unwrap(doc, lambda m: True, Budget(60))  # an oracle that accepts anything
+        out = doc.render()
+        self.assertIn('<script id="spotdiff-define">', out)
+        self.assertIn('<style id="spotdiff-normalise">', out)
+
+
 if __name__ == "__main__":
     unittest.main()

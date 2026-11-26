@@ -427,6 +427,8 @@ def pass_unwrap(doc: Doc, oracle, budget: Budget) -> int:
             break
         if n.tag in prot_tags or n.parent is None or n is doc.target:
             continue
+        if n.tag == "script" or n.get("id") in (CSS_ID, "spotdiff-normalise", "spotdiff-define"):
+            continue  # our own prelude: unwrapping it would turn source code into page text
         if n.get(TARGET_ATTR) is not None:
             continue
         p = n.parent

@@ -1,0 +1,105 @@
+{
+ "site": "whatsapp.com",
+ "root": 558,
+ "symptom": {
+  "axis": "width",
+  "sign": -1,
+  "delta": -30.02
+ },
+ "tag": "p",
+ "site_shots": {
+  "chrome": {
+   "scroll_y": 2769,
+   "box": [
+    730.02,
+    3068.58,
+    480,
+    75
+   ]
+  },
+  "ladybird": {
+   "scroll_y": 2768.578125,
+   "box": [
+    730.02,
+    3068.23,
+    449.98,
+    75
+   ]
+  }
+ },
+ "status": "partial",
+ "initial_bytes": 374456,
+ "final_bytes": 1636,
+ "oracle_calls": 197,
+ "seconds": 955.3,
+ "lb_failures": 0,
+ "passes": [
+  {
+   "pass": "css-prune",
+   "changed": 1896,
+   "bytes": 237925
+  },
+  {
+   "pass": "skeleton",
+   "changed": 18,
+   "bytes": 47770,
+   "calls": 3,
+   "t": 40.9
+  },
+  {
+   "pass": "css-rules",
+   "changed": 476,
+   "bytes": 9973,
+   "calls": 121,
+   "t": 532.1
+  },
+  {
+   "pass": "dom",
+   "changed": 83,
+   "bytes": 2382,
+   "calls": 9,
+   "t": 630.2
+  },
+  {
+   "pass": "declarations",
+   "changed": 9,
+   "bytes": 2137,
+   "calls": 17,
+   "t": 723.6
+  },
+  {
+   "pass": "attributes",
+   "changed": 47,
+   "bytes": 1636,
+   "calls": 44,
+   "t": 903.9
+  },
+  {
+   "pass": "unwrap",
+   "changed": 0,
+   "bytes": 1636,
+   "calls": 0,
+   "t": 903.9
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 1636,
+   "calls": 0,
+   "t": 903.9
+  }
+ ],
+ "verified": true,
+ "chrome": [
+  8,
+  303.59375,
+  480,
+  32
+ ],
+ "ladybird": [
+  8,
+  303.59375,
+  449.984375,
+  32
+ ]
+}

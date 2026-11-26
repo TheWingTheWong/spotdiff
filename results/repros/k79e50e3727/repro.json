@@ -1,0 +1,189 @@
+{
+ "site": "okcdn.ru",
+ "root": 0,
+ "symptom": {
+  "axis": "height",
+  "sign": 1,
+  "delta": 13.44
+ },
+ "tag": "html",
+ "site_shots": {
+  "chrome": {
+   "scroll_y": 0,
+   "box": [
+    0,
+    0,
+    1280,
+    800
+   ]
+  },
+  "ladybird": {
+   "scroll_y": 0,
+   "box": [
+    0,
+    0,
+    1280,
+    813.44
+   ]
+  }
+ },
+ "status": "reduced",
+ "initial_bytes": 4481,
+ "final_bytes": 657,
+ "oracle_calls": 18,
+ "seconds": 63.4,
+ "lb_failures": 0,
+ "passes": [
+  {
+   "pass": "css-prune",
+   "changed": 1,
+   "bytes": 1601
+  },
+  {
+   "pass": "skeleton",
+   "changed": 0,
+   "bytes": 1601,
+   "calls": 0,
+   "t": 4.1
+  },
+  {
+   "pass": "css-rules",
+   "changed": 4,
+   "bytes": 1161,
+   "calls": 1,
+   "t": 5.8
+  },
+  {
+   "pass": "dom",
+   "changed": 9,
+   "bytes": 1014,
+   "calls": 8,
+   "t": 24.0
+  },
+  {
+   "pass": "declarations",
+   "changed": 0,
+   "bytes": 1014,
+   "calls": 0,
+   "t": 24.0
+  },
+  {
+   "pass": "attributes",
+   "changed": 0,
+   "bytes": 1014,
+   "calls": 0,
+   "t": 24.0
+  },
+  {
+   "pass": "unwrap",
+   "changed": 2,
+   "bytes": 959,
+   "calls": 3,
+   "t": 34.5
+  },
+  {
+   "pass": "text",
+   "changed": 1,
+   "bytes": 679,
+   "calls": 1,
+   "t": 37.9
+  },
+  {
+   "pass": "css-rules",
+   "changed": 0,
+   "bytes": 679,
+   "calls": 0,
+   "t": 37.9
+  },
+  {
+   "pass": "dom",
+   "changed": 1,
+   "bytes": 657,
+   "calls": 2,
+   "t": 45.0
+  },
+  {
+   "pass": "declarations",
+   "changed": 0,
+   "bytes": 657,
+   "calls": 0,
+   "t": 45.0
+  },
+  {
+   "pass": "attributes",
+   "changed": 0,
+   "bytes": 657,
+   "calls": 0,
+   "t": 45.0
+  },
+  {
+   "pass": "unwrap",
+   "changed": 0,
+   "bytes": 657,
+   "calls": 0,
+   "t": 45.0
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 657,
+   "calls": 0,
+   "t": 45.0
+  },
+  {
+   "pass": "css-rules",
+   "changed": 0,
+   "bytes": 657,
+   "calls": 0,
+   "t": 45.0
+  },
+  {
+   "pass": "dom",
+   "changed": 0,
+   "bytes": 657,
+   "calls": 0,
+   "t": 45.0
+  },
+  {
+   "pass": "declarations",
+   "changed": 0,
+   "bytes": 657,
+   "calls": 0,
+   "t": 45.0
+  },
+  {
+   "pass": "attributes",
+   "changed": 0,
+   "bytes": 657,
+   "calls": 0,
+   "t": 45.0
+  },
+  {
+   "pass": "unwrap",
+   "changed": 0,
+   "bytes": 657,
+   "calls": 0,
+   "t": 45.0
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 657,
+   "calls": 0,
+   "t": 45.0
+  }
+ ],
+ "verified": true,
+ "chrome": [
+  0,
+  0,
+  1280,
+  800
+ ],
+ "ladybird": [
+  0,
+  0,
+  1280,
+  813.4375
+ ]
+}

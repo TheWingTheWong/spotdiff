@@ -148,12 +148,18 @@ def vote(entry: dict, tol: float = 2.0) -> str:
     if not all((c, l, f, w)):
         return "unknown"
 
-    def near(a, b):
-        return abs(a[i] - b[i]) <= tol
+    # Firefox rounds the block font's line height up by about 1 px, which adds up over lines,
+    # so "agrees" allows a quarter of the Chrome-Ladybird gap on top of the fixed tolerance.
+    slack = max(tol, 0.25 * abs(l[i] - c[i]))
 
-    if near(f, c) and near(w, c) and not near(l, c):
+    def near(a, b):
+        return abs(a[i] - b[i]) <= slack
+
+    if abs(l[i] - c[i]) <= tol:
+        return "split"
+    if near(f, c) and near(w, c):
         return "ladybird-only"
-    if near(f, l) and near(w, l) and not near(l, c):
+    if near(f, l) and near(w, l):
         return "chrome-only"
     return "split"
 

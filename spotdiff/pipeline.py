@@ -9,6 +9,7 @@ from urllib.parse import urljoin
 
 from . import css as cssm
 from . import htmltree as ht
+from .chrome import CDPError
 from .engines import LIVE_NORMALISE_JS
 from .geometry import Geometry, compare
 from .reduce import CSS_ID, TARGET_ATTR
@@ -19,6 +20,10 @@ SCROLL_JS = """(async function(){
   for (let y = 0; y < Math.min(h(), 12000); y += innerHeight) {
     window.scrollTo(0, y); await new Promise(r => setTimeout(r, 120)); }
   window.scrollTo(0, 0); await new Promise(r => setTimeout(r, 300)); return h(); })()"""
+
+
+class CrawlFailed(RuntimeError):
+    """The site did not serve a page (DNS, TLS, HTTP errors, navigation timeout)."""
 
 
 @dataclass
@@ -37,20 +42,25 @@ def capture(chrome_engine, site: str, settle: float = 2.0) -> Capture:
     c.call("Page.setBypassCSP", enabled=True)
     last = None
     urls = [site] if "://" in site else [f"https://{site}/", f"https://www.{site}/"]
+    loaded = False
     for url in urls:
+        c.events.clear()
         try:
-            c.events.clear()
             r = c.call("Page.navigate", url=url, timeout=40)
-            if r.get("errorText"):
-                last = r["errorText"]
-                continue
-            c.wait_event("Page.loadEventFired", timeout=30)
-            time.sleep(settle)
-            break
-        except Exception as e:  # noqa: BLE001 - classified by the caller
+        except CDPError as e:
+            if "timeout" not in str(e):
+                raise  # the browser itself is gone: let the caller restart it
             last = str(e)
-    else:
-        raise RuntimeError(f"crawl failed: {last}")
+            continue
+        if r.get("errorText"):
+            last = r["errorText"]
+            continue
+        c.wait_event("Page.loadEventFired", timeout=30)
+        time.sleep(settle)
+        loaded = True
+        break
+    if not loaded:
+        raise CrawlFailed(f"crawl failed: {last}")
     try:
         chrome_engine.eval(SCROLL_JS)
     except Exception:

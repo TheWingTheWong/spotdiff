@@ -18,7 +18,7 @@ from .baseline import ALWAYS_UA, ua_key
 from .engines import ChromeEngine, LadybirdEngine, start_engines
 from .geometry import Geometry, box_delta, compare, diff_kind
 from .ladybird import LadybirdCrash, LadybirdError, LadybirdTimeout
-from .pipeline import capture, fidelity
+from .pipeline import CrawlFailed, capture, fidelity
 from .replay import ReplayServer
 
 FIDELITY_MIN = 0.90     # Chrome-live vs Chrome-replay below this: the snapshot is not the page
@@ -70,7 +70,7 @@ def process_site(site: str, out: Path, ce: ChromeEngine, le: LadybirdEngine, ser
     v: dict = {"site": site, "bucket": None}
     try:
         cap = capture(ce, site)
-    except Exception as e:  # noqa: BLE001
+    except CrawlFailed as e:
         v.update(bucket="crawl-failed", error=str(e)[:300])
         return v
     v["url"], v["final_url"] = cap.url, cap.final_url
@@ -183,17 +183,20 @@ def run(sites: list[str], run_dir: Path, control_first: int = 0, limit: int | No
             if (d / "verdict.json").exists():
                 continue
             d.mkdir(exist_ok=True)
-            try:
-                v = process_site(site, d, ce, le, server, ua_differs, control=n < control_first)
-            except Exception as e:  # noqa: BLE001 - keep the census going
-                v = {"site": site, "bucket": "crawl-failed", "error": "internal: " + repr(e)[:300],
-                     "trace": traceback.format_exc()[-800:]}
-                for eng in (ce, le):
-                    try:
-                        eng.close()
-                    except Exception:
-                        pass
-                ce, le = start_engines()
+            v = None
+            for attempt in (1, 2):
+                try:
+                    v = process_site(site, d, ce, le, server, ua_differs, control=n < control_first)
+                    break
+                except Exception as e:  # noqa: BLE001 - a browser died or hung: restart, retry once
+                    v = {"site": site, "bucket": "crawl-failed", "error": "internal: " + repr(e)[:300],
+                         "trace": traceback.format_exc()[-800:]}
+                    for eng in (ce, le):
+                        try:
+                            eng.close()
+                        except Exception:
+                            pass
+                    ce, le = start_engines()
             v["rank"] = n + 1
             (d / "verdict.json").write_text(json.dumps(v, indent=1))
             done += 1

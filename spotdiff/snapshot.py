@@ -54,7 +54,11 @@ def parse_mhtml(data: str | bytes) -> Snapshot:
         ctype = part.get_content_type()
         if snap is None:
             snap = Snapshot(main_url=loc)
-        snap.parts.setdefault(loc, Part(loc, ctype, body))
+        p = Part(loc, ctype, body)
+        snap.parts.setdefault(loc, p)
+        cid = part.get("Content-ID", "").strip().strip("<>")
+        if cid:
+            snap.parts.setdefault(f"cid:{cid}", p)  # frames are referenced as cid: URLs
     if snap is None:
         raise ValueError("MHTML has no parts")
     return snap
@@ -136,14 +140,27 @@ NORMALISE_CSS = """@layer spotdiff-normalise {
 ::-webkit-scrollbar { display: none !important; width: 0 !important; height: 0 !important; }
 """
 
-STYLE_TAG = f'<style id="spotdiff-normalise">{NORMALISE_CSS}</style>'
+# Scripts are stripped, so custom elements would stay undefined and match `:not(:defined)`, which
+# many sites use to hide components until their JavaScript loads. Define every custom element
+# name with an empty class: no behaviour, but `:defined` matches as it did on the live page.
+DEFINE_JS = (
+    "(function(){const d=()=>{for(const e of document.querySelectorAll('*')){const n=e.localName;"
+    "if(n.includes('-')&&!customElements.get(n)){try{customElements.define(n,class extends HTMLElement{})}"
+    "catch(_){}}}};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',d);"
+    "else d()})()"
+)
+
+STYLE_TAG = (f'<style id="spotdiff-normalise">{NORMALISE_CSS}</style>'
+             f'<script id="spotdiff-define">{DEFINE_JS}</script>')
 
 
 OLD_NORMALISE = re.compile(r"<style\b[^>]*id=\"?spotdiff-normalise\"?[^>]*>.*?</style>", re.I | re.S)
+OLD_DEFINE = re.compile(r"<script\b[^>]*id=\"?spotdiff-define\"?[^>]*>.*?</script>", re.I | re.S)
 
 
 def clean_html(text: str, base: str, normalise: bool = True) -> str:
     text = OLD_NORMALISE.sub("", text)
+    text = OLD_DEFINE.sub("", text)
     text = SCRIPT.sub("", text)
     text = SCRIPT_OPEN.sub("", text)
     text = CSP_META.sub("", text)

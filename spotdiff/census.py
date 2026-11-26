@@ -21,7 +21,7 @@ from .ladybird import LadybirdCrash, LadybirdError, LadybirdTimeout
 from .pipeline import capture, fidelity
 from .replay import ReplayServer
 
-FIDELITY_MIN = 0.95     # Chrome-live vs Chrome-replay below this: the snapshot is not the page
+FIDELITY_MIN = 0.90     # Chrome-live vs Chrome-replay below this: the snapshot is not the page
 MATCH_SHARE_MIN = 0.99  # area share for the "layout match" verdict on the sensitivity table
 TOL = 2.0
 

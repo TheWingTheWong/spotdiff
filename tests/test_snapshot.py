@@ -43,7 +43,9 @@ class SnapshotTest(unittest.TestCase):
 
     def test_parts(self):
         self.assertEqual(self.snap.main_url, "https://example.org/a/")
-        self.assertEqual(len(self.snap.parts), 3)
+        # 3 parts; the frame is also reachable through its Content-ID alias
+        self.assertEqual(len({id(p) for p in self.snap.parts.values()}), 3)
+        self.assertIs(self.snap.parts["cid:frame-1@mhtml.blink"], self.snap.main)
         self.assertEqual(self.snap.parts["https://img.example.org/p.png"].body[:4], b"\x89PNG")
 
     def test_url_mapping_round_trip(self):
@@ -55,7 +57,8 @@ class SnapshotTest(unittest.TestCase):
 
     def test_clean_html_strips_active_content(self):
         out = page_bytes(self.snap.main).decode()
-        self.assertNotIn("<script", out)
+        self.assertEqual(out.count("<script"), 1)  # only our custom-element definer
+        self.assertIn('<script id="spotdiff-define">', out)
         self.assertNotIn("Content-Security-Policy", out)
         self.assertNotIn("onload", out)
         self.assertNotIn("javascript:", out)

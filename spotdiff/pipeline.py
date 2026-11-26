@@ -152,7 +152,7 @@ def prepare_reduction(chrome_engine, server, page_url: str, target_index: int) -
         css_parts.append(t)
     root = ht.parse(r["html"])
     for n in list(root.elements()):
-        if n.get("data-spotdiff-sheet") is not None or n.get("id") == "spotdiff-normalise":
+        if n.get("data-spotdiff-sheet") is not None or n.get("id") in ("spotdiff-normalise", "spotdiff-define"):
             if n.parent is not None:
                 n.parent.children.remove(n)
     # Rewrite remaining absolute http(s) URLs (inline styles etc.) to local paths.
@@ -162,14 +162,15 @@ def prepare_reduction(chrome_engine, server, page_url: str, target_index: int) -
     head = next((n for n in root.elements() if n.tag == "head"), None)
     style = ht.Node("style", [["id", CSS_ID]])
     style.append(ht.Node(None, text="\n" + "\n".join(css_parts) + "\n"))
-    norm = ht.parse(STYLE_TAG).children[0]
+    prelude = ht.parse(STYLE_TAG).children  # normalise style + custom-element definer
     if head is None:
         html_el = next(n for n in root.elements() if n.tag == "html")
         head = ht.Node("head")
         html_el.children.insert(0, head)
         head.parent = html_el
-    head.children[0:0] = [norm, style]
-    norm.parent = style.parent = head
+    head.children[0:0] = [*prelude, style]
+    for n in (*prelude, style):
+        n.parent = head
     if ht.find_attr(root, TARGET_ATTR) is None:
         return None
     return ht.serialize(root)

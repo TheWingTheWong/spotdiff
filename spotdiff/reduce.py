@@ -174,10 +174,10 @@ def _protected(doc: Doc) -> set[int]:
     t = doc.target
     keep = {id(t)} | {id(a) for a in t.ancestors()}
     for n in doc.root.elements():
-        if n.tag in ("html", "head", "body") or (n.tag == "style" and n.get("id") in (CSS_ID, "spotdiff-normalise")):
+        if n.tag in ("html", "head", "body") or n.get("id") in (CSS_ID, "spotdiff-normalise", "spotdiff-define"):
             keep.add(id(n))
             keep |= {id(a) for a in n.ancestors()}
-            if n.tag == "style":
+            if n.tag in ("style", "script"):
                 keep |= {id(c) for c in n.children}
     return keep
 
@@ -316,7 +316,7 @@ def pass_declarations(doc: Doc, oracle, budget: Budget) -> int:
 def pass_attributes(doc: Doc, oracle, budget: Budget) -> int:
     items = []
     for n in doc.root.elements():
-        if n.tag == "style" and n.get("id") in (CSS_ID, "spotdiff-normalise"):
+        if n.get("id") in (CSS_ID, "spotdiff-normalise", "spotdiff-define"):
             continue
         for k, v in n.attrs:
             if k in (TARGET_ATTR, "style"):
@@ -396,7 +396,7 @@ def pass_text(doc: Doc, oracle, budget: Budget) -> int:
     for n in list(doc.root.walk()):
         if not n.is_text or budget.exhausted:
             continue
-        if n.parent is not None and n.parent.tag == "style":
+        if n.parent is not None and n.parent.tag in ("style", "script"):
             continue
         orig = n.text
         if not orig.strip():

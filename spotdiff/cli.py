@@ -177,7 +177,7 @@ def main(argv: list[str] | None = None) -> int:
     c = sub.add_parser("census", help="compare Chrome and Ladybird on a list of sites")
     c.add_argument("sites", help="file with one domain per line")
     c.add_argument("--run", default="runs/census", help="run directory (resumable)")
-    c.add_argument("--control", type=int, default=0, help="noise-floor control on the first N sites")
+    c.add_argument("--control", type=int, default=0, help="noise-floor control on the first N entries of the list (sites that load)")
     c.add_argument("--limit", type=int, default=None, help="process at most N new sites")
     c.add_argument("--start", type=int, default=0, help="skip the first N entries")
     c.add_argument("--shard", default="0/1", help="k/n: process every n-th site starting at k")

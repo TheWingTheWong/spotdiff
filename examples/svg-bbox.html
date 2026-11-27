@@ -1,7 +1,9 @@
 <!DOCTYPE html>
 <!-- spotdiff example: getBoundingClientRect() of SVG shapes.
-     Chrome, Firefox and WebKit: r 40x40, p 80x37.5 (the geometry).
-     Ladybird 2026.47.8:          r 50x50, p 81x51  (stroke box around the control points). -->
+     Chrome and WebKit:   r 40x40, p 80x37.5   (the geometry, no stroke)
+     Firefox:             r 50x50, p 84x41.5   (the geometry plus the stroke)
+     Ladybird 2026.47.8:  r 50x50, p 81x51     (the stroke box around the curve's control points:
+                                                the 51px height reaches up to the control points) -->
 <html><body style="margin:0">
 <svg width="200" height="200">
   <rect id="r" x="10" y="10" width="40" height="40" fill="none" stroke="black" stroke-width="10"/>

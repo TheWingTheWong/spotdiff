@@ -1,9 +1,16 @@
-"""Count real compared sites where an SVG shape's box is bigger in Ladybird than in Chrome.
+"""Count real compared pages where an SVG shape's box is bigger in Ladybird than in Chrome.
 
-The bug (shown by examples/svg-bbox.html): Ladybird's getBoundingClientRect() on SVG shapes
-returns the stroke box around the path's control points; Chrome, Firefox and WebKit return the
-geometry box. This counts it from the measured root differences, not from clusters:
-a site counts if at least one root difference is an SVG shape that is wider or taller in Ladybird.
+The bugs (see examples/svg-bbox.html): Ladybird's getBoundingClientRect() on an SVG shape covers
+the path's control points (Chrome, Firefox and WebKit: the curve itself), and includes the stroke
+(as Firefox does; Chrome and WebKit do not).
+
+Rule, applied to each site's stored root differences (the 12 largest per site, so every count is
+a lower bound): a root counts if its tag is a basic shape or group (path, rect, circle, ellipse,
+line, polyline, polygon, g) and it is wider or taller in Ladybird by more than 2 px. <use> is left
+out: its size differences are a separate, two-against-two feature difference.
+  - "stroke-like": growth uniform on all sides (dx = dy, dw = dh = -2 dx, within 1 px)
+  - "control-point-like": any other growth
+A page counts in a class if at least one of its roots is in that class.
 
     python3 tools/svg_bbox_sites.py [runs/census] [results/sites.csv]
 """
@@ -14,13 +21,13 @@ import json
 import sys
 from pathlib import Path
 
-SHAPES = {"path", "rect", "circle", "ellipse", "line", "polyline", "polygon", "g", "use", "text"}
+SHAPES = {"path", "rect", "circle", "ellipse", "line", "polyline", "polygon", "g"}
 
 
 def main(run: str = "runs/census", sites_csv: str = "results/sites.csv") -> None:
     real = {r["domain"] for r in csv.DictReader(open(sites_csv))
             if r["bucket"] in ("layout-match", "layout-differs") and r["page_kind"] == "real"}
-    hits, stroke_like = set(), set()
+    any_bigger, stroke_like, control_like = set(), set(), set()
     for site in sorted(real):
         v = json.loads((Path(run) / "sites" / site / "verdict.json").read_text())
         for r in v.get("roots", []):
@@ -28,12 +35,18 @@ def main(run: str = "runs/census", sites_csv: str = "results/sites.csv") -> None
                 continue
             dx, dy, dw, dh = r["delta"]
             if dw > 2 or dh > 2:
-                hits.add(site)
-                # uniform growth on all sides = a stroke box; anything else = curve hull etc.
+                any_bigger.add(site)
                 if abs(dw - dh) <= 1 and abs(dx - dy) <= 1 and abs(dw + 2 * dx) <= 1:
                     stroke_like.add(site)
-    print(json.dumps({"real_compared_sites": len(real), "svg_box_bigger_in_ladybird": len(hits),
-                      "of_which_uniform_stroke_growth": len(stroke_like)}, indent=1))
+                else:
+                    control_like.add(site)
+    print(json.dumps({
+        "real_compared_pages": len(real),
+        "svg_shape_bigger_in_ladybird_at_least": len(any_bigger),
+        "control_point_like_at_least": len(control_like),
+        "stroke_like_at_least": len(stroke_like),
+        "both": len(control_like & stroke_like),
+    }, indent=1))
 
 
 if __name__ == "__main__":

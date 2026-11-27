@@ -1,0 +1,296 @@
+{
+ "absolute static position": [
+  {
+   "number": 15150,
+   "title": "LibWeb: Inline abspos box gets its static position before a line break",
+   "state": "open",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/15150"
+  },
+  {
+   "number": 15988,
+   "title": "An absolutely positioned box after a space at the end of an overflowing line gets its static position on that line instead of the next",
+   "state": "open",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/15988"
+  },
+  {
+   "number": 14114,
+   "title": "An element in the top layer keeps `position: relative` or `static` instead of computing to `absolute` (modal dialog laid out below the page)",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/14114"
+  },
+  {
+   "number": 9807,
+   "title": "WebGL canvas shader overlay shows a diagonal moving/clipping boundary on jeetsh4h.dev terminal",
+   "state": "open",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/9807"
+  },
+  {
+   "number": 14804,
+   "title": "An absolutely positioned inline box after floats ignores the floats for its static position when a clearing element follows (back-to-top button on lindbacks.se moves over the heading)",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/14804"
+  }
+ ],
+ "abspos inline static position": [
+  {
+   "number": 15150,
+   "title": "LibWeb: Inline abspos box gets its static position before a line break",
+   "state": "open",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/15150"
+  },
+  {
+   "number": 1382,
+   "title": "WebContent process crashed when loading cnbc.com",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/1382"
+  }
+ ],
+ "inline style display empty": [
+  {
+   "number": 15754,
+   "title": "A vertical `display: -webkit-box` without `-webkit-line-clamp` puts each inline child on its own line",
+   "state": "open",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/15754"
+  },
+  {
+   "number": 14882,
+   "title": "An absolutely positioned inline element that gets a child while `display: none` has no box when shown again",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/14882"
+  },
+  {
+   "number": 14335,
+   "title": "An absolutely positioned box whose containing block is a positioned inline isn\u2019t clipped by an `overflow: hidden` ancestor of that inline",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/14335"
+  },
+  {
+   "number": 2395,
+   "title": "Buttons with `display: inline` are empty",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/2395"
+  },
+  {
+   "number": 13729,
+   "title": "getClientRects()/getBoundingClientRect() of an inline element that contains a block leave out the block (TrueNAS: section navigation scrolls to the wrong place)",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/13729"
+  }
+ ],
+ "aspect-ratio flex": [
+  {
+   "number": 15090,
+   "title": "An image with `aspect-ratio` shrinks below its ratio height in a column flex container (automatic minimum height ignores `aspect-ratio`)",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/15090"
+  },
+  {
+   "number": 14635,
+   "title": "`width: fit-content`, `min-content` and `max-content` are ignored on a box with `aspect-ratio`: it fills the available width",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/14635"
+  },
+  {
+   "number": 15139,
+   "title": "An image with only a natural aspect ratio keeps the flex container's height when `max-width` narrows it",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/15139"
+  },
+  {
+   "number": 14687,
+   "title": "A column flex container with `aspect-ratio` doesn't grow to fit its content (no min-content automatic minimum height)",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/14687"
+  },
+  {
+   "number": 14488,
+   "title": "Crash (`style_values.rs`: \"styled node must publish its style container before layout\") for a flex `<button>` with `aspect-ratio` and `::before` content",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/14488"
+  }
+ ],
+ "column-count width": [
+  {
+   "number": 14545,
+   "title": "Multi-column layout puts everything in one column when the container's lines contain a float, and balances floated children wrongly",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/14545"
+  },
+  {
+   "number": 5483,
+   "title": "Support multi-column layouts (`columns` property)",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/5483"
+  },
+  {
+   "number": 9025,
+   "title": "HLS (m3u8) video playback fails with SOURCE_HLS_STREAM_ERROR",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/9025"
+  }
+ ],
+ "use viewBox height auto": [
+  {
+   "number": 3312,
+   "title": "CSS: display flex div property align-items: center moves content outside of display: flex div",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/3312"
+  },
+  {
+   "number": 7335,
+   "title": "LibGfx/LibWeb: Support `dominant-baseline` SVG CSS attribute",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/7335"
+  },
+  {
+   "number": 6774,
+   "title": "HTML getting into ImageDecoder somehow",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/6774"
+  }
+ ],
+ "font-size 0 line height": [
+  {
+   "number": 16140,
+   "title": "font-size-adjust does not normalize system fallback fonts to their own metrics",
+   "state": "open",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/16140"
+  },
+  {
+   "number": 15825,
+   "title": "Render of SVG with small view box fail",
+   "state": "open",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/15825"
+  },
+  {
+   "number": 15858,
+   "title": "LibWeb: @font-face ascent-override, descent-override, and line-gap-override descriptors are ignored",
+   "state": "open",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/15858"
+  },
+  {
+   "number": 15480,
+   "title": "SVG: vector-effect=\"non-scaling-stroke\" ignored under non-uniform scale transform",
+   "state": "open",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/15480"
+  },
+  {
+   "number": 15871,
+   "title": "CSS shape-outside is ignored when wrapping inline content around floats",
+   "state": "open",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/15871"
+  }
+ ],
+ "vertical-align text-top": [
+  {
+   "number": 13670,
+   "title": "A negative `vertical-align` length or percentage does not make the line box taller below the baseline",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/13670"
+  },
+  {
+   "number": 2164,
+   "title": "Text doesn't align to baseline in tables, especially when it has line breaks",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/2164"
+  },
+  {
+   "number": 5770,
+   "title": "`::before` and `::after` pseudo-elements misaligned in inline-flex container",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/5770"
+  },
+  {
+   "number": 15879,
+   "title": "Default navigator mode reports the real GPU model, CPU core count and screen size",
+   "state": "open",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/15879"
+  },
+  {
+   "number": 14022,
+   "title": "LibWeb: Inline-block boxes retain left-to-right order in an RTL scroll container",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/14022"
+  }
+ ],
+ "max-height grid margin auto": [
+  {
+   "number": 1166,
+   "title": "Scrollbar thumbs have no minimum size",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/1166"
+  },
+  {
+   "number": 9025,
+   "title": "HLS (m3u8) video playback fails with SOURCE_HLS_STREAM_ERROR",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/9025"
+  }
+ ],
+ "nested svg height auto": [
+  {
+   "number": 15074,
+   "title": "A flex container is as wide as an image item's natural width when the image has a percentage `width` and a fixed `height`",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/15074"
+  },
+  {
+   "number": 12824,
+   "title": "Layout differences. Image not displayed properly",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/12824"
+  },
+  {
+   "number": 8666,
+   "title": "Inline table inside inline node doesn't respect its ancestor's max-width.",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/8666"
+  },
+  {
+   "number": 7287,
+   "title": "Fixed-layout tables with percentage widths inside table cells of auto-layout tables aren't sized correctly",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/7287"
+  }
+ ],
+ "flex vw image": [
+  {
+   "number": 14686,
+   "title": "`em`/`rem` lengths are computed from a font size rounded to 1/64px, so tight flex rows (e.g. Foundation's grid) wrap",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/14686"
+  }
+ ],
+ "-webkit-box display": [
+  {
+   "number": 15754,
+   "title": "A vertical `display: -webkit-box` without `-webkit-line-clamp` puts each inline child on its own line",
+   "state": "open",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/15754"
+  },
+  {
+   "number": 15881,
+   "title": "-webkit-line-clamp lays Hebrew words out left to right",
+   "state": "open",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/15881"
+  },
+  {
+   "number": 15061,
+   "title": "`-webkit-box-align`, `-webkit-box-pack`, `-webkit-box-flex` and `-webkit-box-ordinal-group` change ordinary flex layout",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/15061"
+  },
+  {
+   "number": 15648,
+   "title": "`-webkit-line-clamp` has no effect when the last line to keep is a blank line made by a newline and `<br>`",
+   "state": "open",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/15648"
+  },
+  {
+   "number": 15047,
+   "title": "Children of a horizontal `display: -webkit-box` keep their max-content width instead of fitting the box",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/15047"
+  }
+ ]
+}

@@ -8,8 +8,8 @@ the median differing page 99.3% of the first three screens still line up. spotdi
 differences, automatically and verified on fresh renders, to 66 HTML files (median 1.2 KB of page
 markup, down from a median of 436 KB) and rendered each in Firefox and WebKit too. Reading 63 of
 them gives 25 distinct Ladybird bugs. The most common is `getBoundingClientRect()` on SVG curves, which
-returns the box of the control points (51 real pages). Two of the 25 match issues already closed
-upstream.**
+returns the box of the control points (at least 61 real pages). Two of the 25 match issues
+already closed upstream, and two more look related to known issues.**
 
 [![The gallery: each card is a real difference reduced to a minimal repro](assets/hero.png)](https://thewingthewong.github.io/spotdiff/)
 
@@ -102,18 +102,22 @@ WebKit, comparing all four box values:
 I read 63 of the 66 (every Ladybird-only one, and all but three of the rest) and recorded what
 each shows, with a `bug` column naming
 the underlying bug, in [results/audit.csv](results/audit.csv). They come to 25 distinct Ladybird
-bugs (34 repros), 2 Chrome outliers and 27 splits or feature differences. The tracker searches
-behind the "not found" entries (queries and top results) are in
-[results/issue-search.json](results/issue-search.json). The recurring Ladybird bugs, with the
+bugs at the repro level (34 repros; the six line-height ones may share fewer root causes), 2 Chrome outliers and 27 splits or feature differences. The tracker searches
+behind the "not found" entries (queries and top results) are logged in
+[results/issue-search.json](results/issue-search.json) and
+[results/issue-search-2.json](results/issue-search-2.json). They are unauthenticated top-5 keyword
+searches, so "not found" means not found by those queries. They did turn up likely relatives for
+the static-position bug (#15150, open) and an aspect-ratio case (#15090, #15139, closed). The recurring Ladybird bugs, with the
 number of real compared pages whose differences fall in each (a page can be in several):
 
-- **SVG curves: the box of the control points (51 real pages).** `getBoundingClientRect()` on a
-  `<path>` or `<g>` with Bezier curves or arcs covers the curve's control points in Ladybird.
-  Chrome, Firefox and WebKit agree to 0.1 px on the curve itself (k461149e48b, ke05fd5b240,
-  kc70847f5e3, kc2133abbee, ke5cbceca7f; [examples/svg-bbox.html](examples/svg-bbox.html)). The
-  count comes from the measured root differences (`tools/svg_bbox_sites.py`): an SVG shape that is
-  wider or taller in Ladybird, other than by uniform growth on all sides. The box changes, not the
-  drawing.
+- **SVG curves: the box of the control points (at least 61 real pages).** `getBoundingClientRect()`
+  on a `<path>` or `<g>` with Bezier curves or arcs covers the curve's control points in Ladybird.
+  On unstroked curves Chrome, Firefox and WebKit agree to 0.1 px on the curve itself (k461149e48b,
+  ke05fd5b240, kc70847f5e3, kc2133abbee, ke5cbceca7f;
+  [examples/svg-bbox.html](examples/svg-bbox.html)). The count is printed by
+  `tools/svg_bbox_sites.py`: a basic shape or group (not `<use>`) that is wider or taller in
+  Ladybird other than by uniform growth on all sides. It reads each site's 12 largest root
+  differences, so it is a lower bound. The box changes, not the drawing.
 - **`text-overflow: ellipsis` clips the reported box (29 real pages).** Ladybird reports the inline
   box of clipped text at the clipped width. Chrome and Firefox report the full text width
   (k110151de6c, kc49bfe3f7e, kad9d2bd253). WebKit reports a third value in one of the three.
@@ -136,7 +140,7 @@ gets the flex `gap` in Chrome only (k8b2c106f40).
 
 Some splits are legitimate feature differences, not bugs, and it is worth knowing which:
 
-- **SVG stroke in the box (50 real pages):** Ladybird and Firefox include the stroke in
+- **SVG stroke in the box (at least 37 real pages):** Ladybird and Firefox include the stroke in
   `getBoundingClientRect()` (a `<circle r=29>` with a 6 px stroke is 64x64), Chrome and WebKit do
   not (58x58) (k5bd30066cd, kdf638ecc89).
 - **`@supports not selector(::-webkit-scrollbar)`** matches in Ladybird and Firefox but not in
@@ -249,8 +253,9 @@ Both engines then lay out any script with identical metrics.
   differences that only change a reported box.
 - **Deterministic measurement.** Lazy loading is turned off in replay, custom elements are
   defined (scripts are gone, and many sites hide undefined elements with `:not(:defined)`), and
-  each engine is measured until two passes agree. A control run renders 58 compared sites twice
-  in each engine to show the noise floor. That proves the harness is deterministic; it says
+  each engine is measured until two passes agree. A control run renders 58 sites twice in each
+  engine to show the noise floor (33 of them real compared pages; the rest are error pages or pages
+  excluded for fidelity, which exercise the same harness). That proves the harness is deterministic; it says
   nothing about live-page variance, which is why engines are only compared on frozen copies.
 - **Delta debugging with a two-engine oracle.** Every candidate costs one render in each engine,
   so the reducer leans on cheap moves first: a Chrome-only pass drops CSS rules whose selectors
@@ -285,6 +290,11 @@ Both engines then lay out any script with identical metrics.
   says only whether that area of the page looks different.
 - One alpha build (Ladybird 2026.47.8), one viewport (1280x800), one Chrome version
   (158.0.8127.37), macOS.
+- "Native widgets excluded" means differences rooted at elements whose default rendering is
+  UA-specific: `input`, `select`, `textarea`, `button`, `progress`, `meter`, `details`/`summary`,
+  `dialog`, `marquee`, `video`, `audio`, `iframe`, `object`/`embed`, `math`, `ruby`/`rt` and
+  `wbr` (the UA baseline in `spotdiff/baseline.py`). Counting only true form controls instead
+  leaves the real-page headline at 40 of 326.
 - Chrome is the reference for finding differences, not the spec. The Firefox/WebKit vote is there
   so that "Ladybird differs" is not read as "Ladybird is wrong".
 

@@ -18,8 +18,8 @@ upstream.**
 
 spotdiff freezes a real web page, serves the identical bytes to Chrome and to Ladybird, compares
 the position and size of every element, and shrinks the page to the smallest HTML file that still
-shows the same difference. It is a census tool, a bug-report generator and a one-command check for
-your own site.
+shows the same difference. Run it over a list of sites for a census, or on one URL to check your own
+site and get bug-report-ready repros.
 
 ## What it found
 
@@ -45,6 +45,14 @@ your own site.
 | 2 px | 107 of 461 (23.2%) |
 | 5 px | 131 of 461 (28.4%) |
 
+| Pages | Compared | No root difference over 2 px |
+|---|---:|---:|
+| All compared pages | 461 | 107 (23.2%) |
+| Real pages (no error, bot-challenge or stub page) | 326 | 40 (12.3%) |
+| Real pages with at least 50 elements | 305 | 31 (10.2%) |
+| Real pages with at least 100 elements | 288 | 21 (7.3%) |
+| Real pages with at least 200 elements | 269 | 17 (6.3%) |
+
 | Snapshot fidelity threshold | Sites compared | Layout matches |
 |---|---:|---:|
 | 0.0 | 681 | 158 (23.2%) |
@@ -53,14 +61,19 @@ your own site.
 | 0.95 | 432 | 102 (23.6%) |
 | 0.99 | 354 | 88 (24.9%) |
 
+- **A third of the compared pages are not real pages.** 135 of the 461 are error pages, bot
+  challenges (Akamai "Access Denied", Cloudflare "Just a moment...") or stubs under 20 elements,
+  and they match far more often (67 of 135). Without them the rate is 40 of 326 (12.3%). With a
+  minimum page size it is 10.2% at 50 elements, 7.3% at 100 and 6.3% at 200. `page_kind` and the
+  title of every page are in [results/sites.csv](results/sites.csv).
 - **Most differences are small.** On the median page that differs, 99.3% of the first three screens
   still match. The gap is mostly a few pixels in line heights, which then push everything below
   them down.
 - **The noise floor is zero.** Rendering the same frozen page twice in the same engine never
   moved a box by more than the 2 px tolerance, on all 58 control sites, in either Chrome
   (58/58) or Ladybird (58/58).
-- **The headline barely depends on the thresholds.** At 1, 2 or 5 px tolerance the share is
-  19.7%, 23.2% and 28.4%. Across snapshot-fidelity cut-offs from 0 to 0.99 it stays between
+- **The thresholds matter less than the page mix.** Over all 461 compared pages, the share at 1, 2
+  or 5 px tolerance is 19.7%, 23.2% and 28.4%. Across snapshot-fidelity cut-offs from 0 to 0.99 it stays between
   22.2% and 24.9% (tables above).
 - **Ladybird timed out on 38 pages (5.2%).** Its WebDriver process never died, but a crashed or
   hung content process looks like a timeout to the harness, so the 38 include those.
@@ -257,7 +270,9 @@ Both engines then lay out any script with identical metrics.
 - 220 of the 730 pages (30%) are excluded because their frozen copy did not match the live page
   in Chrome closely enough (fidelity < 0.9: video players, iframes, content that scripts keep
   changing). Another 38 timed out in Ladybird, 3 were XML documents, 2 never settled and 6
-  hit a harness error twice. The headline is over the 461 that remain. Every
+  hit a harness error twice (3 of them an exception in the measuring script on very deep
+  pages, 3 browser timeouts). The tables cover the 461 that remain; the headline uses the 326
+  of them that are real pages. Every
   site's bucket, fidelity and root counts are in [results/sites.csv](results/sites.csv).
 - The census ran with headless Chrome's default 800x600 screen, which makes `max-device-width`
   media queries match in Chrome only. The 28 compared pages that use such a query were re-run

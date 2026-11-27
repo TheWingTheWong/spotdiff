@@ -141,17 +141,18 @@ def cmd_site(a) -> int:
     s = json.loads((results / "summary.json").read_text())
     groups = {e["group"] for e in items}
     import csv as _csv
-    audit = {r["repro"]: r["label"] for r in _csv.DictReader((results / "audit.csv").open())}
-    lb_bug = {e["group"] for e in every if audit.get(e["id"]) == "ladybird-bug"}
-    # of those, groups where some repro has Chrome, Firefox and WebKit agreeing against Ladybird
-    lb_only = {e["group"] for e in every if e["group"] in lb_bug and e.get("vote") == "ladybird-only"}
+    rows = list(_csv.DictReader((results / "audit.csv").open()))
+    vote_of = {e["id"]: e.get("vote") for e in every}
+    # distinct bugs come from the audit's `bug` column (several repros can show one bug)
+    lb_bug = {r["bug"] for r in rows if r["label"] == "ladybird-bug"}
+    lb_only = {r["bug"] for r in rows if r["label"] == "ladybird-bug"
+               and vote_of.get(r["repro"]) == "ladybird-only"}
     stats = [
-        ("top sites compared", str(s["comparable"])),
-        ("with no root box difference over 2 px", f"{100 * (s['layout_match_share'] or 0):.0f}%"),
+        ("real top-site pages compared", str(s["real_pages"]["sites"])),
+        ("with no root box difference over 2 px", f"{100 * (s['real_pages']['share'] or 0):.1f}%"),
         ("reduced, verified repros", str(len(every))),
-        ("distinct differences", str(len(groups))),
-        ("look like Ladybird bugs on reading", str(len(lb_bug))),
-        ("where Chrome, Firefox and WebKit all agree against Ladybird", str(len(lb_only))),
+        ("distinct Ladybird bugs (hand audit)", str(len(lb_bug))),
+        ("of them with Chrome, Firefox and WebKit agreeing against Ladybird", str(len(lb_only))),
     ]
     lede = ("Each card is a difference between Chrome and the Ladybird alpha found on a real top site, "
             "reduced automatically to a small HTML file that still shows it (a few are partial reductions, marked). Text is drawn in a block "

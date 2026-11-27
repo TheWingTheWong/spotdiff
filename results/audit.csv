@@ -25,8 +25,6 @@ ka05dcbde35,ladybird-bug,"An empty div in a flex container that sets only the le
 ka701ee75fb,ladybird-bug,"inline-block list items in a text-align: center list, separated by text: Ladybird places the line 8px further left; the other three agree.",not found
 ka854408aa9,split,"An empty <svg> with vertical-align: middle inside an inline <a>: Chrome and WebKit put the line at 76.4, Ladybird and Firefox at 74. Two against two.",n/a
 kbba911aa4e,split,"Same as k267dde7579: <use> of an empty <symbol> in a 1.5em-wide svg. Ladybird and Firefox 24x150, Chrome and WebKit 0x0.",n/a
-kc12672f450,split,"(Partial reduction) a long article page with font-size-adjust: four engines place the element differently by up to 1,600px; Chrome and WebKit agree, Ladybird and Firefox each differ. No clean repro.",n/a
-kc2ab4b07a5,ladybird-bug,"(Partial reduction) a Tailwind grid card: Ladybird makes the element 96px tall, Chrome, Firefox and WebKit 48px.",not found
 kc49bfe3f7e,ladybird-bug,"A nowrap span inside an overflow: hidden, text-overflow: ellipsis div: Ladybird reports the span 64px narrower than its text (304 vs 368); the others report the full text width. Same root as k110151de6c.",not found
 kc70847f5e3,ladybird-bug,Same as k461149e48b: bounding box of a curved SVG path (an 's' smooth curve) is 11px taller in Ladybird.,not found
 kcd120ebc04,split,"(Partial reduction) a modal with font-size-adjust: 0.54: Chrome and WebKit 44px, Ladybird 119px, Firefox 126px. Two against two.",n/a
@@ -50,7 +48,6 @@ k53bce3106a,split,"An empty div alone in the body: Chrome and WebKit report y=40
 k5cc7012a94,split,"<use> of a <symbol> containing a path, in an 18px-wide svg: Chrome and WebKit size the use to the path (15x15), Ladybird and Firefox report the default 150px height.",n/a
 k7330eac01f,ladybird-bug,"An inline link with padding 10px 3px 7px and vertical-align: middle: Ladybird's line box is 23.5px, Chrome and WebKit 17.4-17.6px, Firefox 19px.",not found
 k79b7e5a449,ladybird-bug,"A span with an invalid inline style (style=""display:"") in a 36px line-height link: Ladybird reports the span as 1224x36 (as if it were a block), the others as a 16x16 inline box. Same as kce1d3375a5.",not found
-k7f77b27158,chrome-outlier,"(Partial reduction) a scroll container with scrollbar-gutter: stable: Chrome reserves 15px for the gutter even though the replay hides scrollbars; Firefox, WebKit and Ladybird do not.",n/a (Chrome is the outlier)
 k885fadf531,chrome-outlier,"(Partial reduction) an inline-flex link with a nowrap parent and a shrink-0 svg: Chrome's link is 18px wider (1346) than in Firefox, WebKit and Ladybird (1328).",n/a (Chrome is the outlier)
 k8b2c106f40,chrome-outlier,"An inline-flex link with gap: 0.5rem whose second item is an absolutely positioned (visually hidden) span: Chrome adds the 8px gap for the out-of-flow child (24px); Firefox, WebKit and Ladybird do not (16px). Absolutely positioned children are not flex items, so Chrome is the outlier.",n/a (Chrome is the outlier)
 k93bee96a3f,ladybird-bug,(Partial reduction) centred inline-blocks inside an h2 at 2.1em: Ladybird starts the line 17px further left; the other three agree.,not found

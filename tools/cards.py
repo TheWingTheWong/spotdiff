@@ -19,9 +19,9 @@ def main(page: str, out: str, ids: list[str]) -> None:
     with Chrome(1200, 900) as c:
         c.navigate(Path(page).resolve().as_uri(), settle=1.0)
         for cid in ids:
-            r = c.evaluate(f"(() => {{ const e = document.getElementById({cid!r}); if (!e) return null;"
+            r = c.evaluate("(() => { const e = document.getElementById(%r); if (!e) return null;"
                            "const b = e.getBoundingClientRect();"
-                           "return [b.left + scrollX, b.top + scrollY, b.width, b.height] }})()")
+                           "return [b.left + scrollX, b.top + scrollY, b.width, b.height] })()" % cid)
             if not r:
                 print("missing", cid)
                 continue

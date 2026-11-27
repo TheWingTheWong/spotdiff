@@ -75,9 +75,11 @@ def export(repro_root: Path, out: Path, votes: dict | None = None) -> list[dict]
     dest.mkdir(parents=True, exist_ok=True)
     items = []
     for c in clusters:
+        src = Path(c["dir"])
+        if c["info"].get("status") == "partial" and (src / "repro.html").stat().st_size > 64_000:
+            continue  # a reduction that ran out of time on a huge page is not a usable repro
         d = dest / c["id"]
         d.mkdir(exist_ok=True)
-        src = Path(c["dir"])
         for f in ("repro.html", "repro.json", "chrome.png", "ladybird.png"):
             shutil.copy(src / f, d / f)
         info = c["info"]

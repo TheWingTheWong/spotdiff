@@ -2,11 +2,13 @@
 
 **I froze the Tranco top 1,000 domains and rendered each frozen page in Chrome and in the
 [Ladybird](https://ladybird.org) alpha. On 107 of the 458 pages that could be compared fairly
-(23.4%), no element box is off by more than 2 px from Chrome. On 65% of them, at least 99% of the first
-three screens line up. spotdiff then shrank the differences, automatically, to 74 minimal
-HTML files (median 1,153 bytes, down from a median of 470 KB). In 40 of them Firefox and WebKit agree with
-Chrome, which makes them likely Ladybird bugs. In 9 it is Chrome that disagrees with
-the other three.**
+(23.4%), no element box is more than 2 px away from where Chrome puts it. On 65% of them, at least
+99% of the first three screens line up. spotdiff then reduced the differences, automatically, to 69
+verified HTML files (median 1.2 KB of page markup, down from a median of 436 KB). Those fall into 58
+distinct differences, and each was rendered in Firefox and WebKit too. In 39 of the 69, Ladybird is
+the odd one out (Chrome, Firefox and WebKit agree). In 2, Chrome is. I read all 39 and 24 more by
+hand. 41 look like Ladybird bugs, including two where a third engine also does something unusual.
+Two match issues already closed upstream.**
 
 [![The gallery: each card is a real difference reduced to a minimal repro](assets/hero.png)](https://thewingthewong.github.io/spotdiff/)
 
@@ -65,40 +67,82 @@ your own site.
 
 ### The repros
 
-Each difference cluster (same element type, display, position and axis) was reduced once, by
-delta debugging with Chrome and Ladybird as the oracle, then re-checked on a fresh render.
-Every repro was also rendered in Firefox and WebKit:
+Each cluster of differences (same element type, display, position and axis, seen on at least two
+compared sites) was reduced once, by delta debugging with Chrome and Ladybird as the oracle. The
+oracle keeps the target's tag and namespace and keeps the difference within 3x of its size on the
+site, so a reduction cannot drift to a different bug. Every result was re-checked on a fresh
+render, and the test suite re-checks all of them again. 110 clusters qualified. 69 reduced, verified
+and published within the time cap (58 fully, 11 partially, each under 64 KB). The other 41 either
+timed out, no longer reproduced, or stopped partway on pages too big to give a usable file. Every repro was then rendered in Firefox and
+WebKit:
 
 | Odd engine out | Repros |
 |---|---:|
-| Ladybird (Chrome, Firefox and WebKit agree) | 40 |
-| Chrome (Ladybird, Firefox and WebKit agree) | 9 |
-| No majority (two against two, or all different) | 25 |
-| **Total** (median 470 KB page reduced to 1.2 KB) | **74** |
+| Ladybird (Chrome, Firefox and WebKit agree within 2 px or a quarter of the gap) | 39 |
+| Chrome (Ladybird, Firefox and WebKit agree) | 2 |
+| No majority (two against two, or all different) | 28 |
+| **Total** | **69** (58 distinct) |
 
-Audit labels for the 44 read by hand: 29 Ladybird bugs, 5 Chrome outliers, 9 genuine splits, 1 harness artifact.
+I read every Ladybird-only repro and 24 of the others and recorded what each shows in
+[results/audit.csv](results/audit.csv): 41 look like Ladybird bugs, 2 are Chrome outliers and 20
+are genuine splits or UA-default differences. The recurring Ladybird themes, with the number of
+compared sites whose differences fall in each group:
 
-I read 44 of them and wrote down what each one shows ([results/audit.csv](results/audit.csv)).
-The recurring themes on the Ladybird side:
+- **SVG bounding boxes (80 sites, plus 28 for curves measured on height).** `getBoundingClientRect()`
+  of a curved `<path>` covers the Bezier control points instead of the curve, and empty or
+  zero-radius shapes with a stroke get a box around the stroke. Chrome, Firefox and WebKit agree to
+  0.1 px. Almost every icon on the web is drawn with curves.
+- **Empty inline boxes get a line.** An empty `<span>`, `<i>` or icon placeholder gets a 14-16 px
+  line in Ladybird and zero height elsewhere, as CSS 2 requires for lines with no content
+  (k844b2c12f6, k23a1c19666, kf681a962d2, k2b77cfa9ac).
+- **`text-overflow: ellipsis` clips the reported box.** The inline box of clipped text is reported
+  at the clipped width, where the other engines report the full text width (k110151de6c,
+  kc49bfe3f7e, kad9d2bd253).
+- **`content-visibility: hidden` removes boxes** that the other engines keep laid out
+  (k9152e3ea0b).
+- **Line-height details**: `vertical-align: middle` and `text-top`, `font-size: 0` struts,
+  mixed font sizes, each off by 2-6 px (k6bb34ba34e, k82849e5e36, k7330eac01f, k5a5f862afc,
+  kcffe393fbd, k4c62da0d8a).
+- **Legacy `-webkit-box`** properties change flex layout (ka05dcbde35, matches the closed issue
+  #15061; k219e48434c). An invalid empty `display:` declaration in an inline style makes an element
+  a block (k79b7e5a449, kce1d3375a5).
+- **Quirks mode**: the body's first child keeps its top margin (k1071f020d8, matches the
+  closed issue #15161; the fix is newer than the alpha we tested).
 
-- **Bounding boxes of curved SVG paths** use the Bezier control points instead of the curve, so
-  `getBoundingClientRect()` on almost any icon is a few pixels too big. Seen on 119 of the
-  458 compared sites, the most common difference in the census.
-- **Empty inline elements get a line box.** An empty `<span>` or icon placeholder gets a 16 px
-  line in Ladybird and zero height elsewhere, as CSS 2 requires for lines with no content. With
-  `text-align: center` it also lands at the left edge instead of the centre. Seen on 53 sites.
-- **`text-box: cap alphabetic` / `text-box-trim` is not implemented**, so trimmed headings and
-  buttons are 3-12 px taller.
-- **Line-height details with `vertical-align: middle`, `font-size: 0` and mixed font sizes**,
-  each off by 2-6 px.
-- **Content of a closed `<details>`** has no box at all, where the other three engines lay it out
-  hidden. Seen on 68 sites.
-- One quirks-mode margin difference matches an issue that is already fixed upstream (#15161). One
-  `-webkit-box-pack` case matches a closed issue (#15061). For the others, a search of Ladybird's
-  tracker found no matching report.
+Chrome's side is short. One example: an absolutely positioned child of an inline-flex link still
+gets the flex `gap` in Chrome only (k8b2c106f40).
 
-And on Chrome's side: a few line-height and flex sizing cases where Firefox, WebKit and Ladybird
-agree to the pixel and Chrome does not.
+Some splits are legitimate feature differences, not bugs. For example, `@supports not
+selector(::-webkit-scrollbar)` matches in Ladybird and Firefox but not in Chrome and WebKit, and
+`<use>` of an empty `<symbol>` is 300x150 in Ladybird and Firefox but 0x0 in Chrome and WebKit.
+
+#### A few of them
+
+**SVG path bounding box: the box covers the curve control points (Ladybird only)** (ke05fd5b240)
+
+![SVG path bounding box: the box covers the curve control points (Ladybird only)](assets/cards/ke05fd5b240.png)
+
+**An empty span gets a 16 px line box (Ladybird only)** (k844b2c12f6)
+
+![An empty span gets a 16 px line box (Ladybird only)](assets/cards/k844b2c12f6.png)
+
+**vertical-align: middle grows the line by 3 px (Ladybird only)** (k6bb34ba34e)
+
+![vertical-align: middle grows the line by 3 px (Ladybird only)](assets/cards/k6bb34ba34e.png)
+
+**text-overflow: ellipsis clips the reported box** (k110151de6c)
+
+![text-overflow: ellipsis clips the reported box](assets/cards/k110151de6c.png)
+
+**content-visibility: hidden drops the box entirely (Ladybird only)** (k9152e3ea0b)
+
+![content-visibility: hidden drops the box entirely (Ladybird only)](assets/cards/k9152e3ea0b.png)
+
+**Chrome adds a flex gap for an absolutely positioned child (Chrome only)** (k8b2c106f40)
+
+![Chrome adds a flex gap for an absolutely positioned child (Chrome only)](assets/cards/k8b2c106f40.png)
+
+Each card shows the repro source, both engines rendering the repro, and both engines rendering the frozen site around the element (text is drawn in the block font). The [gallery](https://thewingthewong.github.io/spotdiff/) has all 58.
 
 ## Quickstart
 

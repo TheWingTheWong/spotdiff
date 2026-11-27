@@ -40,6 +40,27 @@
   "chrome_vs_chrome_no_difference": 58,
   "ladybird_vs_ladybird_no_difference": 58
  },
+ "real_pages": {
+  "excluded_error_or_stub": 135,
+  "sites": 326,
+  "match": 40,
+  "share": 0.1227,
+  "min_elements_50": {
+   "sites": 305,
+   "match": 31,
+   "share": 0.1016
+  },
+  "min_elements_100": {
+   "sites": 288,
+   "match": 21,
+   "share": 0.0729
+  },
+  "min_elements_200": {
+   "sites": 269,
+   "match": 17,
+   "share": 0.0632
+  }
+ },
  "sensitivity": {
   "1.0": {
    "sites": 461,

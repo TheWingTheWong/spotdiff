@@ -89,13 +89,14 @@ are genuine splits or UA-default differences. The tracker searches behind the "n
 (queries and top results) are in [results/issue-search.json](results/issue-search.json). The recurring Ladybird themes, with the number of
 compared sites whose differences fall in each group (a site can be in several):
 
-- **Bounding boxes of curved SVG paths (51 sites).** `getBoundingClientRect()` of a `<path>` or
-  `<g>` with Bezier curves or arcs covers the control points instead of the curve, so the box is
-  2-11 px too big. Chrome, Firefox and WebKit agree to 0.1 px (k461149e48b, ke05fd5b240,
-  kc70847f5e3, kc2133abbee, ke5cbceca7f). This changes the reported box, not the drawing.
-- **Empty shapes with a stroke get a box (64 sites).** A `<path>` with no `d`, or a `<circle>` with
-  no `r`, plus a `stroke-width`: Ladybird reports a box around the stroke, the others an empty box
-  (kdf638ecc89, k5bd30066cd). Box only, nothing is drawn.
+- **SVG bounding boxes (101 of the 326 real pages).** `getBoundingClientRect()` on an SVG shape
+  returns the stroke box around the path's control points in Ladybird. Chrome, Firefox and WebKit
+  return the geometry. A 40x40 `<rect>` with a 10 px stroke is 50x50 in Ladybird, and a cubic
+  curve's box reaches up to its control points ([examples/svg-bbox.html](examples/svg-bbox.html)).
+  The site count comes from the measured root differences (`tools/svg_bbox_sites.py`): a page
+  counts if an SVG shape is wider or taller in Ladybird. On 50 of them the growth is uniform on
+  all sides (a stroke). The box changes, not the drawing (k461149e48b, ke05fd5b240, kc70847f5e3,
+  kc2133abbee, ke5cbceca7f).
 - **Empty inline boxes get a line (23 sites).** An empty `<span>`, `<i>` or icon placeholder gets a
   14-16 px line in Ladybird and zero height elsewhere, as CSS 2 requires for lines with no content
   (k844b2c12f6, k23a1c19666, kf681a962d2, k2b77cfa9ac).
@@ -118,7 +119,9 @@ gets the flex `gap` in Chrome only (k8b2c106f40).
 
 Some splits are legitimate feature differences, not bugs. For example, `@supports not
 selector(::-webkit-scrollbar)` matches in Ladybird and Firefox but not in Chrome and WebKit, and
-`<use>` of an empty `<symbol>` is 300x150 in Ladybird and Firefox but 0x0 in Chrome and WebKit.
+`<use>` of an empty `<symbol>` falls back to the default 300x150 replaced size along any axis the
+svg does not set in Ladybird and Firefox (24x150, 300x16, 300x20 in the repros), and is 0x0 in
+Chrome and WebKit.
 
 #### A few of them
 
@@ -162,7 +165,8 @@ open spotdiff-report/report.html
 
 `check` freezes the page, renders it in both engines, prints the root differences and writes a
 side-by-side report; `--reduce N` shrinks the N biggest ones to standalone `repro.html` files you
-can open in any browser or attach to a bug report.
+can open in any browser or attach to a bug report. It exits 0 when the layouts match and 1 when
+they differ, so it can gate a CI job.
 
 To rerun the census (hours; resumable, one directory per site):
 
@@ -222,13 +226,14 @@ Both engines then lay out any script with identical metrics.
   differences that only change a reported box.
 - **Deterministic measurement.** Lazy loading is turned off in replay, custom elements are
   defined (scripts are gone, and many sites hide undefined elements with `:not(:defined)`), and
-  each engine is measured until two passes agree. A control run renders the first 60 sites twice
-  in each engine to show the noise floor.
+  each engine is measured until two passes agree. A control run renders 58 compared sites twice
+  in each engine to show the noise floor. That proves the harness is deterministic; it says
+  nothing about live-page variance, which is why engines are only compared on frozen copies.
 - **Delta debugging with a two-engine oracle.** Every candidate costs one render in each engine,
   so the reducer leans on cheap moves first: a Chrome-only pass drops CSS rules whose selectors
   match nothing, then a binary search over the target's ancestors finds the smallest subtree that
   still shows the difference, then rules, DOM levels (HDD), declarations, attributes, unwrapping
-  and text. A real page goes from megabytes to a few hundred bytes in one or two minutes.
+  and text. The median repro went from 436 KB to 1.2 KB in about five and a half minutes.
 - **No dependencies.** Chrome is driven over `--remote-debugging-pipe` (NUL-delimited JSON on
   file descriptors 3 and 4), Ladybird over its W3C WebDriver server, PNGs are decoded with
   `zlib`, charts are hand-written SVG. The Firefox/WebKit vote is the one optional Node tool.

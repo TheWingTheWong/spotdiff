@@ -5,7 +5,9 @@ re-derived without crawling again.
 """
 from __future__ import annotations
 
+import gzip
 import json
+import re
 import statistics
 from collections import Counter
 from pathlib import Path
@@ -62,8 +64,38 @@ def final_bucket(v: dict) -> str:
     return "layout-match" if n == 0 else "layout-differs"
 
 
+ERROR_TITLE = re.compile(
+    r"\b(404|403|500|502|503|not found|page not found|access denied|forbidden|just a moment|"
+    r"attention required|are you a (?:human|robot)|captcha|request blocked|blocked|unavailable|"
+    r"bad request|error|denied|challenge|ошибка|доступ ограничен)\b", re.I)
+
+
+def page_title(site_dir: Path) -> str:
+    """<title> of the frozen page, read from the start of the MHTML's main part."""
+    import quopri
+    try:
+        with gzip.open(site_dir / "snapshot.mhtml.gz", "rb") as f:
+            raw = f.read(400_000)
+    except OSError:
+        return ""
+    head = quopri.decodestring(raw).decode("utf-8", "replace")
+    m = re.search(r"<title[^>]*>(.*?)</title>", head, re.I | re.S)
+    return re.sub(r"\s+", " ", m.group(1)).strip()[:120] if m else ""
+
+
+def page_kind(v: dict) -> str:
+    """'real', or 'error-or-stub': an error page, a bot challenge, or a stub of under 20 elements.
+    Browsers must lay those out too, but they say little about how the web renders."""
+    if v.get("elements", 0) < 20 or ERROR_TITLE.search(v.get("_title", "")):
+        return "error-or-stub"
+    return "real"
+
+
 def annotate(verdicts: list[dict]) -> None:
     for v in verdicts:
+        if v["bucket"] != "crawl-failed":
+            v["_title"] = page_title(Path(v["_dir"]))
+            v["kind"] = page_kind(v)
         if v["bucket"] in ("layout-match", "layout-differs", "snapshot-unfaithful"):
             v["_roots"] = {str(t): author_roots(v, t) for t in (1.0, 2.0, 5.0)}
         v["final"] = final_bucket(v)
@@ -145,6 +177,7 @@ def summarize(run: Path, top: int = 1000) -> dict:
             "ladybird_vs_ladybird_no_difference": sum(1 for c in control if c["ladybird_vs_ladybird"]["roots"] == 0
                                                       and c["ladybird_vs_ladybird"]["comparable"]),
         },
+        "real_pages": real_pages(comparable),
         "sensitivity": sensitivity(pop),
         "fidelity_sensitivity": fidelity_sensitivity(pop),
         "ua_baseline": json.loads((run / "ua-baseline.json").read_text())
@@ -157,16 +190,31 @@ FINAL_BUCKETS = ["layout-match", "layout-differs", "snapshot-unfaithful", "not-h
                  "render-unstable", "ladybird-timeout", "ladybird-crash", "harness-error"]
 
 
+def real_pages(comparable: list[dict]) -> dict:
+    """The headline over real pages only, and how it moves with a minimum page size."""
+    real = [v for v in comparable if v.get("kind") == "real"]
+
+    def rate(vs):
+        m = sum(1 for v in vs if v["final"] == "layout-match")
+        return {"sites": len(vs), "match": m, "share": round(m / len(vs), 4) if vs else None}
+
+    out = {"excluded_error_or_stub": len(comparable) - len(real), **rate(real)}
+    for n in (50, 100, 200):
+        out[f"min_elements_{n}"] = rate([v for v in real if v.get("elements", 0) >= n])
+    return out
+
+
 def sites_csv(verdicts: list[dict]) -> str:
     import csv
     import io
     out = io.StringIO()
     w = csv.writer(out)
-    w.writerow(["rank", "domain", "bucket", "fidelity", "match_share", "author_roots_1px",
-                "author_roots_2px", "author_roots_5px", "elements", "seconds", "error"])
+    w.writerow(["rank", "domain", "bucket", "page_kind", "title", "fidelity", "match_share",
+                "author_roots_1px", "author_roots_2px", "author_roots_5px", "elements", "seconds", "error"])
     for v in sorted(verdicts, key=lambda v: v.get("rank", 0)):
         r = v.get("_roots") or {}
-        w.writerow([v.get("rank"), v["site"], v["final"], v.get("fidelity", ""), v.get("match_share", ""),
+        w.writerow([v.get("rank"), v["site"], v["final"], v.get("kind", ""), v.get("_title", "")[:80],
+                    v.get("fidelity", ""), v.get("match_share", ""),
                     r.get("1.0", ""), r.get("2.0", ""), r.get("5.0", ""), v.get("elements", ""),
                     v.get("seconds", ""), (v.get("error") or v.get("dom") or "")[:120]])
     return out.getvalue()
@@ -193,19 +241,18 @@ def vote(entry: dict, tol: float = 2.0) -> str:
     c, l, f, w = (entry.get(k) for k in ("chrome", "ladybird", "firefox", "webkit"))
     if not all((c, l, f, w)):
         return "unknown"
-
-    # Firefox rounds the block font's line height up by about 1 px, which adds up over lines,
-    # so "agrees" allows a quarter of the Chrome-Ladybird gap on top of the fixed tolerance.
-    slack = max(tol, 0.25 * abs(l[i] - c[i]))
-
-    def near(a, b):
-        return abs(a[i] - b[i]) <= slack
-
     if abs(l[i] - c[i]) <= tol:
         return "split"
-    if near(f, c) and near(w, c):
+
+    # Firefox rounds the block font's line height up by about 1 px, which adds up over lines,
+    # so "agrees" allows a quarter of the gap between the two sides on top of the fixed tolerance.
+    # All four box values must agree, not just the axis the reduction kept.
+    def agree(a, b, ref_l, ref_c):
+        return all(abs(a[k] - b[k]) <= max(tol, 0.25 * abs(ref_l[k] - ref_c[k])) for k in range(4))
+
+    if agree(f, c, l, c) and agree(w, c, l, c):
         return "ladybird-only"
-    if near(f, l) and near(w, l):
+    if agree(f, l, l, c) and agree(w, l, l, c):
         return "chrome-only"
     return "split"
 
@@ -233,6 +280,13 @@ def markdown(s: dict) -> str:
     for tol in ("1.0", "2.0", "5.0"):
         r = sens[tol]
         lines.append(f"| {float(tol):g} px | {r['match']} of {r['sites']} ({100 * (r['share'] or 0):.1f}%) |")
+    rp = s["real_pages"]
+    lines += ["", "| Pages | Compared | No root difference over 2 px |", "|---|---:|---:|",
+              f"| All compared pages | {s['comparable']} | {s['layout_match']} ({100 * s['layout_match_share']:.1f}%) |",
+              f"| Real pages (no error, bot-challenge or stub page) | {rp['sites']} | {rp['match']} ({100 * rp['share']:.1f}%) |"]
+    for n in (50, 100, 200):
+        r = rp[f"min_elements_{n}"]
+        lines.append(f"| Real pages with at least {n} elements | {r['sites']} | {r['match']} ({100 * r['share']:.1f}%) |")
     fs = s["fidelity_sensitivity"]
     lines += ["", "| Snapshot fidelity threshold | Sites compared | Layout matches |", "|---|---:|---:|"]
     for thr, r in fs.items():

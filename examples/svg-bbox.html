@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<!-- spotdiff example: getBoundingClientRect() of SVG shapes.
+     Chrome, Firefox and WebKit: r 40x40, p 80x37.5 (the geometry).
+     Ladybird 2026.47.8:          r 50x50, p 81x51  (stroke box around the control points). -->
+<html><body style="margin:0">
+<svg width="200" height="200">
+  <rect id="r" x="10" y="10" width="40" height="40" fill="none" stroke="black" stroke-width="10"/>
+  <path id="p" d="M10 150 C 10 100, 90 100, 90 150" fill="none" stroke="blue"/>
+</svg>
+<pre id="out"></pre>
+<script>
+  out.textContent = ['r', 'p'].map(i => {
+    const b = document.getElementById(i).getBoundingClientRect();
+    return `${i}: ${b.x} ${b.y} ${b.width}x${b.height}`;
+  }).join('\n');
+</script>
+</body></html>

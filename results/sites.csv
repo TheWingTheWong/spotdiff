@@ -1,1001 +1,1001 @@
-rank,domain,bucket,fidelity,match_share,author_roots_1px,author_roots_2px,author_roots_5px,elements,seconds,error
-1,google.com,layout-differs,0.9886,1.0,2,2,1,434,11.6,
-2,cloudflare.com,layout-differs,0.993,0.98137,80,37,28,3564,55.2,
-3,amazonaws.com,snapshot-unfaithful,0.885,1.0,13,9,8,2191,95.3,
-4,facebook.com,layout-differs,0.9927,0.99797,8,1,0,547,15.6,
-5,fbcdn.net,layout-differs,0.9927,0.99797,8,1,0,547,12.8,
-6,gstatic.com,layout-match,1.0,1.0,0,0,0,10,9.5,
-7,ezviz7.com,crawl-failed,,,,,,,,crawl failed: net::ERR_CERT_AUTHORITY_INVALID
-8,microsoft.com,snapshot-unfaithful,0.4089,0.98796,40,37,21,683,19.7,
-9,googleapis.com,layout-match,1.0,1.0,0,0,0,10,9.9,
-10,youtube.com,snapshot-unfaithful,0.2505,0.92785,13,11,9,890,15.5,
-11,apple.com,snapshot-unfaithful,0.529,1.0,166,164,164,1900,13.8,
-12,akamai.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-13,instagram.com,layout-match,0.9912,1.0,2,0,0,453,12.4,
-14,hicloudcam.com,layout-differs,0.9858,0.99579,1,1,1,277,11.5,
-15,akamaiedge.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-16,linkedin.com,snapshot-unfaithful,0.7604,1.0,0,0,0,32,11.0,
-17,azure.com,snapshot-unfaithful,0.6394,0.96746,41,29,18,2091,34.2,
-18,twitter.com,crawl-failed,,,,,,,,crawl failed: net::ERR_HTTP_RESPONSE_CODE_FAILURE
-19,akadns.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-20,appsflyersdk.com,not-html,,,,,,,,main document is application/xml
-21,domaincontrol.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-22,googlevideo.com,layout-match,1.0,1.0,0,0,0,10,8.5,
-23,googletagmanager.com,layout-match,1.0,1.0,0,0,0,10,9.0,
-24,mail.ru,snapshot-unfaithful,0.8734,0.98395,167,131,118,5202,56.6,
-25,office.com,snapshot-unfaithful,0.6819,0.99972,11,2,1,688,15.0,
-26,cloudfront.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-27,amazon.com,layout-match,0.9062,1.0,0,0,0,29,23.1,
-28,live.com,snapshot-unfaithful,0.458,0.98998,70,67,33,3406,57.4,
-29,sharepoint.com,snapshot-unfaithful,0.6156,0.99621,93,88,35,3024,35.3,
-30,cloud.microsoft,snapshot-unfaithful,0.6793,0.99972,10,2,1,680,13.6,
-31,aaplimg.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-32,gtld-servers.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-33,github.com,layout-differs,0.9699,0.99981,51,48,40,2024,19.6,
-34,dzen.ru,layout-differs,0.9622,0.98218,92,87,46,1876,24.6,
-35,triplinkintl.com,layout-differs,0.9269,1.0,23,21,20,2002,27.0,
-36,trafficmanager.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-37,gwfb.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-38,wikipedia.org,layout-differs,0.9983,0.98325,2,4,1,1154,19.1,
-39,office.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-40,netflix.com,layout-differs,0.9933,0.9919,12,6,0,665,17.1,
-41,apple-dns.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-42,fastly.net,snapshot-unfaithful,0.4903,0.7325,138,106,58,1496,16.4,
-43,w2rt6byl5nf1opmc-a.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-44,whatsapp.net,layout-differs,1.0,1.0,76,63,22,1295,13.9,
-45,bing.com,snapshot-unfaithful,0.2567,1.0,8,6,6,557,15.7,
-46,googleusercontent.com,layout-match,1.0,1.0,0,0,0,10,9.1,
-47,x.com,crawl-failed,,,,,,,,crawl failed: net::ERR_HTTP_RESPONSE_CODE_FAILURE
-48,pv-cdn.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-49,doubleclick.net,layout-differs,0.9773,0.99962,34,31,19,705,25.1,
-50,googlesyndication.com,layout-differs,0.9886,1.0,2,2,1,434,12.1,
-51,youtu.be,snapshot-unfaithful,0.2505,0.92785,13,11,9,890,15.3,
-52,windows.net,crawl-failed,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
-53,microsoftonline.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-54,pinterest.com,layout-differs,1.0,0.99975,9,3,3,759,13.8,
-55,lsrelayaccess.com,crawl-failed,,,,,,,,crawl failed: net::ERR_CONNECTION_RESET
-56,cloudflare.net,snapshot-unfaithful,0.7604,1.0,0,0,0,32,10.2,
-57,skype.com,layout-differs,0.9954,1.0,2,2,2,216,17.8,
-58,icloud.com,layout-match,1.0,1.0,0,0,0,66,20.7,
-59,zoom.us,snapshot-unfaithful,0.2217,0.93902,42,29,16,1256,59.2,
-60,adobe.com,layout-differs,1.0,0.0,1,1,1,5,10.0,
-61,goo.gl,layout-match,1.0,1.0,0,0,0,10,7.4,
-62,tiktok.com,layout-differs,0.9983,0.9914,5,3,2,512,40.8,
-63,windowsupdate.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-64,digicert.com,layout-match,1.0,1.0,0,0,0,3,10.2,
-65,wordpress.org,layout-differs,1.0,1.0,7,6,4,422,13.2,
-66,whatsapp.com,layout-differs,1.0,1.0,71,63,23,1192,12.7,
-67,gvt1.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-68,gandi.net,layout-differs,0.9991,0.91731,37,34,28,1090,17.1,
-69,wa.me,layout-differs,1.0,1.0,5,1,1,809,40.0,
-70,myfritz.net,layout-match,0.9857,1.0,1,0,0,69,9.8,
-71,googledomains.com,layout-differs,1.0,1.0,4,4,4,44,8.7,
-72,yahoo.com,layout-differs,0.9997,0.98784,132,121,106,3220,31.1,
-73,edgekey.net,crawl-failed,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
-74,a2z.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-75,tiktokcdn.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-76,spotify.com,snapshot-unfaithful,0.4812,0.57134,133,78,42,2914,24.4,
-77,epicgames.com,snapshot-unfaithful,0.0,1.0,0,0,0,32,15.2,
-78,amazonvideo.com,layout-differs,0.9756,0.95585,795,795,692,5482,30.4,
-79,b-cdn.net,snapshot-unfaithful,0.0,0.93726,39,36,22,2037,19.6,
-80,opera.com,snapshot-unfaithful,0.8936,1.0,55,47,30,664,18.4,
-81,roblox.com,layout-differs,1.0,0.96776,10,9,1,292,17.3,
-82,vimeo.com,layout-differs,0.9572,0.98957,16,12,8,3673,38.0,
-83,aws.dev,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-84,ntp.org,layout-differs,1.0,0.99686,9,7,3,148,11.9,
-85,3gppnetwork.org,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-86,qq.com,ladybird-timeout,0.9916,,,,,4311,,timeout: Navigation timed out
-87,tiktokv.com,layout-differs,1.0,0.0,1,1,1,6,9.7,
-88,baidu.com,layout-differs,0.9614,0.79717,20,12,12,374,21.3,
-89,workers.dev,layout-differs,0.9966,0.9995,159,25,20,2639,23.4,
-90,intuit.com,snapshot-unfaithful,0.0096,0.99744,16,15,12,1292,25.2,
-91,blogspot.com,layout-differs,1.0,0.99862,12,2,2,216,16.7,
-92,nginx.org,layout-differs,1.0,0.98974,18,18,15,165,8.1,
-93,mozilla.org,snapshot-unfaithful,0.119,0.98024,16,15,15,953,17.8,
-94,h264.io,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-95,cdn77.org,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-96,msn.com,snapshot-unfaithful,0.0,1.0,3,3,3,40,17.8,
-97,f5.com,layout-differs,0.9954,0.98173,58,37,21,1305,28.4,
-98,cdninstagram.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-99,wordpress.com,snapshot-unfaithful,0.4058,1.0,56,52,50,1554,20.7,
-100,t.me,layout-differs,1.0,0.38506,14,13,12,282,11.4,
-101,nginx.com,layout-differs,0.9941,0.99967,14,6,4,1014,20.7,
-102,sentry.io,layout-differs,0.9991,0.9086,183,92,47,3239,20.4,
-103,t-online.de,layout-differs,0.9996,1.0,262,245,235,4874,33.3,
-104,edgesuite.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-105,akam.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-106,2mdn.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-107,europa.eu,snapshot-unfaithful,0.2902,0.99184,16,15,14,672,9.9,
-108,chatgpt.com,snapshot-unfaithful,0.0,1.0,0,0,0,23,13.2,
-109,ui.com,snapshot-unfaithful,0.8437,0.99335,19,18,4,946,20.8,
-110,yandex.ru,layout-differs,0.9458,0.98309,58,57,34,1116,21.8,
-111,reddit.com,layout-match,0.9821,1.0,0,0,0,15,8.2,
-112,gvt2.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-113,azurefd.net,layout-differs,1.0,0.93622,6,4,2,36,8.4,
-114,lencr.org,layout-differs,1.0,0.60668,9,6,4,232,11.2,
-115,bit.ly,snapshot-unfaithful,0.3149,0.99878,38,25,13,2273,24.8,
-116,root-servers.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-117,aliyuncs.com,layout-differs,1.0,0.0,1,1,1,21,11.1,
-118,amazon.dev,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-119,webex.com,layout-differs,1.0,0.0,1,1,1,5,37.4,
-120,fastly-edge.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-121,samsung.com,layout-differs,0.9619,0.99992,25,16,5,2705,82.8,
-122,openai.com,ladybird-timeout,0.0,,,,,24,,timeout: Navigation timed out
-123,office365.com,layout-match,1.0,1.0,0,0,0,6,8.8,
-124,yandex.net,snapshot-unfaithful,0.8937,0.99845,2,1,0,228,10.8,
-125,adobe.io,layout-differs,0.9547,1.0,19,19,19,495,11.6,
-126,windows.com,layout-differs,0.9957,1.0,25,22,22,698,19.6,
-127,registrar-servers.com,layout-match,1.0,1.0,0,0,0,17,8.6,
-128,nih.gov,snapshot-unfaithful,0.7604,1.0,0,0,0,32,12.0,
-129,github.io,layout-differs,1.0,0.99906,3,3,0,467,12.2,
-130,dropbox.com,layout-differs,0.9987,0.9992,31,7,7,1599,25.7,
-131,static.microsoft,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-132,ytimg.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-133,outlook.com,snapshot-unfaithful,0.4668,0.98955,48,45,28,3486,42.5,
-134,duckdns.org,snapshot-unfaithful,0.8661,0.995,7,5,3,85,11.9,
-135,apache.org,layout-differs,1.0,0.99717,14,14,0,557,28.8,
-136,nflxso.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-137,cloudflare-dns.com,layout-differs,1.0,0.99962,10,1,0,752,16.4,
-138,android.com,layout-differs,0.9353,0.74368,155,153,148,2213,54.2,
-139,dns-parking.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-140,akamaized.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-141,tm-azurefd.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-142,nic.ru,snapshot-unfaithful,0.7888,0.28711,13,8,11,818,13.2,
-143,archive.org,snapshot-unfaithful,0.0,1.0,1,1,1,3,11.4,
-144,centinel-analytica.com,layout-differs,0.9986,1.0,60,10,10,731,16.5,
-145,azurewebsites.net,crawl-failed,,,,,,,,crawl failed: net::ERR_CONNECTION_REFUSED
-146,forms.gle,layout-match,1.0,1.0,0,0,0,10,7.4,
-147,tumblr.com,snapshot-unfaithful,0.8937,0.97319,2133,2055,1675,9464,38.8,
-148,okcdn.ru,layout-differs,1.0,0.0,1,1,1,6,7.5,
-149,jomodns.com,crawl-failed,,,,,,,,crawl failed: timeout waiting for Page.navigate
-150,crashlytics.com,snapshot-unfaithful,0.2028,0.99962,24,24,20,406,78.4,
-151,nytimes.com,layout-match,1.0,1.0,0,0,0,3,11.5,
-152,shopify.com,snapshot-unfaithful,0.8907,0.94738,100,97,67,1634,25.6,
-153,ipify.org,layout-differs,0.9948,0.99778,6,5,3,1135,19.3,
-154,meraki.com,snapshot-unfaithful,0.3347,0.99418,16,12,11,3753,22.2,
-155,spo-msedge.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-156,samsungcloud.com,layout-match,0.9899,1.0,0,0,0,98,10.6,
-157,discord.gg,layout-differs,0.9973,1.0,12,6,6,1069,33.3,
-158,ubuntu.com,layout-differs,0.9924,0.98159,18,18,18,1817,19.8,
-159,telegram.org,layout-differs,1.0,0.38506,14,13,12,282,10.4,
-160,trbcdn.net,crawl-failed,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
-161,gravatar.com,layout-differs,1.0,0.13357,45,35,34,512,20.4,
-162,pages.dev,layout-differs,0.9982,0.97596,76,21,18,1905,15.9,
-163,dnsowl.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-164,ksyuncdn.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-165,cnn.com,snapshot-unfaithful,0.8595,0.99644,301,297,269,4860,46.1,
-166,creativecommons.org,layout-differs,1.0,1.0,25,25,25,322,50.6,
-167,vk.com,layout-differs,1.0,0.99963,2,1,0,133,69.1,
-168,snapchat.com,layout-differs,0.9898,0.99975,4,1,0,487,14.5,
-169,virginm.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-170,google-analytics.com,layout-differs,0.9874,0.99894,25,23,16,634,18.1,
-171,telekom.net,snapshot-unfaithful,0.2574,0.38111,79,79,77,1165,19.6,
-172,amazon-adsystem.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-173,forter.com,layout-differs,1.0,0.99977,10,6,1,1244,20.2,
-174,reg.ru,layout-differs,0.9991,1.0,14,12,10,1084,18.8,
-175,firefox-portal-detection.com,snapshot-unfaithful,0.0,0.0,1,1,1,3,7.5,
-176,paypal.com,snapshot-unfaithful,0.5,1.0,0,0,0,4,9.4,
-177,w3.org,layout-differs,1.0,1.0,1,1,1,354,9.7,
-178,discord.com,layout-differs,0.9973,1.0,12,6,6,1068,32.2,
-179,dotaplabs.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-180,flickr.com,snapshot-unfaithful,0.8875,0.99976,21,16,8,620,23.7,
-181,example.com,layout-differs,1.0,0.99364,1,1,0,14,9.1,
-182,ax-msedge.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-183,macromedia.com,layout-differs,1.0,0.0,1,1,1,5,18.7,
-184,pki.goog,layout-differs,0.9991,0.99556,1,1,0,124,9.7,
-185,scorecardresearch.com,layout-differs,1.0,1.0,6,6,0,102,10.0,
-186,awswaf.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-187,omtrdc.net,crawl-failed,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
-188,godaddy.com,layout-differs,1.0,0.0,1,1,1,5,7.2,
-189,nflximg.com,crawl-failed,,,,,,,,crawl failed: net::ERR_CERT_AUTHORITY_INVALID
-190,doi.org,layout-differs,1.0,0.99726,7,7,5,179,34.0,
-191,soundcloud.com,snapshot-unfaithful,0.3637,0.99941,11,8,6,2014,18.6,
-192,theguardian.com,layout-differs,0.9996,1.0,226,143,54,4983,23.7,
-193,youtube-nocookie.com,layout-differs,1.0,0.50937,18,14,8,39,13.1,
-194,brave.com,snapshot-unfaithful,0.7828,0.60615,40,40,40,828,23.2,
-195,msedge.net,crawl-failed,,,,,,,,crawl failed: timeout waiting for Page.navigate
-196,ebay.com,layout-match,1.0,1.0,0,0,0,15,44.1,
-197,kaspersky.com,snapshot-unfaithful,0.0147,0.96872,27,26,17,4750,22.7,
-198,hichina.com,snapshot-unfaithful,0.0,1.0,0,0,0,2,9.8,
-199,hcaptcha.com,snapshot-unfaithful,0.822,1.0,16,16,13,977,26.0,
-200,unity3d.com,layout-differs,1.0,0.0,1,1,1,5,7.2,
-201,comcast.net,layout-differs,1.0,0.0,1,1,1,5,8.2,
-202,yccdn.ru,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-203,medium.com,snapshot-unfaithful,0.7604,1.0,0,0,0,32,10.2,
-204,mts.ru,snapshot-unfaithful,0.0,1.0,0,0,0,2,98.1,
-205,roku.com,layout-differs,1.0,0.84416,2,2,2,379,26.9,
-206,azureedge.net,layout-differs,1.0,0.93622,6,4,2,36,8.6,
-207,wikimedia.org,snapshot-unfaithful,0.6352,0.91473,21,21,19,152,9.2,
-208,avcdn.net,crawl-failed,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
-209,ttdns2.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-210,iiko.it,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-211,bbc.com,layout-differs,1.0,0.99974,26,19,4,2579,22.4,
-212,publicnode.com,layout-differs,1.0,0.96686,44,22,6,3267,14.2,
-213,vk.ru,layout-differs,1.0,0.99963,2,1,0,133,15.9,
-214,criteo.com,layout-match,1.0,1.0,5,0,0,1843,21.6,
-215,oracle.com,layout-differs,1.0,0.97503,1,1,1,23,9.1,
-216,playstation.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-217,amplitude.com,layout-differs,0.9571,0.99831,24,12,11,1561,23.6,
-218,app-measurement.com,layout-match,1.0,1.0,0,0,0,10,7.3,
-219,namecheap.com,snapshot-unfaithful,0.7604,1.0,0,0,0,32,11.8,
-220,sciencedirect.com,layout-differs,0.9921,0.99513,2,2,0,126,8.4,
-221,forbes.com,layout-match,1.0,1.0,0,0,0,3,9.0,
-222,withgoogle.com,layout-differs,0.9886,1.0,2,2,1,434,11.3,
-223,weather.com,layout-differs,0.9409,0.99171,109,68,26,2062,23.7,
-224,stripe.com,layout-differs,0.9984,0.99967,66,39,26,3641,24.1,
-225,mtgglobals.com,layout-match,1.0,1.0,0,0,0,7,7.5,
-226,cdngslb.com,crawl-failed,,,,,,,,crawl failed: timeout waiting for Page.navigate
-227,wsdvs.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-228,googletagservices.com,layout-match,1.0,1.0,0,0,0,10,10.7,
-229,cisco.com,snapshot-unfaithful,0.3427,0.97597,29,26,25,4404,29.1,
-230,nist.gov,snapshot-unfaithful,0.6128,0.9221,38,38,37,388,15.4,
-231,twitch.tv,snapshot-unfaithful,0.8446,0.96767,36,16,15,1428,21.1,
-232,mit.edu,layout-differs,1.0,0.97829,16,9,6,343,10.2,
-233,xiaomi.com,layout-differs,1.0,0.0,1,1,1,5,13.6,
-234,skyhigh.cloud,layout-differs,1.0,0.0,1,1,1,3,13.6,
-235,xcal.tv,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-236,adtrafficquality.google,layout-differs,1.0,0.99971,6,5,1,190,27.1,
-237,researchgate.net,layout-differs,1.0,0.97532,1,1,0,46,18.6,
-238,charter.net,layout-differs,1.0,0.0,1,1,0,25,12.0,
-239,bbc.co.uk,layout-differs,1.0,1.0,12,18,4,2530,60.1,
-240,crcdn.pro,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-241,sfx.ms,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-242,afternic.com,layout-differs,1.0,0.99863,25,25,20,453,35.7,
-243,msftconnecttest.com,crawl-failed,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
-244,shifen.com,crawl-failed,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
-245,ailawandorder.com,crawl-failed,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
-246,akamaihd.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-247,rbxcdn.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-248,tbcache.com,crawl-failed,,,,,,,,crawl failed: timeout waiting for Page.navigate
-249,dnsmadeeasy.com,snapshot-unfaithful,0.4946,1.0,0,0,0,154,30.4,
-250,salesforce.com,layout-differs,1.0,0.0,1,1,1,5,48.2,
-251,applovin.com,snapshot-unfaithful,0.7625,1.0,1,0,0,643,51.9,
-252,t.co,layout-match,1.0,1.0,0,0,0,21,13.7,
-253,sourceforge.net,layout-differs,1.0,0.99077,1,1,1,33,7.8,
-254,googleblog.com,layout-differs,0.9964,1.0,72,72,72,1663,126.0,
-255,supertms.com,crawl-failed,,,,,,,,crawl failed: timeout waiting for Page.navigate
-256,aliyuncsslbintl.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-257,demdex.net,layout-differs,1.0,0.0,1,1,1,5,49.3,
-258,quickconnect.to,layout-match,1.0,1.0,0,0,0,52,22.0,
-259,bytefcdn-oversea.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-260,ttvnw.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-261,alibabadns.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-262,cdn-apple.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-263,app-analytics-services.com,layout-match,1.0,1.0,0,0,0,10,15.0,
-264,cpanel.net,snapshot-unfaithful,0.3834,0.36762,36,17,17,790,71.0,
-265,hubspot.com,layout-differs,0.9954,0.99677,55,53,36,2169,141.5,
-266,yandexcloud.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-267,who.int,ladybird-timeout,0.9594,,,,,2199,,timeout: Navigation timed out
-268,imdb.com,layout-differs,1.0,0.0,1,1,1,4,18.6,
-269,alidns.com,layout-match,1.0,1.0,0,0,0,2,48.7,
-270,googleadservices.com,layout-match,1.0,1.0,0,0,0,10,16.8,
-271,linktr.ee,layout-differs,0.9274,0.97944,53,43,43,1298,62.9,
-272,launchdarkly.com,layout-differs,0.9665,1.0,25,14,3,1692,114.2,
-273,datadoghq.com,snapshot-unfaithful,0.1454,0.95733,87,82,79,2409,86.9,
-274,wixsite.com,snapshot-unfaithful,0.5542,1.0,20,5,4,3615,96.4,
-275,canva.com,layout-differs,0.9055,0.99508,8,8,8,40,27.8,
-276,slack.com,snapshot-unfaithful,0.5497,0.9856,32,16,14,2092,65.2,
-277,telecid.ru,layout-differs,1.0,0.0,1,1,1,6,12.3,
-278,online-metrix.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-279,shopifysvc.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-280,ibm.com,snapshot-unfaithful,0.2734,1.0,47,44,43,778,104.9,
-281,hp.com,snapshot-unfaithful,0.1478,0.64736,66,62,61,1912,48.1,
-282,reuters.com,layout-match,1.0,1.0,0,0,0,3,18.0,
-283,onelink.me,snapshot-unfaithful,0.0575,0.80768,25,14,12,1161,45.8,
-284,chatgpt.site,snapshot-unfaithful,0.0,1.0,0,0,0,23,20.8,
-285,name-services.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-286,ip-api.com,layout-differs,1.0,1.0,4,4,4,157,12.3,
-287,nature.com,snapshot-unfaithful,0.8818,0.92412,58,58,35,1007,24.3,
-288,www.gov.uk,snapshot-unfaithful,0.4257,0.99953,6,6,1,411,16.0,
-289,zendesk.com,layout-differs,1.0,0.99916,89,78,69,3451,38.9,
-290,telegram.me,layout-differs,1.0,0.38506,14,13,12,282,19.1,
-291,ozon.ru,layout-match,1.0,1.0,0,0,0,17,28.9,
-292,ggpht.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-293,myshopify.com,layout-match,1.0,1.0,0,0,0,14,11.3,
-294,nflxvideo.net,crawl-failed,,,,,,,,crawl failed: net::ERR_SSL_PROTOCOL_ERROR
-295,booking.com,layout-differs,0.9767,0.39843,10,3,2,4043,42.0,
-296,steampowered.com,snapshot-unfaithful,0.8065,1.0,16,16,14,3055,51.6,
-297,tiktokcdn-us.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-298,jsdelivr.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-299,wac-msedge.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-300,namebrightdns.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-301,media-amazon.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-302,grammarly.com,snapshot-unfaithful,0.8219,0.99962,89,56,44,1629,37.0,
-303,casalemedia.com,layout-differs,0.953,0.9987,16,9,1,883,29.6,
-304,vercel-dns-016.com,snapshot-unfaithful,0.1185,1.0,0,0,0,19,12.9,
-305,arubanetworks.com,layout-differs,1.0,0.0,1,1,1,5,12.1,
-306,launchpad.net,layout-differs,1.0,0.0,1,1,1,4,10.2,
-307,tinyurl.com,layout-differs,0.9954,0.98626,9,10,2,431,39.0,
-308,springer.com,snapshot-unfaithful,0.7456,0.88329,43,40,20,595,22.7,
-309,vkuserphoto.ru,crawl-failed,,,,,,,,crawl failed: net::ERR_HTTP_RESPONSE_CODE_FAILURE
-310,msftncsi.com,crawl-failed,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
-311,wiley.com,layout-differs,1.0,0.99077,1,1,1,34,9.0,
-312,anthropic.com,layout-match,0.996,1.0,3,0,0,500,29.0,
-313,cloudflareinsights.com,layout-differs,1.0,0.0,1,1,1,6,7.5,
-314,miui.com,layout-differs,1.0,1.0,4,4,4,538,26.6,
-315,byteoversea.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-316,vungle.com,snapshot-unfaithful,0.5009,1.0,19,19,19,769,39.1,
-317,gamepass.com,crawl-failed,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
-318,douyincdn.com,crawl-failed,,,,,,,,crawl failed: timeout waiting for Page.navigate
-319,debian.org,layout-differs,0.9959,0.74612,8,8,6,245,14.6,
-320,vedcdnlb.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-321,volcfcdndvs.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-322,imcmdb.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-323,rubiconproject.com,layout-differs,0.9991,1.0,32,20,18,1066,26.5,
-324,php.net,layout-differs,0.9848,1.0,5,3,3,906,14.6,
-325,alicdn.com,crawl-failed,,,,,,,,crawl failed: timeout waiting for Page.navigate
-326,avast.com,snapshot-unfaithful,0.6672,0.98473,27,15,15,2979,33.0,
-327,espn.com,layout-differs,0.9668,0.97833,33,33,33,1524,77.3,
-328,astrumu.io,layout-match,1.0,1.0,0,0,0,9,8.7,
-329,amazon.co.uk,snapshot-unfaithful,0.0,0.78669,65,56,51,2583,48.5,
-330,weibo.com,snapshot-unfaithful,0.0,1.0,0,0,0,2,19.0,
-331,icanhazip.com,snapshot-unfaithful,0.0,0.0,1,1,1,3,8.5,
-332,heytapmobile.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-333,trustpilot.com,snapshot-unfaithful,0.0,0.0,1,1,1,4,10.3,
-334,harvard.edu,layout-match,1.0,1.0,0,0,0,1114,29.1,
-335,unisys.com,layout-differs,0.9168,0.99826,194,179,162,2807,45.9,
-336,okta.com,layout-differs,1.0,1.0,26,13,7,2702,47.0,
-337,licdn.com,crawl-failed,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
-338,paloaltonetworks.com,layout-differs,0.997,1.0,32,25,25,3361,37.2,
-339,plex.direct,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-340,wsj.com,layout-match,1.0,1.0,0,0,0,3,17.0,
-341,clarity.ms,snapshot-unfaithful,0.0,0.0,1,1,1,3,15.4,
-342,dynatrace.com,layout-differs,1.0,0.61566,68,65,60,951,38.1,
-343,etsy.com,layout-match,1.0,1.0,0,0,0,3,13.3,
-344,autodesk.com,layout-differs,1.0,0.0,1,1,1,5,8.7,
-345,smartadserver.com,snapshot-unfaithful,0.1815,0.99979,5,3,3,1180,55.3,
-346,steamserver.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-347,naver.com,layout-differs,0.986,0.98724,10,10,10,988,34.3,
-348,on.aws,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-349,ea.com,crawl-failed,,,,,,,,crawl failed: net::ERR_HTTP2_PROTOCOL_ERROR
-350,tradingview.com,layout-differs,0.9872,0.99772,304,196,104,7529,87.3,
-351,nvidia.com,ladybird-timeout,0.3726,,,,,4381,,timeout: Navigation timed out
-352,branch.io,ladybird-timeout,0.5384,,,,,2711,,timeout: Navigation timed out
-353,bilibili.com,layout-differs,1.0,0.73533,53,28,20,2047,33.5,
-354,gnu.org,crawl-failed,,,,,,,,crawl failed: net::ERR_CONNECTION_RESET
-355,appsflyer.com,layout-differs,1.0,0.89423,35,24,17,1282,51.0,
-356,ok.ru,layout-differs,0.9973,0.83186,10,8,8,736,65.8,
-357,bsky.app,layout-differs,1.0,0.99187,62,11,7,4228,40.0,
-358,alibaba.com,snapshot-unfaithful,0.8981,0.82363,112,94,85,2842,84.3,
-359,cdc.gov,layout-differs,0.9981,0.9996,10,7,2,898,30.5,
-360,dotomi.com,layout-differs,0.9991,0.98195,5,5,5,1159,48.9,
-361,grammarly.io,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-362,tp-link.com,layout-differs,0.9964,0.99249,6,5,4,1655,212.0,
-363,elasticbeanstalk.com,crawl-failed,,,,,,,,crawl failed: net::ERR_CONNECTION_RESET
-364,nexthink.cloud,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-365,twimg.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-366,dell.com,layout-differs,1.0,0.0,1,1,1,5,53.8,
-367,netease.com,snapshot-unfaithful,0.0037,1.0,0,0,0,121,68.3,
-368,xboxlive.com,crawl-failed,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
-369,un.org,layout-differs,1.0,0.0,1,1,1,4,24.7,
-370,cdnbuild.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-371,checkpoint.com,layout-match,1.0,1.0,1,0,0,10,13.9,
-372,awsglobalaccelerator.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-373,browser-intake-datadoghq.com,snapshot-unfaithful,0.0,0.0,1,1,1,4,24.5,
-374,weebly.com,layout-differs,1.0,0.98359,50,28,25,574,39.1,
-375,cookiedatabase.org,layout-differs,0.9615,0.99843,3,2,1,524,51.6,
-376,aliyun.com,snapshot-unfaithful,0.0864,0.99988,45,29,29,6228,186.4,
-377,live-video.net,layout-match,1.0,1.0,0,0,0,12,9.0,
-378,worldnic.com,crawl-failed,,,,,,,,crawl failed: timeout waiting for Page.navigate
-379,google.cn,layout-match,1.0,1.0,0,0,0,11,10.2,
-380,amazon.de,snapshot-unfaithful,0.0,0.91662,105,98,53,4410,174.0,
-381,dns.google,snapshot-unfaithful,0.6826,0.37442,4,4,3,19,49.7,
-382,stanford.edu,snapshot-unfaithful,0.8095,0.99952,130,117,101,1199,97.8,
-383,amazontrust.com,layout-differs,1.0,0.99951,3,3,1,45,36.7,
-384,globo.com,layout-differs,0.9732,0.88618,43,34,30,3353,165.7,
-385,allawnos.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-386,wps.com,layout-differs,1.0,0.99975,41,14,13,1133,86.2,
-387,adnxs.com,crawl-failed,,,,,,,,crawl failed: net::ERR_CONNECTION_REFUSED
-388,impervadns.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-389,issuu.com,layout-match,0.9961,1.0,0,0,0,329,57.6,
-390,samsungcloudsolution.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-391,userapi.com,layout-differs,0.9974,0.99705,3,2,1,141,61.4,
-392,claude.ai,snapshot-unfaithful,0.3364,1.0,0,0,0,43,41.4,
-393,nasa.gov,snapshot-unfaithful,0.3353,0.99022,8,7,6,810,87.4,
-394,plesk.com,snapshot-unfaithful,0.3813,0.89864,8,7,7,1602,140.0,
-395,tiktokv.us,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-396,go.com,layout-differs,1.0,1.0,1,1,1,598,62.0,
-397,name.com,layout-match,0.9697,1.0,0,0,0,32,58.1,
-398,taobao.com,snapshot-unfaithful,0.2388,0.97614,13,11,1,3625,105.9,
-399,bloomberg.com,harness-error,,,,,,,,"internal: CDPError('script error: {""exceptionId"": 1, ""text"": ""Uncaught"", ""lineNumber"": 16, ""columnNumber"": 10, ""scriptId"
-400,gitlab.com,snapshot-unfaithful,0.3288,0.99612,18,8,4,1193,67.8,
-401,adobe.net,crawl-failed,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
-402,spotifycdn.com,crawl-failed,,,,,,,,crawl failed: net::ERR_ABORTED
-403,ibyteimg.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-404,washingtonpost.com,crawl-failed,,,,,,,,crawl failed: net::ERR_HTTP2_PROTOCOL_ERROR
-405,visualstudio.com,layout-match,0.9431,1.0,3,0,0,676,32.1,
-406,opendns.com,layout-match,1.0,1.0,0,0,0,306,41.2,
-407,mi.com,layout-differs,1.0,0.0,1,1,1,5,25.7,
-408,bunnyinfra.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-409,yandex.com,layout-match,0.984,1.0,4,0,0,185,23.5,
-410,scdn.co,layout-match,1.0,1.0,0,0,0,8,16.0,
-411,atlassian.net,layout-differs,0.9255,0.86967,28,20,15,3753,139.8,
-412,tencent-cloud.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-413,spov-msedge.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-414,capcutapi.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-415,aliexpress.com,layout-differs,0.9929,0.70758,70,66,64,3466,88.2,
-416,duckduckgo.com,layout-differs,0.9475,0.88444,85,33,10,1407,118.3,
-417,aol.com,layout-differs,0.999,1.0,61,58,58,7012,195.1,
-418,adobedc.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-419,calendly.com,layout-differs,0.9975,0.98253,156,61,6,3134,114.8,
-420,taboola.com,snapshot-unfaithful,0.8841,1.0,11,4,1,796,132.4,
-421,163.com,ladybird-timeout,0.9995,,,,,1954,,timeout: Navigation timed out
-422,myqcloud.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-423,unsplash.com,snapshot-unfaithful,0.0,1.0,0,0,0,19,12.7,
-424,temu.com,layout-differs,1.0,0.3944,2,2,1,856,42.7,
-425,substack.com,snapshot-unfaithful,0.8254,1.0,25,0,0,473,76.7,
-426,steamcommunity.com,layout-differs,0.9746,0.99721,120,30,28,2182,54.7,
-427,firetvcaptiveportal.com,crawl-failed,,,,,,,,crawl failed: timeout waiting for Page.navigate
-428,line.me,layout-differs,1.0,0.88329,29,29,28,363,25.7,
-429,vercel-dns-017.com,snapshot-unfaithful,0.1185,1.0,0,0,0,19,14.2,
-430,tiktokcdn-eu.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-431,gcdn.co,crawl-failed,,,,,,,,crawl failed: net::ERR_SSL_PROTOCOL_ERROR
-432,kwai-pro.com,layout-match,1.0,1.0,0,0,0,44,20.0,
-433,expireddomains.com,layout-differs,1.0,0.99077,1,1,1,34,23.8,
-434,beian.gov.cn,crawl-failed,,,,,,,,crawl failed: net::ERR_CONNECTION_REFUSED
-435,tiktokv.eu,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-436,heytapdl.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-437,arxiv.org,layout-match,0.9717,0.0984,2,0,0,378,19.3,
-438,mcafee.com,crawl-failed,,,,,,,,crawl failed: net::ERR_HTTP2_PROTOCOL_ERROR
-439,run.app,layout-match,1.0,1.0,0,0,0,10,41.2,
-440,dailymotion.com,layout-differs,1.0,0.9896,36,5,5,1411,20.6,
-441,indeed.com,layout-match,1.0,1.0,0,0,0,46,19.0,
-442,bluehost.com,snapshot-unfaithful,0.5732,1.0,0,0,0,34,10.4,
-443,tiktokpangle.us,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-444,mzstatic.com,snapshot-unfaithful,0.5065,1.0,173,171,171,1906,33.7,
-445,statsigapi.net,snapshot-unfaithful,0.0,0.0,1,1,1,3,7.7,
-446,duolingo.com,layout-differs,0.976,0.88141,706,529,260,22771,155.0,
-447,intel.com,layout-differs,0.9968,1.0,5,4,4,949,23.4,
-448,facebook.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-449,braze.com,layout-differs,0.987,0.99728,20,18,13,1495,53.3,
-450,eye4.cn,layout-match,1.0,1.0,1,0,0,101,25.9,
-451,drom.ru,layout-differs,0.9978,1.0,43,4,4,891,33.0,
-452,openstreetmap.org,layout-differs,1.0,0.99512,7,3,0,368,15.9,
-453,nmrodam.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-454,spaceweb.pro,crawl-failed,,,,,,,,crawl failed: net::ERR_CONNECTION_REFUSED
-455,featureassets.org,snapshot-unfaithful,0.0,0.0,1,1,1,3,12.4,
-456,yahoo.co.jp,layout-match,1.0,1.0,1,0,0,88,31.7,
-457,mangosip.ru,crawl-failed,,,,,,,,crawl failed: timeout waiting for Page.navigate
-458,g.page,layout-differs,0.9695,0.98329,2,2,0,1652,22.1,
-459,prodregistryv2.org,snapshot-unfaithful,0.0,0.0,1,1,1,3,7.1,
-460,trendmicro.com,ladybird-timeout,1.0,,,,,1456,,timeout: Navigation timed out
-461,mybluehost.me,crawl-failed,,,,,,,,crawl failed: net::ERR_SSL_VERSION_OR_CIPHER_MISMATCH
-462,gmail.com,layout-differs,0.9627,1.0,2,2,2,155,13.4,
-463,pixabay.com,snapshot-unfaithful,0.7664,1.0,0,0,0,43,46.2,
-464,miit.gov.cn,snapshot-unfaithful,0.5042,0.10168,28,28,27,1081,24.4,
-465,speedtest.net,layout-differs,1.0,0.98345,19,9,8,654,32.4,
-466,ripn.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-467,azure-dns.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-468,markmonitor.com,snapshot-unfaithful,0.7604,1.0,0,0,0,32,22.7,
-469,shein.com,snapshot-unfaithful,0.8572,0.97236,11,9,3,1776,85.7,
-470,goodreads.com,layout-match,1.0,1.0,0,0,0,2,13.4,
-471,force.com,layout-differs,1.0,0.0,1,1,1,5,11.0,
-472,walmart.com,snapshot-unfaithful,0.7556,0.99485,34,34,18,1302,41.6,
-473,huawei.com,layout-differs,0.9886,1.0,8,2,1,1127,17.3,
-474,gandi-ns.fr,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-475,kwai.net,layout-differs,1.0,0.94148,25,20,9,433,241.2,
-476,ietf.org,layout-differs,0.9947,1.0,6,6,6,561,12.8,
-477,hostgator.com,snapshot-unfaithful,0.6366,1.0,5,5,5,56,24.1,
-478,cnbc.com,ladybird-timeout,0.9975,,,,,3194,,timeout: Navigation timed out
-479,dual-s-msedge.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-480,footprintdns.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-481,sina.com.cn,snapshot-unfaithful,0.8985,0.97991,13,9,9,936,127.1,
-482,dropcatch.com,layout-differs,1.0,0.92851,10,10,10,1428,31.3,
-483,tplinkcloud.com,layout-match,1.0,1.0,3,0,0,242,17.4,
-484,dyndns.org,layout-differs,0.9958,1.0,4,4,4,471,11.8,
-485,pubmatic.com,snapshot-unfaithful,0.7983,0.97915,34,24,13,676,85.2,
-486,wbx2.com,crawl-failed,,,,,,,,crawl failed: timeout waiting for Page.navigate
-487,bx-msedge.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-488,myhuaweicloud.com,crawl-failed,,,,,,,,crawl failed: net::ERR_CERT_AUTHORITY_INVALID
-489,amazon.co.jp,layout-match,0.9062,1.0,0,0,0,29,13.1,
-490,businessinsider.com,layout-differs,0.9956,0.99985,17,16,1,1114,31.9,
-491,oraclecloud.com,layout-differs,1.0,0.97503,1,1,1,23,41.3,
-492,selectel.ru,layout-differs,0.9588,0.99339,27,24,17,2815,195.1,
-493,eventbrite.com,snapshot-unfaithful,0.8334,0.99683,7,3,1,1618,32.7,
-494,foxnews.com,layout-differs,1.0,0.99245,883,882,878,4905,81.0,
-495,wp.com,ladybird-timeout,0.2054,,,,,2296,,timeout: Navigation timed out
-496,adsafeprotected.com,layout-match,1.0,1.0,0,0,0,3,10.9,
-497,quora.com,snapshot-unfaithful,0.7604,1.0,0,0,0,32,49.7,
-498,share.google,layout-differs,1.0,0.96724,1,1,1,20,69.8,
-499,usgovcloudapi.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-500,openx.net,snapshot-unfaithful,0.0,0.0,1,1,1,3,23.8,
-501,scribd.com,layout-differs,0.9824,0.99981,3,1,0,669,156.5,
-502,teamviewer.com,snapshot-unfaithful,0.8775,0.84825,17,17,17,1340,39.2,
-503,amagi.tv,crawl-failed,,,,,,,,crawl failed: net::ERR_CONNECTION_REFUSED
-504,conviva.com,layout-differs,1.0,1.0,18,10,10,683,24.1,
-505,addtoany.com,snapshot-unfaithful,0.2296,0.98467,11,11,0,303,16.8,
-506,indiatimes.com,snapshot-unfaithful,0.0705,1.0,11,1,1,1640,69.2,
-507,npr.org,layout-differs,1.0,0.99889,202,155,136,9671,109.3,
-508,klaviyo.com,snapshot-unfaithful,0.8314,0.9568,201,201,201,2378,56.7,
-509,statista.com,ladybird-timeout,0.9498,,,,,2172,,timeout: Navigation timed out
-510,list-manage.com,crawl-failed,,,,,,,,crawl failed: net::ERR_ABORTED
-511,shop.app,snapshot-unfaithful,0.0444,0.99443,189,115,63,2483,211.0,
-512,icloud-content.com,layout-differs,1.0,0.99154,23,22,21,877,135.1,
-513,google.de,layout-differs,0.9885,1.0,2,2,1,429,78.9,
-514,netangels.ru,layout-differs,0.904,0.9975,2,2,0,991,52.6,
-515,playstation.com,layout-differs,0.9461,0.86133,170,169,168,2699,62.8,
-516,amzn.to,snapshot-unfaithful,0.8,1.0,0,0,0,5,61.1,
-517,docker.com,layout-differs,0.9941,0.99939,125,20,7,1356,113.8,
-518,e2ro.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-519,ipv4only.arpa,crawl-failed,,,,,,,,crawl failed: timeout waiting for Page.navigate
-520,blogger.com,layout-differs,1.0,0.99862,12,2,2,216,25.8,
-521,inmobi.com,snapshot-unfaithful,0.4554,0.99724,25,14,11,362,32.8,
-522,adobedtm.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-523,dnspod.net,crawl-failed,,,,,,,,crawl failed: timeout waiting for Page.navigate
-524,squarespacedns.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-525,ddnss.de,layout-differs,1.0,0.3936,14,14,6,247,43.1,
-526,immedia-semi.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-527,wcdnga.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-528,capcut.com,layout-differs,1.0,0.9855,21,11,4,1011,86.6,
-529,mysql.com,layout-differs,0.9934,0.82708,27,23,16,449,31.9,
-530,nr-data.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-531,firefox.com,layout-differs,0.9945,1.0,49,47,38,1085,58.3,
-532,3lift.com,layout-differs,0.9886,0.99146,30,29,29,1654,40.8,
-533,nease.net,crawl-failed,,,,,,,,crawl failed: timeout waiting for Page.navigate
-534,bdydns.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-535,mozilla.com,layout-differs,0.9816,1.0,49,47,38,1085,88.5,
-536,cursor.sh,snapshot-unfaithful,0.8463,0.91473,56,56,55,1970,104.7,
-537,kaspersky-labs.com,crawl-failed,,,,,,,,crawl failed: net::ERR_CERT_AUTHORITY_INVALID
-538,tandfonline.com,layout-match,0.9773,1.0,0,0,0,43,61.5,
-539,mega.co.nz,layout-differs,0.9703,1.0,2,2,2,1665,35.6,
-540,svc.ms,crawl-failed,,,,,,,,crawl failed: net::ERR_HTTP_RESPONSE_CODE_FAILURE
-541,sophos.com,crawl-failed,,,,,,,,crawl failed: net::ERR_HTTP2_PROTOCOL_ERROR
-542,sc-gw.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-543,stackoverflow.com,layout-differs,0.997,0.67289,13,9,7,1319,55.3,
-544,exp-tas.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-545,crpt.ru,layout-match,0.9925,1.0,0,0,0,557,18.2,
-546,fast.com,layout-match,1.0,1.0,0,0,0,187,26.1,
-547,maricopa.gov,snapshot-unfaithful,0.3364,1.0,0,0,0,43,88.6,
-548,oup.com,layout-differs,1.0,0.0,1,1,1,4,31.5,
-549,trueconf.net,crawl-failed,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
-550,cornell.edu,layout-differs,1.0,0.99637,3,4,4,620,76.2,
-551,google.com.hk,layout-differs,0.9886,1.0,2,2,1,433,137.9,
-552,discord.media,layout-differs,1.0,0.2695,1,1,1,62,23.1,
-553,behance.net,crawl-failed,,,,,,,,crawl failed: net::ERR_HTTP_RESPONSE_CODE_FAILURE
-554,eset.com,snapshot-unfaithful,0.8688,0.84502,87,83,32,3156,101.8,
-555,threads.com,layout-differs,0.9959,1.0,2,2,2,242,45.2,
-556,atlassian.com,ladybird-timeout,0.9255,,,,,3596,,timeout: Navigation timed out
-557,sohu.com,ladybird-timeout,0.9661,,,,,2735,,timeout: Navigation timed out
-558,fandom.com,snapshot-unfaithful,0.7604,1.0,0,0,0,32,29.9,
-559,rocket-cdn.com,crawl-failed,,,,,,,,crawl failed: net::ERR_CONNECTION_REFUSED
-560,qlivecdn.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-561,media.net,layout-differs,1.0,1.0,23,18,16,456,62.9,
-562,ft.com,snapshot-unfaithful,0.3129,1.0,1,1,1,54,39.4,
-563,timeweb.ru,layout-differs,0.9994,0.98299,84,75,69,1745,25.0,
-564,ca.gov,layout-differs,1.0,0.62821,9,14,2,330,37.5,
-565,adsrvr.org,layout-differs,1.0,1.0,1,1,1,61,26.3,
-566,goskope.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-567,archive.ph,layout-match,1.0,1.0,0,0,0,60,20.0,
-568,wired.com,snapshot-unfaithful,0.2669,0.99583,126,122,105,2878,102.7,
-569,byteglb.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-570,usercontent.goog,layout-match,1.0,1.0,0,0,0,10,18.6,
-571,dailymail.com,snapshot-unfaithful,0.3571,0.0,1,1,1,5,12.9,
-572,comcast.com,layout-differs,1.0,0.0,1,1,1,5,7.7,
-573,samsungqbe.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-574,deviantart.com,layout-differs,1.0,0.86221,550,549,414,3523,45.2,
-575,slideshare.net,layout-match,1.0,1.0,0,0,0,24,9.4,
-576,360yield.com,layout-differs,0.9922,0.92615,1,1,1,128,33.5,
-577,vercel.app,layout-differs,0.9989,0.81432,10,9,7,943,38.1,
-578,mediatek.com,ladybird-timeout,0.9792,,,,,2333,,timeout: Navigation timed out
-579,chinamobile.com,crawl-failed,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
-580,squarespace.com,layout-differs,0.933,0.99987,170,168,168,3141,125.2,
-581,live.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-582,time.com,layout-differs,0.9997,0.88327,174,101,53,2938,54.0,
-583,aboutads.info,layout-differs,1.0,1.0,3,3,3,285,35.6,
-584,whecloud.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-585,cloudns.net,layout-differs,1.0,0.995,73,60,6,2732,67.7,
-586,rakuten.co.jp,snapshot-unfaithful,0.1143,1.0,167,106,4,6771,168.6,
-587,noaa.gov,layout-match,0.9414,1.0,0,0,0,514,140.6,
-588,ui-dns.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-589,githubusercontent.com,layout-differs,1.0,0.0,1,1,1,4,11.9,
-590,uol.com.br,snapshot-unfaithful,0.8659,0.99751,31,19,12,3423,105.1,
-591,pixiepuff.ru,crawl-failed,,,,,,,,crawl failed: net::ERR_CONNECTION_RESET
-592,ezvizlife.com,layout-differs,0.9185,1.0,18,8,8,1051,46.8,
-593,twc.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-594,wix.com,snapshot-unfaithful,0.5542,1.0,20,5,4,3615,119.1,
-595,ks-cdn.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-596,ieee.org,layout-match,1.0,1.0,0,0,0,7,38.9,
-597,tripadvisor.com,layout-match,1.0,1.0,0,0,0,3,25.3,
-598,rlcdn.com,snapshot-unfaithful,0.0,0.0,1,1,1,3,20.1,
-599,supercell.com,layout-differs,0.9789,0.99721,49,28,21,587,56.1,
-600,herokudns.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-601,samsungapps.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-602,intercom.io,snapshot-unfaithful,0.8563,0.99881,36,5,0,1376,133.4,
-603,target.com,snapshot-unfaithful,0.6614,0.99318,121,61,56,1728,126.4,
-604,mdpi.com,layout-differs,1.0,0.0,1,1,1,5,17.8,
-605,hotjar.com,layout-differs,0.9995,1.0,16,7,5,1932,110.6,
-606,jquery.com,layout-differs,0.9935,1.0,1,1,1,308,10.0,
-607,vidaahub.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-608,dreamhost.com,layout-differs,0.9883,0.97974,28,15,15,2810,109.3,
-609,unesco.org,layout-differs,0.9269,0.02384,54,33,32,775,26.9,
-610,archive.is,layout-match,1.0,1.0,0,0,0,60,17.8,
-611,techcrunch.com,snapshot-unfaithful,0.138,0.94355,46,52,12,6964,140.1,
-612,digitalocean.com,layout-differs,0.9252,0.92367,139,38,37,1782,32.6,
-613,bamgrid.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-614,cdn20.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-615,resolver.arpa,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-616,ring.com,layout-differs,0.9995,1.0,65,48,43,1965,59.9,
-617,onetrust.com,snapshot-unfaithful,0.5498,0.99598,23,21,29,2657,49.5,
-618,stackadapt.com,ladybird-timeout,0.1874,,,,,1515,,timeout: Navigation timed out
-619,sagepub.com,layout-differs,0.9362,0.86798,15,13,11,88,8.0,
-620,optimizely.com,snapshot-unfaithful,0.5754,1.0,36,33,22,1622,30.9,
-621,edgecdn.ru,crawl-failed,,,,,,,,crawl failed: net::ERR_SSL_PROTOCOL_ERROR
-622,doubleverify.com,layout-differs,0.9909,1.0,53,53,23,1310,32.2,
-623,telephony.goog,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-624,lijit.com,layout-differs,1.0,1.0,1,1,1,39,21.9,
-625,amazon.fr,snapshot-unfaithful,0.0,0.74641,50,45,40,2428,55.9,
-626,iso.org,snapshot-unfaithful,0.3364,1.0,0,0,0,43,32.8,
-627,manulife-sinochem.com,crawl-failed,,,,,,,,crawl failed: timeout waiting for Page.navigate
-628,smaato.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-629,vercel-dns-3.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-630,accuweather.com,layout-differs,1.0,0.0,1,1,1,5,11.3,
-631,box.com,layout-differs,0.9496,1.0,72,66,58,1904,129.4,
-632,ikea.com,layout-differs,1.0,0.99848,18,18,18,868,47.3,
-633,gtm-a2b2.com,crawl-failed,,,,,,,,crawl failed: timeout waiting for Page.navigate
-634,avito.ru,layout-match,0.9833,1.0,0,0,0,59,44.7,
-635,merriam-webster.com,snapshot-unfaithful,0.7868,1.0,0,0,0,32,8.6,
-636,telegraph.co.uk,layout-differs,1.0,0.0,1,1,1,5,83.8,
-637,msidentity.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-638,ups.com,crawl-failed,,,,,,,,crawl failed: net::ERR_ABORTED
-639,meta.com,layout-differs,0.997,0.9759,10,10,6,669,199.3,
-640,loc.gov,snapshot-unfaithful,0.6184,0.99715,13,14,12,597,56.4,
-641,t-msedge.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-642,usatoday.com,snapshot-unfaithful,0.2359,0.99872,75,65,63,481,32.4,
-643,vkuser.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-644,bytedns1.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-645,verisign.com,layout-differs,0.9947,1.0,17,17,17,752,43.3,
-646,service.gov.uk,snapshot-unfaithful,0.4257,0.99953,6,6,1,411,46.9,
-647,imrworldwide.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-648,translate.goog,layout-match,1.0,1.0,0,0,0,10,19.0,
-649,berkeley.edu,snapshot-unfaithful,0.8346,1.0,0,0,0,439,50.4,
-650,amazon.ca,snapshot-unfaithful,0.0,0.76711,63,51,43,2960,66.4,
-651,inner-active.mobi,crawl-failed,,,,,,,,crawl failed: timeout waiting for Page.navigate
-652,fontawesome.com,render-unstable,0.1545,0.99875,,,,2000,66.0,
-653,nike.com,snapshot-unfaithful,0.8642,0.85211,293,288,288,2670,80.8,
-654,easebar.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-655,supabase.co,ladybird-timeout,0.9758,,,,,7681,,timeout: Navigation timed out
-656,jotform.com,snapshot-unfaithful,0.0,0.95996,66,254,13,3437,84.2,
-657,dyingbirds.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-658,bidswitch.net,crawl-failed,,,,,,,,crawl failed: timeout waiting for Page.navigate
-659,tencent.com,layout-differs,1.0,0.9158,3,3,3,44,9.4,
-660,hicloud.com,layout-match,1.0,1.0,1,0,0,25,8.4,
-661,bitrix24.ru,layout-differs,1.0,0.99374,44,33,18,3910,43.0,
-662,zpath.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-663,oneme.ru,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-664,elpais.com,layout-differs,0.9947,1.0,102,22,13,3053,81.6,
-665,globalsign.com,snapshot-unfaithful,0.0634,0.9937,15,16,15,2349,42.3,
-666,primevideo.com,ladybird-timeout,0.9681,,,,,4158,,timeout: Navigation timed out
-667,rfc-editor.org,layout-differs,1.0,0.99654,38,29,15,460,9.7,
-668,amazon.in,snapshot-unfaithful,0.0,1.0,2,2,2,18,15.3,
-669,sentinelone.net,snapshot-unfaithful,0.0,0.0,1,1,1,4,53.0,
-670,tubi.io,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-671,fda.gov,snapshot-unfaithful,0.0,0.0,1,1,1,3,6.8,
-672,cambridge.org,layout-match,1.0,1.0,0,0,0,6,13.2,
-673,britannica.com,layout-match,0.9697,1.0,0,0,0,32,12.5,
-674,beget.ru,layout-differs,1.0,0.0,1,1,1,6,7.7,
-675,redhat.com,snapshot-unfaithful,0.0762,0.99991,47,10,9,1127,34.7,
-676,free.fr,snapshot-unfaithful,0.8212,0.99889,46,25,11,1704,21.9,
-677,xhamster.com,layout-differs,0.9904,0.99916,7,6,2,2134,67.8,
-678,dnse0.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-679,uber.com,layout-differs,0.9955,1.0,47,44,44,2466,27.2,
-680,cbsnews.com,layout-differs,0.9761,1.0,15,10,10,806,25.0,
-681,spiegel.de,layout-differs,1.0,0.31631,735,725,595,8063,64.1,
-682,kick.com,layout-differs,0.9976,0.993,8,11,2,2056,14.9,
-683,surveymonkey.com,layout-differs,0.9989,0.99938,57,21,10,2750,67.5,
-684,hstgr.net,crawl-failed,,,,,,,,crawl failed: net::ERR_SSL_PROTOCOL_ERROR
-685,shopee.com.br,layout-differs,1.0,0.99662,5,3,3,92,40.2,
-686,yahoodns.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-687,stripchat.com,layout-differs,1.0,0.07181,311,308,244,1656,39.7,
-688,t-s1-msedge.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-689,alipaydns.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-690,lemonde.fr,layout-differs,1.0,0.98915,47,44,36,4709,55.5,
-691,sussybaka.store,crawl-failed,,,,,,,,crawl failed: timeout waiting for Page.navigate
-692,fb.com,layout-differs,0.9927,0.99797,8,1,0,547,54.5,
-693,typekit.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-694,spectrum.com,layout-differs,1.0,0.0,1,1,1,5,47.9,
-695,bandcamp.com,layout-match,1.0,1.0,0,0,0,24,27.0,
-696,outbrain.com,layout-differs,1.0,0.64073,10,9,10,397,25.0,
-697,itch.io,layout-differs,1.0,0.98465,52,42,37,1411,33.6,
-698,nintendo.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-699,vecdnlb.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-700,deepseek.com,layout-match,1.0,1.0,0,0,0,5,24.1,
-701,xiaomi.net,crawl-failed,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
-702,deepl.com,layout-differs,0.9402,0.99876,43,17,1,1241,55.3,
-703,palmplaystore.com,snapshot-unfaithful,0.0556,0.9848,4,4,2,5303,39.0,
-704,gumgum.com,layout-differs,0.9877,0.9785,81,24,7,3940,122.8,
-705,bugsnag.com,layout-differs,1.0,0.95925,20,11,7,1177,29.5,
-706,binance.com,layout-differs,1.0,1.0,17,16,8,730,19.3,
-707,airbnb.com,ladybird-timeout,0.9478,,,,,909,,timeout: Navigation timed out
-708,quantserve.com,layout-match,1.0,1.0,0,0,0,10,9.1,
-709,gosuslugi.ru,layout-match,1.0,1.0,0,0,0,24,16.8,
-710,dv.tech,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-711,cookielaw.org,snapshot-unfaithful,0.7539,1.0,8,7,7,2079,61.8,
-712,rings.solutions,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-713,asus.com,snapshot-unfaithful,0.0299,0.84948,92,91,85,1180,71.6,
-714,ddns.net,crawl-failed,,,,,,,,crawl failed: timeout waiting for Page.navigate
-715,amazon.es,snapshot-unfaithful,0.0,0.85441,77,73,41,2279,37.0,
-716,yelp.com,layout-match,1.0,1.0,0,0,0,3,25.0,
-717,enacdn.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-718,bidr.io,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-719,pinimg.com,layout-differs,0.9857,0.99975,9,3,3,788,52.7,
-720,attn.tv,crawl-failed,,,,,,,,crawl failed: net::ERR_HTTP_RESPONSE_CODE_FAILURE
-721,life360.com,layout-differs,1.0,0.99077,1,1,1,33,18.5,
-722,shopeemobile.com,crawl-failed,,,,,,,,crawl failed: timeout waiting for Page.navigate
-723,zoho.com,ladybird-timeout,0.896,,,,,1448,,timeout: Navigation timed out
-724,wildberries.ru,layout-differs,1.0,0.63768,1,1,1,12,29.3,
-725,agkn.com,snapshot-unfaithful,0.0,0.0,1,1,1,3,44.3,
-726,python.org,layout-differs,1.0,0.3465,2,4,4,849,50.0,
-727,craigslist.org,layout-match,1.0,1.0,0,0,0,946,33.7,
-728,jamfcloud.com,snapshot-unfaithful,0.5379,1.0,2,2,2,59,11.2,
-729,amazon.it,snapshot-unfaithful,0.0,0.63853,39,33,30,625,72.8,
-730,newrelic.com,snapshot-unfaithful,0.4525,0.99923,37,34,31,3240,86.4,
-731,creativecdn.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-732,googlezip.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-733,ya.ru,snapshot-unfaithful,0.8902,0.9984,2,1,0,218,11.1,
-734,nel.goog,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-735,anydesk.com,snapshot-unfaithful,0.7664,1.0,0,0,0,43,53.2,
-736,wpguardian.com,layout-differs,0.966,0.96372,10,10,8,1252,142.7,
-737,netcraze.io,layout-match,1.0,1.0,0,0,0,33,11.1,
-738,ivi.ru,layout-differs,0.9597,0.99963,4,4,4,2327,143.2,
-739,wpguardian.io,layout-differs,0.966,0.96372,10,10,8,1253,169.4,
-740,mediafire.com,layout-differs,0.9966,1.0,6,3,2,291,87.3,
-741,auth0.com,ladybird-timeout,0.9191,,,,,1955,,timeout: Navigation timed out
-742,wattpad.com,layout-differs,0.9989,1.0,12,12,12,948,103.5,
-743,shopee.co.id,snapshot-unfaithful,0.5083,0.99973,35,34,32,2029,106.7,
-744,360.cn,layout-differs,0.9986,0.99528,80,52,39,1477,87.5,
-745,incapdns.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-746,1rx.io,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-747,homedepot.com,snapshot-unfaithful,0.3571,0.0,1,1,1,5,26.5,
-748,sedo.com,layout-differs,1.0,1.0,1,1,1,8,15.2,
-749,dailymail.co.uk,snapshot-unfaithful,0.3571,0.0,1,1,1,5,16.8,
-750,bild.de,ladybird-timeout,1.0,,,,,4860,,timeout: Navigation timed out
-751,independent.co.uk,snapshot-unfaithful,0.213,0.99374,45,40,19,2026,142.8,
-752,ovscdns.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-753,sberbank.ru,crawl-failed,,,,,,,,crawl failed: net::ERR_CERT_AUTHORITY_INVALID
-754,safebrowsing.apple,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-755,bestbuy.com,layout-match,1.0,1.0,0,0,0,63,41.8,
-756,cloudinary.com,layout-differs,0.9068,1.0,22,21,21,1765,75.3,
-757,share-dns.com,layout-match,1.0,1.0,0,0,0,41,21.1,
-758,ovh.net,snapshot-unfaithful,0.8954,0.99344,47,18,18,296,13.0,
-759,apnews.com,snapshot-unfaithful,0.7664,1.0,0,0,0,43,51.1,
-760,agora.io,layout-differs,0.998,1.0,32,3,2,3410,191.1,
-761,eeroup.com,not-html,,,,,,,,main document is application/xml
-762,service-now.com,layout-differs,1.0,0.0,1,1,1,5,18.7,
-763,mailchimp.com,ladybird-timeout,0.6586,,,,,1907,,timeout: Navigation timed out
-764,dbankcloud.com,layout-differs,0.9867,0.93056,2,2,2,13,20.3,
-765,linode.com,snapshot-unfaithful,0.0,0.89704,29,29,20,2198,213.1,
-766,arcgis.com,snapshot-unfaithful,0.8085,0.99907,1,1,1,125,25.6,
-767,cnet.com,layout-match,1.0,1.0,1,0,0,2085,57.9,
-768,statuspage.io,layout-differs,1.0,0.98171,24,18,9,1130,127.5,
-769,nikkei.com,ladybird-timeout,0.9149,,,,,3749,,timeout: Navigation timed out
-770,criteo.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-771,hugedomains.com,layout-differs,1.0,0.99077,1,1,1,34,20.9,
-772,wp.pl,layout-differs,1.0,0.78622,169,140,89,3005,118.3,
-773,marriott.com,layout-differs,1.0,0.0,1,1,1,5,20.6,
-774,viber.com,layout-differs,0.9103,0.99825,4,3,2,444,82.5,
-775,lenovo.com,ladybird-timeout,0.6665,,,,,2057,,timeout: Navigation timed out
-776,cdnhwc1.com,crawl-failed,,,,,,,,crawl failed: net::ERR_CERT_AUTHORITY_INVALID
-777,welt.de,layout-differs,1.0,0.9752,98,94,47,3950,114.7,
-778,crwdcntrl.net,crawl-failed,,,,,,,,crawl failed: net::ERR_HTTP_RESPONSE_CODE_FAILURE
-779,nintendo.com,snapshot-unfaithful,0.8502,0.96912,29,18,7,3298,50.7,
-780,netlify.app,layout-differs,0.9255,0.99727,55,29,14,1317,76.8,
-781,unruly.co,layout-differs,1.0,1.0,3,3,1,1369,114.2,
-782,hihonorcloud.com,layout-differs,1.0,1.0,1,1,1,237,26.6,
-783,zillow.com,harness-error,,,,,,,,"internal: CDPError('script error: {""exceptionId"": 1, ""text"": ""Uncaught"", ""lineNumber"": 16, ""columnNumber"": 10, ""scriptId"
-784,google.co.uk,layout-differs,0.9885,0.99975,3,3,1,429,61.0,
-785,samsungosp.com,layout-differs,1.0,0.99522,2,2,1,37,19.7,
-786,adriver.ru,layout-differs,0.9871,0.81816,3,3,3,182,52.9,
-787,steamstatic.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-788,fbsbx.com,layout-match,1.0,1.0,0,0,0,2,23.6,
-789,liadm.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-790,mckinsey.com,crawl-failed,,,,,,,,crawl failed: net::ERR_HTTP2_PROTOCOL_ERROR
-791,moloco.com,snapshot-unfaithful,0.89,0.3035,183,180,177,1030,77.6,
-792,shalltry.com,not-html,,,,,,,,main document is application/xml
-793,gpcloudservice.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-794,instructure.com,ladybird-timeout,0.7391,,,,,2115,,timeout: Navigation timed out
-795,vtwenty.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-796,g.co,layout-differs,1.0,0.96625,1,1,1,21,24.3,
-797,cloudsink.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-798,prnewswire.com,layout-differs,0.9684,0.99306,35,25,23,1993,49.0,
-799,recaptcha.net,layout-differs,1.0,0.39687,1,1,1,10,30.5,
-800,azure-devices.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-801,discordapp.com,layout-differs,0.9973,1.0,12,6,6,1069,100.4,
-802,rakuten.com,layout-match,0.9787,1.0,0,0,0,46,46.2,
-803,imgur.com,snapshot-unfaithful,0.7151,1.0,0,0,0,7120,231.9,
-804,sc-cdn.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-805,33across.com,snapshot-unfaithful,0.3364,1.0,0,0,0,43,25.3,
-806,kleinanzeigen.de,snapshot-unfaithful,0.706,0.98038,168,160,4,2178,154.2,
-807,erome.com,layout-differs,1.0,0.99808,4,3,2,44,11.9,
-808,pendo.io,layout-differs,0.9723,0.99986,139,12,11,1533,65.7,
-809,onlyfans.com,layout-match,0.9773,1.0,0,0,0,43,137.1,
-810,teads.tv,layout-match,1.0,1.0,0,0,0,7,9.9,
-811,salesforceliveagent.com,layout-differs,1.0,0.0,1,1,1,5,22.6,
-812,px-cloud.net,snapshot-unfaithful,0.0,0.0,1,1,1,3,26.1,
-813,a-mo.net,layout-match,1.0,1.0,0,0,0,3,17.1,
-814,disneyplus.com,layout-differs,0.9973,1.0,91,81,81,1780,180.5,
-815,nstld.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-816,livejournal.com,layout-differs,0.9935,0.98855,8,5,3,1226,39.9,
-817,cdnhwc2.com,crawl-failed,,,,,,,,crawl failed: net::ERR_CERT_AUTHORITY_INVALID
-818,mixpanel.com,snapshot-unfaithful,0.0,1.0,0,0,0,2,29.5,
-819,people.com,layout-differs,0.9524,1.0,1,1,1,20,32.8,
-820,r2zb9by05ne1mdf3-a.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-821,ameblo.jp,layout-differs,1.0,0.9982,6,5,4,736,102.1,
-822,adform.net,layout-differs,1.0,0.0,1,1,1,6,15.9,
-823,adjust.com,snapshot-unfaithful,0.0,0.99923,31,31,16,2899,60.1,
-824,fiverr.com,harness-error,,,,,,,,"internal: CDPError('script error: {""exceptionId"": 1, ""text"": ""Uncaught"", ""lineNumber"": 16, ""columnNumber"": 10, ""scriptId"
-825,chess.com,layout-differs,1.0,1.0,4,4,4,458,81.2,
-826,mhverifier.ru,layout-differs,1.0,0.0,1,1,1,6,12.6,
-827,contentsquare.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-828,herokuapp.com,snapshot-unfaithful,0.0,0.0,1,1,1,3,11.4,
-829,www.gov.br,snapshot-unfaithful,0.0693,1.0,2,2,1,5668,81.6,
-830,vivo.com.cn,layout-differs,1.0,1.0,12,12,12,915,85.0,
-831,pvp.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-832,focus.de,layout-differs,0.9959,0.80583,374,371,370,5785,62.5,
-833,digitaloceanspaces.com,layout-differs,0.9252,0.91913,139,38,37,1782,119.8,
-834,ad-tech.ru,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-835,usps.com,snapshot-unfaithful,0.8597,0.99764,37,34,19,866,53.4,
-836,appspot.com,layout-differs,0.9627,1.0,2,2,2,155,53.8,
-837,me.com,layout-match,1.0,1.0,0,0,0,66,17.3,
-838,allegro.pl,layout-match,1.0,1.0,0,0,0,3,15.1,
-839,turn.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-840,theverge.com,harness-error,,,,,,,,internal: CDPError('timeout waiting for Page.navigate')
-841,seznam.cz,ladybird-timeout,0.7502,,,,,4923,,timeout: Navigation timed out
-842,ted.com,layout-differs,0.9592,1.0,35,4,0,2021,265.6,
-843,frontiersin.org,layout-differs,0.9986,1.0,11,11,11,701,65.0,
-844,ngenix.net,layout-differs,0.9661,0.99979,22,17,14,2392,80.1,
-845,unpkg.com,layout-match,0.9776,1.0,10,0,0,190,22.4,
-846,discogs.com,snapshot-unfaithful,0.3364,1.0,0,0,0,43,30.5,
-847,ebay.de,layout-match,1.0,1.0,0,0,0,15,13.8,
-848,google.com.br,layout-differs,0.9886,1.0,2,2,1,432,52.0,
-849,usda.gov,layout-differs,1.0,0.0,1,1,1,5,15.5,
-850,deloitte.com,layout-differs,0.9622,0.99872,6,6,6,2132,63.6,
-851,adgrx.com,crawl-failed,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
-852,cpmstar.com,layout-differs,1.0,1.0,11,9,6,615,42.4,
-853,ssl-images-amazon.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-854,readthedocs.io,layout-differs,1.0,0.99582,6,6,5,405,49.1,
-855,dnse2.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-856,mobile.de,layout-differs,1.0,1.0,3,3,3,76,15.4,
-857,my.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-858,cmediahub.ru,layout-differs,1.0,0.0,1,1,1,6,16.8,
-859,xvideos.com,layout-differs,1.0,0.7549,100,96,88,1164,49.3,
-860,mercadolivre.com.br,layout-match,1.0,1.0,0,0,0,14,36.5,
-861,pexels.com,snapshot-unfaithful,0.7604,1.0,0,0,0,32,21.4,
-862,nbcnews.com,harness-error,,,,,,,,internal: CDPError('timeout waiting for Runtime.evaluate')
-863,unrulymedia.com,layout-differs,1.0,1.0,3,3,1,922,87.6,
-864,academia.edu,snapshot-unfaithful,0.7664,1.0,0,0,0,43,46.7,
-865,flipkart.com,layout-differs,0.9972,0.91729,74,72,70,1750,92.1,
-866,ahacdn.me,layout-match,1.0,1.0,0,0,0,2,13.0,
-867,zoom.com,snapshot-unfaithful,0.0342,1.0,39,26,14,1252,103.9,
-868,worldbank.org,layout-differs,0.9639,0.86875,72,72,47,1814,47.4,
-869,onetag-sys.com,layout-differs,1.0,0.97948,1,1,1,11,16.7,
-870,agoda.com,layout-differs,0.9985,0.92151,42,37,23,1335,61.7,
-871,myspace.com,layout-differs,0.9914,0.67459,16,16,7,2887,78.3,
-872,bankofamerica.com,layout-differs,1.0,0.0,1,1,1,5,15.6,
-873,poki.com,ladybird-timeout,0.9701,,,,,2270,,timeout: Navigation timed out
-874,otto.de,snapshot-unfaithful,0.0,0.99216,61,61,59,3587,152.1,
-875,ebay.co.uk,layout-match,1.0,1.0,0,0,0,15,19.5,
-876,netflix.net,layout-differs,0.9933,0.9919,12,6,0,665,73.8,
-877,imgsmail.ru,ladybird-timeout,0.8636,,,,,4690,,timeout: Navigation timed out
-878,biblegateway.com,layout-differs,0.9829,0.99963,3,3,0,1417,29.8,
-879,amazon.com.br,snapshot-unfaithful,0.0,0.63531,31,35,28,609,61.3,
-880,figma.com,snapshot-unfaithful,0.7391,0.99971,62,1,0,1046,125.2,
-881,uk.com,layout-match,1.0,1.0,7,0,0,630,44.0,
-882,company-target.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-883,parklogic.com,snapshot-unfaithful,0.101,1.0,15,15,15,584,27.3,
-884,classlink.com,ladybird-timeout,1.0,,,,,1257,,timeout: Navigation timed out
-885,2gis.com,snapshot-unfaithful,0.4553,1.0,0,0,0,25,29.2,
-886,msftauth.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-887,epa.gov,snapshot-unfaithful,0.799,1.0,8,5,2,479,77.8,
-888,smilewanted.com,ladybird-timeout,0.797,,,,,1341,,timeout: Navigation timed out
-889,wyzecam.com,layout-differs,0.9272,0.96978,39,25,23,2026,58.5,
-890,fwmrm.net,layout-differs,0.9961,0.99663,106,106,105,962,62.8,
-891,appcenter.ms,ladybird-timeout,0.9864,,,,,105,,timeout: Navigation timed out
-892,themoviedb.org,layout-differs,0.9797,0.98748,8,6,4,2506,23.6,
-893,akamaitech.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-894,allaboutcookies.org,harness-error,,,,,,,,internal: CDPError('timeout waiting for Page.captureSnapshot')
-895,no-ip.com,layout-differs,0.9992,0.99343,32,32,29,1325,25.4,
-896,networkadvertising.org,layout-differs,1.0,0.99981,10,2,1,1009,72.0,
-897,porkbun.com,layout-match,1.0,1.0,0,0,0,2,10.7,
-898,lg.com,layout-differs,1.0,0.0,1,1,1,5,10.3,
-899,pornhub.com,snapshot-unfaithful,0.8942,0.45018,152,23,21,3569,69.4,
-900,amazonalexa.com,snapshot-unfaithful,0.0,0.98346,46,57,17,1720,121.9,
-901,spamhaus.org,layout-differs,0.9841,0.99237,16,5,3,871,39.7,
-902,coupang.com,layout-differs,1.0,0.0,1,1,1,5,9.2,
-903,qualtrics.com,snapshot-unfaithful,0.4841,0.84416,125,125,60,3746,49.6,
-904,paramountplus.com,snapshot-unfaithful,0.8333,0.99981,19,19,17,380,54.7,
-905,disqus.com,layout-differs,0.9892,0.98632,4,4,2,367,29.4,
-906,seedtag.com,snapshot-unfaithful,0.0,0.50637,50,29,6,1877,49.4,
-907,flashtalking.com,layout-differs,0.9974,0.99837,42,41,9,1160,74.3,
-908,nexusmods.com,snapshot-unfaithful,0.7604,1.0,0,0,0,32,18.7,
-909,princeton.edu,snapshot-unfaithful,0.7604,1.0,0,0,0,32,30.5,
-910,hbr.org,layout-differs,1.0,0.99922,35,6,4,6317,52.8,
-911,docker.io,layout-differs,0.9943,0.9994,125,20,7,1357,45.4,
-912,latimes.com,snapshot-unfaithful,0.0,0.0,1,1,1,3,17.9,
-913,tiktokw.us,snapshot-unfaithful,0.8783,0.99968,1,1,0,263,59.3,
-914,jetbrains.com,snapshot-unfaithful,0.4266,0.99885,33,27,23,2462,76.5,
-915,everesttech.net,crawl-failed,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
-916,bund.de,snapshot-unfaithful,0.0,1.0,4,4,4,7,27.6,
-917,note.com,layout-match,0.9995,1.0,0,0,0,1850,57.4,
-918,vivoglobal.com,layout-match,1.0,1.0,0,0,0,16,17.5,
-919,privacy-mgmt.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-920,cootlogix.com,layout-differs,1.0,0.48835,22,22,20,75,20.5,
-921,volcgslb.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-922,corriere.it,ladybird-timeout,0.4808,,,,,6644,,timeout: Navigation timed out
-923,patreon.com,layout-differs,0.9971,1.0,81,78,78,2783,161.4,
-924,state.gov,layout-differs,1.0,1.0,2,2,1,10,30.4,
-925,character.ai,layout-differs,1.0,0.99077,1,1,1,33,22.7,
-926,repubblica.it,ladybird-timeout,0.9779,,,,,3877,,timeout: Navigation timed out
-927,go-mpulse.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-928,cloudflarestorage.com,layout-differs,1.0,0.20206,1,1,1,62,38.3,
-929,pbs.org,layout-differs,0.9982,0.97415,24,14,13,564,92.9,
-930,mayoclinic.org,layout-differs,1.0,0.0,1,1,1,5,24.6,
-931,eu-1-id5-sync.com,layout-differs,1.0,0.20249,1,1,1,62,41.5,
-932,genius.com,snapshot-unfaithful,0.719,1.0,0,0,0,28,25.7,
-933,onet.pl,ladybird-timeout,0.6452,,,,,1497,,timeout: Navigation timed out
-934,pikabu.ru,layout-differs,0.9822,0.97174,235,222,173,3498,206.0,
-935,ctecdn.cn,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-936,chaturbate.com,ladybird-timeout,0.9803,,,,,3719,,timeout: Navigation timed out
-937,mozilla.net,snapshot-unfaithful,0.119,0.98024,16,15,15,953,36.3,
-938,app-ads-services.com,layout-differs,0.9886,1.0,2,2,1,432,29.1,
-939,youku.com,layout-differs,1.0,0.99963,2,2,1,1447,87.3,
-940,leiniao.com,snapshot-unfaithful,0.1202,1.0,1,0,0,36,51.1,
-941,curseforge.com,snapshot-unfaithful,0.7604,1.0,0,0,0,32,26.6,
-942,huffpost.com,layout-differs,1.0,0.99895,161,157,128,3313,138.1,
-943,twilio.com,layout-differs,0.9909,0.99875,76,52,44,4509,122.9,
-944,tailscale.com,layout-differs,0.9994,0.99969,64,18,5,1588,57.2,
-945,mercadolibre.com.ar,layout-match,1.0,1.0,0,0,0,14,12.6,
-946,pimpbunny.com,layout-match,1.0,1.0,0,0,0,9,17.2,
-947,amazon.com.au,snapshot-unfaithful,0.88,1.0,0,0,0,22,14.8,
-948,mynetname.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-949,lowes.com,layout-differs,1.0,0.0,1,1,1,5,12.1,
-950,a-msedge.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-951,hm.com,layout-differs,1.0,0.0,1,1,1,5,20.1,
-952,odoo.com,layout-differs,1.0,0.0,1,1,1,3,12.0,
-953,wswebcdn.com,crawl-failed,,,,,,,,crawl failed: timeout waiting for Page.navigate
-954,washington.edu,snapshot-unfaithful,0.0,0.99983,6,6,4,1080,94.9,
-955,change.org,layout-differs,1.0,0.9967,7,7,7,706,103.3,
-956,office365.us,snapshot-unfaithful,0.7805,1.0,0,0,0,64,116.9,
-957,xhamster46.desi,layout-differs,0.9902,0.99909,7,6,2,2095,91.0,
-958,max.com,layout-differs,1.0,0.0,1,1,1,5,21.8,
-959,caixa.gov.br,snapshot-unfaithful,0.5959,1.0,17,17,16,1432,76.6,
-960,thenai.org,layout-differs,1.0,0.99981,10,2,1,1009,89.5,
-961,clever.com,render-unstable,0.999,0.94896,,,,1116,72.9,
-962,yieldmo.com,ladybird-timeout,0.8413,,,,,2202,,timeout: Navigation timed out
-963,revenuecat.com,layout-match,0.999,1.0,0,0,0,968,144.2,
-964,xnxx.com,layout-differs,1.0,0.50498,22,20,14,2318,55.8,
-965,hilton.com,layout-match,1.0,1.0,0,0,0,2,24.2,
-966,ancestry.com,snapshot-unfaithful,0.6327,1.0,1,1,1,45,35.7,
-967,kwcdn.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-968,usgovtrafficmanager.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-969,btloader.com,snapshot-unfaithful,0.0,0.0,1,1,1,3,17.1,
-970,sofascore.com,ladybird-timeout,0.9653,,,,,12284,,timeout: Navigation timed out
-971,jd.com,layout-match,0.9832,1.0,6,0,0,560,61.8,
-972,blizzard.com,snapshot-unfaithful,0.0172,1.0,121,121,121,1263,65.2,
-973,amemv.com,layout-match,1.0,1.0,0,0,0,10,52.1,
-974,presage.io,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-975,inkuai.com,layout-differs,1.0,1.0,1,1,0,81,25.7,
-976,flightradar24.com,snapshot-unfaithful,0.3364,1.0,0,0,0,43,28.4,
-977,perplexity.ai,layout-differs,0.9346,0.94158,48,40,22,441,94.2,
-978,ecosia.org,snapshot-unfaithful,0.6696,1.0,0,0,0,22,27.8,
-979,n-tv.de,layout-differs,1.0,1.0,48,48,47,4727,80.8,
-980,ys7.com,ladybird-timeout,0.5837,,,,,1407,,timeout: Navigation timed out
-981,opera-api.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-982,docomo.ne.jp,snapshot-unfaithful,0.0,0.0,1,1,1,3,15.2,
-983,huggingface.co,ladybird-timeout,1.0,,,,,986,,timeout: Navigation timed out
-984,mailchi.mp,snapshot-unfaithful,0.4417,0.61463,85,85,82,1907,108.1,
-985,threema.ch,layout-differs,1.0,1.0,31,25,24,1445,68.7,
-986,costco.com,layout-differs,0.9814,1.0,7,7,7,1577,89.5,
-987,att.net,layout-match,0.9342,1.0,0,0,0,71,30.4,
-988,oecd.org,layout-match,0.9773,1.0,0,0,0,43,26.0,
-989,playrix.com,snapshot-unfaithful,0.8848,1.0,1,0,0,361,21.9,
-990,pandora.com,layout-match,1.0,1.0,0,0,0,27,20.2,
-991,heytapmobi.com,layout-match,1.0,1.0,0,0,0,37,18.5,
-992,playfabapi.com,layout-match,1.0,1.0,0,0,0,2,9.3,
-993,konami.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-994,kwai.com,layout-differs,1.0,0.96253,22,17,8,403,50.7,
-995,quizlet.com,snapshot-unfaithful,0.771,1.0,0,0,0,26,14.7,
-996,xing.com,snapshot-unfaithful,0.0067,0.99826,12,5,1,2044,82.9,
-997,pixiv.net,snapshot-unfaithful,0.7604,1.0,0,0,0,32,41.0,
-998,apple-cloudkit.com,crawl-failed,,,,,,,,crawl failed: timeout waiting for Page.navigate
-999,xiaohongshu.com,snapshot-unfaithful,0.0,0.99246,40,40,8,589,155.2,
-1000,sendgrid.net,layout-differs,1.0,0.0,1,1,1,6,24.2,
+rank,domain,bucket,page_kind,title,fidelity,match_share,author_roots_1px,author_roots_2px,author_roots_5px,elements,seconds,error
+1,google.com,layout-differs,real,Google,0.9886,1.0,2,2,1,434,11.6,
+2,cloudflare.com,layout-differs,real,Cloudflare: Build for the agent era,0.993,0.98137,80,37,28,3564,55.2,
+3,amazonaws.com,snapshot-unfaithful,real,Cloud Computing and AI Services - Amazon Web Services (AWS),0.885,1.0,13,9,8,2191,95.3,
+4,facebook.com,layout-differs,real,Facebook,0.9927,0.99797,8,1,0,547,15.6,
+5,fbcdn.net,layout-differs,real,Facebook,0.9927,0.99797,8,1,0,547,12.8,
+6,gstatic.com,layout-match,error-or-stub,Error 404 (Not Found)!!1,1.0,1.0,0,0,0,10,9.5,
+7,ezviz7.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CERT_AUTHORITY_INVALID
+8,microsoft.com,snapshot-unfaithful,real,"Microsoft&nbsp;– AI, Cloud, Produktivität, Computing, Gaming und Apps",0.4089,0.98796,40,37,21,683,19.7,
+9,googleapis.com,layout-match,error-or-stub,Error 404 (Not Found)!!1,1.0,1.0,0,0,0,10,9.9,
+10,youtube.com,snapshot-unfaithful,real,YouTube,0.2505,0.92785,13,11,9,890,15.5,
+11,apple.com,snapshot-unfaithful,real,Apple,0.529,1.0,166,164,164,1900,13.8,
+12,akamai.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+13,instagram.com,layout-match,real,Instagram,0.9912,1.0,2,0,0,453,12.4,
+14,hicloudcam.com,layout-differs,real,User Authentication Center,0.9858,0.99579,1,1,1,277,11.5,
+15,akamaiedge.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+16,linkedin.com,snapshot-unfaithful,error-or-stub,Just a moment...,0.7604,1.0,0,0,0,32,11.0,
+17,azure.com,snapshot-unfaithful,real,Cloud Computing Services | Microsoft Azure,0.6394,0.96746,41,29,18,2091,34.2,
+18,twitter.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_HTTP_RESPONSE_CODE_FAILURE
+19,akadns.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+20,appsflyersdk.com,not-html,error-or-stub,,,,,,,,,main document is application/xml
+21,domaincontrol.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+22,googlevideo.com,layout-match,error-or-stub,Error 404 (Not Found)!!1,1.0,1.0,0,0,0,10,8.5,
+23,googletagmanager.com,layout-match,error-or-stub,Error 404 (Not Found)!!1,1.0,1.0,0,0,0,10,9.0,
+24,mail.ru,snapshot-unfaithful,real,"Mail: Почта, Облако, Календарь, Заметки, Покупки — сервисы для работы и жизни",0.8734,0.98395,167,131,118,5202,56.6,
+25,office.com,snapshot-unfaithful,real,Microsoft 365 - Sign into Copilot,0.6819,0.99972,11,2,1,688,15.0,
+26,cloudfront.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+27,amazon.com,layout-match,real,Amazon.com,0.9062,1.0,0,0,0,29,23.1,
+28,live.com,snapshot-unfaithful,real,Microsoft Outlook: AI Email &amp; Free Calendar App,0.458,0.98998,70,67,33,3406,57.4,
+29,sharepoint.com,snapshot-unfaithful,real,SharePoint – Werkzeuge für die Zusammenarbeit im Team,0.6156,0.99621,93,88,35,3024,35.3,
+30,cloud.microsoft,snapshot-unfaithful,real,Microsoft 365 - Sign into Copilot,0.6793,0.99972,10,2,1,680,13.6,
+31,aaplimg.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+32,gtld-servers.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+33,github.com,layout-differs,real,GitHub · Change is constant. GitHub keeps you ahead. · GitHub · GitHub,0.9699,0.99981,51,48,40,2024,19.6,
+34,dzen.ru,layout-differs,real,"Дзен — главная новостная информационная платформа, которая помогает миллионам лю",0.9622,0.98218,92,87,46,1876,24.6,
+35,triplinkintl.com,layout-differs,real,TripLink,0.9269,1.0,23,21,20,2002,27.0,
+36,trafficmanager.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+37,gwfb.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+38,wikipedia.org,layout-differs,real,Wikipedia,0.9983,0.98325,2,4,1,1154,19.1,
+39,office.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+40,netflix.com,layout-differs,real,"Netflix - Watch TV Shows Online, Watch Movies Online",0.9933,0.9919,12,6,0,665,17.1,
+41,apple-dns.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+42,fastly.net,snapshot-unfaithful,real,Powering the best of the internet | Fastly,0.4903,0.7325,138,106,58,1496,16.4,
+43,w2rt6byl5nf1opmc-a.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+44,whatsapp.net,layout-differs,real,WhatsApp | Secure and Reliable Free Private Messaging and Calling,1.0,1.0,76,63,22,1295,13.9,
+45,bing.com,snapshot-unfaithful,real,Search - Microsoft Bing,0.2567,1.0,8,6,6,557,15.7,
+46,googleusercontent.com,layout-match,error-or-stub,Error 404 (Not Found)!!1,1.0,1.0,0,0,0,10,9.1,
+47,x.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_HTTP_RESPONSE_CODE_FAILURE
+48,pv-cdn.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+49,doubleclick.net,layout-differs,real,Enterprise Advertising &amp; Analytics Solutions - Google Marketing Platform,0.9773,0.99962,34,31,19,705,25.1,
+50,googlesyndication.com,layout-differs,real,Google,0.9886,1.0,2,2,1,434,12.1,
+51,youtu.be,snapshot-unfaithful,real,YouTube,0.2505,0.92785,13,11,9,890,15.3,
+52,windows.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
+53,microsoftonline.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+54,pinterest.com,layout-differs,real,Pinterest,1.0,0.99975,9,3,3,759,13.8,
+55,lsrelayaccess.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CONNECTION_RESET
+56,cloudflare.net,snapshot-unfaithful,error-or-stub,Just a moment...,0.7604,1.0,0,0,0,32,10.2,
+57,skype.com,layout-differs,real,Free Online Meetings &amp; Video Calls | Microsoft Teams,0.9954,1.0,2,2,2,216,17.8,
+58,icloud.com,layout-match,real,iCloud,1.0,1.0,0,0,0,66,20.7,
+59,zoom.us,snapshot-unfaithful,real,One platform to connect | Zoom,0.2217,0.93902,42,29,16,1256,59.2,
+60,adobe.com,layout-differs,error-or-stub,Access Denied,1.0,0.0,1,1,1,5,10.0,
+61,goo.gl,layout-match,error-or-stub,Invalid Dynamic Link,1.0,1.0,0,0,0,10,7.4,
+62,tiktok.com,layout-differs,real,TikTok - Make Your Day,0.9983,0.9914,5,3,2,512,40.8,
+63,windowsupdate.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+64,digicert.com,layout-match,error-or-stub,[Error Title],1.0,1.0,0,0,0,3,10.2,
+65,wordpress.org,layout-differs,real,"Blog Tool, Publishing Platform, and CMS | WordPress.org",1.0,1.0,7,6,4,422,13.2,
+66,whatsapp.com,layout-differs,real,WhatsApp | Secure and Reliable Free Private Messaging and Calling,1.0,1.0,71,63,23,1192,12.7,
+67,gvt1.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+68,gandi.net,layout-differs,real,"Gandi.net - Gandi.net: Domain Names, Web Hosting, SSL Certificates and Emails",0.9991,0.91731,37,34,28,1090,17.1,
+69,wa.me,layout-differs,real,Open WhatsApp,1.0,1.0,5,1,1,809,40.0,
+70,myfritz.net,layout-match,real,Logging into MyFRITZ!Net,0.9857,1.0,1,0,0,69,9.8,
+71,googledomains.com,layout-differs,real,Google Domains,1.0,1.0,4,4,4,44,8.7,
+72,yahoo.com,layout-differs,real,"Yahoo | Mail, Weather, Search, Politics, News, Finance, Sports &amp; Videos",0.9997,0.98784,132,121,106,3220,31.1,
+73,edgekey.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
+74,a2z.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+75,tiktokcdn.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+76,spotify.com,snapshot-unfaithful,real,"Spotify - Web Player: Listen to Music, Podcasts, and Audiobooks Online",0.4812,0.57134,133,78,42,2914,24.4,
+77,epicgames.com,snapshot-unfaithful,error-or-stub,Just a moment...,0.0,1.0,0,0,0,32,15.2,
+78,amazonvideo.com,layout-differs,real,"Prime Video | Watch movies, TV shows, Live TV, and sports",0.9756,0.95585,795,795,692,5482,30.4,
+79,b-cdn.net,snapshot-unfaithful,real,bunny.net - The Global Edge Platform that truly Hops,0.0,0.93726,39,36,22,2037,19.6,
+80,opera.com,snapshot-unfaithful,real,"Opera Web Browser | Faster, Safer, Smarter | Opera",0.8936,1.0,55,47,30,664,18.4,
+81,roblox.com,layout-differs,real,Roblox: Play Free Online Games - Sign Up to Play!,1.0,0.96776,10,9,1,292,17.3,
+82,vimeo.com,layout-differs,real,Vimeo - All-in-One Video Platform,0.9572,0.98957,16,12,8,3673,38.0,
+83,aws.dev,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+84,ntp.org,layout-differs,real,NTP: Network Time Protocol,1.0,0.99686,9,7,3,148,11.9,
+85,3gppnetwork.org,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+86,qq.com,ladybird-timeout,real,腾讯网,0.9916,,,,,4311,,timeout: Navigation timed out
+87,tiktokv.com,layout-differs,error-or-stub,404 Not Found,1.0,0.0,1,1,1,6,9.7,
+88,baidu.com,layout-differs,real,百度一下，你就知道,0.9614,0.79717,20,12,12,374,21.3,
+89,workers.dev,layout-differs,real,Cloudflare Workers - Global Serverless Functions Platform,0.9966,0.9995,159,25,20,2639,23.4,
+90,intuit.com,snapshot-unfaithful,real,Intuit®: Outdo your financial goals—all in one place,0.0096,0.99744,16,15,12,1292,25.2,
+91,blogspot.com,layout-differs,real,Blogger.com - Create a unique and beautiful blog easily.,1.0,0.99862,12,2,2,216,16.7,
+92,nginx.org,layout-differs,real,nginx,1.0,0.98974,18,18,15,165,8.1,
+93,mozilla.org,snapshot-unfaithful,real,"Mozilla - Internet for people, not profit (US)",0.119,0.98024,16,15,15,953,17.8,
+94,h264.io,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+95,cdn77.org,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+96,msn.com,snapshot-unfaithful,real,"MSN | Personalisierte Nachrichten, Schlagzeilen, Live-Updates und mehr",0.0,1.0,3,3,3,40,17.8,
+97,f5.com,layout-differs,real,Hybrid Multicloud App Security &amp; Delivery for the AI Era | F5,0.9954,0.98173,58,37,21,1305,28.4,
+98,cdninstagram.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+99,wordpress.com,snapshot-unfaithful,real,WordPress.com: Everything You Need to Build Your Website,0.4058,1.0,56,52,50,1554,20.7,
+100,t.me,layout-differs,real,Telegram Messenger,1.0,0.38506,14,13,12,282,11.4,
+101,nginx.com,layout-differs,real,F5 NGINX Enterprise | F5,0.9941,0.99967,14,6,4,1014,20.7,
+102,sentry.io,layout-differs,error-or-stub,Application Performance Monitoring &amp; Error Tracking Software | Sentry,0.9991,0.9086,183,92,47,3239,20.4,
+103,t-online.de,layout-differs,real,"News &amp; E-Mail bei t-online | Politik, Sport, Unterhaltung &amp; Ratgeber",0.9996,1.0,262,245,235,4874,33.3,
+104,edgesuite.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+105,akam.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+106,2mdn.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+107,europa.eu,snapshot-unfaithful,real,"Your gateway to the EU, News, Highlights | European Union",0.2902,0.99184,16,15,14,672,9.9,
+108,chatgpt.com,snapshot-unfaithful,error-or-stub,Just a moment...,0.0,1.0,0,0,0,23,13.2,
+109,ui.com,snapshot-unfaithful,real,UniFi - Rethinking IT - Ubiquiti,0.8437,0.99335,19,18,4,946,20.8,
+110,yandex.ru,layout-differs,real,"Дзен — главная новостная информационная платформа, которая помогает миллионам лю",0.9458,0.98309,58,57,34,1116,21.8,
+111,reddit.com,layout-match,error-or-stub,,0.9821,1.0,0,0,0,15,8.2,
+112,gvt2.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+113,azurefd.net,layout-differs,error-or-stub,Page not found,1.0,0.93622,6,4,2,36,8.4,
+114,lencr.org,layout-differs,real,lencr.org - Let's Encrypt,1.0,0.60668,9,6,4,232,11.2,
+115,bit.ly,snapshot-unfaithful,real,"Bitly | Short URLs, QR Codes, and More",0.3149,0.99878,38,25,13,2273,24.8,
+116,root-servers.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+117,aliyuncs.com,layout-differs,error-or-stub,404 Not Found,1.0,0.0,1,1,1,21,11.1,
+118,amazon.dev,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+119,webex.com,layout-differs,error-or-stub,Access Denied,1.0,0.0,1,1,1,5,37.4,
+120,fastly-edge.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+121,samsung.com,layout-differs,real,Samsung Deutschland | Smartphones | TVs | Haushaltsgeräte,0.9619,0.99992,25,16,5,2705,82.8,
+122,openai.com,ladybird-timeout,error-or-stub,Just a moment...,0.0,,,,,24,,timeout: Navigation timed out
+123,office365.com,layout-match,error-or-stub,Web App - Unavailable,1.0,1.0,0,0,0,6,8.8,
+124,yandex.net,snapshot-unfaithful,real,Яндекс — быстрый поиск в интернете,0.8937,0.99845,2,1,0,228,10.8,
+125,adobe.io,layout-differs,real,The most memorable digital experiences are unleashed by developer creativity,0.9547,1.0,19,19,19,495,11.6,
+126,windows.com,layout-differs,real,"Experience the Power of AI with Windows 11 OS, Computers &amp; Apps | Microsoft ",0.9957,1.0,25,22,22,698,19.6,
+127,registrar-servers.com,layout-match,error-or-stub,Home - registrar-servers.com,1.0,1.0,0,0,0,17,8.6,
+128,nih.gov,snapshot-unfaithful,error-or-stub,Just a moment...,0.7604,1.0,0,0,0,32,12.0,
+129,github.io,layout-differs,real,GitHub Pages documentation - GitHub Docs,1.0,0.99906,3,3,0,467,12.2,
+130,dropbox.com,layout-differs,real,"Dropbox: Secure cloud storage, file sharing, and more",0.9987,0.9992,31,7,7,1599,25.7,
+131,static.microsoft,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+132,ytimg.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+133,outlook.com,snapshot-unfaithful,real,Microsoft Outlook: AI Email &amp; Free Calendar App,0.4668,0.98955,48,45,28,3486,42.5,
+134,duckdns.org,snapshot-unfaithful,real,Duck DNS,0.8661,0.995,7,5,3,85,11.9,
+135,apache.org,layout-differs,real,Welcome to The Apache Software Foundation | Apache Software Foundation,1.0,0.99717,14,14,0,557,28.8,
+136,nflxso.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+137,cloudflare-dns.com,layout-differs,real,"1.1.1.1 — One of the Internet’s Fastest, Privacy-First DNS Resolver",1.0,0.99962,10,1,0,752,16.4,
+138,android.com,layout-differs,real,Android | Mehr Möglichkeiten mit Google für Android-Smartphones und -Geräte,0.9353,0.74368,155,153,148,2213,54.2,
+139,dns-parking.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+140,akamaized.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+141,tm-azurefd.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+142,nic.ru,snapshot-unfaithful,real,Корпоративный регистратор доменов Руцентр,0.7888,0.28711,13,8,11,818,13.2,
+143,archive.org,snapshot-unfaithful,error-or-stub,"Internet Archive: Digital Library of Free &amp; Borrowable Texts, Movies, Music ",0.0,1.0,1,1,1,3,11.4,
+144,centinel-analytica.com,layout-differs,real,Bot and residential proxy detection | Centinel,0.9986,1.0,60,10,10,731,16.5,
+145,azurewebsites.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CONNECTION_REFUSED
+146,forms.gle,layout-match,error-or-stub,Invalid Dynamic Link,1.0,1.0,0,0,0,10,7.4,
+147,tumblr.com,snapshot-unfaithful,real,Tumblr,0.8937,0.97319,2133,2055,1675,9464,38.8,
+148,okcdn.ru,layout-differs,error-or-stub,403 Forbidden,1.0,0.0,1,1,1,6,7.5,
+149,jomodns.com,crawl-failed,,,,,,,,,,crawl failed: timeout waiting for Page.navigate
+150,crashlytics.com,snapshot-unfaithful,real,"Firebase Crashlytics | Track, prioritize, and fix app crashes faster",0.2028,0.99962,24,24,20,406,78.4,
+151,nytimes.com,layout-match,error-or-stub,nytimes.com,1.0,1.0,0,0,0,3,11.5,
+152,shopify.com,snapshot-unfaithful,real,Shopify: The All-in-One Commerce Platform for Businesses - Shopify,0.8907,0.94738,100,97,67,1634,25.6,
+153,ipify.org,layout-differs,real,ipify - A Simple Public IP Address API,0.9948,0.99778,6,5,3,1135,19.3,
+154,meraki.com,snapshot-unfaithful,real,Cisco Meraki: Cloud-Managed Networking - Cisco,0.3347,0.99418,16,12,11,3753,22.2,
+155,spo-msedge.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+156,samsungcloud.com,layout-match,real,Samsung Cloud,0.9899,1.0,0,0,0,98,10.6,
+157,discord.gg,layout-differs,real,Discord - Group Chat That’s All Fun &amp; Games,0.9973,1.0,12,6,6,1069,33.3,
+158,ubuntu.com,layout-differs,real,The enterprise Linux for open source innovation | Ubuntu,0.9924,0.98159,18,18,18,1817,19.8,
+159,telegram.org,layout-differs,real,Telegram Messenger,1.0,0.38506,14,13,12,282,10.4,
+160,trbcdn.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
+161,gravatar.com,layout-differs,real,"Your Free Avatar, Profile, and Link In Bio | Gravatar",1.0,0.13357,45,35,34,512,20.4,
+162,pages.dev,layout-differs,real,Cloudflare Pages - Serverless Full-Stack Platform,0.9982,0.97596,76,21,18,1905,15.9,
+163,dnsowl.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+164,ksyuncdn.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+165,cnn.com,snapshot-unfaithful,real,"Breaking News, Latest News and Videos | CNN",0.8595,0.99644,301,297,269,4860,46.1,
+166,creativecommons.org,layout-differs,real,Building tools for shared knowledge - Creative Commons,1.0,1.0,25,25,25,322,50.6,
+167,vk.com,layout-differs,real,VK | Welcome!,1.0,0.99963,2,1,0,133,69.1,
+168,snapchat.com,layout-differs,real,Snapchat - Say It In A Snap,0.9898,0.99975,4,1,0,487,14.5,
+169,virginm.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+170,google-analytics.com,layout-differs,real,Analytics Tools &amp; Solutions for Your Business - Google Analytics,0.9874,0.99894,25,23,16,634,18.1,
+171,telekom.net,snapshot-unfaithful,real,Startseite | Deutsche Telekom,0.2574,0.38111,79,79,77,1165,19.6,
+172,amazon-adsystem.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+173,forter.com,layout-differs,real,"Forter – Fraud Prevention, Payment Optimization and Agentic Commerce",1.0,0.99977,10,6,1,1244,20.2,
+174,reg.ru,layout-differs,real,Регистрация доменов РФ/RU у аккредитованного регистратора доменов | Недорогой хо,0.9991,1.0,14,12,10,1084,18.8,
+175,firefox-portal-detection.com,snapshot-unfaithful,error-or-stub,,0.0,0.0,1,1,1,3,7.5,
+176,paypal.com,snapshot-unfaithful,error-or-stub,paypal.com,0.5,1.0,0,0,0,4,9.4,
+177,w3.org,layout-differs,real,W3C,1.0,1.0,1,1,1,354,9.7,
+178,discord.com,layout-differs,real,Discord - Group Chat That’s All Fun &amp; Games,0.9973,1.0,12,6,6,1068,32.2,
+179,dotaplabs.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+180,flickr.com,snapshot-unfaithful,real,Flickr | The best place to be a photographer online.,0.8875,0.99976,21,16,8,620,23.7,
+181,example.com,layout-differs,error-or-stub,Example Domain,1.0,0.99364,1,1,0,14,9.1,
+182,ax-msedge.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+183,macromedia.com,layout-differs,error-or-stub,Access Denied,1.0,0.0,1,1,1,5,18.7,
+184,pki.goog,layout-differs,real,Google Trust Services | Home,0.9991,0.99556,1,1,0,124,9.7,
+185,scorecardresearch.com,layout-differs,real,Home Page - Scorecard Research,1.0,1.0,6,6,0,102,10.0,
+186,awswaf.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+187,omtrdc.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
+188,godaddy.com,layout-differs,error-or-stub,Access Denied,1.0,0.0,1,1,1,5,7.2,
+189,nflximg.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CERT_AUTHORITY_INVALID
+190,doi.org,layout-differs,real,Home Page,1.0,0.99726,7,7,5,179,34.0,
+191,soundcloud.com,snapshot-unfaithful,real,Stream and listen to music online for free with SoundCloud,0.3637,0.99941,11,8,6,2014,18.6,
+192,theguardian.com,layout-differs,real,"Latest news, sport and opinion from the Guardian",0.9996,1.0,226,143,54,4983,23.7,
+193,youtube-nocookie.com,layout-differs,real,Oops,1.0,0.50937,18,14,8,39,13.1,
+194,brave.com,snapshot-unfaithful,real,The browser that puts you first | Brave,0.7828,0.60615,40,40,40,828,23.2,
+195,msedge.net,crawl-failed,,,,,,,,,,crawl failed: timeout waiting for Page.navigate
+196,ebay.com,layout-match,error-or-stub,Error Page | eBay,1.0,1.0,0,0,0,15,44.1,
+197,kaspersky.com,snapshot-unfaithful,real,Kaspersky Cybersecurity-Lösungen für Privatanwender und Unternehmen | Kaspersky,0.0147,0.96872,27,26,17,4750,22.7,
+198,hichina.com,snapshot-unfaithful,error-or-stub,万网域名注册首页,0.0,1.0,0,0,0,2,9.8,
+199,hcaptcha.com,snapshot-unfaithful,real,hCaptcha: Real-Time Bot Detection &amp; Fraud Prevention,0.822,1.0,16,16,13,977,26.0,
+200,unity3d.com,layout-differs,error-or-stub,Access Denied,1.0,0.0,1,1,1,5,7.2,
+201,comcast.net,layout-differs,error-or-stub,Access Denied,1.0,0.0,1,1,1,5,8.2,
+202,yccdn.ru,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+203,medium.com,snapshot-unfaithful,error-or-stub,Just a moment...,0.7604,1.0,0,0,0,32,10.2,
+204,mts.ru,snapshot-unfaithful,error-or-stub,,0.0,1.0,0,0,0,2,98.1,
+205,roku.com,layout-differs,real,"Roku – Streaming Player und Smart-TV | ""Roku – Streaming Player und Smart-TV | R",1.0,0.84416,2,2,2,379,26.9,
+206,azureedge.net,layout-differs,error-or-stub,Page not found,1.0,0.93622,6,4,2,36,8.6,
+207,wikimedia.org,snapshot-unfaithful,real,Wikimedia,0.6352,0.91473,21,21,19,152,9.2,
+208,avcdn.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
+209,ttdns2.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+210,iiko.it,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+211,bbc.com,layout-differs,real,"BBC Home | Breaking News, World News, US News, Sports, Business, Innovation, Cli",1.0,0.99974,26,19,4,2579,22.4,
+212,publicnode.com,layout-differs,real,PublicNode,1.0,0.96686,44,22,6,3267,14.2,
+213,vk.ru,layout-differs,real,VK | Welcome!,1.0,0.99963,2,1,0,133,15.9,
+214,criteo.com,layout-match,real,The Global Commerce Intelligence Platform,1.0,1.0,5,0,0,1843,21.6,
+215,oracle.com,layout-differs,real,Technical Difficulties,1.0,0.97503,1,1,1,23,9.1,
+216,playstation.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+217,amplitude.com,layout-differs,real,Amplitude | A new era for product teams,0.9571,0.99831,24,12,11,1561,23.6,
+218,app-measurement.com,layout-match,error-or-stub,Error 404 (Not Found)!!1,1.0,1.0,0,0,0,10,7.3,
+219,namecheap.com,snapshot-unfaithful,error-or-stub,Just a moment...,0.7604,1.0,0,0,0,32,11.8,
+220,sciencedirect.com,layout-differs,real,ScienceDirect,0.9921,0.99513,2,2,0,126,8.4,
+221,forbes.com,layout-match,error-or-stub,forbes.com,1.0,1.0,0,0,0,3,9.0,
+222,withgoogle.com,layout-differs,real,Google,0.9886,1.0,2,2,1,434,11.3,
+223,weather.com,layout-differs,real,"National and Local Weather Radar, Daily Forecast, Hurricane and information from",0.9409,0.99171,109,68,26,2062,23.7,
+224,stripe.com,layout-differs,real,Stripe | Financial Infrastructure to Grow Your Revenue,0.9984,0.99967,66,39,26,3641,24.1,
+225,mtgglobals.com,layout-match,error-or-stub,%siteName,1.0,1.0,0,0,0,7,7.5,
+226,cdngslb.com,crawl-failed,,,,,,,,,,crawl failed: timeout waiting for Page.navigate
+227,wsdvs.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+228,googletagservices.com,layout-match,error-or-stub,Error 404 (Not Found)!!1,1.0,1.0,0,0,0,10,10.7,
+229,cisco.com,snapshot-unfaithful,real,"AI Infrastructure, Secure Networking, and Software Solutions - Cisco",0.3427,0.97597,29,26,25,4404,29.1,
+230,nist.gov,snapshot-unfaithful,real,National Institute of Standards and Technology,0.6128,0.9221,38,38,37,388,15.4,
+231,twitch.tv,snapshot-unfaithful,real,Twitch,0.8446,0.96767,36,16,15,1428,21.1,
+232,mit.edu,layout-differs,real,MIT - Massachusetts Institute of Technology,1.0,0.97829,16,9,6,343,10.2,
+233,xiaomi.com,layout-differs,error-or-stub,Access Denied,1.0,0.0,1,1,1,5,13.6,
+234,skyhigh.cloud,layout-differs,error-or-stub,Error 403 Forbidden,1.0,0.0,1,1,1,3,13.6,
+235,xcal.tv,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+236,adtrafficquality.google,layout-differs,real,Google Ad Traffic Quality,1.0,0.99971,6,5,1,190,27.1,
+237,researchgate.net,layout-differs,error-or-stub,ResearchGate - Temporarily Unavailable,1.0,0.97532,1,1,0,46,18.6,
+238,charter.net,layout-differs,real,Spectrum.net,1.0,0.0,1,1,0,25,12.0,
+239,bbc.co.uk,layout-differs,real,"BBC Home | Breaking News, World News, US News, Sports, Business, Innovation, Cli",1.0,1.0,12,18,4,2530,60.1,
+240,crcdn.pro,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+241,sfx.ms,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+242,afternic.com,layout-differs,real,Sell Domains | Buy Domains | Park Domains - Afternic,1.0,0.99863,25,25,20,453,35.7,
+243,msftconnecttest.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
+244,shifen.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
+245,ailawandorder.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
+246,akamaihd.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+247,rbxcdn.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+248,tbcache.com,crawl-failed,,,,,,,,,,crawl failed: timeout waiting for Page.navigate
+249,dnsmadeeasy.com,snapshot-unfaithful,real,Managed DNS Business Services &amp; Solutions Provider | a DigiCert Company,0.4946,1.0,0,0,0,154,30.4,
+250,salesforce.com,layout-differs,error-or-stub,Access Denied,1.0,0.0,1,1,1,5,48.2,
+251,applovin.com,snapshot-unfaithful,real,AppLovin | Advertising solutions built for growth,0.7625,1.0,1,0,0,643,51.9,
+252,t.co,layout-match,real,t.co / X,1.0,1.0,0,0,0,21,13.7,
+253,sourceforge.net,layout-differs,error-or-stub,Attention Required! | Cloudflare,1.0,0.99077,1,1,1,33,7.8,
+254,googleblog.com,layout-differs,real,News from Google | Google Product and Technology News and Stories,0.9964,1.0,72,72,72,1663,126.0,
+255,supertms.com,crawl-failed,,,,,,,,,,crawl failed: timeout waiting for Page.navigate
+256,aliyuncsslbintl.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+257,demdex.net,layout-differs,error-or-stub,Access Denied,1.0,0.0,1,1,1,5,49.3,
+258,quickconnect.to,layout-match,real,Synology QuickConnect,1.0,1.0,0,0,0,52,22.0,
+259,bytefcdn-oversea.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+260,ttvnw.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+261,alibabadns.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+262,cdn-apple.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+263,app-analytics-services.com,layout-match,error-or-stub,Error 404 (Not Found)!!1,1.0,1.0,0,0,0,10,15.0,
+264,cpanel.net,snapshot-unfaithful,real,Web Hosting Control Panel &amp; Server Management Tools | cPanel,0.3834,0.36762,36,17,17,790,71.0,
+265,hubspot.com,layout-differs,real,HubSpot | Software &amp; Tools for your Business - Homepage,0.9954,0.99677,55,53,36,2169,141.5,
+266,yandexcloud.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+267,who.int,ladybird-timeout,real,World Health Organization (WHO),0.9594,,,,,2199,,timeout: Navigation timed out
+268,imdb.com,layout-differs,error-or-stub,403 Forbidden,1.0,0.0,1,1,1,4,18.6,
+269,alidns.com,layout-match,error-or-stub,云解析DNS - 企业级域名解析服务与解决方案 - 阿里云,1.0,1.0,0,0,0,2,48.7,
+270,googleadservices.com,layout-match,error-or-stub,Error 404 (Not Found)!!1,1.0,1.0,0,0,0,10,16.8,
+271,linktr.ee,layout-differs,real,"Link in bio tool: Everything you are, in one simple link | Linktree",0.9274,0.97944,53,43,43,1298,62.9,
+272,launchdarkly.com,layout-differs,real,Runtime Control for AI-Era Software | Feature Flags &amp; AI Agent Control | Lau,0.9665,1.0,25,14,3,1692,114.2,
+273,datadoghq.com,snapshot-unfaithful,real,Cloud Monitoring as a Service | Datadog,0.1454,0.95733,87,82,79,2409,86.9,
+274,wixsite.com,snapshot-unfaithful,real,Wix.com - The platform trusted by millions of businesses,0.5542,1.0,20,5,4,3615,96.4,
+275,canva.com,layout-differs,error-or-stub,Just a moment...,0.9055,0.99508,8,8,8,40,27.8,
+276,slack.com,snapshot-unfaithful,real,Slack | AI Work Platform &amp; Productivity Tools,0.5497,0.9856,32,16,14,2092,65.2,
+277,telecid.ru,layout-differs,error-or-stub,403 Forbidden,1.0,0.0,1,1,1,6,12.3,
+278,online-metrix.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+279,shopifysvc.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+280,ibm.com,snapshot-unfaithful,real,IBM,0.2734,1.0,47,44,43,778,104.9,
+281,hp.com,snapshot-unfaithful,real,"Laptop-Computer, Desktops, Drucker, Tinte und Toner | HP® Deutschland",0.1478,0.64736,66,62,61,1912,48.1,
+282,reuters.com,layout-match,error-or-stub,reuters.com,1.0,1.0,0,0,0,3,18.0,
+283,onelink.me,snapshot-unfaithful,real,Deep Linking Software Solutions | AppsFlyer OneLink,0.0575,0.80768,25,14,12,1161,45.8,
+284,chatgpt.site,snapshot-unfaithful,error-or-stub,Just a moment...,0.0,1.0,0,0,0,23,20.8,
+285,name-services.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+286,ip-api.com,layout-differs,real,IP-API.com - Geolocation API,1.0,1.0,4,4,4,157,12.3,
+287,nature.com,snapshot-unfaithful,real,Nature,0.8818,0.92412,58,58,35,1007,24.3,
+288,www.gov.uk,snapshot-unfaithful,real,Welcome to GOV.UK,0.4257,0.99953,6,6,1,411,16.0,
+289,zendesk.com,layout-differs,real,KI-gestützte Serviceplattform | Zendesk,1.0,0.99916,89,78,69,3451,38.9,
+290,telegram.me,layout-differs,real,Telegram Messenger,1.0,0.38506,14,13,12,282,19.1,
+291,ozon.ru,layout-match,error-or-stub,"Похоже, нет соединения",1.0,1.0,0,0,0,17,28.9,
+292,ggpht.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+293,myshopify.com,layout-match,error-or-stub,Store unavailable,1.0,1.0,0,0,0,14,11.3,
+294,nflxvideo.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_SSL_PROTOCOL_ERROR
+295,booking.com,layout-differs,real,"Booking.com | Official site | The best hotels, flights, car rentals &amp; accomm",0.9767,0.39843,10,3,2,4043,42.0,
+296,steampowered.com,snapshot-unfaithful,real,Welcome to Steam,0.8065,1.0,16,16,14,3055,51.6,
+297,tiktokcdn-us.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+298,jsdelivr.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+299,wac-msedge.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+300,namebrightdns.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+301,media-amazon.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+302,grammarly.com,snapshot-unfaithful,real,Grammarly: Free AI Writing Assistance,0.8219,0.99962,89,56,44,1629,37.0,
+303,casalemedia.com,layout-differs,real,Index Exchange - Accelerating the Evolution of Ad Technology,0.953,0.9987,16,9,1,883,29.6,
+304,vercel-dns-016.com,snapshot-unfaithful,error-or-stub,404: NOT_FOUND,0.1185,1.0,0,0,0,19,12.9,
+305,arubanetworks.com,layout-differs,error-or-stub,Access Denied,1.0,0.0,1,1,1,5,12.1,
+306,launchpad.net,layout-differs,error-or-stub,403 Forbidden,1.0,0.0,1,1,1,4,10.2,
+307,tinyurl.com,layout-differs,real,"URL Shortener, Branded Short Links &amp; Analytics | TinyURL",0.9954,0.98626,9,10,2,431,39.0,
+308,springer.com,snapshot-unfaithful,real,"Springer, im Dienste der akademischen Fachwelt",0.7456,0.88329,43,40,20,595,22.7,
+309,vkuserphoto.ru,crawl-failed,,,,,,,,,,crawl failed: net::ERR_HTTP_RESPONSE_CODE_FAILURE
+310,msftncsi.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
+311,wiley.com,layout-differs,error-or-stub,Attention Required! | Cloudflare,1.0,0.99077,1,1,1,34,9.0,
+312,anthropic.com,layout-match,real,Home \ Anthropic,0.996,1.0,3,0,0,500,29.0,
+313,cloudflareinsights.com,layout-differs,error-or-stub,,1.0,0.0,1,1,1,6,7.5,
+314,miui.com,layout-differs,real,MIUI 14 锐意新生,1.0,1.0,4,4,4,538,26.6,
+315,byteoversea.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+316,vungle.com,snapshot-unfaithful,real,The Leading Growth Acceleration Platform for the Mobile Industry.,0.5009,1.0,19,19,19,769,39.1,
+317,gamepass.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
+318,douyincdn.com,crawl-failed,,,,,,,,,,crawl failed: timeout waiting for Page.navigate
+319,debian.org,layout-differs,real,Debian -- The Universal Operating System,0.9959,0.74612,8,8,6,245,14.6,
+320,vedcdnlb.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+321,volcfcdndvs.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+322,imcmdb.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+323,rubiconproject.com,layout-differs,real,Magnite - The Largest Independent Sell-Side Advertising Company,0.9991,1.0,32,20,18,1066,26.5,
+324,php.net,layout-differs,real,PHP,0.9848,1.0,5,3,3,906,14.6,
+325,alicdn.com,crawl-failed,,,,,,,,,,crawl failed: timeout waiting for Page.navigate
+326,avast.com,snapshot-unfaithful,real,Avast | Free Antivirus &amp; VPN herunterladen | gratis + einfach,0.6672,0.98473,27,15,15,2979,33.0,
+327,espn.com,layout-differs,real,ESPN United Kingdom - Serving Sports Fans. Anytime. Anywhere.,0.9668,0.97833,33,33,33,1524,77.3,
+328,astrumu.io,layout-match,error-or-stub,astrumu.io,1.0,1.0,0,0,0,9,8.7,
+329,amazon.co.uk,snapshot-unfaithful,real,"Amazon.co.uk: Low Prices in Electronics, Books, Sports Equipment &amp; more",0.0,0.78669,65,56,51,2583,48.5,
+330,weibo.com,snapshot-unfaithful,error-or-stub,,0.0,1.0,0,0,0,2,19.0,
+331,icanhazip.com,snapshot-unfaithful,error-or-stub,,0.0,0.0,1,1,1,3,8.5,
+332,heytapmobile.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+333,trustpilot.com,snapshot-unfaithful,error-or-stub,,0.0,0.0,1,1,1,4,10.3,
+334,harvard.edu,layout-match,real,Harvard University,1.0,1.0,0,0,0,1114,29.1,
+335,unisys.com,layout-differs,real,Global Technology Solutions – Keep Breaking Through | Unisys,0.9168,0.99826,194,179,162,2807,45.9,
+336,okta.com,layout-differs,real,"Secure Identity for Employees, Customers, and AI | Okta",1.0,1.0,26,13,7,2702,47.0,
+337,licdn.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
+338,paloaltonetworks.com,layout-differs,real,Leader in Cybersecurity Protection &amp; Software for the Modern Enterprises - P,0.997,1.0,32,25,25,3361,37.2,
+339,plex.direct,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+340,wsj.com,layout-match,error-or-stub,wsj.com,1.0,1.0,0,0,0,3,17.0,
+341,clarity.ms,snapshot-unfaithful,error-or-stub,,0.0,0.0,1,1,1,3,15.4,
+342,dynatrace.com,layout-differs,real,Dynatrace | Observability built for the age of AI,1.0,0.61566,68,65,60,951,38.1,
+343,etsy.com,layout-match,error-or-stub,etsy.com,1.0,1.0,0,0,0,3,13.3,
+344,autodesk.com,layout-differs,error-or-stub,Access Denied,1.0,0.0,1,1,1,5,8.7,
+345,smartadserver.com,snapshot-unfaithful,real,Equativ — The Global End-to-End Media Platform,0.1815,0.99979,5,3,3,1180,55.3,
+346,steamserver.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+347,naver.com,layout-differs,real,NAVER,0.986,0.98724,10,10,10,988,34.3,
+348,on.aws,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+349,ea.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_HTTP2_PROTOCOL_ERROR
+350,tradingview.com,layout-differs,real,TradingView — Track All Markets,0.9872,0.99772,304,196,104,7529,87.3,
+351,nvidia.com,ladybird-timeout,real,Weltweit führender Anbieter von KI-Computing | NVIDIA,0.3726,,,,,4381,,timeout: Navigation timed out
+352,branch.io,ladybird-timeout,real,Mobile Measurement &amp; Deep Linking Platform | Branch,0.5384,,,,,2711,,timeout: Navigation timed out
+353,bilibili.com,layout-differs,real,bilibili,1.0,0.73533,53,28,20,2047,33.5,
+354,gnu.org,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CONNECTION_RESET
+355,appsflyer.com,layout-differs,real,AppsFlyer | Modern Marketing Cloud,1.0,0.89423,35,24,17,1282,51.0,
+356,ok.ru,layout-differs,real,OK social network. Communication with friends on OK. Your meeting place with cla,0.9973,0.83186,10,8,8,736,65.8,
+357,bsky.app,layout-differs,real,Discover — Bluesky,1.0,0.99187,62,11,7,4228,40.0,
+358,alibaba.com,snapshot-unfaithful,real,"Alibaba.com: Manufacturers, Suppliers, Exporters &amp; Importers from the world'",0.8981,0.82363,112,94,85,2842,84.3,
+359,cdc.gov,layout-differs,real,Centers for Disease Control and Prevention | CDC,0.9981,0.9996,10,7,2,898,30.5,
+360,dotomi.com,layout-differs,real,Unlock marketing's full potential | Epsilon US,0.9991,0.98195,5,5,5,1159,48.9,
+361,grammarly.io,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+362,tp-link.com,layout-differs,real,TP-Link Deutschland - Netzwerklösungen für Privat- und Businessanwender,0.9964,0.99249,6,5,4,1655,212.0,
+363,elasticbeanstalk.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CONNECTION_RESET
+364,nexthink.cloud,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+365,twimg.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+366,dell.com,layout-differs,error-or-stub,Access Denied,1.0,0.0,1,1,1,5,53.8,
+367,netease.com,snapshot-unfaithful,real,����,0.0037,1.0,0,0,0,121,68.3,
+368,xboxlive.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
+369,un.org,layout-differs,error-or-stub,403 Forbidden,1.0,0.0,1,1,1,4,24.7,
+370,cdnbuild.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+371,checkpoint.com,layout-match,error-or-stub,ERROR: The request could not be satisfied,1.0,1.0,1,0,0,10,13.9,
+372,awsglobalaccelerator.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+373,browser-intake-datadoghq.com,snapshot-unfaithful,error-or-stub,,0.0,0.0,1,1,1,4,24.5,
+374,weebly.com,layout-differs,real,Free Website Builder: Build a Free Website or Online Store | Weebly,1.0,0.98359,50,28,25,574,39.1,
+375,cookiedatabase.org,layout-differs,real,Cookiedatabase.org,0.9615,0.99843,3,2,1,524,51.6,
+376,aliyun.com,snapshot-unfaithful,real,Alibaba Cloud: Reliable Secure Cloud Solutions to Empower Your Global Business,0.0864,0.99988,45,29,29,6228,186.4,
+377,live-video.net,layout-match,error-or-stub,Amazon.com Property,1.0,1.0,0,0,0,12,9.0,
+378,worldnic.com,crawl-failed,,,,,,,,,,crawl failed: timeout waiting for Page.navigate
+379,google.cn,layout-match,error-or-stub,Google,1.0,1.0,0,0,0,11,10.2,
+380,amazon.de,snapshot-unfaithful,real,"Amazon.de: Low Prices in Electronics, Books, Sports Equipment &amp; more",0.0,0.91662,105,98,53,4410,174.0,
+381,dns.google,snapshot-unfaithful,error-or-stub,Google Public DNS,0.6826,0.37442,4,4,3,19,49.7,
+382,stanford.edu,snapshot-unfaithful,real,Stanford University,0.8095,0.99952,130,117,101,1199,97.8,
+383,amazontrust.com,layout-differs,real,Amazon Trust Services,1.0,0.99951,3,3,1,45,36.7,
+384,globo.com,layout-differs,real,"globo.com - Absolutamente tudo sobre notícias, esportes e entretenimento",0.9732,0.88618,43,34,30,3353,165.7,
+385,allawnos.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+386,wps.com,layout-differs,real,"Free Office Suite for Word, Excel, PDF &amp; PPT | Kingsoft WPS Office",1.0,0.99975,41,14,13,1133,86.2,
+387,adnxs.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CONNECTION_REFUSED
+388,impervadns.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+389,issuu.com,layout-match,real,Issuu | Create Interactive Flipbooks on our Digital Publishing Platform,0.9961,1.0,0,0,0,329,57.6,
+390,samsungcloudsolution.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+391,userapi.com,layout-differs,real,VK | Welcome!,0.9974,0.99705,3,2,1,141,61.4,
+392,claude.ai,snapshot-unfaithful,error-or-stub,Just a moment...,0.3364,1.0,0,0,0,43,41.4,
+393,nasa.gov,snapshot-unfaithful,real,NASA,0.3353,0.99022,8,7,6,810,87.4,
+394,plesk.com,snapshot-unfaithful,real,50% off on Web Hosting &amp; Server Management Annual plans | Plesk,0.3813,0.89864,8,7,7,1602,140.0,
+395,tiktokv.us,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+396,go.com,layout-differs,real,Go.com | The Walt Disney Company&nbsp;,1.0,1.0,1,1,1,598,62.0,
+397,name.com,layout-match,error-or-stub,Just a moment...,0.9697,1.0,0,0,0,32,58.1,
+398,taobao.com,snapshot-unfaithful,real,淘宝,0.2388,0.97614,13,11,1,3625,105.9,
+399,bloomberg.com,harness-error,,,,,,,,,,"internal: CDPError('script error: {""exceptionId"": 1, ""text"": ""Uncaught"", ""lineNumber"": 16, ""columnNumber"": 10, ""scriptId"
+400,gitlab.com,snapshot-unfaithful,real,GitLab - Speed with control for agentic software engineering,0.3288,0.99612,18,8,4,1193,67.8,
+401,adobe.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
+402,spotifycdn.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_ABORTED
+403,ibyteimg.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+404,washingtonpost.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_HTTP2_PROTOCOL_ERROR
+405,visualstudio.com,layout-match,real,Visual Studio: IDE and Code Editor for Software Development,0.9431,1.0,3,0,0,676,32.1,
+406,opendns.com,layout-match,real,Cloud Delivered Enterprise Security by OpenDNS,1.0,1.0,0,0,0,306,41.2,
+407,mi.com,layout-differs,error-or-stub,Access Denied,1.0,0.0,1,1,1,5,25.7,
+408,bunnyinfra.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+409,yandex.com,layout-match,real,Yandex — fast Internet search,0.984,1.0,4,0,0,185,23.5,
+410,scdn.co,layout-match,error-or-stub,403 Forbidden,1.0,1.0,0,0,0,8,16.0,
+411,atlassian.net,layout-differs,real,Products | Atlassian,0.9255,0.86967,28,20,15,3753,139.8,
+412,tencent-cloud.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+413,spov-msedge.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+414,capcutapi.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+415,aliexpress.com,layout-differs,real,AliExpress German - Kaufen Sie günstig qualitativ hochwertige Produkte aus chine,0.9929,0.70758,70,66,64,3466,88.2,
+416,duckduckgo.com,layout-differs,real,DuckDuckGo - Protection. Privacy. Peace of mind.,0.9475,0.88444,85,33,10,1407,118.3,
+417,aol.com,layout-differs,real,"News, Politics, Sports, Mail &amp; Latest Headlines - AOL.com",0.999,1.0,61,58,58,7012,195.1,
+418,adobedc.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+419,calendly.com,layout-differs,real,Meeting Scheduling Software and AI Meeting Tools | Calendly,0.9975,0.98253,156,61,6,3134,114.8,
+420,taboola.com,snapshot-unfaithful,real,Taboola: Performance Advertising &amp; Gen AI Answers for Publishers,0.8841,1.0,11,4,1,796,132.4,
+421,163.com,ladybird-timeout,real,网易,0.9995,,,,,1954,,timeout: Navigation timed out
+422,myqcloud.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+423,unsplash.com,snapshot-unfaithful,error-or-stub,Something went wrong,0.0,1.0,0,0,0,19,12.7,
+424,temu.com,layout-differs,real,"Temu Germany | Explore the Latest Clothing, Beauty, Home, Jewelry &amp; More",1.0,0.3944,2,2,1,856,42.7,
+425,substack.com,snapshot-unfaithful,real,Substack,0.8254,1.0,25,0,0,473,76.7,
+426,steamcommunity.com,layout-differs,real,Steam Community,0.9746,0.99721,120,30,28,2182,54.7,
+427,firetvcaptiveportal.com,crawl-failed,,,,,,,,,,crawl failed: timeout waiting for Page.navigate
+428,line.me,layout-differs,real,LINE｜always at your side.,1.0,0.88329,29,29,28,363,25.7,
+429,vercel-dns-017.com,snapshot-unfaithful,error-or-stub,404: NOT_FOUND,0.1185,1.0,0,0,0,19,14.2,
+430,tiktokcdn-eu.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+431,gcdn.co,crawl-failed,,,,,,,,,,crawl failed: net::ERR_SSL_PROTOCOL_ERROR
+432,kwai-pro.com,layout-match,real,,1.0,1.0,0,0,0,44,20.0,
+433,expireddomains.com,layout-differs,error-or-stub,Attention Required! | Cloudflare,1.0,0.99077,1,1,1,34,23.8,
+434,beian.gov.cn,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CONNECTION_REFUSED
+435,tiktokv.eu,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+436,heytapdl.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+437,arxiv.org,layout-match,real,arXiv.org e-Print archive,0.9717,0.0984,2,0,0,378,19.3,
+438,mcafee.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_HTTP2_PROTOCOL_ERROR
+439,run.app,layout-match,error-or-stub,Error 404 (Not Found)!!1,1.0,1.0,0,0,0,10,41.2,
+440,dailymotion.com,layout-differs,real,Dailymotion – Social video,1.0,0.9896,36,5,5,1411,20.6,
+441,indeed.com,layout-match,error-or-stub,Blocked - Indeed.com,1.0,1.0,0,0,0,46,19.0,
+442,bluehost.com,snapshot-unfaithful,error-or-stub,Just a moment...,0.5732,1.0,0,0,0,34,10.4,
+443,tiktokpangle.us,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+444,mzstatic.com,snapshot-unfaithful,real,Apple,0.5065,1.0,173,171,171,1906,33.7,
+445,statsigapi.net,snapshot-unfaithful,error-or-stub,,0.0,0.0,1,1,1,3,7.7,
+446,duolingo.com,layout-differs,real,Duolingo - The world’s most popular way to learn,0.976,0.88141,706,529,260,22771,155.0,
+447,intel.com,layout-differs,real,Intel Inside – Für KI konzipiert,0.9968,1.0,5,4,4,949,23.4,
+448,facebook.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+449,braze.com,layout-differs,real,Braze Customer Engagement Platform,0.987,0.99728,20,18,13,1495,53.3,
+450,eye4.cn,layout-match,real,小鹰掌中视界,1.0,1.0,1,0,0,101,25.9,
+451,drom.ru,layout-differs,real,Дром - цены на машины,0.9978,1.0,43,4,4,891,33.0,
+452,openstreetmap.org,layout-differs,real,OpenStreetMap,1.0,0.99512,7,3,0,368,15.9,
+453,nmrodam.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+454,spaceweb.pro,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CONNECTION_REFUSED
+455,featureassets.org,snapshot-unfaithful,error-or-stub,,0.0,0.0,1,1,1,3,12.4,
+456,yahoo.co.jp,layout-match,real,【お知らせ】欧州経済領域（EEA）およびイギリスからご利用のお客様へ - Yahoo! JAPAN,1.0,1.0,1,0,0,88,31.7,
+457,mangosip.ru,crawl-failed,,,,,,,,,,crawl failed: timeout waiting for Page.navigate
+458,g.page,layout-differs,real,Before you continue,0.9695,0.98329,2,2,0,1652,22.1,
+459,prodregistryv2.org,snapshot-unfaithful,error-or-stub,,0.0,0.0,1,1,1,3,7.1,
+460,trendmicro.com,ladybird-timeout,real,Trend Micro (DE) | Globale KI-Cybersicherheitsplattform für Unternehmen,1.0,,,,,1456,,timeout: Navigation timed out
+461,mybluehost.me,crawl-failed,,,,,,,,,,crawl failed: net::ERR_SSL_VERSION_OR_CIPHER_MISMATCH
+462,gmail.com,layout-differs,real,Gmail,0.9627,1.0,2,2,2,155,13.4,
+463,pixabay.com,snapshot-unfaithful,error-or-stub,Just a moment...,0.7664,1.0,0,0,0,43,46.2,
+464,miit.gov.cn,snapshot-unfaithful,real,中华人民共和国工业和信息化部,0.5042,0.10168,28,28,27,1081,24.4,
+465,speedtest.net,layout-differs,real,Speedtest by Ookla - The Global Broadband Speed Test,1.0,0.98345,19,9,8,654,32.4,
+466,ripn.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+467,azure-dns.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+468,markmonitor.com,snapshot-unfaithful,error-or-stub,Just a moment...,0.7604,1.0,0,0,0,32,22.7,
+469,shein.com,snapshot-unfaithful,real,"Women's &amp; Men's Clothing, Shop Online Fashion | SHEIN",0.8572,0.97236,11,9,3,1776,85.7,
+470,goodreads.com,layout-match,error-or-stub,,1.0,1.0,0,0,0,2,13.4,
+471,force.com,layout-differs,error-or-stub,Access Denied,1.0,0.0,1,1,1,5,11.0,
+472,walmart.com,snapshot-unfaithful,real,Walmart | Save Money. Live better.,0.7556,0.99485,34,34,18,1302,41.6,
+473,huawei.com,layout-differs,real,"Huawei - Building a Fully Connected, Intelligent World",0.9886,1.0,8,2,1,1127,17.3,
+474,gandi-ns.fr,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+475,kwai.net,layout-differs,real,Make Everyone Shine,1.0,0.94148,25,20,9,433,241.2,
+476,ietf.org,layout-differs,real,IETF | Internet Engineering Task Force,0.9947,1.0,6,6,6,561,12.8,
+477,hostgator.com,snapshot-unfaithful,error-or-stub,Just a moment...,0.6366,1.0,5,5,5,56,24.1,
+478,cnbc.com,ladybird-timeout,real,"International Business, World News &amp; Global Stock Market Analysis",0.9975,,,,,3194,,timeout: Navigation timed out
+479,dual-s-msedge.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+480,footprintdns.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+481,sina.com.cn,snapshot-unfaithful,real,新浪网,0.8985,0.97991,13,9,9,936,127.1,
+482,dropcatch.com,layout-differs,real,DropCatch.com,1.0,0.92851,10,10,10,1428,31.3,
+483,tplinkcloud.com,layout-match,real,Cloud,1.0,1.0,3,0,0,242,17.4,
+484,dyndns.org,layout-differs,real,My Dyn Account,0.9958,1.0,4,4,4,471,11.8,
+485,pubmatic.com,snapshot-unfaithful,real,AI-Powered Ad Tech for Measurable Performance | PubMatic,0.7983,0.97915,34,24,13,676,85.2,
+486,wbx2.com,crawl-failed,,,,,,,,,,crawl failed: timeout waiting for Page.navigate
+487,bx-msedge.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+488,myhuaweicloud.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CERT_AUTHORITY_INVALID
+489,amazon.co.jp,layout-match,real,Amazon.co.jp,0.9062,1.0,0,0,0,29,13.1,
+490,businessinsider.com,layout-differs,real,Aktuelle News von Business Insider Deutschland,0.9956,0.99985,17,16,1,1114,31.9,
+491,oraclecloud.com,layout-differs,real,Technical Difficulties,1.0,0.97503,1,1,1,23,41.3,
+492,selectel.ru,layout-differs,real,"IT-инфраструктура для бизнеса от облачного провайдера Selectel, аренда IaaS и Pa",0.9588,0.99339,27,24,17,2815,195.1,
+493,eventbrite.com,snapshot-unfaithful,real,Eventbrite - Discover the Best Local Events &amp; Things to Do,0.8334,0.99683,7,3,1,1618,32.7,
+494,foxnews.com,layout-differs,real,Fox News - Breaking News Updates | Latest News Headlines | Photos &amp; News Vid,1.0,0.99245,883,882,878,4905,81.0,
+495,wp.com,ladybird-timeout,real,WordPress.com: Everything You Need to Build Your Website,0.2054,,,,,2296,,timeout: Navigation timed out
+496,adsafeprotected.com,layout-match,error-or-stub,,1.0,1.0,0,0,0,3,10.9,
+497,quora.com,snapshot-unfaithful,error-or-stub,Just a moment...,0.7604,1.0,0,0,0,32,49.7,
+498,share.google,layout-differs,real,share.google,1.0,0.96724,1,1,1,20,69.8,
+499,usgovcloudapi.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+500,openx.net,snapshot-unfaithful,error-or-stub,,0.0,0.0,1,1,1,3,23.8,
+501,scribd.com,layout-differs,real,Scribd: Home to the world’s documents.,0.9824,0.99981,3,1,0,669,156.5,
+502,teamviewer.com,snapshot-unfaithful,real,TeamViewer – die Plattform für den digitalen Arbeitsplatz,0.8775,0.84825,17,17,17,1340,39.2,
+503,amagi.tv,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CONNECTION_REFUSED
+504,conviva.com,layout-differs,real,Conviva | Real-Time Experience Intelligence for AI Agents,1.0,1.0,18,10,10,683,24.1,
+505,addtoany.com,snapshot-unfaithful,real,AddToAny: Share Buttons by the Universal Sharing Platform,0.2296,0.98467,11,11,0,303,16.8,
+506,indiatimes.com,snapshot-unfaithful,real,"Indiatimes: Latest in Lifestyle, Health, Fashion, and Wellness",0.0705,1.0,11,1,1,1640,69.2,
+507,npr.org,layout-differs,real,"NPR - Breaking News, Analysis, Music, Arts &amp; Podcasts : NPR",1.0,0.99889,202,155,136,9671,109.3,
+508,klaviyo.com,snapshot-unfaithful,real,Klaviyo: KI-gestütztes E-Mail-Marketing und SMS | B2C CRM,0.8314,0.9568,201,201,201,2378,56.7,
+509,statista.com,ladybird-timeout,real,"Statista - The Statistics Portal for Market Data, Market Research and Market Stu",0.9498,,,,,2172,,timeout: Navigation timed out
+510,list-manage.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_ABORTED
+511,shop.app,snapshot-unfaithful,real,Shop - Shopping designed around you,0.0444,0.99443,189,115,63,2483,211.0,
+512,icloud-content.com,layout-differs,real,iCloud - Apple Developer,1.0,0.99154,23,22,21,877,135.1,
+513,google.de,layout-differs,real,Google,0.9885,1.0,2,2,1,429,78.9,
+514,netangels.ru,layout-differs,real,VDS/VPS хостинг от NetAngels — надежные виртуальные серверы в России,0.904,0.9975,2,2,0,991,52.6,
+515,playstation.com,layout-differs,real,"Offizielle PlayStation®-Website: Konsolen, Spiele, Zubehör und mehr",0.9461,0.86133,170,169,168,2699,62.8,
+516,amzn.to,snapshot-unfaithful,error-or-stub,Amazon.com. Spend less. Smile more.,0.8,1.0,0,0,0,5,61.1,
+517,docker.com,layout-differs,real,Docker | Secure Sandboxes for AI Agents,0.9941,0.99939,125,20,7,1356,113.8,
+518,e2ro.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+519,ipv4only.arpa,crawl-failed,,,,,,,,,,crawl failed: timeout waiting for Page.navigate
+520,blogger.com,layout-differs,real,Blogger.com - Create a unique and beautiful blog easily.,1.0,0.99862,12,2,2,216,25.8,
+521,inmobi.com,snapshot-unfaithful,real,Redefining the mobile experience for consumers,0.4554,0.99724,25,14,11,362,32.8,
+522,adobedtm.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+523,dnspod.net,crawl-failed,,,,,,,,,,crawl failed: timeout waiting for Page.navigate
+524,squarespacedns.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+525,ddnss.de,layout-differs,real,DDNS - Service • Kostenloser DynDNS Service • Deutscher DynDNS Dienst Anbieter,1.0,0.3936,14,14,6,247,43.1,
+526,immedia-semi.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+527,wcdnga.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+528,capcut.com,layout-differs,real,CapCut AI Video Editor: Smart Online Video Editing with Advanced AI Tools,1.0,0.9855,21,11,4,1011,86.6,
+529,mysql.com,layout-differs,real,MySQL,0.9934,0.82708,27,23,16,449,31.9,
+530,nr-data.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+531,firefox.com,layout-differs,real,"Firefox: The fast, private browser that keeps you safe — Firefox.com",0.9945,1.0,49,47,38,1085,58.3,
+532,3lift.com,layout-differs,real,Creative SSP for the Orchestration Era | TripleLift,0.9886,0.99146,30,29,29,1654,40.8,
+533,nease.net,crawl-failed,,,,,,,,,,crawl failed: timeout waiting for Page.navigate
+534,bdydns.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+535,mozilla.com,layout-differs,real,"Firefox: The fast, private browser that keeps you safe — Firefox.com",0.9816,1.0,49,47,38,1085,88.5,
+536,cursor.sh,snapshot-unfaithful,real,AI Coding Agent for Building Ambitious Software | Cursor,0.8463,0.91473,56,56,55,1970,104.7,
+537,kaspersky-labs.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CERT_AUTHORITY_INVALID
+538,tandfonline.com,layout-match,error-or-stub,Just a moment...,0.9773,1.0,0,0,0,43,61.5,
+539,mega.co.nz,layout-differs,real,MEGA: Protect your Online Privacy,0.9703,1.0,2,2,2,1665,35.6,
+540,svc.ms,crawl-failed,,,,,,,,,,crawl failed: net::ERR_HTTP_RESPONSE_CODE_FAILURE
+541,sophos.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_HTTP2_PROTOCOL_ERROR
+542,sc-gw.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+543,stackoverflow.com,layout-differs,real,Newest Questions - Stack Overflow,0.997,0.67289,13,9,7,1319,55.3,
+544,exp-tas.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+545,crpt.ru,layout-match,real,Главная,0.9925,1.0,0,0,0,557,18.2,
+546,fast.com,layout-match,real,Internet Speed Test | Fast.com,1.0,1.0,0,0,0,187,26.1,
+547,maricopa.gov,snapshot-unfaithful,error-or-stub,Just a moment...,0.3364,1.0,0,0,0,43,88.6,
+548,oup.com,layout-differs,error-or-stub,403 Forbidden,1.0,0.0,1,1,1,4,31.5,
+549,trueconf.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
+550,cornell.edu,layout-differs,real,Cornell University,1.0,0.99637,3,4,4,620,76.2,
+551,google.com.hk,layout-differs,real,Google,0.9886,1.0,2,2,1,433,137.9,
+552,discord.media,layout-differs,error-or-stub,discord.media | 520: Web server is returning an unknown error,1.0,0.2695,1,1,1,62,23.1,
+553,behance.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_HTTP_RESPONSE_CODE_FAILURE
+554,eset.com,snapshot-unfaithful,real,"ESET Cybersecurity | Enterprise, Business and Home Solutions | ESET",0.8688,0.84502,87,83,32,3156,101.8,
+555,threads.com,layout-differs,real,Threads • Log in,0.9959,1.0,2,2,2,242,45.2,
+556,atlassian.com,ladybird-timeout,real,"Collaboration software for software, IT and business teams | Atlassian",0.9255,,,,,3596,,timeout: Navigation timed out
+557,sohu.com,ladybird-timeout,real,搜狐,0.9661,,,,,2735,,timeout: Navigation timed out
+558,fandom.com,snapshot-unfaithful,error-or-stub,Just a moment...,0.7604,1.0,0,0,0,32,29.9,
+559,rocket-cdn.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CONNECTION_REFUSED
+560,qlivecdn.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+561,media.net,layout-differs,real,Media.net | The Sell Side Platform for Greater Outcomes,1.0,1.0,23,18,16,456,62.9,
+562,ft.com,snapshot-unfaithful,error-or-stub,Just a moment...,0.3129,1.0,1,1,1,54,39.4,
+563,timeweb.ru,layout-differs,real,Хостинг-провайдер Timeweb — купить хостинг и домен в одной компании,0.9994,0.98299,84,75,69,1745,25.0,
+564,ca.gov,layout-differs,real,California State Portal | CA.gov,1.0,0.62821,9,14,2,330,37.5,
+565,adsrvr.org,layout-differs,real,Data Access Portal | The Trade Desk,1.0,1.0,1,1,1,61,26.3,
+566,goskope.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+567,archive.ph,layout-match,real,Webpage archive,1.0,1.0,0,0,0,60,20.0,
+568,wired.com,snapshot-unfaithful,real,"WIRED - The Latest in Technology, Science, Culture and Business | WIRED",0.2669,0.99583,126,122,105,2878,102.7,
+569,byteglb.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+570,usercontent.goog,layout-match,error-or-stub,Error 404 (Not Found)!!1,1.0,1.0,0,0,0,10,18.6,
+571,dailymail.com,snapshot-unfaithful,error-or-stub,Access Denied,0.3571,0.0,1,1,1,5,12.9,
+572,comcast.com,layout-differs,error-or-stub,Access Denied,1.0,0.0,1,1,1,5,7.7,
+573,samsungqbe.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+574,deviantart.com,layout-differs,real,DeviantArt - The Largest Online Art Gallery and Community,1.0,0.86221,550,549,414,3523,45.2,
+575,slideshare.net,layout-match,error-or-stub,Client Challenge,1.0,1.0,0,0,0,24,9.4,
+576,360yield.com,layout-differs,real,Improve Digital Origin,0.9922,0.92615,1,1,1,128,33.5,
+577,vercel.app,layout-differs,real,Agentic Infrastructure - Vercel,0.9989,0.81432,10,9,7,943,38.1,
+578,mediatek.com,ladybird-timeout,real,MediaTek | Home Page,0.9792,,,,,2333,,timeout: Navigation timed out
+579,chinamobile.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
+580,squarespace.com,layout-differs,real,Website Builder – Easily Create Your Own Website — Squarespace,0.933,0.99987,170,168,168,3141,125.2,
+581,live.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+582,time.com,layout-differs,real,TIME | Current &amp; Breaking News | National &amp; World Updates,0.9997,0.88327,174,101,53,2938,54.0,
+583,aboutads.info,layout-differs,real,YourAdChoices.com | Welcome to YourAdChoices.com,1.0,1.0,3,3,3,285,35.6,
+584,whecloud.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+585,cloudns.net,layout-differs,real,"Free DNS hosting, Cloud DNS hosting and Domain names | ClouDNS",1.0,0.995,73,60,6,2732,67.7,
+586,rakuten.co.jp,snapshot-unfaithful,real,【楽天市場】Shopping is Entertainment! ： インターネット最大級の通信販売、通販オンラインショッピングコミュニティ,0.1143,1.0,167,106,4,6771,168.6,
+587,noaa.gov,layout-match,real,National Oceanic and Atmospheric Administration Home,0.9414,1.0,0,0,0,514,140.6,
+588,ui-dns.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+589,githubusercontent.com,layout-differs,error-or-stub,Fastly error: unknown domain www.githubusercontent.com,1.0,0.0,1,1,1,4,11.9,
+590,uol.com.br,snapshot-unfaithful,real,UOL - Seu universo online,0.8659,0.99751,31,19,12,3423,105.1,
+591,pixiepuff.ru,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CONNECTION_RESET
+592,ezvizlife.com,layout-differs,real,EZVIZ - Einfache Smart Homes schaffen,0.9185,1.0,18,8,8,1051,46.8,
+593,twc.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+594,wix.com,snapshot-unfaithful,real,Wix.com - The platform trusted by millions of businesses,0.5542,1.0,20,5,4,3615,119.1,
+595,ks-cdn.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+596,ieee.org,layout-match,error-or-stub,Request Rejected,1.0,1.0,0,0,0,7,38.9,
+597,tripadvisor.com,layout-match,error-or-stub,tripadvisor.com,1.0,1.0,0,0,0,3,25.3,
+598,rlcdn.com,snapshot-unfaithful,error-or-stub,,0.0,0.0,1,1,1,3,20.1,
+599,supercell.com,layout-differs,real,Supercell,0.9789,0.99721,49,28,21,587,56.1,
+600,herokudns.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+601,samsungapps.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+602,intercom.io,snapshot-unfaithful,real,Intercom | A complete system for human and AI customer service,0.8563,0.99881,36,5,0,1376,133.4,
+603,target.com,snapshot-unfaithful,real,Target : Expect More. Pay Less.,0.6614,0.99318,121,61,56,1728,126.4,
+604,mdpi.com,layout-differs,error-or-stub,Access Denied,1.0,0.0,1,1,1,5,17.8,
+605,hotjar.com,layout-differs,real,Official Hotjar Site – Sign up for free,0.9995,1.0,16,7,5,1932,110.6,
+606,jquery.com,layout-differs,real,jQuery,0.9935,1.0,1,1,1,308,10.0,
+607,vidaahub.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+608,dreamhost.com,layout-differs,real,Web Hosting Built for Growth - DreamHost,0.9883,0.97974,28,15,15,2810,109.3,
+609,unesco.org,layout-differs,real,"UNESCO : Building Peace through Education, Science and Culture, communication an",0.9269,0.02384,54,33,32,775,26.9,
+610,archive.is,layout-match,real,Webpage archive,1.0,1.0,0,0,0,60,17.8,
+611,techcrunch.com,snapshot-unfaithful,real,TechCrunch | Startup and Technology News,0.138,0.94355,46,52,12,6964,140.1,
+612,digitalocean.com,layout-differs,real,AI-Native Cloud | DigitalOcean,0.9252,0.92367,139,38,37,1782,32.6,
+613,bamgrid.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+614,cdn20.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+615,resolver.arpa,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+616,ring.com,layout-differs,real,"Videotürklingeln, Überwachungskameras und Alarm von Ring | Ring",0.9995,1.0,65,48,43,1965,59.9,
+617,onetrust.com,snapshot-unfaithful,real,Responsible AI Governance &amp; Compliance Solutions | OneTrust,0.5498,0.99598,23,21,29,2657,49.5,
+618,stackadapt.com,ladybird-timeout,real,AI Advertising Platform | StackAdapt,0.1874,,,,,1515,,timeout: Navigation timed out
+619,sagepub.com,layout-differs,real,We couldn’t complete your request | Sage,0.9362,0.86798,15,13,11,88,8.0,
+620,optimizely.com,snapshot-unfaithful,real,Optimizely - AI to create and optimize digital experiences,0.5754,1.0,36,33,22,1622,30.9,
+621,edgecdn.ru,crawl-failed,,,,,,,,,,crawl failed: net::ERR_SSL_PROTOCOL_ERROR
+622,doubleverify.com,layout-differs,real,DoubleVerify: Driving Superior Outcomes For Global Brands,0.9909,1.0,53,53,23,1310,32.2,
+623,telephony.goog,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+624,lijit.com,layout-differs,real,"Lijit is an ad serving domain owned by Sovrn Holdings, Inc.",1.0,1.0,1,1,1,39,21.9,
+625,amazon.fr,snapshot-unfaithful,real,"Amazon.fr: books, DVDs, video games, music, high-tech, computers, toys, clothing",0.0,0.74641,50,45,40,2428,55.9,
+626,iso.org,snapshot-unfaithful,error-or-stub,Just a moment...,0.3364,1.0,0,0,0,43,32.8,
+627,manulife-sinochem.com,crawl-failed,,,,,,,,,,crawl failed: timeout waiting for Page.navigate
+628,smaato.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+629,vercel-dns-3.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+630,accuweather.com,layout-differs,error-or-stub,Access Denied,1.0,0.0,1,1,1,5,11.3,
+631,box.com,layout-differs,real,"Box | AI-Powered Content Management, Workflow &amp; Collaboration",0.9496,1.0,72,66,58,1904,129.4,
+632,ikea.com,layout-differs,real,Hej! Welcome to IKEA Global,1.0,0.99848,18,18,18,868,47.3,
+633,gtm-a2b2.com,crawl-failed,,,,,,,,,,crawl failed: timeout waiting for Page.navigate
+634,avito.ru,layout-match,error-or-stub,Доступ ограничен: проблема с IP,0.9833,1.0,0,0,0,59,44.7,
+635,merriam-webster.com,snapshot-unfaithful,error-or-stub,Just a moment...,0.7868,1.0,0,0,0,32,8.6,
+636,telegraph.co.uk,layout-differs,error-or-stub,Access Denied,1.0,0.0,1,1,1,5,83.8,
+637,msidentity.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+638,ups.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_ABORTED
+639,meta.com,layout-differs,real,"Meta: Shop AI Glasses, Meta Glasses &amp; Quest Headsets (en-DE)",0.997,0.9759,10,10,6,669,199.3,
+640,loc.gov,snapshot-unfaithful,real,Home | Library of Congress,0.6184,0.99715,13,14,12,597,56.4,
+641,t-msedge.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+642,usatoday.com,snapshot-unfaithful,real,Latest World &amp; National News &amp; Headlines - USATODAY.com,0.2359,0.99872,75,65,63,481,32.4,
+643,vkuser.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+644,bytedns1.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+645,verisign.com,layout-differs,real,A global provider of domain name registry services and internet infrastructure |,0.9947,1.0,17,17,17,752,43.3,
+646,service.gov.uk,snapshot-unfaithful,real,Welcome to GOV.UK,0.4257,0.99953,6,6,1,411,46.9,
+647,imrworldwide.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+648,translate.goog,layout-match,error-or-stub,Error 404 (Not Found)!!1,1.0,1.0,0,0,0,10,19.0,
+649,berkeley.edu,snapshot-unfaithful,real,"University of California, Berkeley: Home",0.8346,1.0,0,0,0,439,50.4,
+650,amazon.ca,snapshot-unfaithful,real,Amazon.ca: Low Prices – Fast Shipping – Millions of Items,0.0,0.76711,63,51,43,2960,66.4,
+651,inner-active.mobi,crawl-failed,,,,,,,,,,crawl failed: timeout waiting for Page.navigate
+652,fontawesome.com,render-unstable,real,Font Awesome,0.1545,0.99875,,,,2000,66.0,
+653,nike.com,snapshot-unfaithful,real,Nike Black Friday – spare 40 %. Just Do It. Nike DE,0.8642,0.85211,293,288,288,2670,80.8,
+654,easebar.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+655,supabase.co,ladybird-timeout,real,Supabase | The Postgres Development Platform,0.9758,,,,,7681,,timeout: Navigation timed out
+656,jotform.com,snapshot-unfaithful,real,Jotform: Free Online Form Builder | Create Forms in Seconds,0.0,0.95996,66,254,13,3437,84.2,
+657,dyingbirds.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+658,bidswitch.net,crawl-failed,,,,,,,,,,crawl failed: timeout waiting for Page.navigate
+659,tencent.com,layout-differs,real,Access Restricted,1.0,0.9158,3,3,3,44,9.4,
+660,hicloud.com,layout-match,real,华为终端云,1.0,1.0,1,0,0,25,8.4,
+661,bitrix24.ru,layout-differs,real,Битрикс24 помогает бизнесу работать,1.0,0.99374,44,33,18,3910,43.0,
+662,zpath.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+663,oneme.ru,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+664,elpais.com,layout-differs,real,EL PAÍS: el periódico global,0.9947,1.0,102,22,13,3053,81.6,
+665,globalsign.com,snapshot-unfaithful,real,SSL/TLS Certificates and PKI Solutions | GlobalSign,0.0634,0.9937,15,16,15,2349,42.3,
+666,primevideo.com,ladybird-timeout,real,"Prime Video | Watch movies, TV shows, Live TV, and sports",0.9681,,,,,4158,,timeout: Navigation timed out
+667,rfc-editor.org,layout-differs,real,RFC Editor,1.0,0.99654,38,29,15,460,9.7,
+668,amazon.in,snapshot-unfaithful,error-or-stub,"Online Shopping site in India: Shop Online for Mobiles, Books, Watches, Shoes an",0.0,1.0,2,2,2,18,15.3,
+669,sentinelone.net,snapshot-unfaithful,error-or-stub,,0.0,0.0,1,1,1,4,53.0,
+670,tubi.io,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+671,fda.gov,snapshot-unfaithful,error-or-stub,,0.0,0.0,1,1,1,3,6.8,
+672,cambridge.org,layout-match,error-or-stub,503 Service Temporarily Unavailable,1.0,1.0,0,0,0,6,13.2,
+673,britannica.com,layout-match,error-or-stub,Just a moment...,0.9697,1.0,0,0,0,32,12.5,
+674,beget.ru,layout-differs,error-or-stub,403 Forbidden,1.0,0.0,1,1,1,6,7.7,
+675,redhat.com,snapshot-unfaithful,real,Red Hat - We make open source technologies for the enterprise,0.0762,0.99991,47,10,9,1127,34.7,
+676,free.fr,snapshot-unfaithful,real,"Freebox, offres internet Très Haut Débit fibre, ADSL - Free",0.8212,0.99889,46,25,11,1704,21.9,
+677,xhamster.com,layout-differs,real,Free Porn Videos &amp; XXX Movies - Sex Videos Tube,0.9904,0.99916,7,6,2,2134,67.8,
+678,dnse0.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+679,uber.com,layout-differs,real,Earn Money by Driving or Get a Ride Now | Uber Germany,0.9955,1.0,47,44,44,2466,27.2,
+680,cbsnews.com,layout-differs,real,"CBS News | Breaking News, Top Stories &amp; Exclusive Coverage",0.9761,1.0,15,10,10,806,25.0,
+681,spiegel.de,layout-differs,real,DER SPIEGEL | Online-Nachrichten,1.0,0.31631,735,725,595,8063,64.1,
+682,kick.com,layout-differs,real,KICK,0.9976,0.993,8,11,2,2056,14.9,
+683,surveymonkey.com,layout-differs,real,SurveyMonkey: The World’s Most Popular Survey Platform,0.9989,0.99938,57,21,10,2750,67.5,
+684,hstgr.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_SSL_PROTOCOL_ERROR
+685,shopee.com.br,layout-differs,real,Shopee Brasil | Ofertas incríveis. Melhores preços do mercado,1.0,0.99662,5,3,3,92,40.2,
+686,yahoodns.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+687,stripchat.com,layout-differs,real,Live Sex Cams and Free Adult Chat with Nude Girls | Stripchat,1.0,0.07181,311,308,244,1656,39.7,
+688,t-s1-msedge.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+689,alipaydns.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+690,lemonde.fr,layout-differs,real,Le Monde.fr - Actualités et Infos en France et dans le monde,1.0,0.98915,47,44,36,4709,55.5,
+691,sussybaka.store,crawl-failed,,,,,,,,,,crawl failed: timeout waiting for Page.navigate
+692,fb.com,layout-differs,real,Facebook,0.9927,0.99797,8,1,0,547,54.5,
+693,typekit.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+694,spectrum.com,layout-differs,error-or-stub,Access Denied,1.0,0.0,1,1,1,5,47.9,
+695,bandcamp.com,layout-match,error-or-stub,Client Challenge,1.0,1.0,0,0,0,24,27.0,
+696,outbrain.com,layout-differs,real,Outbrain Direct Response to Maximize Your ROI,1.0,0.64073,10,9,10,397,25.0,
+697,itch.io,layout-differs,real,Download the latest indie games - itch.io,1.0,0.98465,52,42,37,1411,33.6,
+698,nintendo.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+699,vecdnlb.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+700,deepseek.com,layout-match,error-or-stub,,1.0,1.0,0,0,0,5,24.1,
+701,xiaomi.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
+702,deepl.com,layout-differs,real,"DeepL AI Platform: Translation, Voice &amp; API",0.9402,0.99876,43,17,1,1241,55.3,
+703,palmplaystore.com,snapshot-unfaithful,real,Palm Store,0.0556,0.9848,4,4,2,5303,39.0,
+704,gumgum.com,layout-differs,real,"GumGum | The Mindset Company™ – CTV, OLV &amp; High Impact Display Advertising",0.9877,0.9785,81,24,7,3940,122.8,
+705,bugsnag.com,layout-differs,real,BugSnag - Monitor App Performance &amp; Track Errors,1.0,0.95925,20,11,7,1177,29.5,
+706,binance.com,layout-differs,real,"Binance Crypto Exchange: Buy, Sell Bitcoin, Ethereum, Stocks &amp; More",1.0,1.0,17,16,8,730,19.3,
+707,airbnb.com,ladybird-timeout,real,"Airbnb | Vacation rentals, cabins, beach houses, &amp; more",0.9478,,,,,909,,timeout: Navigation timed out
+708,quantserve.com,layout-match,error-or-stub,Quantcast: Measure + Advertise,1.0,1.0,0,0,0,10,9.1,
+709,gosuslugi.ru,layout-match,error-or-stub,Ошибка,1.0,1.0,0,0,0,24,16.8,
+710,dv.tech,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+711,cookielaw.org,snapshot-unfaithful,real,Cookie Consent | Products | OneTrust,0.7539,1.0,8,7,7,2079,61.8,
+712,rings.solutions,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+713,asus.com,snapshot-unfaithful,real,ASUS Global,0.0299,0.84948,92,91,85,1180,71.6,
+714,ddns.net,crawl-failed,,,,,,,,,,crawl failed: timeout waiting for Page.navigate
+715,amazon.es,snapshot-unfaithful,real,"Amazon.es: online shopping for consumer electronics, books, sports, household it",0.0,0.85441,77,73,41,2279,37.0,
+716,yelp.com,layout-match,error-or-stub,yelp.com,1.0,1.0,0,0,0,3,25.0,
+717,enacdn.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+718,bidr.io,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+719,pinimg.com,layout-differs,real,Pinterest,0.9857,0.99975,9,3,3,788,52.7,
+720,attn.tv,crawl-failed,,,,,,,,,,crawl failed: net::ERR_HTTP_RESPONSE_CODE_FAILURE
+721,life360.com,layout-differs,error-or-stub,Attention Required! | Cloudflare,1.0,0.99077,1,1,1,33,18.5,
+722,shopeemobile.com,crawl-failed,,,,,,,,,,crawl failed: timeout waiting for Page.navigate
+723,zoho.com,ladybird-timeout,real,Zoho | Cloud-Software-Suite für Unternehmen,0.896,,,,,1448,,timeout: Navigation timed out
+724,wildberries.ru,layout-differs,error-or-stub,...,1.0,0.63768,1,1,1,12,29.3,
+725,agkn.com,snapshot-unfaithful,error-or-stub,,0.0,0.0,1,1,1,3,44.3,
+726,python.org,layout-differs,real,Welcome to Python.org,1.0,0.3465,2,4,4,849,50.0,
+727,craigslist.org,layout-match,real,"craigslist: berlin jobs, apartments, for sale, services, community, and events",1.0,1.0,0,0,0,946,33.7,
+728,jamfcloud.com,snapshot-unfaithful,real,Jamf Pro Login,0.5379,1.0,2,2,2,59,11.2,
+729,amazon.it,snapshot-unfaithful,real,"Amazon.it: consumer electronics, books, music, fashion, video games, DVDs and mu",0.0,0.63853,39,33,30,625,72.8,
+730,newrelic.com,snapshot-unfaithful,real,AI-powered Observability,0.4525,0.99923,37,34,31,3240,86.4,
+731,creativecdn.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+732,googlezip.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+733,ya.ru,snapshot-unfaithful,real,Яндекс — быстрый поиск в интернете,0.8902,0.9984,2,1,0,218,11.1,
+734,nel.goog,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+735,anydesk.com,snapshot-unfaithful,error-or-stub,Just a moment...,0.7664,1.0,0,0,0,43,53.2,
+736,wpguardian.com,layout-differs,real,Effective Security for WordPress Sites- WPGuardian,0.966,0.96372,10,10,8,1252,142.7,
+737,netcraze.io,layout-match,real,CrazeDNS,1.0,1.0,0,0,0,33,11.1,
+738,ivi.ru,layout-differs,real,"Онлайн-кинотеатр Иви - фильмы, сериалы и мультфильмы смотреть онлайн бесплатно в",0.9597,0.99963,4,4,4,2327,143.2,
+739,wpguardian.io,layout-differs,real,Effective Security for WordPress Sites- WPGuardian,0.966,0.96372,10,10,8,1253,169.4,
+740,mediafire.com,layout-differs,real,File sharing and storage made simple,0.9966,1.0,6,3,2,291,87.3,
+741,auth0.com,ladybird-timeout,real,Secure Authentication &amp; Ship Faster | Auth0,0.9191,,,,,1955,,timeout: Navigation timed out
+742,wattpad.com,layout-differs,real,Wattpad - Stories to obsess over,0.9989,1.0,12,12,12,948,103.5,
+743,shopee.co.id,snapshot-unfaithful,real,Shopee Indonesia | Belanja Online Terlengkap &amp; Terpercaya,0.5083,0.99973,35,34,32,2029,106.7,
+744,360.cn,layout-differs,real,360官网 -360安全中心 - 360安全软件 - 360智能硬件 - 360智能家居 - 360企业服务,0.9986,0.99528,80,52,39,1477,87.5,
+745,incapdns.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+746,1rx.io,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+747,homedepot.com,snapshot-unfaithful,error-or-stub,Access Denied,0.3571,0.0,1,1,1,5,26.5,
+748,sedo.com,layout-differs,error-or-stub,The page is temporarily unavailable,1.0,1.0,1,1,1,8,15.2,
+749,dailymail.co.uk,snapshot-unfaithful,error-or-stub,Access Denied,0.3571,0.0,1,1,1,5,16.8,
+750,bild.de,ladybird-timeout,real,Aktuelle Nachrichten | BILD.de,1.0,,,,,4860,,timeout: Navigation timed out
+751,independent.co.uk,snapshot-unfaithful,real,News | The Independent | Today's headlines and latest breaking news,0.213,0.99374,45,40,19,2026,142.8,
+752,ovscdns.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+753,sberbank.ru,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CERT_AUTHORITY_INVALID
+754,safebrowsing.apple,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+755,bestbuy.com,layout-match,real,Best Buy International: Select your Country - Best Buy,1.0,1.0,0,0,0,63,41.8,
+756,cloudinary.com,layout-differs,real,Image and Video Platform for Visual Experiences | Cloudinary,0.9068,1.0,22,21,21,1765,75.3,
+757,share-dns.com,layout-match,error-or-stub,DNS resolution error | www.share-dns.com | Cloudflare,1.0,1.0,0,0,0,41,21.1,
+758,ovh.net,snapshot-unfaithful,real,Strasbourg — OVHcloud Network Speedtest,0.8954,0.99344,47,18,18,296,13.0,
+759,apnews.com,snapshot-unfaithful,error-or-stub,Just a moment...,0.7664,1.0,0,0,0,43,51.1,
+760,agora.io,layout-differs,real,Agora — Real-time infrastructure for every live conversation,0.998,1.0,32,3,2,3410,191.1,
+761,eeroup.com,not-html,error-or-stub,,,,,,,,,main document is application/xml
+762,service-now.com,layout-differs,error-or-stub,Access Denied,1.0,0.0,1,1,1,5,18.7,
+763,mailchimp.com,ladybird-timeout,real,"Die E-Mail-Marketing-Plattform, jetzt mit SMS | Mailchimp",0.6586,,,,,1907,,timeout: Navigation timed out
+764,dbankcloud.com,layout-differs,error-or-stub,华为网盘2,0.9867,0.93056,2,2,2,13,20.3,
+765,linode.com,snapshot-unfaithful,real,The World's Most Distributed Cloud Computing Platform | Akamai,0.0,0.89704,29,29,20,2198,213.1,
+766,arcgis.com,snapshot-unfaithful,real,Account Login - ArcGIS Online,0.8085,0.99907,1,1,1,125,25.6,
+767,cnet.com,layout-match,real,"CNET: Product reviews, advice, how-tos and the latest news - CNET",1.0,1.0,1,0,0,2085,57.9,
+768,statuspage.io,layout-differs,real,Statuspage | Incident Communication Tool | Atlassian,1.0,0.98171,24,18,9,1130,127.5,
+769,nikkei.com,ladybird-timeout,real,日本経済新聞 - ニュース・速報 最新情報,0.9149,,,,,3749,,timeout: Navigation timed out
+770,criteo.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+771,hugedomains.com,layout-differs,error-or-stub,Attention Required! | Cloudflare,1.0,0.99077,1,1,1,34,20.9,
+772,wp.pl,layout-differs,real,Wirtualna Polska - Wszystko co ważne - www.wp.pl,1.0,0.78622,169,140,89,3005,118.3,
+773,marriott.com,layout-differs,error-or-stub,Access Denied,1.0,0.0,1,1,1,5,20.6,
+774,viber.com,layout-differs,real,Home | Viber,0.9103,0.99825,4,3,2,444,82.5,
+775,lenovo.com,ladybird-timeout,real,"Offizielle Website von Lenovo | Notebooks, Desktop-PCs, Tablets, Monitore | Leno",0.6665,,,,,2057,,timeout: Navigation timed out
+776,cdnhwc1.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CERT_AUTHORITY_INVALID
+777,welt.de,layout-differs,real,"WELT - Aktuelle Nachrichten, News, Hintergründe &amp; Videos",1.0,0.9752,98,94,47,3950,114.7,
+778,crwdcntrl.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_HTTP_RESPONSE_CODE_FAILURE
+779,nintendo.com,snapshot-unfaithful,real,Offizielle Nintendo Deutschland-Seite,0.8502,0.96912,29,18,7,3298,50.7,
+780,netlify.app,layout-differs,real,Where apps come to life | Netlify,0.9255,0.99727,55,29,14,1317,76.8,
+781,unruly.co,layout-differs,real,Nexxen,1.0,1.0,3,3,1,1369,114.2,
+782,hihonorcloud.com,layout-differs,real,HONOR Developers | Create a new world of wisdom for everyone,1.0,1.0,1,1,1,237,26.6,
+783,zillow.com,harness-error,,,,,,,,,,"internal: CDPError('script error: {""exceptionId"": 1, ""text"": ""Uncaught"", ""lineNumber"": 16, ""columnNumber"": 10, ""scriptId"
+784,google.co.uk,layout-differs,real,Google,0.9885,0.99975,3,3,1,429,61.0,
+785,samsungosp.com,layout-differs,real,www.samsungosp.com,1.0,0.99522,2,2,1,37,19.7,
+786,adriver.ru,layout-differs,real,AdRiver — Система управления и аудита интернет-рекламы,0.9871,0.81816,3,3,3,182,52.9,
+787,steamstatic.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+788,fbsbx.com,layout-match,error-or-stub,Not Found,1.0,1.0,0,0,0,2,23.6,
+789,liadm.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+790,mckinsey.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_HTTP2_PROTOCOL_ERROR
+791,moloco.com,snapshot-unfaithful,real,AI-powered Performance Advertising at Global Scale | Moloco,0.89,0.3035,183,180,177,1030,77.6,
+792,shalltry.com,not-html,error-or-stub,,,,,,,,,main document is application/xml
+793,gpcloudservice.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+794,instructure.com,ladybird-timeout,real,"Instructure: Leading EdTech for K–12, Higher Ed &amp; Business",0.7391,,,,,2115,,timeout: Navigation timed out
+795,vtwenty.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+796,g.co,layout-differs,real,g.co,1.0,0.96625,1,1,1,21,24.3,
+797,cloudsink.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+798,prnewswire.com,layout-differs,real,"PR Newswire: press release distribution, targeting, monitoring and marketing | P",0.9684,0.99306,35,25,23,1993,49.0,
+799,recaptcha.net,layout-differs,error-or-stub,Error 404 (Not Found)!!1,1.0,0.39687,1,1,1,10,30.5,
+800,azure-devices.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+801,discordapp.com,layout-differs,real,Discord - Group Chat That’s All Fun &amp; Games,0.9973,1.0,12,6,6,1069,100.4,
+802,rakuten.com,layout-match,real,Rakuten: Shop. Get Cash Back. Repeat.,0.9787,1.0,0,0,0,46,46.2,
+803,imgur.com,snapshot-unfaithful,real,Imgur: The magic of the Internet,0.7151,1.0,0,0,0,7120,231.9,
+804,sc-cdn.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+805,33across.com,snapshot-unfaithful,error-or-stub,Just a moment...,0.3364,1.0,0,0,0,43,25.3,
+806,kleinanzeigen.de,snapshot-unfaithful,real,Kleinanzeigen – früher eBay Kleinanzeigen. Anzeigen gratis inserieren mit Kleina,0.706,0.98038,168,160,4,2178,154.2,
+807,erome.com,layout-differs,real,EroMe - Porn Video &amp; Photo Sharing,1.0,0.99808,4,3,2,44,11.9,
+808,pendo.io,layout-differs,real,Pendo | Product Context for Your Apps and AI Agents,0.9723,0.99986,139,12,11,1533,65.7,
+809,onlyfans.com,layout-match,error-or-stub,Just a moment...,0.9773,1.0,0,0,0,43,137.1,
+810,teads.tv,layout-match,error-or-stub,Teads.com,1.0,1.0,0,0,0,7,9.9,
+811,salesforceliveagent.com,layout-differs,error-or-stub,Access Denied,1.0,0.0,1,1,1,5,22.6,
+812,px-cloud.net,snapshot-unfaithful,error-or-stub,,0.0,0.0,1,1,1,3,26.1,
+813,a-mo.net,layout-match,error-or-stub,,1.0,1.0,0,0,0,3,17.1,
+814,disneyplus.com,layout-differs,real,"Watch new Originals, blockbusters and series - Disney+ Germany",0.9973,1.0,91,81,81,1780,180.5,
+815,nstld.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+816,livejournal.com,layout-differs,real,LiveJournal: Discover global communities of bloggers who share your unique passi,0.9935,0.98855,8,5,3,1226,39.9,
+817,cdnhwc2.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CERT_AUTHORITY_INVALID
+818,mixpanel.com,snapshot-unfaithful,error-or-stub,Product Intelligence Platform for the AI Era | Mixpanel,0.0,1.0,0,0,0,2,29.5,
+819,people.com,layout-differs,error-or-stub,Just a moment...,0.9524,1.0,1,1,1,20,32.8,
+820,r2zb9by05ne1mdf3-a.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+821,ameblo.jp,layout-differs,real,アメーバブログ（アメブロ）｜Amebaで無料ブログを始めよう,1.0,0.9982,6,5,4,736,102.1,
+822,adform.net,layout-differs,error-or-stub,403 Forbidden,1.0,0.0,1,1,1,6,15.9,
+823,adjust.com,snapshot-unfaithful,real,Accelerate your app’s growth with Adjust | Adjust,0.0,0.99923,31,31,16,2899,60.1,
+824,fiverr.com,harness-error,,,,,,,,,,"internal: CDPError('script error: {""exceptionId"": 1, ""text"": ""Uncaught"", ""lineNumber"": 16, ""columnNumber"": 10, ""scriptId"
+825,chess.com,layout-differs,real,Chess.com - Play Chess Online - Free Games,1.0,1.0,4,4,4,458,81.2,
+826,mhverifier.ru,layout-differs,error-or-stub,403 Forbidden,1.0,0.0,1,1,1,6,12.6,
+827,contentsquare.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+828,herokuapp.com,snapshot-unfaithful,error-or-stub,,0.0,0.0,1,1,1,3,11.4,
+829,www.gov.br,snapshot-unfaithful,real,GOV.BR,0.0693,1.0,2,2,1,5668,81.6,
+830,vivo.com.cn,layout-differs,real,"vivo Smartphones, Earphones, Wearables &amp; Accessories | vivo EU",1.0,1.0,12,12,12,915,85.0,
+831,pvp.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+832,focus.de,layout-differs,real,FOCUS online - Aktuelle Nachrichten,0.9959,0.80583,374,371,370,5785,62.5,
+833,digitaloceanspaces.com,layout-differs,real,AI-Native Cloud | DigitalOcean,0.9252,0.91913,139,38,37,1782,119.8,
+834,ad-tech.ru,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+835,usps.com,snapshot-unfaithful,real,Welcome | USPS,0.8597,0.99764,37,34,19,866,53.4,
+836,appspot.com,layout-differs,real,Google Cloud Platform,0.9627,1.0,2,2,2,155,53.8,
+837,me.com,layout-match,real,iCloud,1.0,1.0,0,0,0,66,17.3,
+838,allegro.pl,layout-match,error-or-stub,allegro.pl,1.0,1.0,0,0,0,3,15.1,
+839,turn.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+840,theverge.com,harness-error,,,,,,,,,,internal: CDPError('timeout waiting for Page.navigate')
+841,seznam.cz,ladybird-timeout,real,"Seznam – najdu tam, co neznám",0.7502,,,,,4923,,timeout: Navigation timed out
+842,ted.com,layout-differs,real,TED: Ideas change everything,0.9592,1.0,35,4,0,2021,265.6,
+843,frontiersin.org,layout-differs,real,Frontiers | Publisher of peer-reviewed articles in open access journals,0.9986,1.0,11,11,11,701,65.0,
+844,ngenix.net,layout-differs,real,"Облачные решения NGENIX под ваши задачи, бюджеты, отраслевые и регуляторные треб",0.9661,0.99979,22,17,14,2392,80.1,
+845,unpkg.com,layout-match,real,UNPKG — The CDN for everything on npm,0.9776,1.0,10,0,0,190,22.4,
+846,discogs.com,snapshot-unfaithful,error-or-stub,Just a moment...,0.3364,1.0,0,0,0,43,30.5,
+847,ebay.de,layout-match,error-or-stub,Error Page | eBay,1.0,1.0,0,0,0,15,13.8,
+848,google.com.br,layout-differs,real,Google,0.9886,1.0,2,2,1,432,52.0,
+849,usda.gov,layout-differs,error-or-stub,Access Denied,1.0,0.0,1,1,1,5,15.5,
+850,deloitte.com,layout-differs,real,Deloitte Deutschland | Together makes progress,0.9622,0.99872,6,6,6,2132,63.6,
+851,adgrx.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
+852,cpmstar.com,layout-differs,real,Maximize Ad Performance with SSP &amp; DSP Solutions | CPMStar,1.0,1.0,11,9,6,615,42.4,
+853,ssl-images-amazon.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+854,readthedocs.io,layout-differs,real,Full featured documentation deployment platform - Read the Docs,1.0,0.99582,6,6,5,405,49.1,
+855,dnse2.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+856,mobile.de,layout-differs,error-or-stub,Zugriff verweigert / Access denied,1.0,1.0,3,3,3,76,15.4,
+857,my.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+858,cmediahub.ru,layout-differs,error-or-stub,403 Forbidden,1.0,0.0,1,1,1,6,16.8,
+859,xvideos.com,layout-differs,real,Free Porn Videos - XVIDEOS.COM,1.0,0.7549,100,96,88,1164,49.3,
+860,mercadolivre.com.br,layout-match,error-or-stub,,1.0,1.0,0,0,0,14,36.5,
+861,pexels.com,snapshot-unfaithful,error-or-stub,Just a moment...,0.7604,1.0,0,0,0,32,21.4,
+862,nbcnews.com,harness-error,,,,,,,,,,internal: CDPError('timeout waiting for Runtime.evaluate')
+863,unrulymedia.com,layout-differs,real,Nexxen,1.0,1.0,3,3,1,922,87.6,
+864,academia.edu,snapshot-unfaithful,error-or-stub,Just a moment...,0.7664,1.0,0,0,0,43,46.7,
+865,flipkart.com,layout-differs,real,"Online Shopping Site for Mobiles, Electronics, Furniture, Grocery, Lifestyle, Bo",0.9972,0.91729,74,72,70,1750,92.1,
+866,ahacdn.me,layout-match,error-or-stub,,1.0,1.0,0,0,0,2,13.0,
+867,zoom.com,snapshot-unfaithful,real,One platform to connect | Zoom,0.0342,1.0,39,26,14,1252,103.9,
+868,worldbank.org,layout-differs,real,"World Bank Group - International Development, Poverty and Sustainability",0.9639,0.86875,72,72,47,1814,47.4,
+869,onetag-sys.com,layout-differs,error-or-stub,OneTag Advertising System,1.0,0.97948,1,1,1,11,16.7,
+870,agoda.com,layout-differs,real,Agoda Official Site | Free Cancellation &amp; Booking Deals | Over 2 Million Hot,0.9985,0.92151,42,37,23,1335,61.7,
+871,myspace.com,layout-differs,real,Featured Content on Myspace,0.9914,0.67459,16,16,7,2887,78.3,
+872,bankofamerica.com,layout-differs,error-or-stub,Access Denied,1.0,0.0,1,1,1,5,15.6,
+873,poki.com,ladybird-timeout,real,Free Online Games at Poki - Play Now!,0.9701,,,,,2270,,timeout: Navigation timed out
+874,otto.de,snapshot-unfaithful,real,"OTTO - Mode, Möbel &amp; Technik » Zum Online-Shop",0.0,0.99216,61,61,59,3587,152.1,
+875,ebay.co.uk,layout-match,error-or-stub,Error Page | eBay,1.0,1.0,0,0,0,15,19.5,
+876,netflix.net,layout-differs,real,"Netflix - Watch TV Shows Online, Watch Movies Online",0.9933,0.9919,12,6,0,665,73.8,
+877,imgsmail.ru,ladybird-timeout,real,"Mail: Почта, Облако, Календарь, Заметки, Покупки — сервисы для работы и жизни",0.8636,,,,,4690,,timeout: Navigation timed out
+878,biblegateway.com,layout-differs,real,BibleGateway.com: A searchable online Bible in over 150 versions and 50 language,0.9829,0.99963,3,3,0,1417,29.8,
+879,amazon.com.br,snapshot-unfaithful,real,"Amazon.com.br | Tudo pra você, de A a Z.",0.0,0.63531,31,35,28,609,61.3,
+880,figma.com,snapshot-unfaithful,real,"Figma: The collaborative canvas for design, code, and AI",0.7391,0.99971,62,1,0,1046,125.2,
+881,uk.com,layout-match,real,UK.COM | A Powerful Domain for the United Kingdom,1.0,1.0,7,0,0,630,44.0,
+882,company-target.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+883,parklogic.com,snapshot-unfaithful,real,ParkLogic,0.101,1.0,15,15,15,584,27.3,
+884,classlink.com,ladybird-timeout,real,ClassLink | Identity &amp; Access Management for Education,1.0,,,,,1257,,timeout: Navigation timed out
+885,2gis.com,snapshot-unfaithful,error-or-stub,2GIS Captcha,0.4553,1.0,0,0,0,25,29.2,
+886,msftauth.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+887,epa.gov,snapshot-unfaithful,real,U.S. Environmental Protection Agency | US EPA,0.799,1.0,8,5,2,479,77.8,
+888,smilewanted.com,ladybird-timeout,real,Smile Wanted – Supply Intelligence,0.797,,,,,1341,,timeout: Navigation timed out
+889,wyzecam.com,layout-differs,real,Wyze | Smart Home Security Cameras &amp; Devices,0.9272,0.96978,39,25,23,2026,58.5,
+890,fwmrm.net,layout-differs,real,Direct Connections to Streaming Video Inventory | FreeWheel,0.9961,0.99663,106,106,105,962,62.8,
+891,appcenter.ms,ladybird-timeout,real,"Visual Studio App Center | iOS, Android, Xamarin &amp; React Native",0.9864,,,,,105,,timeout: Navigation timed out
+892,themoviedb.org,layout-differs,real,The Movie Database (TMDB),0.9797,0.98748,8,6,4,2506,23.6,
+893,akamaitech.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+894,allaboutcookies.org,harness-error,,,,,,,,,,internal: CDPError('timeout waiting for Page.captureSnapshot')
+895,no-ip.com,layout-differs,real,No-IP | Smarter DNS Starts Here,0.9992,0.99343,32,32,29,1325,25.4,
+896,networkadvertising.org,layout-differs,real,Home - The NAI: Network Advertising Initiative,1.0,0.99981,10,2,1,1009,72.0,
+897,porkbun.com,layout-match,error-or-stub,,1.0,1.0,0,0,0,2,10.7,
+898,lg.com,layout-differs,error-or-stub,Access Denied,1.0,0.0,1,1,1,5,10.3,
+899,pornhub.com,snapshot-unfaithful,real,"Free Porn Videos &amp; Sex Movies - Porno, XXX, Porn Tube | Pornhub",0.8942,0.45018,152,23,21,3569,69.4,
+900,amazonalexa.com,snapshot-unfaithful,real,"Meet Alexa+: Echo Devices, Smart Home &amp; AI Everywhere | Amazon",0.0,0.98346,46,57,17,1720,121.9,
+901,spamhaus.org,layout-differs,real,Strengthening trust and safety across the internet | Spamhaus,0.9841,0.99237,16,5,3,871,39.7,
+902,coupang.com,layout-differs,error-or-stub,Access Denied,1.0,0.0,1,1,1,5,9.2,
+903,qualtrics.com,snapshot-unfaithful,real,Qualtrics XM AI: The Future of Experience Management - Qualtrics,0.4841,0.84416,125,125,60,3746,49.6,
+904,paramountplus.com,snapshot-unfaithful,real,Paramount+ Deutschland | Filme &amp; TV-Serien online anschauen,0.8333,0.99981,19,19,17,380,54.7,
+905,disqus.com,layout-differs,real,#1 in audience engagement and community growth | Disqus,0.9892,0.98632,4,4,2,367,29.4,
+906,seedtag.com,snapshot-unfaithful,real,Seedtag | Where Context Becomes Intelligence,0.0,0.50637,50,29,6,1877,49.4,
+907,flashtalking.com,layout-differs,real,"The premier global independent, omnichannel advertising platform | Innovid",0.9974,0.99837,42,41,9,1160,74.3,
+908,nexusmods.com,snapshot-unfaithful,error-or-stub,Just a moment...,0.7604,1.0,0,0,0,32,18.7,
+909,princeton.edu,snapshot-unfaithful,error-or-stub,Just a moment...,0.7604,1.0,0,0,0,32,30.5,
+910,hbr.org,layout-differs,real,Harvard Business Review - Ideas and Advice for Leaders,1.0,0.99922,35,6,4,6317,52.8,
+911,docker.io,layout-differs,real,Docker | Secure Sandboxes for AI Agents,0.9943,0.9994,125,20,7,1357,45.4,
+912,latimes.com,snapshot-unfaithful,error-or-stub,,0.0,0.0,1,1,1,3,17.9,
+913,tiktokw.us,snapshot-unfaithful,real,TikTok - Make Your Day,0.8783,0.99968,1,1,0,263,59.3,
+914,jetbrains.com,snapshot-unfaithful,real,JetBrains: Essential tools for software developers and teams,0.4266,0.99885,33,27,23,2462,76.5,
+915,everesttech.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_CERT_COMMON_NAME_INVALID
+916,bund.de,snapshot-unfaithful,error-or-stub,Bundesportal | start page,0.0,1.0,4,4,4,7,27.6,
+917,note.com,layout-match,real,note ――つくる、つながる、とどける。,0.9995,1.0,0,0,0,1850,57.4,
+918,vivoglobal.com,layout-match,error-or-stub,维沃移动通信有限公司,1.0,1.0,0,0,0,16,17.5,
+919,privacy-mgmt.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+920,cootlogix.com,layout-differs,real,Reconnect Your Domain | Wix.com,1.0,0.48835,22,22,20,75,20.5,
+921,volcgslb.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+922,corriere.it,ladybird-timeout,real,Corriere della Sera: News e Ultime notizie in tempo reale da Italia e Mondo,0.4808,,,,,6644,,timeout: Navigation timed out
+923,patreon.com,layout-differs,real,Home | Patreon,0.9971,1.0,81,78,78,2783,161.4,
+924,state.gov,layout-differs,error-or-stub,Technical Difficulties,1.0,1.0,2,2,1,10,30.4,
+925,character.ai,layout-differs,error-or-stub,Attention Required! | Cloudflare,1.0,0.99077,1,1,1,33,22.7,
+926,repubblica.it,ladybird-timeout,real,"la Repubblica - Ultime notizie di Cronaca, Politica, Economia, Sport, Esteri",0.9779,,,,,3877,,timeout: Navigation timed out
+927,go-mpulse.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+928,cloudflarestorage.com,layout-differs,real,cloudflarestorage.com | 522: Connection timed out,1.0,0.20206,1,1,1,62,38.3,
+929,pbs.org,layout-differs,real,PBS: Public Broadcasting Service,0.9982,0.97415,24,14,13,564,92.9,
+930,mayoclinic.org,layout-differs,error-or-stub,Access Denied,1.0,0.0,1,1,1,5,24.6,
+931,eu-1-id5-sync.com,layout-differs,real,eu-1-id5-sync.com | 522: Connection timed out,1.0,0.20249,1,1,1,62,41.5,
+932,genius.com,snapshot-unfaithful,error-or-stub,Just a moment...,0.719,1.0,0,0,0,28,25.7,
+933,onet.pl,ladybird-timeout,real,Onet – Jesteś na bieżąco,0.6452,,,,,1497,,timeout: Navigation timed out
+934,pikabu.ru,layout-differs,real,������� � ����� ���������� � ����������� ����� | ������,0.9822,0.97174,235,222,173,3498,206.0,
+935,ctecdn.cn,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+936,chaturbate.com,ladybird-timeout,real,"Chaturbate - Free Adult Webcams, Live Sex, Free Sex Chat, Exhibitionist &amp; Po",0.9803,,,,,3719,,timeout: Navigation timed out
+937,mozilla.net,snapshot-unfaithful,real,"Mozilla - Internet for people, not profit (US)",0.119,0.98024,16,15,15,953,36.3,
+938,app-ads-services.com,layout-differs,real,Google,0.9886,1.0,2,2,1,432,29.1,
+939,youku.com,layout-differs,real,优酷-热门独播剧集综艺电影在线观看-为好内容全力以赴,1.0,0.99963,2,2,1,1447,87.3,
+940,leiniao.com,snapshot-unfaithful,real,FFALCON,0.1202,1.0,1,0,0,36,51.1,
+941,curseforge.com,snapshot-unfaithful,error-or-stub,Just a moment...,0.7604,1.0,0,0,0,32,26.6,
+942,huffpost.com,layout-differs,real,"HuffPost - Breaking News, Politics, Entertainment &amp; Opinion",1.0,0.99895,161,157,128,3313,138.1,
+943,twilio.com,layout-differs,real,"Conversational AI and APIs for SMS, Email, Voice | Twilio",0.9909,0.99875,76,52,44,4509,122.9,
+944,tailscale.com,layout-differs,real,"Tailscale | Secure Connectivity for AI, IoT &amp; Multi-Cloud",0.9994,0.99969,64,18,5,1588,57.2,
+945,mercadolibre.com.ar,layout-match,error-or-stub,,1.0,1.0,0,0,0,14,12.6,
+946,pimpbunny.com,layout-match,error-or-stub,Establishing a secure connection ...,1.0,1.0,0,0,0,9,17.2,
+947,amazon.com.au,snapshot-unfaithful,real,Server Busy,0.88,1.0,0,0,0,22,14.8,
+948,mynetname.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+949,lowes.com,layout-differs,error-or-stub,Access Denied,1.0,0.0,1,1,1,5,12.1,
+950,a-msedge.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+951,hm.com,layout-differs,error-or-stub,Access Denied,1.0,0.0,1,1,1,5,20.1,
+952,odoo.com,layout-differs,error-or-stub,,1.0,0.0,1,1,1,3,12.0,
+953,wswebcdn.com,crawl-failed,,,,,,,,,,crawl failed: timeout waiting for Page.navigate
+954,washington.edu,snapshot-unfaithful,real,UW Homepage – University of Washington,0.0,0.99983,6,6,4,1080,94.9,
+955,change.org,layout-differs,real,Deine Plattform für Petitionen · Change.org,1.0,0.9967,7,7,7,706,103.3,
+956,office365.us,snapshot-unfaithful,real,Sign in to your account,0.7805,1.0,0,0,0,64,116.9,
+957,xhamster46.desi,layout-differs,real,Free Porn Videos &amp; XXX Movies - Sex Videos Tube,0.9902,0.99909,7,6,2,2095,91.0,
+958,max.com,layout-differs,error-or-stub,Access Denied,1.0,0.0,1,1,1,5,21.8,
+959,caixa.gov.br,snapshot-unfaithful,real,Caixa - Vem Realizar,0.5959,1.0,17,17,16,1432,76.6,
+960,thenai.org,layout-differs,real,Home - The NAI: Network Advertising Initiative,1.0,0.99981,10,2,1,1009,89.5,
+961,clever.com,render-unstable,real,Clever,0.999,0.94896,,,,1116,72.9,
+962,yieldmo.com,ladybird-timeout,real,Yieldmo | Programmatic Supply Curation &amp; Predictive Creative,0.8413,,,,,2202,,timeout: Navigation timed out
+963,revenuecat.com,layout-match,real,Build and Grow Your App Business | RevenueCat,0.999,1.0,0,0,0,968,144.2,
+964,xnxx.com,layout-differs,real,"Free Porn, Sex, Tube Videos, XXX Pics, Pussy in Porno Movies - XNXX.COM",1.0,0.50498,22,20,14,2318,55.8,
+965,hilton.com,layout-match,error-or-stub,,1.0,1.0,0,0,0,2,24.2,
+966,ancestry.com,snapshot-unfaithful,error-or-stub,Just a moment...,0.6327,1.0,1,1,1,45,35.7,
+967,kwcdn.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+968,usgovtrafficmanager.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+969,btloader.com,snapshot-unfaithful,error-or-stub,,0.0,0.0,1,1,1,3,17.1,
+970,sofascore.com,ladybird-timeout,real,"Football Live Scores, Fixtures &amp; Odds | Sofascore | Championship League, Pre",0.9653,,,,,12284,,timeout: Navigation timed out
+971,jd.com,layout-match,real,京东全球版-专业的综合网上购物商城,0.9832,1.0,6,0,0,560,61.8,
+972,blizzard.com,snapshot-unfaithful,real,Blizzard Entertainment,0.0172,1.0,121,121,121,1263,65.2,
+973,amemv.com,layout-match,error-or-stub,验证码中间页,1.0,1.0,0,0,0,10,52.1,
+974,presage.io,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+975,inkuai.com,layout-differs,real,北京一笑科技发展有限公司,1.0,1.0,1,1,0,81,25.7,
+976,flightradar24.com,snapshot-unfaithful,error-or-stub,Just a moment...,0.3364,1.0,0,0,0,43,28.4,
+977,perplexity.ai,layout-differs,real,Perplexity,0.9346,0.94158,48,40,22,441,94.2,
+978,ecosia.org,snapshot-unfaithful,error-or-stub,Just a moment...,0.6696,1.0,0,0,0,22,27.8,
+979,n-tv.de,layout-differs,real,"Nachrichten, aktuelle Schlagzeilen und Videos - n-tv.de",1.0,1.0,48,48,47,4727,80.8,
+980,ys7.com,ladybird-timeout,real,萤石商城-智能家居-摄像机-视频锁-智能机器人-萤石云服务-萤石网站,0.5837,,,,,1407,,timeout: Navigation timed out
+981,opera-api.com,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+982,docomo.ne.jp,snapshot-unfaithful,error-or-stub,,0.0,0.0,1,1,1,3,15.2,
+983,huggingface.co,ladybird-timeout,real,Hugging Face – The AI community building the future.,1.0,,,,,986,,timeout: Navigation timed out
+984,mailchi.mp,snapshot-unfaithful,real,"Die E-Mail-Marketing-Plattform, jetzt mit SMS | Mailchimp",0.4417,0.61463,85,85,82,1907,108.1,
+985,threema.ch,layout-differs,real,Threema – Secure Communication For Individuals and Companies,1.0,1.0,31,25,24,1445,68.7,
+986,costco.com,layout-differs,real,Welcome to Costco Wholesale,0.9814,1.0,7,7,7,1577,89.5,
+987,att.net,layout-match,real,Ihre Datenschutzeinstellungen,0.9342,1.0,0,0,0,71,30.4,
+988,oecd.org,layout-match,error-or-stub,Just a moment...,0.9773,1.0,0,0,0,43,26.0,
+989,playrix.com,snapshot-unfaithful,real,Playrix,0.8848,1.0,1,0,0,361,21.9,
+990,pandora.com,layout-match,real,Pandora,1.0,1.0,0,0,0,27,20.2,
+991,heytapmobi.com,layout-match,real,广东欢太科技有限公司,1.0,1.0,0,0,0,37,18.5,
+992,playfabapi.com,layout-match,error-or-stub,,1.0,1.0,0,0,0,2,9.3,
+993,konami.net,crawl-failed,,,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
+994,kwai.com,layout-differs,real,Make Everyone Shine,1.0,0.96253,22,17,8,403,50.7,
+995,quizlet.com,snapshot-unfaithful,error-or-stub,Just a moment...,0.771,1.0,0,0,0,26,14.7,
+996,xing.com,snapshot-unfaithful,real,XING,0.0067,0.99826,12,5,1,2044,82.9,
+997,pixiv.net,snapshot-unfaithful,error-or-stub,Just a moment...,0.7604,1.0,0,0,0,32,41.0,
+998,apple-cloudkit.com,crawl-failed,,,,,,,,,,crawl failed: timeout waiting for Page.navigate
+999,xiaohongshu.com,snapshot-unfaithful,real,rednote (小红书) - global lifestyle hub,0.0,0.99246,40,40,8,589,155.2,
+1000,sendgrid.net,layout-differs,error-or-stub,404 Not Found,1.0,0.0,1,1,1,6,24.2,

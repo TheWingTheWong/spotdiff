@@ -13,6 +13,13 @@ from pathlib import Path
 
 R = Path(__file__).resolve().parent.parent / "results"
 
+# README themes -> the repros that show them (from the audit)
+THEMES = {
+    "curve-bbox": ["k461149e48b", "kc70847f5e3", "ke05fd5b240", "kc2133abbee", "ke5cbceca7f"],
+    "stroke-bbox": ["kdf638ecc89", "k5bd30066cd"],
+    "ellipsis": ["k110151de6c", "kc49bfe3f7e", "kad9d2bd253"],
+}
+
 
 def main() -> int:
     s = json.loads((R / "summary.json").read_text())
@@ -20,12 +27,20 @@ def main() -> int:
     audit = list(csv.DictReader((R / "audit.csv").open()))
     sites = list(csv.DictReader((R / "sites.csv").open()))
     compared = {r["domain"] for r in sites if r["bucket"] in ("layout-match", "layout-differs")}
+    real = {r["domain"] for r in sites if r["domain"] in compared and r["page_kind"] == "real"}
+
+    def brand(d: str) -> str:
+        """google.co.uk, google.com.br and google.com count once."""
+        p = d.split(".")
+        if len(p) >= 3 and len(p[-1]) == 2 and len(p[-2]) <= 3:
+            return p[-3]
+        return p[-2] if len(p) >= 2 else d
 
     groups: dict[str, list[dict]] = {}
     for e in items:
         groups.setdefault(e["group"], []).append(e)
     gvote = {g: Counter(e.get("vote") for e in m).most_common(1)[0][0] for g, m in groups.items()}
-    gsites = {g: sorted({x for e in m for x in e["sites"]} & compared) for g, m in groups.items()}
+    gsites = {g: sorted({brand(x) for e in m for x in e["sites"] if x in real}) for g, m in groups.items()}
 
     print(f"compared {s['comparable']}  match {s['layout_match']} ({100 * s['layout_match_share']:.1f}%)")
     for t, r in s["sensitivity"].items():
@@ -44,7 +59,10 @@ def main() -> int:
     print(f"  median bytes {statistics.median(e['final_bytes'] for e in items):.0f} "
           f"(from {statistics.median(e['initial_bytes'] for e in items) / 1000:.0f} KB)")
     print(f"  pixel-visible {dict(Counter((e.get('page_pixels') or {}).get('visible') for e in items))}")
-    print("largest groups (compared sites):")
+    rp = s["real_pages"]
+    print(f"real pages {rp['match']}/{rp['sites']} = {100 * rp['share']:.1f}%  (excluded error/stub {rp['excluded_error_or_stub']})"
+          f"  >=50: {rp['min_elements_50']}  >=100: {rp['min_elements_100']}")
+    print("largest groups (real compared pages, mirror domains merged):")
     for g in sorted(groups, key=lambda g: -len(gsites[g]))[:12]:
         e = groups[g][0]
         print(f"  {g} {len(gsites[g]):4d} sites  {gvote[g]:14s} <{e['tag']}> {e['symptom']['axis']} "
@@ -53,6 +71,8 @@ def main() -> int:
     by_id = {e["id"]: e for e in items}
     lb_bug = {by_id[r["repro"]]["group"] for r in audit if r["repro"] in ids and r["label"] == "ladybird-bug"}
     lb_only = {e["group"] for e in items if e["group"] in lb_bug and e.get("vote") == "ladybird-only"}
+    for name, ks in THEMES.items():
+        print(f"  theme {name}: {len({brand(x) for k in ks if k in by_id for x in by_id[k]['sites'] if x in real})} real sites")
     print(f"distinct groups that look like Ladybird bugs {len(lb_bug)}; of those with a Ladybird-only vote {len(lb_only)}")
     votes = json.loads((R / "votes.json").read_text())
     dirs = {p.name for p in (R / "repros").iterdir() if p.is_dir()}

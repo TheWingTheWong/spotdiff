@@ -220,7 +220,7 @@ def reduce_all(run: Path, out: Path, seconds: float = 1200, max_clusters: int | 
                 continue
             tried = []
             # try up to 3 members: a difference can vanish when the page is replayed again
-            for m in sorted(members, key=lambda m: m is not choose_representative(members))[:3]:
+            for m in sorted(members, key=lambda m: m is not choose_representative(members))[:2]:
                 try:
                     info = reduce_site_root(run / "sites" / m["site"], m["index"], d, ce, le, server,
                                             seconds=seconds)

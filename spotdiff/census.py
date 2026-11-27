@@ -209,3 +209,50 @@ def run(sites: list[str], run_dir: Path, control_first: int = 0, limit: int | No
                 x.close()
             except Exception:
                 pass
+
+
+def extra_control(run_dir: Path, n: int, log=print) -> list[dict]:
+    """Noise floor on more sites: render each stored snapshot twice per engine and compare.
+    Picks compared sites (by rank) that had no control in the census. Appends to control.json."""
+    import gzip as _gzip
+
+    from .snapshot import parse_mhtml
+
+    path = run_dir / "control.json"
+    done = json.loads(path.read_text()) if path.exists() else []
+    have = {c["site"] for c in done}
+    cands = []
+    for vf in sorted((run_dir / "sites").glob("*/verdict.json")):
+        v = json.loads(vf.read_text())
+        if v.get("bucket") in ("layout-match", "layout-differs") and "control" not in v \
+                and v["site"] not in have and v.get("rank", 10**9) <= 1000:
+            cands.append(v)
+    cands.sort(key=lambda v: v["rank"])
+    (ce, le), server = start_engines(), ReplayServer()
+    try:
+        for v in cands[:n]:
+            d = run_dir / "sites" / v["site"]
+            with _gzip.open(d / "snapshot.mhtml.gz", "rt", encoding="utf-8", errors="surrogateescape") as f:
+                snap = parse_mhtml(f.read())
+            server.snapshots.clear()
+            server._cache.clear()
+            url = server.add_snapshot(v["site"], snap)
+            gs = {}
+            for name, eng in (("chrome", ce), ("ladybird", le)):
+                eng.load(url, settle=0.3)
+                g1 = eng.geometry()
+                eng.load(url, settle=0.3)
+                g2 = eng.geometry()
+                c = compare(g1, g2, TOL)
+                gs[f"{name}_vs_{name}"] = {"comparable": c.comparable, "roots": len(c.roots),
+                                           "match_share": round(c.match_share, 5)}
+            done.append({"site": v["site"], "rank": v["rank"], **gs})
+            path.write_text(json.dumps(done, indent=1))
+            log(f"{v['rank']:5d} {v['site']:30s} {gs}")
+    finally:
+        for x in (ce, le, server):
+            try:
+                x.close()
+            except Exception:
+                pass
+    return done

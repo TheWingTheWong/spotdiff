@@ -14,29 +14,30 @@
  "domains": 1000,
  "sites_attempted": 1000,
  "missing": 0,
- "population": 724,
+ "crawl_failed": 270,
+ "population": 730,
  "buckets": {
+  "layout-match": 107,
+  "layout-differs": 351,
+  "snapshot-unfaithful": 218,
+  "dom-differs": 8,
   "render-unstable": 2,
-  "snapshot-unfaithful": 226,
-  "ladybird-crash": 0,
   "ladybird-timeout": 38,
-  "dom-differs": 0,
-  "layout-match": 108,
-  "layout-differs": 350
+  "ladybird-crash": 0,
+  "harness-error": 6
  },
- "crawl_failed": 276,
  "comparable": 458,
- "layout_match": 108,
- "layout_match_share": 0.2358,
+ "layout_match": 107,
+ "layout_match_share": 0.2336,
+ "definition": "layout-match = no root box difference larger than the tolerance (2 px) outside UA-styled elements (UA_TAGS), after fonts are normalised",
  "fidelity_min": 0.9,
  "tolerance_px": 2.0,
- "match_share_min": 0.99,
- "median_match_share_of_differing": 0.9924,
- "median_author_roots_of_differing": 7.0,
+ "median_match_share_of_differing": 0.9925,
  "control": {
   "sites": 39,
-  "chrome_vs_chrome_exact": 39,
-  "ladybird_vs_ladybird_exact": 39
+  "tolerance_px": 2.0,
+  "chrome_vs_chrome_no_difference": 39,
+  "ladybird_vs_ladybird_no_difference": 39
  },
  "sensitivity": {
   "1.0": {
@@ -75,28 +76,28 @@
  "fidelity_sensitivity": {
   "0.0": {
    "comparable": 676,
-   "match": 160,
-   "share": 0.2367
+   "match": 157,
+   "share": 0.2322
   },
   "0.8": {
    "comparable": 501,
-   "match": 113,
-   "share": 0.2255
+   "match": 112,
+   "share": 0.2236
   },
   "0.9": {
    "comparable": 458,
-   "match": 108,
-   "share": 0.2358
+   "match": 107,
+   "share": 0.2336
   },
   "0.95": {
    "comparable": 429,
-   "match": 103,
-   "share": 0.2401
+   "match": 102,
+   "share": 0.2378
   },
   "0.99": {
    "comparable": 351,
-   "match": 89,
-   "share": 0.2536
+   "match": 88,
+   "share": 0.2507
   }
  },
  "ua_baseline": {
@@ -540,89 +541,5 @@
    "differs": false,
    "kind": "none"
   }
- },
- "visually_equivalent": 147,
- "visually_equivalent_share": 0.321,
- "author_root_tags": [
-  [
-   "span",
-   360
-  ],
-  [
-   "path",
-   317
-  ],
-  [
-   "a",
-   281
-  ],
-  [
-   "source",
-   261
-  ],
-  [
-   "div",
-   195
-  ],
-  [
-   "br",
-   186
-  ],
-  [
-   "use",
-   144
-  ],
-  [
-   "img",
-   51
-  ],
-  [
-   "li",
-   43
-  ],
-  [
-   "p",
-   42
-  ],
-  [
-   "ul",
-   40
-  ],
-  [
-   "body",
-   36
-  ],
-  [
-   "svg",
-   34
-  ],
-  [
-   "h3",
-   26
-  ],
-  [
-   "h2",
-   23
-  ],
-  [
-   "b",
-   15
-  ],
-  [
-   "g",
-   14
-  ],
-  [
-   "strong",
-   13
-  ],
-  [
-   "label",
-   12
-  ],
-  [
-   "gu-island",
-   12
-  ]
- ]
+ }
 }

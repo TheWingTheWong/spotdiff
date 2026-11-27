@@ -78,20 +78,21 @@ def cmd_report(a) -> int:
          ("Snapshot not faithful", b["snapshot-unfaithful"], "excluded"),
          ("Layout never settled", b["render-unstable"], "excluded"),
          ("Parsers built different DOMs", b["dom-differs"], ""),
-         ("Ladybird crashed", b["ladybird-crash"], ""),
-         ("Ladybird timed out", b["ladybird-timeout"], "")],
+         ("Ladybird timed out (or a content process hung)", b["ladybird-timeout"], ""),
+         ("Harness error after a retry", b["harness-error"], "excluded")],
         f"{s['population']} of the Tranco top {s['domains']:,} domains serve a page; each frozen and rendered in both engines",
         f"Ladybird {s['meta'].get('ladybird', '?')} vs {s['meta'].get('chrome', '?')}; boxes compared within "
         f"{s['tolerance_px']:g} px, fonts normalised"))
-    shares = [v["match_share"] for v in report.load_verdicts(run)
-              if v.get("bucket") in ("layout-match", "layout-differs") and v.get("rank", 10**9) <= a.top]
+    import csv
+    rows = list(csv.DictReader((out / "sites.csv").open()))
+    shares = [float(r["match_share"]) for r in rows if r["bucket"] in ("layout-match", "layout-differs")]
     (out / "match-share.svg").write_text(charts.histogram(
         shares, [0, 0.5, 0.8, 0.9, 0.95, 0.98, 0.99, 0.999, 1.0001],
         "How much of each page lands in the same place",
         "Share of the first three screens covered by boxes that match Chrome within 2 px, per site",
         "matching area"))
     print(json.dumps({k: s[k] for k in ("population", "buckets", "comparable", "layout_match",
-                                        "layout_match_share", "visually_equivalent_share", "control")},
+                                        "layout_match_share", "control")},
                      indent=1))
     return 0
 
@@ -153,6 +154,13 @@ def cmd_site(a) -> int:
     return 0
 
 
+def cmd_control(a) -> int:
+    from . import census
+
+    census.extra_control(Path(a.run), a.sites, log=lambda m: print(m, flush=True))
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(prog="spotdiff", description=__doc__)
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -192,6 +200,10 @@ def main(argv: list[str] | None = None) -> int:
     ex.add_argument("--out", default="results")
     ex.add_argument("--votes", default="results/votes.json")
     ex.set_defaults(fn=cmd_export)
+    co = sub.add_parser("control", help="noise floor: render stored snapshots twice per engine")
+    co.add_argument("--run", default="runs/census")
+    co.add_argument("--sites", type=int, default=20)
+    co.set_defaults(fn=cmd_control)
     st = sub.add_parser("site", help="build the gallery page from results/")
     st.add_argument("--results", default="results")
     st.add_argument("--out", default="site")

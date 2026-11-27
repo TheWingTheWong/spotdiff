@@ -62,7 +62,8 @@ def cmd_reduce_all(a) -> int:
 
     reduce_all(Path(a.run), Path(a.out or Path(a.run) / "repros"), seconds=a.seconds,
                max_clusters=a.limit, min_sites=a.min_sites, log=lambda m: print(m, flush=True),
-               shard=tuple(int(x) for x in a.shard.split("/")))
+               shard=tuple(int(x) for x in a.shard.split("/")),
+               only=set(a.only.split(",")) if a.only else None)
     return 0
 
 
@@ -197,6 +198,7 @@ def main(argv: list[str] | None = None) -> int:
     r.add_argument("--limit", type=int, default=None, help="reduce at most N clusters this time")
     r.add_argument("--min-sites", type=int, default=1, help="skip clusters seen on fewer sites")
     r.add_argument("--shard", default="0/1", help="k/n: reduce every n-th cluster starting at k")
+    r.add_argument("--only", default="", help="comma-separated cluster ids (k...) to (re)reduce")
     r.set_defaults(fn=cmd_reduce_all)
     rp = sub.add_parser("report", help="summary.json and charts from a census run")
     rp.add_argument("--run", default="runs/census")

@@ -192,7 +192,8 @@ def reduce_site_root(site_dir: Path, root_index: int, out_dir: Path, chrome, lad
 
 
 def reduce_all(run: Path, out: Path, seconds: float = 1200, max_clusters: int | None = None,
-               min_sites: int = 1, log=print, shard: tuple[int, int] = (0, 1)) -> None:
+               min_sites: int = 1, log=print, shard: tuple[int, int] = (0, 1),
+               only: set[str] | None = None) -> None:
     """Reduce one representative per pre-cluster, biggest clusters first. Resumable."""
     from .cluster import choose_representative, collect
     from .engines import ChromeEngine, LadybirdEngine, start_engines
@@ -215,6 +216,8 @@ def reduce_all(run: Path, out: Path, seconds: float = 1200, max_clusters: int | 
             if ci % shard[1] != shard[0]:
                 continue
             d = out / ("k" + hashlib.sha1(key.encode()).hexdigest()[:10])
+            if only is not None and d.name not in only:
+                continue
             if (d / "result.json").exists():
                 # already reduced: refresh the member list (the census may have grown since)
                 prev = json.loads((d / "result.json").read_text())

@@ -1,0 +1,148 @@
+{
+ "site": "cloudflarestorage.com",
+ "root": 5,
+ "symptom": {
+  "axis": "height",
+  "sign": -1,
+  "delta": -3.5,
+  "tag": "html:h1"
+ },
+ "tag": "h1",
+ "site_shots": {
+  "chrome": {
+   "scroll_y": 0,
+   "box": [
+    160,
+    40,
+    952,
+    230
+   ]
+  },
+  "ladybird": {
+   "scroll_y": 0,
+   "box": [
+    160,
+    40,
+    952,
+    226.5
+   ]
+  }
+ },
+ "status": "reduced",
+ "initial_bytes": 18556,
+ "final_bytes": 1152,
+ "oracle_calls": 101,
+ "seconds": 206.5,
+ "lb_failures": 0,
+ "passes": [
+  {
+   "pass": "css-prune",
+   "changed": 30,
+   "bytes": 14106
+  },
+  {
+   "pass": "skeleton",
+   "changed": 19,
+   "bytes": 8411,
+   "calls": 2,
+   "t": 7.6
+  },
+  {
+   "pass": "css-rules",
+   "changed": 106,
+   "bytes": 2057,
+   "calls": 39,
+   "t": 81.5
+  },
+  {
+   "pass": "dom",
+   "changed": 15,
+   "bytes": 1634,
+   "calls": 6,
+   "t": 93.1
+  },
+  {
+   "pass": "declarations",
+   "changed": 9,
+   "bytes": 1415,
+   "calls": 26,
+   "t": 140.3
+  },
+  {
+   "pass": "attributes",
+   "changed": 20,
+   "bytes": 1191,
+   "calls": 12,
+   "t": 161.7
+  },
+  {
+   "pass": "unwrap",
+   "changed": 3,
+   "bytes": 1152,
+   "calls": 4,
+   "t": 169.3
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 1152,
+   "calls": 0,
+   "t": 169.3
+  },
+  {
+   "pass": "css-rules",
+   "changed": 1,
+   "bytes": 1152,
+   "calls": 3,
+   "t": 174.5
+  },
+  {
+   "pass": "dom",
+   "changed": 0,
+   "bytes": 1152,
+   "calls": 0,
+   "t": 174.5
+  },
+  {
+   "pass": "declarations",
+   "changed": 0,
+   "bytes": 1152,
+   "calls": 3,
+   "t": 178.9
+  },
+  {
+   "pass": "attributes",
+   "changed": 0,
+   "bytes": 1152,
+   "calls": 3,
+   "t": 183.5
+  },
+  {
+   "pass": "unwrap",
+   "changed": 0,
+   "bytes": 1152,
+   "calls": 0,
+   "t": 183.5
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 1152,
+   "calls": 0,
+   "t": 183.5
+  }
+ ],
+ "verified": true,
+ "chrome": [
+  8,
+  40.1875,
+  1264,
+  66.46875
+ ],
+ "ladybird": [
+  8,
+  40.1875,
+  1264,
+  63
+ ]
+}

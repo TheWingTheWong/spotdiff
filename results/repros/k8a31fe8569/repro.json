@@ -1,10 +1,11 @@
 {
- "site": "onelink.me",
+ "site": "appsflyer.com",
  "root": 173,
  "symptom": {
   "axis": "height",
   "sign": 1,
-  "delta": 21.71
+  "delta": 21.71,
+  "tag": "html:div"
  },
  "tag": "div",
  "site_shots": {
@@ -28,78 +29,78 @@
   }
  },
  "status": "partial",
- "initial_bytes": 1942954,
- "final_bytes": 2134,
- "oracle_calls": 420,
- "seconds": 679.5,
+ "initial_bytes": 2089961,
+ "final_bytes": 1537,
+ "oracle_calls": 232,
+ "seconds": 691.7,
  "lb_failures": 0,
  "passes": [
   {
    "pass": "css-prune",
-   "changed": 13493,
-   "bytes": 512300
+   "changed": 13555,
+   "bytes": 518207
   },
   {
    "pass": "skeleton",
    "changed": 51,
-   "bytes": 262212,
+   "bytes": 252873,
    "calls": 4,
-   "t": 32.2
+   "t": 34.3
   },
   {
    "pass": "css-rules",
-   "changed": 1515,
-   "bytes": 14002,
-   "calls": 135,
-   "t": 230.2
+   "changed": 1520,
+   "bytes": 14877,
+   "calls": 133,
+   "t": 382.6
   },
   {
    "pass": "dom",
-   "changed": 128,
-   "bytes": 4365,
-   "calls": 161,
-   "t": 414.8
+   "changed": 114,
+   "bytes": 3281,
+   "calls": 25,
+   "t": 442.3
   },
   {
    "pass": "declarations",
    "changed": 18,
-   "bytes": 3925,
-   "calls": 95,
-   "t": 564.5
+   "bytes": 2731,
+   "calls": 44,
+   "t": 548.6
   },
   {
    "pass": "attributes",
-   "changed": 83,
-   "bytes": 2134,
-   "calls": 22,
-   "t": 600.1
+   "changed": 70,
+   "bytes": 1537,
+   "calls": 23,
+   "t": 601.6
   },
   {
    "pass": "unwrap",
    "changed": 0,
-   "bytes": 2134,
+   "bytes": 1537,
    "calls": 0,
-   "t": 600.1
+   "t": 601.6
   },
   {
    "pass": "text",
    "changed": 0,
-   "bytes": 2134,
+   "bytes": 1537,
    "calls": 0,
-   "t": 600.1
+   "t": 601.6
   }
  ],
  "verified": true,
  "chrome": [
-  952.359375,
-  18,
-  319.640625,
-  128.484375
+  357,
+  10,
+  0,
+  152
  ],
  "ladybird": [
-  952.359375,
-  18,
-  319.640625,
-  130.546875
+  357,
+  10,
+  0,
+  162
  ]
 }

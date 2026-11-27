@@ -1,0 +1,106 @@
+{
+ "site": "intel.com",
+ "root": 652,
+ "symptom": {
+  "axis": "y",
+  "sign": -1,
+  "delta": -179.89,
+  "tag": "html:div"
+ },
+ "tag": "div",
+ "site_shots": {
+  "chrome": {
+   "scroll_y": 1600,
+   "box": [
+    53.23,
+    4839.06,
+    278.38,
+    256
+   ]
+  },
+  "ladybird": {
+   "scroll_y": 1600,
+   "box": [
+    53.23,
+    4659.17,
+    278.41,
+    256
+   ]
+  }
+ },
+ "status": "partial",
+ "initial_bytes": 622401,
+ "final_bytes": 5028,
+ "oracle_calls": 127,
+ "seconds": 512.2,
+ "lb_failures": 0,
+ "passes": [
+  {
+   "pass": "css-prune",
+   "changed": 2264,
+   "bytes": 305924
+  },
+  {
+   "pass": "skeleton",
+   "changed": 11,
+   "bytes": 286746,
+   "calls": 5,
+   "t": 27.5
+  },
+  {
+   "pass": "css-rules",
+   "changed": 1035,
+   "bytes": 129582,
+   "calls": 35,
+   "t": 159.5
+  },
+  {
+   "pass": "dom",
+   "changed": 190,
+   "bytes": 5032,
+   "calls": 84,
+   "t": 453.7
+  },
+  {
+   "pass": "declarations",
+   "changed": 0,
+   "bytes": 5032,
+   "calls": 0,
+   "t": 453.8
+  },
+  {
+   "pass": "attributes",
+   "changed": 0,
+   "bytes": 5028,
+   "calls": 0,
+   "t": 453.8
+  },
+  {
+   "pass": "unwrap",
+   "changed": 0,
+   "bytes": 5028,
+   "calls": 0,
+   "t": 453.8
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 5028,
+   "calls": 0,
+   "t": 453.8
+  }
+ ],
+ "verified": true,
+ "chrome": [
+  8,
+  1219.53125,
+  1264,
+  0
+ ],
+ "ladybird": [
+  8,
+  1139.53125,
+  1264,
+  0
+ ]
+}

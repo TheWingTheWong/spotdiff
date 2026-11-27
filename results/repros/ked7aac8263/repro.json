@@ -1,0 +1,190 @@
+{
+ "site": "weather.com",
+ "root": 1869,
+ "symptom": {
+  "axis": "height",
+  "sign": -1,
+  "delta": -16.0,
+  "tag": "html:a"
+ },
+ "tag": "a",
+ "site_shots": {
+  "chrome": {
+   "scroll_y": 0,
+   "box": [
+    364,
+    6897.2,
+    48,
+    64.28
+   ]
+  },
+  "ladybird": {
+   "scroll_y": 0,
+   "box": [
+    364,
+    6897.41,
+    48,
+    48.28
+   ]
+  }
+ },
+ "status": "reduced",
+ "initial_bytes": 940157,
+ "final_bytes": 1120,
+ "oracle_calls": 158,
+ "seconds": 488.9,
+ "lb_failures": 0,
+ "passes": [
+  {
+   "pass": "css-prune",
+   "changed": 4826,
+   "bytes": 452857
+  },
+  {
+   "pass": "skeleton",
+   "changed": 18,
+   "bytes": 146998,
+   "calls": 3,
+   "t": 25.3
+  },
+  {
+   "pass": "css-rules",
+   "changed": 1116,
+   "bytes": 9793,
+   "calls": 62,
+   "t": 185.5
+  },
+  {
+   "pass": "dom",
+   "changed": 41,
+   "bytes": 2537,
+   "calls": 9,
+   "t": 207.5
+  },
+  {
+   "pass": "declarations",
+   "changed": 4,
+   "bytes": 2426,
+   "calls": 7,
+   "t": 224.3
+  },
+  {
+   "pass": "attributes",
+   "changed": 67,
+   "bytes": 1272,
+   "calls": 53,
+   "t": 356.0
+  },
+  {
+   "pass": "unwrap",
+   "changed": 9,
+   "bytes": 1147,
+   "calls": 11,
+   "t": 379.1
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 1147,
+   "calls": 0,
+   "t": 379.1
+  },
+  {
+   "pass": "css-rules",
+   "changed": 3,
+   "bytes": 1120,
+   "calls": 3,
+   "t": 385.0
+  },
+  {
+   "pass": "dom",
+   "changed": 0,
+   "bytes": 1120,
+   "calls": 1,
+   "t": 387.0
+  },
+  {
+   "pass": "declarations",
+   "changed": 0,
+   "bytes": 1120,
+   "calls": 0,
+   "t": 387.0
+  },
+  {
+   "pass": "attributes",
+   "changed": 0,
+   "bytes": 1120,
+   "calls": 5,
+   "t": 397.3
+  },
+  {
+   "pass": "unwrap",
+   "changed": 0,
+   "bytes": 1120,
+   "calls": 1,
+   "t": 399.1
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 1120,
+   "calls": 0,
+   "t": 399.1
+  },
+  {
+   "pass": "css-rules",
+   "changed": 0,
+   "bytes": 1120,
+   "calls": 0,
+   "t": 399.1
+  },
+  {
+   "pass": "dom",
+   "changed": 0,
+   "bytes": 1120,
+   "calls": 0,
+   "t": 399.1
+  },
+  {
+   "pass": "declarations",
+   "changed": 0,
+   "bytes": 1120,
+   "calls": 0,
+   "t": 399.1
+  },
+  {
+   "pass": "attributes",
+   "changed": 0,
+   "bytes": 1120,
+   "calls": 0,
+   "t": 399.1
+  },
+  {
+   "pass": "unwrap",
+   "changed": 0,
+   "bytes": 1120,
+   "calls": 0,
+   "t": 399.1
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 1120,
+   "calls": 0,
+   "t": 399.1
+  }
+ ],
+ "verified": true,
+ "chrome": [
+  83,
+  16,
+  0,
+  64
+ ],
+ "ladybird": [
+  83,
+  16,
+  0,
+  48
+ ]
+}

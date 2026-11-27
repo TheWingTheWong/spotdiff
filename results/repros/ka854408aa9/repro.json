@@ -1,10 +1,11 @@
 {
  "site": "casalemedia.com",
- "root": 688,
+ "root": 690,
  "symptom": {
   "axis": "y",
   "sign": -1,
-  "delta": -3.33
+  "delta": -3.33,
+  "tag": "html:a"
  },
  "tag": "a",
  "site_shots": {
@@ -28,107 +29,107 @@
   }
  },
  "status": "reduced",
- "initial_bytes": 1611588,
+ "initial_bytes": 1611841,
  "final_bytes": 1056,
- "oracle_calls": 39,
- "seconds": 134.9,
+ "oracle_calls": 40,
+ "seconds": 170.6,
  "lb_failures": 0,
  "passes": [
   {
    "pass": "css-prune",
-   "changed": 12449,
-   "bytes": 299312
+   "changed": 12451,
+   "bytes": 299481
   },
   {
    "pass": "skeleton",
    "changed": 23,
-   "bytes": 209848,
+   "bytes": 209764,
    "calls": 3,
-   "t": 18.1
+   "t": 17.0
   },
   {
    "pass": "css-rules",
-   "changed": 1182,
+   "changed": 1180,
    "bytes": 6812,
-   "calls": 17,
-   "t": 54.1
+   "calls": 18,
+   "t": 55.8
   },
   {
    "pass": "dom",
    "changed": 71,
    "bytes": 1585,
    "calls": 6,
-   "t": 57.0
+   "t": 78.9
   },
   {
    "pass": "declarations",
    "changed": 1,
    "bytes": 1566,
    "calls": 3,
-   "t": 59.1
+   "t": 85.7
   },
   {
    "pass": "attributes",
    "changed": 26,
    "bytes": 1106,
    "calls": 1,
-   "t": 60.0
+   "t": 87.9
   },
   {
    "pass": "unwrap",
    "changed": 4,
    "bytes": 1056,
    "calls": 5,
-   "t": 65.8
+   "t": 102.0
   },
   {
    "pass": "text",
    "changed": 0,
    "bytes": 1056,
    "calls": 0,
-   "t": 65.8
+   "t": 102.0
   },
   {
    "pass": "css-rules",
    "changed": 0,
    "bytes": 1056,
    "calls": 1,
-   "t": 67.5
+   "t": 104.1
   },
   {
    "pass": "dom",
    "changed": 0,
    "bytes": 1056,
    "calls": 0,
-   "t": 67.5
+   "t": 104.1
   },
   {
    "pass": "declarations",
    "changed": 0,
    "bytes": 1056,
    "calls": 0,
-   "t": 67.5
+   "t": 104.1
   },
   {
    "pass": "attributes",
    "changed": 0,
    "bytes": 1056,
    "calls": 0,
-   "t": 67.5
+   "t": 104.1
   },
   {
    "pass": "unwrap",
    "changed": 0,
    "bytes": 1056,
    "calls": 0,
-   "t": 67.5
+   "t": 104.1
   },
   {
    "pass": "text",
    "changed": 0,
    "bytes": 1056,
    "calls": 0,
-   "t": 67.5
+   "t": 104.1
   }
  ],
  "verified": true,

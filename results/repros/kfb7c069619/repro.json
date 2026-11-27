@@ -4,7 +4,8 @@
  "symptom": {
   "axis": "width",
   "sign": -1,
-  "delta": -75
+  "delta": -75,
+  "tag": "html:a"
  },
  "tag": "a",
  "site_shots": {
@@ -31,7 +32,7 @@
  "initial_bytes": 915474,
  "final_bytes": 1568,
  "oracle_calls": 211,
- "seconds": 561.6,
+ "seconds": 592.2,
  "lb_failures": 0,
  "passes": [
   {
@@ -44,91 +45,91 @@
    "changed": 56,
    "bytes": 69497,
    "calls": 3,
-   "t": 18.8
+   "t": 18.3
   },
   {
    "pass": "css-rules",
    "changed": 288,
    "bytes": 4387,
    "calls": 103,
-   "t": 230.7
+   "t": 277.0
   },
   {
    "pass": "dom",
    "changed": 32,
    "bytes": 2922,
    "calls": 2,
-   "t": 234.8
+   "t": 282.7
   },
   {
    "pass": "declarations",
    "changed": 21,
    "bytes": 2171,
    "calls": 36,
-   "t": 317.4
+   "t": 376.7
   },
   {
    "pass": "attributes",
    "changed": 20,
    "bytes": 1669,
    "calls": 30,
-   "t": 388.7
+   "t": 455.6
   },
   {
    "pass": "unwrap",
    "changed": 9,
    "bytes": 1568,
    "calls": 13,
-   "t": 426.3
+   "t": 492.0
   },
   {
    "pass": "text",
    "changed": 1,
    "bytes": 1568,
    "calls": 2,
-   "t": 430.7
+   "t": 503.0
   },
   {
    "pass": "css-rules",
    "changed": 3,
    "bytes": 1568,
    "calls": 6,
-   "t": 446.6
+   "t": 513.6
   },
   {
    "pass": "dom",
    "changed": 0,
    "bytes": 1568,
    "calls": 1,
-   "t": 448.9
+   "t": 515.3
   },
   {
    "pass": "declarations",
    "changed": 0,
    "bytes": 1568,
    "calls": 0,
-   "t": 448.9
+   "t": 515.3
   },
   {
    "pass": "attributes",
    "changed": 0,
    "bytes": 1568,
    "calls": 7,
-   "t": 497.2
+   "t": 531.1
   },
   {
    "pass": "unwrap",
    "changed": 0,
    "bytes": 1568,
    "calls": 4,
-   "t": 507.8
+   "t": 539.6
   },
   {
    "pass": "text",
    "changed": 0,
    "bytes": 1568,
    "calls": 1,
-   "t": 510.5
+   "t": 541.8
   }
  ],
  "verified": true,

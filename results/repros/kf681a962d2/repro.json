@@ -1,147 +1,148 @@
 {
- "site": "nasa.gov",
- "root": 699,
+ "site": "rubiconproject.com",
+ "root": 573,
  "symptom": {
   "axis": "x",
   "sign": -1,
-  "delta": -6.25
+  "delta": -40,
+  "tag": "html:span"
  },
  "tag": "span",
  "site_shots": {
   "chrome": {
-   "scroll_y": 6806,
+   "scroll_y": 2983,
    "box": [
-    -13910.94,
-    7122.17,
-    259.2,
-    17.28
+    351,
+    3283.06,
+    1,
+    1
    ]
   },
   "ladybird": {
-   "scroll_y": 6805.40625,
+   "scroll_y": 2983.0625,
    "box": [
-    -13917.19,
-    7121.58,
-    259.31,
-    17.28
+    311,
+    3282.28,
+    1,
+    1
    ]
   }
  },
  "status": "reduced",
- "initial_bytes": 432865,
- "final_bytes": 1186,
- "oracle_calls": 103,
- "seconds": 225.7,
+ "initial_bytes": 601422,
+ "final_bytes": 1148,
+ "oracle_calls": 84,
+ "seconds": 332.3,
  "lb_failures": 0,
  "passes": [
   {
    "pass": "css-prune",
-   "changed": 1930,
-   "bytes": 163127
+   "changed": 2491,
+   "bytes": 284664
   },
   {
    "pass": "skeleton",
-   "changed": 70,
-   "bytes": 75010,
+   "changed": 45,
+   "bytes": 126950,
    "calls": 3,
-   "t": 11.5
+   "t": 33.2
   },
   {
    "pass": "css-rules",
-   "changed": 621,
-   "bytes": 10048,
-   "calls": 46,
-   "t": 81.1
+   "changed": 932,
+   "bytes": 4945,
+   "calls": 39,
+   "t": 135.4
   },
   {
    "pass": "dom",
-   "changed": 159,
-   "bytes": 1966,
-   "calls": 2,
-   "t": 83.6
+   "changed": 65,
+   "bytes": 2305,
+   "calls": 6,
+   "t": 150.2
   },
   {
    "pass": "declarations",
-   "changed": 3,
-   "bytes": 1915,
-   "calls": 16,
-   "t": 103.8
+   "changed": 15,
+   "bytes": 1997,
+   "calls": 11,
+   "t": 184.5
   },
   {
    "pass": "attributes",
-   "changed": 33,
-   "bytes": 1285,
-   "calls": 14,
-   "t": 123.5
-  },
-  {
-   "pass": "unwrap",
-   "changed": 9,
-   "bytes": 1186,
+   "changed": 45,
+   "bytes": 1224,
    "calls": 10,
-   "t": 147.9
+   "t": 217.1
+  },
+  {
+   "pass": "unwrap",
+   "changed": 6,
+   "bytes": 1148,
+   "calls": 8,
+   "t": 239.9
   },
   {
    "pass": "text",
    "changed": 0,
-   "bytes": 1186,
+   "bytes": 1148,
    "calls": 0,
-   "t": 147.9
+   "t": 239.9
   },
   {
    "pass": "css-rules",
-   "changed": 0,
-   "bytes": 1186,
-   "calls": 3,
-   "t": 165.0
+   "changed": 1,
+   "bytes": 1148,
+   "calls": 1,
+   "t": 244.6
   },
   {
    "pass": "dom",
    "changed": 0,
-   "bytes": 1186,
+   "bytes": 1148,
    "calls": 0,
-   "t": 165.0
+   "t": 244.6
   },
   {
    "pass": "declarations",
    "changed": 0,
-   "bytes": 1186,
-   "calls": 2,
-   "t": 173.5
+   "bytes": 1148,
+   "calls": 0,
+   "t": 244.6
   },
   {
    "pass": "attributes",
    "changed": 0,
-   "bytes": 1186,
+   "bytes": 1148,
    "calls": 3,
-   "t": 181.4
+   "t": 251.5
   },
   {
    "pass": "unwrap",
    "changed": 0,
-   "bytes": 1186,
-   "calls": 1,
-   "t": 184.9
+   "bytes": 1148,
+   "calls": 0,
+   "t": 251.5
   },
   {
    "pass": "text",
    "changed": 0,
-   "bytes": 1186,
+   "bytes": 1148,
    "calls": 0,
-   "t": 184.9
+   "t": 251.5
   }
  ],
  "verified": true,
  "chrome": [
-  -14385.59375,
-  16,
+  56,
+  11,
   0,
   0
  ],
  "ladybird": [
-  -14391.84375,
-  16,
+  17,
+  11,
   0,
-  0
+  14
  ]
 }

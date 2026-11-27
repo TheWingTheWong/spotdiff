@@ -4,7 +4,8 @@
  "symptom": {
   "axis": "width",
   "sign": -1,
-  "delta": -128
+  "delta": -128,
+  "tag": "html:em"
  },
  "tag": "em",
  "site_shots": {
@@ -29,9 +30,9 @@
  },
  "status": "reduced",
  "initial_bytes": 6985810,
- "final_bytes": 1032,
+ "final_bytes": 1039,
  "oracle_calls": 21,
- "seconds": 96.4,
+ "seconds": 163.3,
  "lb_failures": 0,
  "passes": [
   {
@@ -44,98 +45,98 @@
    "changed": 32,
    "bytes": 86328,
    "calls": 3,
-   "t": 13.1
+   "t": 28.3
   },
   {
    "pass": "css-rules",
    "changed": 938,
    "bytes": 4777,
    "calls": 1,
-   "t": 14.5
+   "t": 30.7
   },
   {
    "pass": "dom",
    "changed": 31,
    "bytes": 2134,
    "calls": 2,
-   "t": 17.8
+   "t": 35.2
   },
   {
    "pass": "declarations",
    "changed": 0,
    "bytes": 2134,
    "calls": 0,
-   "t": 17.8
+   "t": 35.2
   },
   {
    "pass": "attributes",
    "changed": 67,
    "bytes": 1126,
    "calls": 1,
-   "t": 19.4
+   "t": 37.9
   },
   {
    "pass": "unwrap",
    "changed": 7,
    "bytes": 1039,
    "calls": 8,
-   "t": 29.8
+   "t": 58.6
   },
   {
    "pass": "text",
-   "changed": 1,
-   "bytes": 1032,
+   "changed": 0,
+   "bytes": 1039,
    "calls": 1,
-   "t": 30.9
+   "t": 61.3
   },
   {
    "pass": "css-rules",
    "changed": 0,
-   "bytes": 1032,
+   "bytes": 1039,
    "calls": 0,
-   "t": 30.9
+   "t": 61.3
   },
   {
    "pass": "dom",
    "changed": 0,
-   "bytes": 1032,
+   "bytes": 1039,
    "calls": 1,
-   "t": 32.3
+   "t": 64.1
   },
   {
    "pass": "declarations",
    "changed": 0,
-   "bytes": 1032,
+   "bytes": 1039,
    "calls": 0,
-   "t": 32.3
+   "t": 64.1
   },
   {
    "pass": "attributes",
    "changed": 0,
-   "bytes": 1032,
+   "bytes": 1039,
    "calls": 0,
-   "t": 32.3
+   "t": 64.1
   },
   {
    "pass": "unwrap",
    "changed": 0,
-   "bytes": 1032,
+   "bytes": 1039,
    "calls": 1,
-   "t": 33.6
+   "t": 66.5
   },
   {
    "pass": "text",
    "changed": 0,
-   "bytes": 1032,
+   "bytes": 1039,
    "calls": 0,
-   "t": 33.6
+   "t": 66.5
   }
  ],
  "verified": true,
  "chrome": [
   8,
   24,
-  16,
+  128,
   16
  ],
  "ladybird": [

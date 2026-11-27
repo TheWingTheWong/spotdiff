@@ -1,0 +1,106 @@
+{
+ "site": "netflix.com",
+ "root": 46,
+ "symptom": {
+  "axis": "height",
+  "sign": 1,
+  "delta": 3,
+  "tag": "html:a"
+ },
+ "tag": "a",
+ "site_shots": {
+  "chrome": {
+   "scroll_y": 0,
+   "box": [
+    999,
+    28,
+    130,
+    32
+   ]
+  },
+  "ladybird": {
+   "scroll_y": 0,
+   "box": [
+    999,
+    26.5,
+    130,
+    35
+   ]
+  }
+ },
+ "status": "partial",
+ "initial_bytes": 626231,
+ "final_bytes": 4327,
+ "oracle_calls": 142,
+ "seconds": 544.5,
+ "lb_failures": 1,
+ "passes": [
+  {
+   "pass": "css-prune",
+   "changed": 1266,
+   "bytes": 321873
+  },
+  {
+   "pass": "skeleton",
+   "changed": 8,
+   "bytes": 197034,
+   "calls": 4,
+   "t": 80.4
+  },
+  {
+   "pass": "css-rules",
+   "changed": 991,
+   "bytes": 19030,
+   "calls": 70,
+   "t": 277.2
+  },
+  {
+   "pass": "dom",
+   "changed": 39,
+   "bytes": 10117,
+   "calls": 18,
+   "t": 331.4
+  },
+  {
+   "pass": "declarations",
+   "changed": 122,
+   "bytes": 4327,
+   "calls": 47,
+   "t": 452.3
+  },
+  {
+   "pass": "attributes",
+   "changed": 0,
+   "bytes": 4327,
+   "calls": 0,
+   "t": 452.3
+  },
+  {
+   "pass": "unwrap",
+   "changed": 0,
+   "bytes": 4327,
+   "calls": 0,
+   "t": 452.3
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 4327,
+   "calls": 0,
+   "t": 452.3
+  }
+ ],
+ "verified": true,
+ "chrome": [
+  124,
+  8,
+  0,
+  18
+ ],
+ "ladybird": [
+  139.296875,
+  8,
+  0,
+  23
+ ]
+}

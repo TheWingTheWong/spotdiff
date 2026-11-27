@@ -1,134 +1,135 @@
 {
- "site": "nic.ru",
- "root": 614,
+ "site": "ikea.com",
+ "root": 515,
  "symptom": {
   "axis": "height",
-  "sign": -1,
-  "delta": -3
+  "sign": 1,
+  "delta": 20.03,
+  "tag": "html:ul"
  },
  "tag": "ul",
  "site_shots": {
   "chrome": {
-   "scroll_y": 6451,
+   "scroll_y": 6389,
    "box": [
-    30,
-    6779,
-    200,
-    202
+    596,
+    6689.16,
+    660,
+    438.16
    ]
   },
   "ladybird": {
-   "scroll_y": 6442,
+   "scroll_y": 6389.15625,
    "box": [
-    30,
-    6775.5,
-    200,
-    199
+    596,
+    6689.16,
+    660,
+    458.19
    ]
   }
  },
  "status": "reduced",
- "initial_bytes": 1197837,
- "final_bytes": 1140,
- "oracle_calls": 123,
- "seconds": 318.5,
+ "initial_bytes": 436368,
+ "final_bytes": 1319,
+ "oracle_calls": 79,
+ "seconds": 238.3,
  "lb_failures": 0,
  "passes": [
   {
    "pass": "css-prune",
-   "changed": 5272,
-   "bytes": 637496
+   "changed": 1081,
+   "bytes": 227474
   },
   {
    "pass": "skeleton",
-   "changed": 20,
-   "bytes": 62070,
+   "changed": 30,
+   "bytes": 124642,
    "calls": 3,
-   "t": 14.9
+   "t": 14.5
   },
   {
    "pass": "css-rules",
-   "changed": 596,
-   "bytes": 5726,
-   "calls": 48,
-   "t": 115.4
+   "changed": 531,
+   "bytes": 17411,
+   "calls": 13,
+   "t": 43.3
   },
   {
    "pass": "dom",
-   "changed": 33,
-   "bytes": 3050,
-   "calls": 29,
-   "t": 182.0
+   "changed": 141,
+   "bytes": 3047,
+   "calls": 2,
+   "t": 48.0
   },
   {
    "pass": "declarations",
-   "changed": 6,
-   "bytes": 2923,
-   "calls": 5,
-   "t": 193.7
+   "changed": 12,
+   "bytes": 2650,
+   "calls": 7,
+   "t": 66.3
   },
   {
    "pass": "attributes",
-   "changed": 55,
-   "bytes": 1357,
+   "changed": 39,
+   "bytes": 1424,
+   "calls": 33,
+   "t": 136.7
+  },
+  {
+   "pass": "unwrap",
+   "changed": 7,
+   "bytes": 1319,
    "calls": 8,
-   "t": 212.4
-  },
-  {
-   "pass": "unwrap",
-   "changed": 21,
-   "bytes": 1140,
-   "calls": 23,
-   "t": 265.1
+   "t": 154.9
   },
   {
    "pass": "text",
    "changed": 0,
-   "bytes": 1140,
+   "bytes": 1319,
    "calls": 0,
-   "t": 265.1
+   "t": 154.9
   },
   {
    "pass": "css-rules",
-   "changed": 1,
-   "bytes": 1140,
+   "changed": 0,
+   "bytes": 1319,
    "calls": 1,
-   "t": 267.3
+   "t": 157.3
   },
   {
    "pass": "dom",
    "changed": 0,
-   "bytes": 1140,
-   "calls": 1,
-   "t": 269.9
+   "bytes": 1319,
+   "calls": 0,
+   "t": 157.3
   },
   {
    "pass": "declarations",
    "changed": 0,
-   "bytes": 1140,
+   "bytes": 1319,
    "calls": 0,
-   "t": 269.9
+   "t": 157.3
   },
   {
    "pass": "attributes",
    "changed": 0,
-   "bytes": 1140,
-   "calls": 1,
-   "t": 271.8
+   "bytes": 1319,
+   "calls": 8,
+   "t": 176.4
   },
   {
    "pass": "unwrap",
    "changed": 0,
-   "bytes": 1140,
+   "bytes": 1319,
    "calls": 1,
-   "t": 274.5
+   "t": 179.0
   },
   {
    "pass": "text",
    "changed": 0,
-   "bytes": 1140,
+   "bytes": 1319,
    "calls": 0,
-   "t": 274.5
+   "t": 179.0
   }
  ],
  "verified": true,
@@ -136,12 +137,12 @@
   8,
   16,
   1264,
-  22
+  0
  ],
  "ladybird": [
   8,
   16,
   1264,
-  16
+  20
  ]
 }

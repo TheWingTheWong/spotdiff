@@ -1,0 +1,106 @@
+{
+ "site": "agoda.com",
+ "root": 847,
+ "symptom": {
+  "axis": "height",
+  "sign": 1,
+  "delta": 17.88,
+  "tag": "html:ul"
+ },
+ "tag": "ul",
+ "site_shots": {
+  "chrome": {
+   "scroll_y": 2510,
+   "box": [
+    90,
+    2810.33,
+    143.33,
+    1206
+   ]
+  },
+  "ladybird": {
+   "scroll_y": 2510.328125,
+   "box": [
+    90,
+    2815.19,
+    143.33,
+    1223.88
+   ]
+  }
+ },
+ "status": "partial",
+ "initial_bytes": 5511993,
+ "final_bytes": 5917,
+ "oracle_calls": 191,
+ "seconds": 541.2,
+ "lb_failures": 0,
+ "passes": [
+  {
+   "pass": "css-prune",
+   "changed": 17328,
+   "bytes": 509900
+  },
+  {
+   "pass": "skeleton",
+   "changed": 36,
+   "bytes": 311455,
+   "calls": 3,
+   "t": 28.9
+  },
+  {
+   "pass": "css-rules",
+   "changed": 506,
+   "bytes": 22406,
+   "calls": 63,
+   "t": 174.9
+  },
+  {
+   "pass": "dom",
+   "changed": 104,
+   "bytes": 6117,
+   "calls": 71,
+   "t": 331.8
+  },
+  {
+   "pass": "declarations",
+   "changed": 9,
+   "bytes": 5926,
+   "calls": 51,
+   "t": 452.6
+  },
+  {
+   "pass": "attributes",
+   "changed": 0,
+   "bytes": 5917,
+   "calls": 0,
+   "t": 452.6
+  },
+  {
+   "pass": "unwrap",
+   "changed": 0,
+   "bytes": 5917,
+   "calls": 0,
+   "t": 452.6
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 5917,
+   "calls": 0,
+   "t": 452.6
+  }
+ ],
+ "verified": true,
+ "chrome": [
+  8,
+  13,
+  188.65625,
+  391.125
+ ],
+ "ladybird": [
+  8,
+  13,
+  188.65625,
+  397.3125
+ ]
+}

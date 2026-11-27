@@ -4,7 +4,8 @@
  "symptom": {
   "axis": "width",
   "sign": 1,
-  "delta": 3.66
+  "delta": 3.66,
+  "tag": "html:span"
  },
  "tag": "span",
  "site_shots": {
@@ -29,9 +30,9 @@
  },
  "status": "partial",
  "initial_bytes": 344786,
- "final_bytes": 1734,
- "oracle_calls": 288,
- "seconds": 634.5,
+ "final_bytes": 1905,
+ "oracle_calls": 248,
+ "seconds": 653.2,
  "lb_failures": 0,
  "passes": [
   {
@@ -44,91 +45,49 @@
    "changed": 20,
    "bytes": 28997,
    "calls": 5,
-   "t": 15.4
+   "t": 20.7
   },
   {
    "pass": "css-rules",
-   "changed": 244,
-   "bytes": 6658,
-   "calls": 75,
-   "t": 159.5
+   "changed": 242,
+   "bytes": 6924,
+   "calls": 73,
+   "t": 190.6
   },
   {
    "pass": "dom",
-   "changed": 40,
-   "bytes": 2486,
-   "calls": 33,
-   "t": 232.9
+   "changed": 41,
+   "bytes": 2718,
+   "calls": 28,
+   "t": 257.9
   },
   {
    "pass": "declarations",
-   "changed": 3,
-   "bytes": 2416,
-   "calls": 16,
-   "t": 269.2
+   "changed": 8,
+   "bytes": 2444,
+   "calls": 43,
+   "t": 361.6
   },
   {
    "pass": "attributes",
-   "changed": 33,
-   "bytes": 1849,
-   "calls": 123,
-   "t": 525.4
-  },
-  {
-   "pass": "unwrap",
-   "changed": 9,
-   "bytes": 1742,
-   "calls": 18,
-   "t": 567.0
-  },
-  {
-   "pass": "text",
-   "changed": 1,
-   "bytes": 1734,
-   "calls": 3,
-   "t": 574.4
-  },
-  {
-   "pass": "css-rules",
-   "changed": 0,
-   "bytes": 1734,
-   "calls": 7,
-   "t": 590.1
-  },
-  {
-   "pass": "dom",
-   "changed": 0,
-   "bytes": 1734,
-   "calls": 5,
-   "t": 600.9
-  },
-  {
-   "pass": "declarations",
-   "changed": 0,
-   "bytes": 1734,
-   "calls": 0,
-   "t": 600.9
-  },
-  {
-   "pass": "attributes",
-   "changed": 0,
-   "bytes": 1734,
-   "calls": 0,
-   "t": 600.9
+   "changed": 31,
+   "bytes": 1905,
+   "calls": 96,
+   "t": 600.3
   },
   {
    "pass": "unwrap",
    "changed": 0,
-   "bytes": 1734,
+   "bytes": 1905,
    "calls": 0,
-   "t": 600.9
+   "t": 600.3
   },
   {
    "pass": "text",
    "changed": 0,
-   "bytes": 1734,
+   "bytes": 1905,
    "calls": 0,
-   "t": 600.9
+   "t": 600.3
   }
  ],
  "verified": true,
@@ -139,9 +98,9 @@
   0
  ],
  "ladybird": [
-  45.953125,
+  45,
   8,
-  455.375,
+  456.328125,
   0
  ]
 }

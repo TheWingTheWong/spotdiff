@@ -1,147 +1,190 @@
 {
- "site": "slack.com",
- "root": 1944,
+ "site": "okta.com",
+ "root": 2060,
  "symptom": {
   "axis": "height",
   "sign": -1,
-  "delta": -9.48
+  "delta": -12.8,
+  "tag": "html:div"
  },
  "tag": "div",
  "site_shots": {
   "chrome": {
-   "scroll_y": 12724,
+   "scroll_y": 4382,
    "box": [
-    32,
-    13194.05,
-    1216,
-    329.48
+    64,
+    4682.25,
+    362.66,
+    269.8
    ]
   },
   "ladybird": {
-   "scroll_y": 12714.4375,
+   "scroll_y": 4382.25,
    "box": [
-    32,
-    13194.44,
-    1216,
-    320
+    64,
+    4682.25,
+    362.69,
+    257
    ]
   }
  },
  "status": "reduced",
- "initial_bytes": 1592507,
- "final_bytes": 1535,
- "oracle_calls": 105,
- "seconds": 397.6,
+ "initial_bytes": 2361814,
+ "final_bytes": 1337,
+ "oracle_calls": 277,
+ "seconds": 623.2,
  "lb_failures": 0,
  "passes": [
   {
    "pass": "css-prune",
-   "changed": 6949,
-   "bytes": 464393
+   "changed": 7652,
+   "bytes": 797136
   },
   {
    "pass": "skeleton",
-   "changed": 8,
-   "bytes": 224214,
-   "calls": 2,
-   "t": 35.2
+   "changed": 54,
+   "bytes": 329112,
+   "calls": 5,
+   "t": 38.1
   },
   {
    "pass": "css-rules",
-   "changed": 1353,
-   "bytes": 7070,
-   "calls": 25,
-   "t": 117.4
+   "changed": 1572,
+   "bytes": 12979,
+   "calls": 118,
+   "t": 294.6
   },
   {
    "pass": "dom",
-   "changed": 56,
-   "bytes": 2062,
-   "calls": 15,
-   "t": 163.0
+   "changed": 90,
+   "bytes": 3665,
+   "calls": 26,
+   "t": 350.4
   },
   {
    "pass": "declarations",
-   "changed": 2,
-   "bytes": 2011,
-   "calls": 9,
-   "t": 184.1
+   "changed": 12,
+   "bytes": 3363,
+   "calls": 30,
+   "t": 394.5
   },
   {
    "pass": "attributes",
-   "changed": 18,
+   "changed": 66,
    "bytes": 1580,
-   "calls": 31,
-   "t": 261.1
+   "calls": 49,
+   "t": 462.3
   },
   {
    "pass": "unwrap",
-   "changed": 3,
-   "bytes": 1547,
-   "calls": 5,
-   "t": 272.6
+   "changed": 14,
+   "bytes": 1411,
+   "calls": 17,
+   "t": 496.7
   },
   {
    "pass": "text",
-   "changed": 1,
-   "bytes": 1535,
-   "calls": 2,
-   "t": 277.0
+   "changed": 0,
+   "bytes": 1411,
+   "calls": 0,
+   "t": 496.7
   },
   {
    "pass": "css-rules",
-   "changed": 0,
-   "bytes": 1535,
-   "calls": 3,
-   "t": 288.1
+   "changed": 1,
+   "bytes": 1369,
+   "calls": 6,
+   "t": 507.6
   },
   {
    "pass": "dom",
    "changed": 0,
-   "bytes": 1535,
-   "calls": 3,
-   "t": 295.8
+   "bytes": 1369,
+   "calls": 2,
+   "t": 511.3
   },
   {
    "pass": "declarations",
    "changed": 0,
-   "bytes": 1535,
-   "calls": 0,
-   "t": 295.8
+   "bytes": 1369,
+   "calls": 2,
+   "t": 515.3
   },
   {
    "pass": "attributes",
-   "changed": 0,
-   "bytes": 1535,
-   "calls": 5,
-   "t": 307.3
+   "changed": 1,
+   "bytes": 1337,
+   "calls": 9,
+   "t": 530.7
   },
   {
    "pass": "unwrap",
    "changed": 0,
-   "bytes": 1535,
-   "calls": 1,
-   "t": 309.5
+   "bytes": 1337,
+   "calls": 3,
+   "t": 535.7
   },
   {
    "pass": "text",
    "changed": 0,
-   "bytes": 1535,
+   "bytes": 1337,
+   "calls": 0,
+   "t": 535.7
+  },
+  {
+   "pass": "css-rules",
+   "changed": 0,
+   "bytes": 1337,
+   "calls": 3,
+   "t": 541.1
+  },
+  {
+   "pass": "dom",
+   "changed": 0,
+   "bytes": 1337,
    "calls": 1,
-   "t": 311.9
+   "t": 543.4
+  },
+  {
+   "pass": "declarations",
+   "changed": 0,
+   "bytes": 1337,
+   "calls": 2,
+   "t": 546.7
+  },
+  {
+   "pass": "attributes",
+   "changed": 0,
+   "bytes": 1337,
+   "calls": 1,
+   "t": 548.6
+  },
+  {
+   "pass": "unwrap",
+   "changed": 0,
+   "bytes": 1337,
+   "calls": 0,
+   "t": 548.6
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 1337,
+   "calls": 0,
+   "t": 548.6
   }
  ],
  "verified": true,
  "chrome": [
   8,
   8,
-  1264,
-  48
+  210.65625,
+  28.796875
  ],
  "ladybird": [
   8,
   8,
-  1264,
-  32
+  210.671875,
+  16
  ]
 }

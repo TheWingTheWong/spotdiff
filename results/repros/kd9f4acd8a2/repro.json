@@ -1,0 +1,106 @@
+{
+ "site": "firefox.com",
+ "root": 950,
+ "symptom": {
+  "axis": "width",
+  "sign": 1,
+  "delta": 80,
+  "tag": "html:h3"
+ },
+ "tag": "h3",
+ "site_shots": {
+  "chrome": {
+   "scroll_y": 7624,
+   "box": [
+    1068,
+    7983.63,
+    196,
+    56
+   ]
+  },
+  "ladybird": {
+   "scroll_y": 7595.09375,
+   "box": [
+    992,
+    7954.3,
+    276,
+    56
+   ]
+  }
+ },
+ "status": "partial",
+ "initial_bytes": 497570,
+ "final_bytes": 1611,
+ "oracle_calls": 279,
+ "seconds": 632.7,
+ "lb_failures": 0,
+ "passes": [
+  {
+   "pass": "css-prune",
+   "changed": 1682,
+   "bytes": 270075
+  },
+  {
+   "pass": "skeleton",
+   "changed": 20,
+   "bytes": 166060,
+   "calls": 4,
+   "t": 13.9
+  },
+  {
+   "pass": "css-rules",
+   "changed": 783,
+   "bytes": 14753,
+   "calls": 33,
+   "t": 76.8
+  },
+  {
+   "pass": "dom",
+   "changed": 201,
+   "bytes": 3617,
+   "calls": 177,
+   "t": 481.3
+  },
+  {
+   "pass": "declarations",
+   "changed": 11,
+   "bytes": 3306,
+   "calls": 36,
+   "t": 551.3
+  },
+  {
+   "pass": "attributes",
+   "changed": 64,
+   "bytes": 1611,
+   "calls": 26,
+   "t": 600.7
+  },
+  {
+   "pass": "unwrap",
+   "changed": 0,
+   "bytes": 1611,
+   "calls": 0,
+   "t": 600.7
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 1611,
+   "calls": 0,
+   "t": 600.7
+  }
+ ],
+ "verified": true,
+ "chrome": [
+  910.703125,
+  46.71875,
+  361.296875,
+  0
+ ],
+ "ladybird": [
+  882,
+  48.71875,
+  390,
+  0
+ ]
+}

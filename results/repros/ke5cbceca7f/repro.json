@@ -1,0 +1,148 @@
+{
+ "site": "docker.com",
+ "root": 563,
+ "symptom": {
+  "axis": "width",
+  "sign": 1,
+  "delta": 23.29,
+  "tag": "svg:g"
+ },
+ "tag": "g",
+ "site_shots": {
+  "chrome": {
+   "scroll_y": 2478,
+   "box": [
+    1222.12,
+    2777.89,
+    13.68,
+    13.25
+   ]
+  },
+  "ladybird": {
+   "scroll_y": 2477.890625,
+   "box": [
+    1198.84,
+    2756.58,
+    36.97,
+    34.89
+   ]
+  }
+ },
+ "status": "reduced",
+ "initial_bytes": 678354,
+ "final_bytes": 2394,
+ "oracle_calls": 62,
+ "seconds": 322.3,
+ "lb_failures": 0,
+ "passes": [
+  {
+   "pass": "css-prune",
+   "changed": 1770,
+   "bytes": 433431
+  },
+  {
+   "pass": "skeleton",
+   "changed": 93,
+   "bytes": 190050,
+   "calls": 4,
+   "t": 46.2
+  },
+  {
+   "pass": "css-rules",
+   "changed": 1090,
+   "bytes": 12900,
+   "calls": 1,
+   "t": 49.5
+  },
+  {
+   "pass": "dom",
+   "changed": 100,
+   "bytes": 4393,
+   "calls": 18,
+   "t": 105.4
+  },
+  {
+   "pass": "declarations",
+   "changed": 11,
+   "bytes": 4001,
+   "calls": 1,
+   "t": 108.8
+  },
+  {
+   "pass": "attributes",
+   "changed": 65,
+   "bytes": 2618,
+   "calls": 8,
+   "t": 133.9
+  },
+  {
+   "pass": "unwrap",
+   "changed": 20,
+   "bytes": 2394,
+   "calls": 23,
+   "t": 202.8
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 2394,
+   "calls": 0,
+   "t": 202.8
+  },
+  {
+   "pass": "css-rules",
+   "changed": 0,
+   "bytes": 2394,
+   "calls": 0,
+   "t": 202.8
+  },
+  {
+   "pass": "dom",
+   "changed": 0,
+   "bytes": 2394,
+   "calls": 2,
+   "t": 210.1
+  },
+  {
+   "pass": "declarations",
+   "changed": 0,
+   "bytes": 2394,
+   "calls": 0,
+   "t": 210.1
+  },
+  {
+   "pass": "attributes",
+   "changed": 0,
+   "bytes": 2394,
+   "calls": 1,
+   "t": 213.2
+  },
+  {
+   "pass": "unwrap",
+   "changed": 0,
+   "bytes": 2394,
+   "calls": 1,
+   "t": 216.1
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 2394,
+   "calls": 0,
+   "t": 216.1
+  }
+ ],
+ "verified": true,
+ "chrome": [
+  31.151399612426758,
+  29.512500762939453,
+  13.605901718139648,
+  13.18069839477539
+ ],
+ "ladybird": [
+  8,
+  8,
+  36.765625,
+  34.703125
+ ]
+}

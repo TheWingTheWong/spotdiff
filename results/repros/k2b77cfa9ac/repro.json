@@ -4,7 +4,8 @@
  "symptom": {
   "axis": "y",
   "sign": 1,
-  "delta": 3.27
+  "delta": 3.27,
+  "tag": "html:span"
  },
  "tag": "span",
  "site_shots": {
@@ -31,7 +32,7 @@
  "initial_bytes": 194027,
  "final_bytes": 1092,
  "oracle_calls": 113,
- "seconds": 138.6,
+ "seconds": 361.7,
  "lb_failures": 0,
  "passes": [
   {
@@ -44,133 +45,133 @@
    "changed": 14,
    "bytes": 87783,
    "calls": 5,
-   "t": 9.7
+   "t": 37.4
   },
   {
    "pass": "css-rules",
    "changed": 449,
    "bytes": 33705,
    "calls": 16,
-   "t": 32.7
+   "t": 98.8
   },
   {
    "pass": "dom",
    "changed": 78,
    "bytes": 1994,
    "calls": 39,
-   "t": 73.8
+   "t": 188.4
   },
   {
    "pass": "declarations",
    "changed": 9,
    "bytes": 1728,
    "calls": 8,
-   "t": 81.5
+   "t": 206.0
   },
   {
    "pass": "attributes",
    "changed": 32,
    "bytes": 1274,
    "calls": 9,
-   "t": 86.7
+   "t": 225.5
   },
   {
    "pass": "unwrap",
    "changed": 11,
    "bytes": 1161,
    "calls": 13,
-   "t": 94.3
+   "t": 251.9
   },
   {
    "pass": "text",
    "changed": 2,
    "bytes": 1099,
    "calls": 2,
-   "t": 95.4
+   "t": 256.3
   },
   {
    "pass": "css-rules",
    "changed": 0,
    "bytes": 1099,
    "calls": 1,
-   "t": 96.1
+   "t": 258.2
   },
   {
    "pass": "dom",
    "changed": 0,
    "bytes": 1099,
    "calls": 2,
-   "t": 97.6
+   "t": 263.5
   },
   {
    "pass": "declarations",
    "changed": 0,
    "bytes": 1099,
    "calls": 2,
-   "t": 100.1
+   "t": 269.6
   },
   {
    "pass": "attributes",
    "changed": 0,
    "bytes": 1099,
    "calls": 1,
-   "t": 101.7
+   "t": 273.1
   },
   {
    "pass": "unwrap",
    "changed": 0,
    "bytes": 1099,
    "calls": 2,
-   "t": 104.3
+   "t": 280.6
   },
   {
    "pass": "text",
    "changed": 2,
    "bytes": 1092,
    "calls": 2,
-   "t": 106.9
+   "t": 286.2
   },
   {
    "pass": "css-rules",
    "changed": 0,
    "bytes": 1092,
    "calls": 1,
-   "t": 108.0
+   "t": 288.2
   },
   {
    "pass": "dom",
    "changed": 0,
    "bytes": 1092,
    "calls": 2,
-   "t": 110.4
+   "t": 292.4
   },
   {
    "pass": "declarations",
    "changed": 0,
    "bytes": 1092,
    "calls": 2,
-   "t": 112.2
+   "t": 296.8
   },
   {
    "pass": "attributes",
    "changed": 0,
    "bytes": 1092,
    "calls": 1,
-   "t": 113.3
+   "t": 298.8
   },
   {
    "pass": "unwrap",
    "changed": 0,
    "bytes": 1092,
    "calls": 2,
-   "t": 115.6
+   "t": 303.0
   },
   {
    "pass": "text",
    "changed": 0,
    "bytes": 1092,
    "calls": 0,
-   "t": 115.6
+   "t": 303.0
   }
  ],
  "verified": true,

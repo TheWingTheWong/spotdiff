@@ -1,0 +1,106 @@
+{
+ "site": "bbc.co.uk",
+ "root": 2142,
+ "symptom": {
+  "axis": "y",
+  "sign": 1,
+  "delta": 3.5,
+  "tag": "html:div"
+ },
+ "tag": "div",
+ "site_shots": {
+  "chrome": {
+   "scroll_y": 12583,
+   "box": [
+    0,
+    12882.75,
+    1280,
+    30
+   ]
+  },
+  "ladybird": {
+   "scroll_y": 12582.75,
+   "box": [
+    0,
+    12886.25,
+    1280,
+    30
+   ]
+  }
+ },
+ "status": "partial",
+ "initial_bytes": 424760,
+ "final_bytes": 265992,
+ "oracle_calls": 56,
+ "seconds": 547.8,
+ "lb_failures": 0,
+ "passes": [
+  {
+   "pass": "css-prune",
+   "changed": 162,
+   "bytes": 401293
+  },
+  {
+   "pass": "skeleton",
+   "changed": 16,
+   "bytes": 340451,
+   "calls": 3,
+   "t": 30.5
+  },
+  {
+   "pass": "css-rules",
+   "changed": 737,
+   "bytes": 265992,
+   "calls": 50,
+   "t": 458.1
+  },
+  {
+   "pass": "dom",
+   "changed": 0,
+   "bytes": 265992,
+   "calls": 0,
+   "t": 458.2
+  },
+  {
+   "pass": "declarations",
+   "changed": 0,
+   "bytes": 265992,
+   "calls": 0,
+   "t": 458.2
+  },
+  {
+   "pass": "attributes",
+   "changed": 0,
+   "bytes": 265992,
+   "calls": 0,
+   "t": 462.2
+  },
+  {
+   "pass": "unwrap",
+   "changed": 0,
+   "bytes": 265992,
+   "calls": 0,
+   "t": 462.3
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 265992,
+   "calls": 0,
+   "t": 462.3
+  }
+ ],
+ "verified": true,
+ "chrome": [
+  8,
+  22338.390625,
+  1264,
+  45.90625
+ ],
+ "ladybird": [
+  8,
+  22347.390625,
+  1264,
+  45.90625
+ ]
+}

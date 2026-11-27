@@ -25,7 +25,7 @@ pre { margin: 0; background: #f6f6f4; border: 1px solid var(--line); border-radi
 a { color: var(--chrome); }
 </style></head><body><main>
 <h1>spotdiff: Ladybird vs Chrome on the top sites</h1><p class="lede">Each card is a difference between Chrome and the Ladybird alpha found on a real top site, reduced automatically to a minimal HTML file that still shows it. Text is drawn in a block font so that only layout differs. The pill says which engine is the odd one out when the same file is also rendered in Firefox and WebKit.</p>
-<div class="stats"><div class="stat"><b>458</b><span>top sites compared</span></div><div class="stat"><b>24%</b><span>with every box within 2 px of Chrome</span></div><div class="stat"><b>75</b><span>reduced, verified repros</span></div><div class="stat"><b>63</b><span>distinct differences</span></div><div class="stat"><b>31</b><span>where Firefox and WebKit side with Chrome</span></div></div>
+<div class="stats"><div class="stat"><b>458</b><span>top sites compared</span></div><div class="stat"><b>24%</b><span>with every box within 2 px of Chrome</span></div><div class="stat"><b>74</b><span>reduced, verified repros</span></div><div class="stat"><b>62</b><span>distinct differences</span></div><div class="stat"><b>31</b><span>where Firefox and WebKit side with Chrome</span></div></div>
 <section class="card" id="k110151de6c">
 <h2>&lt;a&gt; width: Chrome 16px, Ladybird 0px</h2>
 <div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it differ</span><br>seen on 68 sites (360.cn, agora.io, alibaba.com, atlassian.net, bitrix24.ru, brave.com +62) &middot;
@@ -728,37 +728,6 @@ audio, canvas, embed, iframe, img, object, svg, video { display: block }
 &lt;svg&gt;
 &lt;/svg&gt;
 &lt;/span&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k5a0018f6a3/chrome.png);background-size:518px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:3.2px;top:3.2px;width:511.4px;height:60.7px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 1264, 150</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k5a0018f6a3/ladybird.png);background-size:518px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:3.2px;top:3.2px;width:121.4px;height:60.7px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 8, 300, 150</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k5a0018f6a3/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:-0.10%;top:43.64%;width:7.00%;height:7.14%"></div></div><div class="tag"><b>Chrome on nintendo.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k5a0018f6a3/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:-0.10%;top:43.64%;width:5.16%;height:7.14%"></div></div><div class="tag"><b>Ladybird on nintendo.com</b></div></div></div></div>
-</section><section class="card" id="k7b27c14aef">
-<h2>&lt;a&gt; width: Chrome 821px, Ladybird 243px</h2>
-<div class="meta"><span class="pill">Chrome is the odd one out (Ladybird, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it differ</span><br>seen on 2 sites (dyndns.org, ubuntu.com) &middot;
-reduced from 127,690 to 1,606 bytes in 482.4 s with
-360 two-engine renders &middot; <a href="repros/k7b27c14aef/repro.html">repro.html</a></div>
-<div class="grid"><pre>&lt;style&gt;
-#rfooter { width: 1000px }
-#rfooter span { margin-right: 5px; margin-left: 5px }
-#rfooter p { letter-spacing: 1.5px; font: 12px / 18px -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Helvetica Neue&quot;, sans-serif; padding: 5px 140px }
-@media screen and (max-width: 960px), screen and (max-device-width: 960px) {
-  #header, #rfooter { width: 100% !important }
-}
-&lt;/style&gt;
-&lt;div id=&quot;rfooter&quot;&gt;
-&lt;p&gt;
-&lt;span&gt;
-&lt;/span&gt;
-&lt;span&gt;
-&lt;/span&gt;
-&lt;span&gt;
-&lt;/span&gt;Community Forum&lt;span&gt;//&lt;/span&gt;
-            xxxxx xxxxxxx
-            &lt;span&gt;//&lt;/span&gt;
-            xxxxxxx xxxxxx
-            &lt;span&gt;
-&lt;/span&gt;
-&lt;span&gt;
-&lt;a data-spotdiff-target&gt;Cookie Preferences&lt;/a&gt;
-&lt;/span&gt;
-&lt;/p&gt;
-&lt;/div&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k7b27c14aef/chrome.png);background-size:762px auto;background-position:-52.4px -0.0px"><div class="box c" style="left:35.7px;top:11.9px;width:488.6px;height:17.9px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 148, 20, 821, 30</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k7b27c14aef/ladybird.png);background-size:762px auto;background-position:-52.4px -0.0px"><div class="box l" style="left:44.6px;top:22.6px;width:144.6px;height:7.1px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 163, 38, 243, 12</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k7b27c14aef/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:44.00%;top:66.26%;width:39.00%;height:7.14%"></div></div><div class="tag"><b>Chrome on dyndns.org (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k7b27c14aef/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:44.00%;top:61.91%;width:33.73%;height:7.14%"></div></div><div class="tag"><b>Ladybird on dyndns.org</b></div></div></div></div>
 </section><section class="card" id="kdf638ecc89">
 <h2>&lt;path&gt; width: Chrome 149.563px, Ladybird 153px</h2>
 <div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">quirks mode (the site has no doctype)</span><br>seen on 119 sites (3lift.com, addtoany.com, amazontrust.com, amplitude.com, arcgis.com, atlassian.net +113) &middot;

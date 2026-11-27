@@ -3,9 +3,9 @@
 **I froze the Tranco top 1,000 domains and rendered each frozen page in Chrome and in the
 [Ladybird](https://ladybird.org) alpha. On 108 of the 458 pages that could be compared fairly
 (23.6%), every element box lands within 2 px of Chrome. On 65% of them, at least 99% of the first
-three screens line up. spotdiff then shrank the differences, automatically, to 75 minimal
-HTML files (median 1,155 bytes, down from a median of 450 KB). In 40 of them Firefox and WebKit agree with
-Chrome, which makes them likely Ladybird bugs. In 10 it is Chrome that disagrees with
+three screens line up. spotdiff then shrank the differences, automatically, to 74 minimal
+HTML files (median 1,153 bytes, down from a median of 470 KB). In 40 of them Firefox and WebKit agree with
+Chrome, which makes them likely Ladybird bugs. In 9 it is Chrome that disagrees with
 the other three.**
 
 [![The gallery: each card is a real difference reduced to a minimal repro](assets/hero.png)](https://thewingthewong.github.io/spotdiff/)
@@ -68,9 +68,9 @@ Every repro was also rendered in Firefox and WebKit:
 | Odd engine out | Repros |
 |---|---:|
 | Ladybird (Chrome, Firefox and WebKit agree) | 40 |
-| Chrome (Ladybird, Firefox and WebKit agree) | 10 |
+| Chrome (Ladybird, Firefox and WebKit agree) | 9 |
 | No majority (two against two, or all different) | 25 |
-| **Total** (median 450 KB page reduced to 1.2 KB) | **75** |
+| **Total** (median 470 KB page reduced to 1.2 KB) | **74** |
 
 Audit labels for the 44 read by hand: 29 Ladybird bugs, 5 Chrome outliers, 9 genuine splits, 1 harness artifact.
 
@@ -191,8 +191,8 @@ Both engines then lay out any script with identical metrics.
   changing). Another 38 timed out in Ladybird. The headline is over the 458 that remain.
 - The census ran with headless Chrome's default 800x600 screen, which makes `max-device-width`
   media queries match in Chrome only. The 28 compared pages that use such a query were re-run
-  after the driver was fixed. One repro produced before the fix is labelled `harness-artifact`
-  in the audit.
+  after the driver was fixed. Two repros produced before the fix turned out to be this artifact.
+  One was caught in the audit, the other by the re-verification test. Both are excluded.
 - Boxes are compared as `getBoundingClientRect()` reports them. Some differences (curve bounding
   boxes, empty inline boxes) change the reported box without changing pixels. The gallery says
   which is which, using a pixel comparison of the two engines' screenshots of the frozen page

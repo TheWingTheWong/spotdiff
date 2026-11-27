@@ -91,5 +91,19 @@ class PreludeTest(unittest.TestCase):
         self.assertIn('<style id="spotdiff-normalise">', out)
 
 
+
+class SymptomTest(unittest.TestCase):
+    def test_holds_keeps_axis_direction_and_magnitude(self):
+        from spotdiff.reduce import Symptom
+        s = Symptom("width", 1, 10.0)
+        c = [0, 0, 100, 20]
+        self.assertTrue(s.holds(c, [0, 0, 110, 20], 2))
+        self.assertTrue(s.holds(c, [0, 0, 104, 20], 2))      # 4 px: within [10/3, 32]
+        self.assertFalse(s.holds(c, [0, 0, 102, 20], 2))     # within tolerance
+        self.assertFalse(s.holds(c, [0, 0, 90, 20], 2))      # wrong direction
+        self.assertFalse(s.holds(c, [0, 0, 150, 20], 2))     # 50 px: drifted to a bigger difference
+        self.assertFalse(s.holds(c, [0, 0, 100, 40], 2))     # different axis only
+
+
 if __name__ == "__main__":
     unittest.main()

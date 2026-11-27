@@ -79,8 +79,9 @@ def cmd_report(a) -> int:
          ("Layout differs", b["layout-differs"], ""),
          ("Snapshot not faithful", b["snapshot-unfaithful"], "excluded"),
          ("Layout never settled", b["render-unstable"], "excluded"),
-         ("Parsers built different DOMs", b["dom-differs"], ""),
-         ("Ladybird timed out (or a content process hung)", b["ladybird-timeout"], ""),
+         ("Not an HTML document", b["not-html"], "excluded"),
+         ("Parsers built different DOMs", b["dom-differs"], "excluded"),
+         ("Ladybird timed out (or a content process hung)", b["ladybird-timeout"], "excluded"),
          ("Harness error after a retry", b["harness-error"], "excluded")],
         f"{s['population']} of the Tranco top {s['domains']:,} domains serve a page; each frozen and rendered in both engines",
         f"Ladybird {s['meta'].get('ladybird', '?')} vs {s['meta'].get('chrome', '?')}; boxes compared within "
@@ -138,16 +139,21 @@ def cmd_site(a) -> int:
     items = gallery_order(items)
     s = json.loads((results / "summary.json").read_text())
     groups = {e["group"] for e in items}
-    lb_only = {e["group"] for e in items if e.get("vote") == "ladybird-only"}
+    import csv as _csv
+    audit = {r["repro"]: r["label"] for r in _csv.DictReader((results / "audit.csv").open())}
+    lb_bug = {e["group"] for e in every if audit.get(e["id"]) == "ladybird-bug"}
+    # of those, groups where some repro has Chrome, Firefox and WebKit agreeing against Ladybird
+    lb_only = {e["group"] for e in every if e["group"] in lb_bug and e.get("vote") == "ladybird-only"}
     stats = [
         ("top sites compared", str(s["comparable"])),
         ("with every box within 2 px of Chrome", f"{100 * (s['layout_match_share'] or 0):.0f}%"),
         ("reduced, verified repros", str(len(every))),
         ("distinct differences", str(len(groups))),
-        ("where Firefox and WebKit side with Chrome", str(len(lb_only))),
+        ("look like Ladybird bugs on reading", str(len(lb_bug))),
+        ("where Chrome, Firefox and WebKit all agree against Ladybird", str(len(lb_only))),
     ]
     lede = ("Each card is a difference between Chrome and the Ladybird alpha found on a real top site, "
-            "reduced automatically to a minimal HTML file that still shows it. Text is drawn in a block "
+            "reduced automatically to a small HTML file that still shows it (a few are partial reductions, marked). Text is drawn in a block "
             "font so that only layout differs. The pill says which engine is the odd one out when the "
             "same file is also rendered in Firefox and WebKit.")
     p = gallery.build_site(results, Path(a.out), "spotdiff: Ladybird vs Chrome on the top sites", lede,

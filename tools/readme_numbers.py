@@ -50,13 +50,21 @@ def main() -> int:
         print(f"  {g} {len(gsites[g]):4d} sites  {gvote[g]:14s} <{e['tag']}> {e['symptom']['axis']} "
               f"{[x['id'] for x in groups[g]]}")
     ids = {e["id"] for e in items}
+    by_id = {e["id"]: e for e in items}
+    lb_bug = {by_id[r["repro"]]["group"] for r in audit if r["repro"] in ids and r["label"] == "ladybird-bug"}
+    lb_only = {e["group"] for e in items if e["group"] in lb_bug and e.get("vote") == "ladybird-only"}
+    print(f"distinct groups that look like Ladybird bugs {len(lb_bug)}; of those with a Ladybird-only vote {len(lb_only)}")
+    votes = json.loads((R / "votes.json").read_text())
+    dirs = {p.name for p in (R / "repros").iterdir() if p.is_dir()}
+    extra = sorted((dirs | set(votes)) - ids)
+    print(f"  extra repro dirs / votes not in clusters.json: {extra}")
     labels = Counter(r["label"] for r in audit if r["repro"] in ids)
     print(f"audit rows {len(audit)} (on published repros: {sum(r['repro'] in ids for r in audit)}) {dict(labels)}")
     stale = [r["repro"] for r in audit if r["repro"] not in ids and r["label"] != "harness-artifact"]
     lb = [e["id"] for e in items if e.get("vote") == "ladybird-only"]
     unaudited = [x for x in lb if x not in {r["repro"] for r in audit}]
     print(f"  stale rows {stale}\n  unaudited ladybird-only {unaudited}")
-    return 1 if stale or unaudited else 0
+    return 1 if stale or unaudited or extra else 0
 
 
 if __name__ == "__main__":

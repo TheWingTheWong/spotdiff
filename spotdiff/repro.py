@@ -95,7 +95,9 @@ def verify(chrome, ladybird, server, markup: str, symptom: Symptom, tol: float =
     url = server.add_html("verify", markup)
     c = o.measure(chrome, url)
     lb = o.measure(ladybird, url)
-    ok = bool(c and lb and c["t"] and lb["t"] and c["h"] == lb["h"] and symptom.holds(c["t"], lb["t"], tol))
+    ok = bool(c and lb and c["t"] and lb["t"] and c["h"] == lb["h"]
+              and (not symptom.tag or c.get("tag") == symptom.tag)
+              and symptom.holds(c["t"], lb["t"], tol))
     return {"verified": ok, "chrome": c and c["t"], "ladybird": lb and lb["t"]}
 
 

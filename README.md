@@ -1,14 +1,13 @@
 # spotdiff
 
 **I froze the Tranco top 1,000 domains and rendered each frozen page in Chrome and in the
-[Ladybird](https://ladybird.org) alpha. On 107 of the 458 pages that could be compared fairly
-(23.4%), no element box is more than 2 px away from where Chrome puts it. On 65% of them, at least
-99% of the first three screens line up. spotdiff then reduced the differences, automatically, to 69
-verified HTML files (median 1.2 KB of page markup, down from a median of 436 KB). Those fall into 58
-distinct differences, and each was rendered in Firefox and WebKit too. In 39 of the 69, Ladybird is
-the odd one out (Chrome, Firefox and WebKit agree). In 2, Chrome is. I read all 39 and 24 more by
-hand. 41 look like Ladybird bugs, including two where a third engine also does something unusual.
-Two match issues already closed upstream.**
+[Ladybird](https://ladybird.org) alpha. 458 pages could be compared fairly. On 107 of them (23.4%),
+no root layout difference outside native form widgets is larger than 2 px, and on 65% at least 99%
+of the first three screens line up. spotdiff reduced the differences, automatically and verified on
+fresh renders, to 69 HTML files (median 1.2 KB of page markup, down from a median of 436 KB) that
+fall into 58 distinct differences. Each was also rendered in Firefox and WebKit. 34 of the 58 look
+like Ladybird bugs on reading; in 33 of those, Chrome, Firefox and WebKit all agree against
+Ladybird. Two match issues already closed upstream.**
 
 [![The gallery: each card is a real difference reduced to a minimal repro](assets/hero.png)](https://thewingthewong.github.io/spotdiff/)
 
@@ -86,18 +85,21 @@ WebKit:
 I read every Ladybird-only repro and 24 of the others and recorded what each shows in
 [results/audit.csv](results/audit.csv): 41 look like Ladybird bugs, 2 are Chrome outliers and 20
 are genuine splits or UA-default differences. The recurring Ladybird themes, with the number of
-compared sites whose differences fall in each group:
+compared sites whose differences fall in each group (a site can be in several):
 
-- **SVG bounding boxes (80 sites, plus 28 for curves measured on height).** `getBoundingClientRect()`
-  of a curved `<path>` covers the Bezier control points instead of the curve, and empty or
-  zero-radius shapes with a stroke get a box around the stroke. Chrome, Firefox and WebKit agree to
-  0.1 px. Almost every icon on the web is drawn with curves.
-- **Empty inline boxes get a line.** An empty `<span>`, `<i>` or icon placeholder gets a 14-16 px
-  line in Ladybird and zero height elsewhere, as CSS 2 requires for lines with no content
+- **Bounding boxes of curved SVG paths (51 sites).** `getBoundingClientRect()` of a `<path>` or
+  `<g>` with Bezier curves or arcs covers the control points instead of the curve, so the box is
+  2-11 px too big. Chrome, Firefox and WebKit agree to 0.1 px (k461149e48b, ke05fd5b240,
+  kc70847f5e3, kc2133abbee, ke5cbceca7f). This changes the reported box, not the drawing.
+- **Empty shapes with a stroke get a box (64 sites).** A `<path>` with no `d`, or a `<circle>` with
+  no `r`, plus a `stroke-width`: Ladybird reports a box around the stroke, the others an empty box
+  (kdf638ecc89, k5bd30066cd). Box only, nothing is drawn.
+- **Empty inline boxes get a line (23 sites).** An empty `<span>`, `<i>` or icon placeholder gets a
+  14-16 px line in Ladybird and zero height elsewhere, as CSS 2 requires for lines with no content
   (k844b2c12f6, k23a1c19666, kf681a962d2, k2b77cfa9ac).
-- **`text-overflow: ellipsis` clips the reported box.** The inline box of clipped text is reported
-  at the clipped width, where the other engines report the full text width (k110151de6c,
-  kc49bfe3f7e, kad9d2bd253).
+- **`text-overflow: ellipsis` clips the reported box (31 sites).** Ladybird reports the inline box
+  of clipped text at the clipped width. Chrome and Firefox report the full text width (k110151de6c,
+  kc49bfe3f7e, kad9d2bd253). WebKit reports a third value in one of the three.
 - **`content-visibility: hidden` removes boxes** that the other engines keep laid out
   (k9152e3ea0b).
 - **Line-height details**: `vertical-align: middle` and `text-top`, `font-size: 0` struts,
@@ -164,6 +166,7 @@ To rerun the census (hours; resumable, one directory per site):
 
 ```sh
 python3 -m spotdiff census data/tranco-947P2-top1600.txt --run runs/census --control 60 --limit 1000
+python3 -m spotdiff control --run runs/census --sites 20   # extra noise-floor sites from stored snapshots
 python3 -m spotdiff reduce-all --run runs/census          # one reduction per difference cluster
 (cd tools/vote && npm install && npx playwright-core install firefox webkit \
   && node vote.mjs ../../runs/census/repros > ../../results/votes.json)
@@ -244,9 +247,10 @@ Both engines then lay out any script with identical metrics.
   after the driver was fixed. Two repros produced before the fix turned out to be this artifact.
   One was caught in the audit, the other by the re-verification test. Both are excluded.
 - Boxes are compared as `getBoundingClientRect()` reports them. Some differences (curve bounding
-  boxes, empty inline boxes) change the reported box without changing pixels. The gallery says
-  which is which, using a pixel comparison of the two engines' screenshots of the frozen page
-  around the element.
+  boxes, empty stroked shapes) change the reported box without changing how the element itself is
+  drawn. The gallery's pixel note is coarser. It compares the two engines' screenshots of the
+  frozen page in the area around the element, so it also picks up neighbouring differences, and
+  says only whether that area of the page looks different.
 - One alpha build (Ladybird 2026.47.8), one viewport (1280x800), one Chrome version
   (158.0.8127.37), macOS.
 - Chrome is the reference for finding differences, not the spec. The Firefox/WebKit vote is there

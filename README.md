@@ -1,8 +1,8 @@
 # spotdiff
 
 **I froze the Tranco top 1,000 domains and rendered each frozen page in Chrome and in the
-[Ladybird](https://ladybird.org) alpha. On 108 of the 458 pages that could be compared fairly
-(23.6%), every element box lands within 2 px of Chrome. On 65% of them, at least 99% of the first
+[Ladybird](https://ladybird.org) alpha. On 107 of the 458 pages that could be compared fairly
+(23.4%), no element box is off by more than 2 px from Chrome. On 65% of them, at least 99% of the first
 three screens line up. spotdiff then shrank the differences, automatically, to 74 minimal
 HTML files (median 1,153 bytes, down from a median of 470 KB). In 40 of them Firefox and WebKit agree with
 Chrome, which makes them likely Ladybird bugs. In 9 it is Chrome that disagrees with
@@ -24,14 +24,16 @@ your own site.
 
 | Outcome | Sites | Share |
 |---|---:|---:|
-| Every box within 2 px of Chrome | 108 | 14.9% |
-| At least one box differs | 350 | 48.3% |
+| No box differs by more than 2 px (outside UA-styled widgets) | 107 | 14.7% |
+| At least one box differs by more than 2 px | 351 | 48.1% |
+| Frozen copy did not match the live page (excluded) | 218 | 29.9% |
+| Parsers built different DOM trees from the same bytes (excluded) | 8 | 1.1% |
 | Layout kept changing between measurements (excluded) | 2 | 0.3% |
-| Frozen copy did not match the live page (excluded) | 226 | 31.2% |
-| Parsers built different DOM trees from the same bytes | 0 | 0.0% |
-| Ladybird crashed | 0 | 0.0% |
-| Ladybird timed out | 38 | 5.2% |
-| **Total**: the Tranco top 1,000 domains that served a page | **724** | |
+| Ladybird timed out or a content process hung (excluded) | 38 | 5.2% |
+| Ladybird's WebDriver process died (excluded) | 0 | 0.0% |
+| Harness error after one retry (excluded) | 6 | 0.8% |
+| **Total**: the Tranco top 1,000 domains that served a page | **730** | |
+| *(not in the total: domains that did not serve a page)* | *270* | |
 
 | Tolerance | Sites with no author-CSS difference |
 |---|---:|
@@ -41,21 +43,23 @@ your own site.
 
 | Snapshot fidelity threshold | Sites compared | Layout matches |
 |---|---:|---:|
-| 0.0 | 676 | 160 (23.7%) |
-| 0.8 | 501 | 113 (22.6%) |
-| 0.9 | 458 | 108 (23.6%) |
-| 0.95 | 429 | 103 (24.0%) |
-| 0.99 | 351 | 89 (25.4%) |
+| 0.0 | 676 | 157 (23.2%) |
+| 0.8 | 501 | 112 (22.4%) |
+| 0.9 | 458 | 107 (23.4%) |
+| 0.95 | 429 | 102 (23.8%) |
+| 0.99 | 351 | 88 (25.1%) |
 
 - **Most differences are small.** On the median page that differs, 99.2% of the first three screens
   still match. The gap is mostly a few pixels in line heights, which then push everything below
   them down.
-- **The noise floor is zero.** Rendering the same frozen page twice in the same engine gave
-  identical boxes on all 39 control sites, in both Chrome and Ladybird.
+- **The noise floor is zero.** Rendering the same frozen page twice in the same engine never
+  moved a box by more than the 2 px tolerance, on all 59 control sites, in either Chrome
+  (59/59) or Ladybird (59/59).
 - **The headline barely depends on the thresholds.** At 1, 2 or 5 px tolerance the share is
-  19.8%, 23.3% and 28.3%. Across snapshot-fidelity cut-offs from 0 to 0.99 it stays between
-  22.6% and 25.4% (tables above).
-- **Ladybird timed out on 38 pages (5.2%) and never crashed.**
+  19.9%, 23.4% and 28.4%. Across snapshot-fidelity cut-offs from 0 to 0.99 it stays between
+  22.4% and 25.1% (tables above).
+- **Ladybird timed out on 38 pages (5.2%).** Its WebDriver process never died, but a crashed or
+  hung content process looks like a timeout to the harness, so the 38 include those.
 
 ![How much of each page lands in the same place](results/match-share.svg)
 
@@ -186,9 +190,11 @@ Both engines then lay out any script with identical metrics.
   icon fonts render as squares.
 - Scripts are stripped in replay, so this measures CSS layout of a frozen DOM, not JavaScript.
   Pages whose frozen copy does not match the live page in Chrome are reported, not compared.
-- 226 of the 724 pages (31%) are excluded because their frozen copy did not match the live page
+- 218 of the 730 pages (30%) are excluded because their frozen copy did not match the live page
   in Chrome closely enough (fidelity < 0.9: video players, iframes, content that scripts keep
-  changing). Another 38 timed out in Ladybird. The headline is over the 458 that remain.
+  changing). Another 38 timed out in Ladybird, 8 parsed into different DOM trees, 2 never
+  settled and 6 hit a harness error twice. The headline is over the 458 that remain. Every
+  site's bucket, fidelity and root counts are in [results/sites.csv](results/sites.csv).
 - The census ran with headless Chrome's default 800x600 screen, which makes `max-device-width`
   media queries match in Chrome only. The 28 compared pages that use such a query were re-run
   after the driver was fixed. Two repros produced before the fix turned out to be this artifact.

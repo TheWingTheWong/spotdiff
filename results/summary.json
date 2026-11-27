@@ -34,10 +34,10 @@
  "tolerance_px": 2.0,
  "median_match_share_of_differing": 0.9925,
  "control": {
-  "sites": 39,
+  "sites": 59,
   "tolerance_px": 2.0,
-  "chrome_vs_chrome_no_difference": 39,
-  "ladybird_vs_ladybird_no_difference": 39
+  "chrome_vs_chrome_no_difference": 59,
+  "ladybird_vs_ladybird_no_difference": 59
  },
  "sensitivity": {
   "1.0": {

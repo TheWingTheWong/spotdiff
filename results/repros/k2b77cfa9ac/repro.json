@@ -1,0 +1,99 @@
+{
+ "site": "cloudns.net",
+ "root": 2698,
+ "symptom": {
+  "axis": "y",
+  "sign": 1,
+  "delta": 2.29
+ },
+ "tag": "span",
+ "site_shots": {
+  "chrome": {
+   "scroll_y": 8028,
+   "box": [
+    30,
+    8634.94,
+    256,
+    16
+   ]
+  },
+  "ladybird": {
+   "error": "timeout: Navigation timed out"
+  }
+ },
+ "status": "partial",
+ "initial_bytes": 352458,
+ "final_bytes": 157975,
+ "oracle_calls": 46,
+ "seconds": 1056.3,
+ "lb_failures": 3,
+ "passes": [
+  {
+   "pass": "css-prune",
+   "changed": 1741,
+   "bytes": 203190
+  },
+  {
+   "pass": "skeleton",
+   "changed": 1,
+   "bytes": 203188,
+   "calls": 4,
+   "t": 88.1
+  },
+  {
+   "pass": "css-rules",
+   "changed": 548,
+   "bytes": 158023,
+   "calls": 39,
+   "t": 906.0
+  },
+  {
+   "pass": "dom",
+   "changed": 0,
+   "bytes": 158023,
+   "calls": 0,
+   "t": 906.2
+  },
+  {
+   "pass": "declarations",
+   "changed": 0,
+   "bytes": 157976,
+   "calls": 0,
+   "t": 906.3
+  },
+  {
+   "pass": "attributes",
+   "changed": 0,
+   "bytes": 157975,
+   "calls": 0,
+   "t": 908.4
+  },
+  {
+   "pass": "unwrap",
+   "changed": 0,
+   "bytes": 157975,
+   "calls": 0,
+   "t": 908.5
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 157975,
+   "calls": 0,
+   "t": 908.6
+  }
+ ],
+ "verified": true,
+ "chrome": [
+  8,
+  28045.40625,
+  204.8125,
+  13
+ ],
+ "ladybird": [
+  8,
+  28048.921875,
+  204.75,
+  13
+ ]
+}

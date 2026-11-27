@@ -1,6 +1,6 @@
 # spotdiff
 
-<!-- HEADLINE: filled in from results/summary.json once the census and reductions finish -->
+<!-- HEADLINE -->
 
 spotdiff freezes a real web page, renders the identical bytes in Chrome and in the
 [Ladybird](https://ladybird.org) alpha, compares the position and size of every element, and then

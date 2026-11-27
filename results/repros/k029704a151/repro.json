@@ -1,0 +1,147 @@
+{
+ "site": "google-analytics.com",
+ "root": 274,
+ "symptom": {
+  "axis": "y",
+  "sign": -1,
+  "delta": -3.62
+ },
+ "tag": "picture",
+ "site_shots": {
+  "chrome": {
+   "scroll_y": 3444,
+   "box": [
+    652.84,
+    3744.03,
+    594.81,
+    18
+   ]
+  },
+  "ladybird": {
+   "scroll_y": 3444.03125,
+   "box": [
+    652.84,
+    3740.41,
+    594.83,
+    18
+   ]
+  }
+ },
+ "status": "reduced",
+ "initial_bytes": 441420,
+ "final_bytes": 1220,
+ "oracle_calls": 46,
+ "seconds": 149.4,
+ "lb_failures": 0,
+ "passes": [
+  {
+   "pass": "css-prune",
+   "changed": 2349,
+   "bytes": 174646
+  },
+  {
+   "pass": "skeleton",
+   "changed": 38,
+   "bytes": 67711,
+   "calls": 3,
+   "t": 14.5
+  },
+  {
+   "pass": "css-rules",
+   "changed": 557,
+   "bytes": 5410,
+   "calls": 13,
+   "t": 45.5
+  },
+  {
+   "pass": "dom",
+   "changed": 50,
+   "bytes": 1856,
+   "calls": 6,
+   "t": 60.6
+  },
+  {
+   "pass": "declarations",
+   "changed": 3,
+   "bytes": 1802,
+   "calls": 3,
+   "t": 67.8
+  },
+  {
+   "pass": "attributes",
+   "changed": 24,
+   "bytes": 1307,
+   "calls": 8,
+   "t": 88.6
+  },
+  {
+   "pass": "unwrap",
+   "changed": 7,
+   "bytes": 1220,
+   "calls": 8,
+   "t": 107.1
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 1220,
+   "calls": 0,
+   "t": 107.1
+  },
+  {
+   "pass": "css-rules",
+   "changed": 0,
+   "bytes": 1220,
+   "calls": 1,
+   "t": 109.6
+  },
+  {
+   "pass": "dom",
+   "changed": 0,
+   "bytes": 1220,
+   "calls": 0,
+   "t": 109.6
+  },
+  {
+   "pass": "declarations",
+   "changed": 0,
+   "bytes": 1220,
+   "calls": 0,
+   "t": 109.6
+  },
+  {
+   "pass": "attributes",
+   "changed": 0,
+   "bytes": 1220,
+   "calls": 1,
+   "t": 112.8
+  },
+  {
+   "pass": "unwrap",
+   "changed": 0,
+   "bytes": 1220,
+   "calls": 0,
+   "t": 112.9
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 1220,
+   "calls": 0,
+   "t": 112.9
+  }
+ ],
+ "verified": true,
+ "chrome": [
+  8,
+  495.90625,
+  1280,
+  16
+ ],
+ "ladybird": [
+  8,
+  493.5,
+  1280,
+  16
+ ]
+}

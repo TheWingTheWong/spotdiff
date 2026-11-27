@@ -1,0 +1,147 @@
+{
+ "site": "blogger.com",
+ "root": 62,
+ "symptom": {
+  "axis": "height",
+  "sign": 1,
+  "delta": 8.25
+ },
+ "tag": "use",
+ "site_shots": {
+  "chrome": {
+   "scroll_y": 448,
+   "box": [
+    1174,
+    748.25,
+    20,
+    11.75
+   ]
+  },
+  "ladybird": {
+   "scroll_y": 448.25,
+   "box": [
+    1174,
+    744.5,
+    20,
+    20
+   ]
+  }
+ },
+ "status": "reduced",
+ "initial_bytes": 108348,
+ "final_bytes": 1104,
+ "oracle_calls": 73,
+ "seconds": 170.9,
+ "lb_failures": 0,
+ "passes": [
+  {
+   "pass": "css-prune",
+   "changed": 148,
+   "bytes": 67630
+  },
+  {
+   "pass": "skeleton",
+   "changed": 1,
+   "bytes": 67627,
+   "calls": 4,
+   "t": 12.1
+  },
+  {
+   "pass": "css-rules",
+   "changed": 326,
+   "bytes": 33815,
+   "calls": 1,
+   "t": 14.3
+  },
+  {
+   "pass": "dom",
+   "changed": 120,
+   "bytes": 1562,
+   "calls": 30,
+   "t": 79.5
+  },
+  {
+   "pass": "declarations",
+   "changed": 4,
+   "bytes": 1494,
+   "calls": 1,
+   "t": 81.0
+  },
+  {
+   "pass": "attributes",
+   "changed": 18,
+   "bytes": 1154,
+   "calls": 21,
+   "t": 120.9
+  },
+  {
+   "pass": "unwrap",
+   "changed": 4,
+   "bytes": 1104,
+   "calls": 7,
+   "t": 131.3
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 1104,
+   "calls": 0,
+   "t": 131.3
+  },
+  {
+   "pass": "css-rules",
+   "changed": 0,
+   "bytes": 1104,
+   "calls": 0,
+   "t": 131.3
+  },
+  {
+   "pass": "dom",
+   "changed": 0,
+   "bytes": 1104,
+   "calls": 2,
+   "t": 134.1
+  },
+  {
+   "pass": "declarations",
+   "changed": 0,
+   "bytes": 1104,
+   "calls": 0,
+   "t": 134.1
+  },
+  {
+   "pass": "attributes",
+   "changed": 0,
+   "bytes": 1104,
+   "calls": 3,
+   "t": 138.1
+  },
+  {
+   "pass": "unwrap",
+   "changed": 0,
+   "bytes": 1104,
+   "calls": 1,
+   "t": 139.6
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 1104,
+   "calls": 0,
+   "t": 139.6
+  }
+ ],
+ "verified": true,
+ "chrome": [
+  308,
+  8,
+  0,
+  0
+ ],
+ "ladybird": [
+  308,
+  8,
+  300,
+  150
+ ]
+}

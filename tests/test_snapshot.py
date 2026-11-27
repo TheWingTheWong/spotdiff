@@ -90,5 +90,18 @@ class DataUriTest(unittest.TestCase):
         self.assertIn('src="/o/https/cdn.x.y/a.png"', out)
 
 
+
+class InlineTest(unittest.TestCase):
+    def test_inline_resources(self):
+        from spotdiff.repro import inline_resources
+        from spotdiff.snapshot import Part, Snapshot
+        s = Snapshot("https://a/")
+        s.parts["https://a/x.png?v=1&w=2"] = Part("https://a/x.png?v=1&w=2", "image/png", b"\x89PNG")
+        out = inline_resources('<img src="/o/https/a/x.png?v=1&amp;w=2"><i style="background:url(/o/https/b/y.png)">', s)
+        self.assertIn('src="data:image/png;base64,iVBORw=="', out)
+        self.assertIn("url(data:,)", out)
+        self.assertNotIn("/o/", out)
+
+
 if __name__ == "__main__":
     unittest.main()

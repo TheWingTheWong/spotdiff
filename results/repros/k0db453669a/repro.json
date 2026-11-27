@@ -1,0 +1,105 @@
+{
+ "site": "crashlytics.com",
+ "root": 249,
+ "symptom": {
+  "axis": "width",
+  "sign": 1,
+  "delta": 64
+ },
+ "tag": "a",
+ "site_shots": {
+  "chrome": {
+   "scroll_y": 7976,
+   "box": [
+    440,
+    8276.22,
+    112,
+    40
+   ]
+  },
+  "ladybird": {
+   "scroll_y": 7976.21875,
+   "box": [
+    440,
+    8275.53,
+    176,
+    16
+   ]
+  }
+ },
+ "status": "partial",
+ "initial_bytes": 1735782,
+ "final_bytes": 6269,
+ "oracle_calls": 237,
+ "seconds": 649.6,
+ "lb_failures": 0,
+ "passes": [
+  {
+   "pass": "css-prune",
+   "changed": 8286,
+   "bytes": 243117
+  },
+  {
+   "pass": "skeleton",
+   "changed": 90,
+   "bytes": 193811,
+   "calls": 5,
+   "t": 22.2
+  },
+  {
+   "pass": "css-rules",
+   "changed": 543,
+   "bytes": 13217,
+   "calls": 138,
+   "t": 365.7
+  },
+  {
+   "pass": "dom",
+   "changed": 113,
+   "bytes": 6273,
+   "calls": 91,
+   "t": 600.8
+  },
+  {
+   "pass": "declarations",
+   "changed": 0,
+   "bytes": 6271,
+   "calls": 0,
+   "t": 600.8
+  },
+  {
+   "pass": "attributes",
+   "changed": 0,
+   "bytes": 6269,
+   "calls": 0,
+   "t": 600.8
+  },
+  {
+   "pass": "unwrap",
+   "changed": 0,
+   "bytes": 6269,
+   "calls": 0,
+   "t": 600.8
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 6269,
+   "calls": 0,
+   "t": 600.8
+  }
+ ],
+ "verified": true,
+ "chrome": [
+  448,
+  149,
+  112,
+  40
+ ],
+ "ladybird": [
+  448,
+  149,
+  176,
+  16
+ ]
+}

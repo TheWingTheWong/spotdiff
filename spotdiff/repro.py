@@ -1,9 +1,11 @@
 """Reduce one root difference of a censused site to a standalone, verified repro."""
 from __future__ import annotations
 
+import base64
 import gzip
 import hashlib
 import json
+import re
 import time
 from pathlib import Path
 
@@ -17,6 +19,27 @@ from .snapshot import parse_mhtml
 PRUNE_JS = r"""(function (sels) {
   return sels.map(s => { try { return !!document.querySelector(s); } catch (e) { return true; } });
 })"""
+
+
+LOCAL_REF = re.compile(r"/o/(?:https?|cid)/[^\s\"'()<>,]+")
+
+
+def inline_resources(markup: str, snap) -> str:
+    """Replace references to replay-server paths with data: URLs from the snapshot, so a repro
+    renders the same when opened as a plain file. Unknown references become empty data URLs."""
+    from urllib.parse import urlsplit
+
+    from .snapshot import from_local, resolve
+
+    def sub(m: re.Match) -> str:
+        u = urlsplit(m.group(0).replace("&amp;", "&"))
+        url = from_local(u.path, u.query)
+        part = resolve(snap, url) if url else None
+        if part is None:
+            return "data:,"
+        return f"data:{part.content_type};base64,{base64.b64encode(part.body).decode()}"
+
+    return LOCAL_REF.sub(sub, markup)
 
 
 def chrome_prune_hint(chrome, server):
@@ -139,7 +162,7 @@ def reduce_site_root(site_dir: Path, root_index: int, out_dir: Path, chrome, lad
     except ValueError:
         info["status"] = "start-not-interesting"
         return info
-    final = standalone(res.markup, fontgen.PATH.read_bytes())
+    final = inline_resources(standalone(res.markup, fontgen.PATH.read_bytes()), snap)
     v = verify(chrome, ladybird, server, final, sym)
     if not v["verified"]:
         v = verify(chrome, ladybird, server, final, sym)  # one retry: a cold image cache can lag

@@ -1,0 +1,147 @@
+{
+ "site": "bol.com",
+ "root": 5,
+ "symptom": {
+  "axis": "width",
+  "sign": 1,
+  "delta": 82.33
+ },
+ "tag": "use",
+ "site_shots": {
+  "chrome": {
+   "scroll_y": 0,
+   "box": [
+    281.14,
+    17.02,
+    93.67,
+    36.71
+   ]
+  },
+  "ladybird": {
+   "scroll_y": 0,
+   "box": [
+    240,
+    0.66,
+    176,
+    69.06
+   ]
+  }
+ },
+ "status": "reduced",
+ "initial_bytes": 13956,
+ "final_bytes": 1082,
+ "oracle_calls": 42,
+ "seconds": 244.6,
+ "lb_failures": 0,
+ "passes": [
+  {
+   "pass": "css-prune",
+   "changed": 3,
+   "bytes": 10749
+  },
+  {
+   "pass": "skeleton",
+   "changed": 1,
+   "bytes": 10747,
+   "calls": 2,
+   "t": 47.5
+  },
+  {
+   "pass": "css-rules",
+   "changed": 17,
+   "bytes": 9233,
+   "calls": 1,
+   "t": 53.4
+  },
+  {
+   "pass": "dom",
+   "changed": 27,
+   "bytes": 1288,
+   "calls": 9,
+   "t": 98.1
+  },
+  {
+   "pass": "declarations",
+   "changed": 0,
+   "bytes": 1288,
+   "calls": 0,
+   "t": 98.1
+  },
+  {
+   "pass": "attributes",
+   "changed": 12,
+   "bytes": 1104,
+   "calls": 18,
+   "t": 163.3
+  },
+  {
+   "pass": "unwrap",
+   "changed": 2,
+   "bytes": 1082,
+   "calls": 5,
+   "t": 180.6
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 1082,
+   "calls": 0,
+   "t": 180.6
+  },
+  {
+   "pass": "css-rules",
+   "changed": 0,
+   "bytes": 1082,
+   "calls": 0,
+   "t": 180.6
+  },
+  {
+   "pass": "dom",
+   "changed": 0,
+   "bytes": 1082,
+   "calls": 1,
+   "t": 184.7
+  },
+  {
+   "pass": "declarations",
+   "changed": 0,
+   "bytes": 1082,
+   "calls": 0,
+   "t": 184.7
+  },
+  {
+   "pass": "attributes",
+   "changed": 0,
+   "bytes": 1082,
+   "calls": 3,
+   "t": 194.2
+  },
+  {
+   "pass": "unwrap",
+   "changed": 0,
+   "bytes": 1082,
+   "calls": 0,
+   "t": 194.3
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 1082,
+   "calls": 0,
+   "t": 194.3
+  }
+ ],
+ "verified": true,
+ "chrome": [
+  8,
+  8,
+  0,
+  0
+ ],
+ "ladybird": [
+  8,
+  8,
+  300,
+  150
+ ]
+}

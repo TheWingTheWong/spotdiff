@@ -1,0 +1,147 @@
+{
+ "site": "tinyurl.com",
+ "root": 271,
+ "symptom": {
+  "axis": "y",
+  "sign": 1,
+  "delta": 3.06
+ },
+ "tag": "svg",
+ "site_shots": {
+  "chrome": {
+   "scroll_y": 4704,
+   "box": [
+    1128,
+    5004.36,
+    12,
+    8
+   ]
+  },
+  "ladybird": {
+   "scroll_y": 4704.359375,
+   "box": [
+    1128,
+    5007.42,
+    12,
+    8
+   ]
+  }
+ },
+ "status": "reduced",
+ "initial_bytes": 869013,
+ "final_bytes": 1182,
+ "oracle_calls": 98,
+ "seconds": 318.4,
+ "lb_failures": 0,
+ "passes": [
+  {
+   "pass": "css-prune",
+   "changed": 8812,
+   "bytes": 146266
+  },
+  {
+   "pass": "skeleton",
+   "changed": 40,
+   "bytes": 83797,
+   "calls": 3,
+   "t": 18.7
+  },
+  {
+   "pass": "css-rules",
+   "changed": 506,
+   "bytes": 5377,
+   "calls": 35,
+   "t": 104.3
+  },
+  {
+   "pass": "dom",
+   "changed": 29,
+   "bytes": 2783,
+   "calls": 2,
+   "t": 109.4
+  },
+  {
+   "pass": "declarations",
+   "changed": 14,
+   "bytes": 2294,
+   "calls": 27,
+   "t": 174.2
+  },
+  {
+   "pass": "attributes",
+   "changed": 44,
+   "bytes": 1313,
+   "calls": 7,
+   "t": 206.2
+  },
+  {
+   "pass": "unwrap",
+   "changed": 11,
+   "bytes": 1182,
+   "calls": 13,
+   "t": 252.9
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 1182,
+   "calls": 0,
+   "t": 252.9
+  },
+  {
+   "pass": "css-rules",
+   "changed": 0,
+   "bytes": 1182,
+   "calls": 5,
+   "t": 264.8
+  },
+  {
+   "pass": "dom",
+   "changed": 0,
+   "bytes": 1182,
+   "calls": 0,
+   "t": 264.8
+  },
+  {
+   "pass": "declarations",
+   "changed": 0,
+   "bytes": 1182,
+   "calls": 0,
+   "t": 264.8
+  },
+  {
+   "pass": "attributes",
+   "changed": 0,
+   "bytes": 1182,
+   "calls": 1,
+   "t": 267.8
+  },
+  {
+   "pass": "unwrap",
+   "changed": 0,
+   "bytes": 1182,
+   "calls": 2,
+   "t": 271.4
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 1182,
+   "calls": 0,
+   "t": 271.4
+  }
+ ],
+ "verified": true,
+ "chrome": [
+  16,
+  35.640625,
+  0,
+  0
+ ],
+ "ladybird": [
+  17,
+  38.640625,
+  0,
+  0
+ ]
+}

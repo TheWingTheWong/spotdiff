@@ -1,0 +1,147 @@
+{
+ "site": "wikimedia.org",
+ "root": 61,
+ "symptom": {
+  "axis": "width",
+  "sign": -1,
+  "delta": -11
+ },
+ "tag": "img",
+ "site_shots": {
+  "chrome": {
+   "scroll_y": 706,
+   "box": [
+    386.5,
+    1006,
+    48,
+    48
+   ]
+  },
+  "ladybird": {
+   "scroll_y": 706,
+   "box": [
+    386.5,
+    1006,
+    37,
+    48
+   ]
+  }
+ },
+ "status": "reduced",
+ "initial_bytes": 54194,
+ "final_bytes": 1263,
+ "oracle_calls": 115,
+ "seconds": 598.1,
+ "lb_failures": 0,
+ "passes": [
+  {
+   "pass": "css-prune",
+   "changed": 83,
+   "bytes": 44253
+  },
+  {
+   "pass": "skeleton",
+   "changed": 39,
+   "bytes": 34012,
+   "calls": 3,
+   "t": 17.1
+  },
+  {
+   "pass": "css-rules",
+   "changed": 99,
+   "bytes": 2422,
+   "calls": 21,
+   "t": 58.2
+  },
+  {
+   "pass": "dom",
+   "changed": 20,
+   "bytes": 1799,
+   "calls": 14,
+   "t": 138.8
+  },
+  {
+   "pass": "declarations",
+   "changed": 5,
+   "bytes": 1662,
+   "calls": 17,
+   "t": 221.7
+  },
+  {
+   "pass": "attributes",
+   "changed": 16,
+   "bytes": 1342,
+   "calls": 29,
+   "t": 375.2
+  },
+  {
+   "pass": "unwrap",
+   "changed": 6,
+   "bytes": 1272,
+   "calls": 8,
+   "t": 466.2
+  },
+  {
+   "pass": "text",
+   "changed": 2,
+   "bytes": 1263,
+   "calls": 3,
+   "t": 491.5
+  },
+  {
+   "pass": "css-rules",
+   "changed": 0,
+   "bytes": 1263,
+   "calls": 3,
+   "t": 505.2
+  },
+  {
+   "pass": "dom",
+   "changed": 0,
+   "bytes": 1263,
+   "calls": 3,
+   "t": 508.1
+  },
+  {
+   "pass": "declarations",
+   "changed": 0,
+   "bytes": 1263,
+   "calls": 3,
+   "t": 510.5
+  },
+  {
+   "pass": "attributes",
+   "changed": 0,
+   "bytes": 1263,
+   "calls": 5,
+   "t": 514.7
+  },
+  {
+   "pass": "unwrap",
+   "changed": 0,
+   "bytes": 1263,
+   "calls": 2,
+   "t": 518.4
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 1263,
+   "calls": 1,
+   "t": 521.1
+  }
+ ],
+ "verified": true,
+ "chrome": [
+  8,
+  8,
+  48,
+  48
+ ],
+ "ladybird": [
+  8,
+  8,
+  37,
+  48
+ ]
+}

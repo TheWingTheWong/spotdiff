@@ -1,11 +1,270 @@
 [
  {
+  "id": "k029704a151",
+  "key": "picture|inline|static|none|block|y",
+  "sites": [
+   "afternic.com",
+   "doubleclick.net",
+   "google-analytics.com",
+   "nature.com",
+   "safety.google",
+   "springer.com"
+  ],
+  "site": "google-analytics.com",
+  "tag": "picture",
+  "symptom": {
+   "axis": "y",
+   "sign": -1,
+   "delta": -3.62
+  },
+  "chrome": [
+   8,
+   495.90625,
+   1280,
+   16
+  ],
+  "ladybird": [
+   8,
+   493.5,
+   1280,
+   16
+  ],
+  "initial_bytes": 441420,
+  "final_bytes": 1220,
+  "seconds": 149.4,
+  "oracle_calls": 46,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:y",
+   "tag:img",
+   "tag:picture",
+   "target:picture",
+   "vertical-align:middle"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 99,
+    "box": [
+     652.84,
+     201.0300000000002,
+     594.81,
+     18
+    ]
+   },
+   "ladybird": {
+    "top": 95,
+    "box": [
+     652.84,
+     201.37874999999985,
+     594.83,
+     18
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 279,
+   "compared": 16200,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   11,
+   24,
+   17
+  ],
+  "webkit": [
+   8,
+   8,
+   0,
+   16
+  ],
+  "vote": "split",
+  "group": "g000"
+ },
+ {
+  "id": "k040a724e0c",
+  "key": "div|block|static|none|flex|height",
+  "sites": [
+   "3lift.com",
+   "azure.com",
+   "b-cdn.net",
+   "capcut.com",
+   "debian.org",
+   "gitlab.com",
+   "hbr.org",
+   "kaspersky.com",
+   "mediafire.com",
+   "moloco.com",
+   "nic.ru",
+   "shein.com",
+   "stripchat.com",
+   "unesco.org",
+   "youku.com"
+  ],
+  "site": "debian.org",
+  "tag": "div",
+  "symptom": {
+   "axis": "height",
+   "sign": 1,
+   "delta": 15.25
+  },
+  "chrome": [
+   8,
+   8,
+   16,
+   0
+  ],
+  "ladybird": [
+   8,
+   8,
+   16,
+   16
+  ],
+  "initial_bytes": 48974,
+  "final_bytes": 1151,
+  "seconds": 730.5,
+  "oracle_calls": 123,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:height",
+   "display:flex",
+   "margin-top",
+   "tag:div",
+   "target:div"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 252,
+    "box": [
+     206.69,
+     170.77999999999997,
+     1052.31,
+     78.75
+    ]
+   },
+   "ladybird": {
+    "top": 243,
+    "box": [
+     206.69,
+     163.87249999999995,
+     1052.31,
+     94
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": null,
+  "quirks": false,
+  "firefox": [
+   8,
+   8,
+   16,
+   0
+  ],
+  "webkit": [
+   8,
+   8,
+   16,
+   0
+  ],
+  "vote": "ladybird-only",
+  "group": "g001"
+ },
+ {
+  "id": "k0bd7e5d9c9",
+  "key": "a|inline|static|none|list-item|y",
+  "sites": [
+   "cloudns.net",
+   "roblox.com",
+   "seedtag.com"
+  ],
+  "site": "roblox.com",
+  "tag": "a",
+  "symptom": {
+   "axis": "y",
+   "sign": -1,
+   "delta": -2.41
+  },
+  "chrome": [
+   8,
+   24.40625,
+   164,
+   16
+  ],
+  "ladybird": [
+   8,
+   22,
+   164,
+   16
+  ],
+  "initial_bytes": 2898849,
+  "final_bytes": 1099,
+  "seconds": 106.9,
+  "oracle_calls": 42,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:y",
+   "tag:a",
+   "tag:img",
+   "target:a",
+   "vertical-align:middle"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 265,
+    "box": [
+     397.83,
+     202.40999999999997,
+     171.13,
+     16
+    ]
+   },
+   "ladybird": {
+    "top": 262,
+    "box": [
+     397.83,
+     202.984375,
+     171.13,
+     16
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 154,
+   "compared": 4048,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   11,
+   24,
+   17
+  ],
+  "webkit": [
+   8,
+   8,
+   0,
+   16
+  ],
+  "vote": "split",
+  "group": "g002"
+ },
+ {
   "id": "k0d3e79b6a7",
   "key": "div|block|static|none|block|height",
   "sites": [
+   "adriver.ru",
    "atlassian.net",
+   "bfmtv.com",
+   "hbr.org",
    "lencr.org",
+   "myspace.com",
    "mysql.com",
+   "nypost.com",
    "plesk.com",
    "pubmatic.com",
    "rakuten.co.jp",
@@ -15,7 +274,9 @@
    "vercel.app",
    "walmart.com",
    "windows.com",
-   "xhamster.com"
+   "worldbank.org",
+   "xhamster.com",
+   "xhamster46.desi"
   ],
   "site": "lencr.org",
   "tag": "div",
@@ -91,7 +352,120 @@
    168
   ],
   "vote": "chrome-only",
-  "group": "g000"
+  "group": "g003"
+ },
+ {
+  "id": "k0db453669a",
+  "key": "a|inline|static|none|list-item|width",
+  "sites": [
+   "360.cn",
+   "b-cdn.net",
+   "cdc.gov",
+   "crashlytics.com",
+   "dreamhost.com",
+   "themoviedb.org"
+  ],
+  "site": "crashlytics.com",
+  "tag": "a",
+  "symptom": {
+   "axis": "width",
+   "sign": 1,
+   "delta": 64
+  },
+  "chrome": [
+   448,
+   149,
+   112,
+   40
+  ],
+  "ladybird": [
+   448,
+   149,
+   176,
+   16
+  ],
+  "initial_bytes": 1735782,
+  "final_bytes": 6269,
+  "seconds": 649.6,
+  "oracle_calls": 237,
+  "status": "partial",
+  "fingerprint": [
+   "at:@media",
+   "axis:width",
+   "box-sizing:border-box",
+   "box-sizing:inherit",
+   "color",
+   "column-gap",
+   "display:flex",
+   "display:grid",
+   "flex",
+   "flex-direction:column",
+   "flex-direction:row",
+   "font",
+   "grid-auto-columns",
+   "grid-auto-flow:column",
+   "grid-template-rows",
+   "justify-content:space-around",
+   "margin",
+   "margin-top",
+   "max-width",
+   "min-width",
+   "outline",
+   "padding",
+   "tag:a",
+   "tag:article",
+   "tag:devsite-content",
+   "tag:div",
+   "tag:li",
+   "tag:main",
+   "tag:section",
+   "tag:ul",
+   "target:a",
+   "text-decoration",
+   "width",
+   "word-break:break-word"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 110,
+    "box": [
+     440,
+     190.21999999999935,
+     112,
+     40
+    ]
+   },
+   "ladybird": {
+    "top": 97,
+    "box": [
+     440,
+     202.31125000000065,
+     176,
+     16
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 3696,
+   "compared": 8280,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   448,
+   148.5,
+   176,
+   17
+  ],
+  "webkit": [
+   448,
+   149,
+   176,
+   16
+  ],
+  "vote": "chrome-only",
+  "group": "g004"
  },
  {
   "id": "k1071f020d8",
@@ -99,38 +473,59 @@
   "sites": [
    "accuweather.com",
    "adobe.com",
+   "agkn.com",
    "arubanetworks.com",
    "autodesk.com",
+   "bankofamerica.com",
    "browser-intake-datadoghq.com",
+   "btloader.com",
    "clarity.ms",
    "comcast.com",
    "comcast.net",
+   "coupang.com",
+   "dailymail.co.uk",
    "dailymail.com",
    "dell.com",
    "demdex.net",
+   "docomo.ne.jp",
    "fda.gov",
    "featureassets.org",
    "firefox-portal-detection.com",
    "force.com",
    "githubusercontent.com",
    "godaddy.com",
+   "herokuapp.com",
+   "hm.com",
+   "homedepot.com",
    "icanhazip.com",
    "imdb.com",
+   "latimes.com",
    "launchpad.net",
+   "lg.com",
+   "lowes.com",
    "macromedia.com",
+   "marriott.com",
+   "max.com",
+   "mayoclinic.org",
    "mdpi.com",
    "mi.com",
    "openx.net",
    "oup.com",
    "prodregistryv2.org",
+   "px-cloud.net",
    "rlcdn.com",
    "salesforce.com",
+   "salesforceliveagent.com",
+   "sentinelone.net",
+   "service-now.com",
    "skyhigh.cloud",
+   "spectrum.com",
    "statsigapi.net",
    "telegraph.co.uk",
    "trustpilot.com",
    "un.org",
    "unity3d.com",
+   "usda.gov",
    "webex.com",
    "xiaomi.com"
   ],
@@ -203,34 +598,49 @@
    770.5625
   ],
   "vote": "split",
-  "group": "g001"
+  "group": "g005"
  },
  {
   "id": "k110151de6c",
   "key": "a|inline|static|none|block|width",
   "sites": [
+   "360.cn",
    "alibaba.com",
    "atlassian.net",
    "brave.com",
    "cornell.edu",
    "creativecommons.org",
    "docker.com",
+   "docker.io",
    "dreamhost.com",
    "dyndns.org",
+   "focus.de",
+   "fwmrm.net",
+   "huffpost.com",
+   "itch.io",
    "klaviyo.com",
    "linktr.ee",
    "nist.gov",
+   "outbrain.com",
+   "pbs.org",
    "php.net",
+   "pornhub.com",
+   "prnewswire.com",
+   "readthedocs.io",
    "ring.com",
    "sina.com.cn",
+   "statuspage.io",
    "steamcommunity.com",
    "t-online.de",
    "taboola.com",
+   "tailscale.com",
    "techcrunch.com",
    "twitch.tv",
    "ubuntu.com",
    "wordpress.com",
    "wordpress.org",
+   "xnxx.com",
+   "zoom.com",
    "zoom.us"
   ],
   "site": "creativecommons.org",
@@ -303,7 +713,469 @@
    16
   ],
   "vote": "ladybird-only",
-  "group": "g002"
+  "group": "g006"
+ },
+ {
+  "id": "k229e60a801",
+  "key": "span|inline|static|none|inline|x",
+  "sites": [
+   "amazon.co.uk",
+   "amazon.es",
+   "amazon.fr",
+   "amazonalexa.com"
+  ],
+  "site": "amazonalexa.com",
+  "tag": "span",
+  "symptom": {
+   "axis": "x",
+   "sign": 1,
+   "delta": 3.97
+  },
+  "chrome": [
+   558,
+   9,
+   16,
+   16
+  ],
+  "ladybird": [
+   561.125,
+   9,
+   16,
+   16
+  ],
+  "initial_bytes": 552027,
+  "final_bytes": 1031,
+  "seconds": 171.8,
+  "oracle_calls": 42,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:x",
+   "tag:input",
+   "tag:span",
+   "target:span"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 97,
+    "box": [
+     343.97,
+     202.97000000000003,
+     240,
+     16
+    ]
+   },
+   "ladybird": {
+    "top": 100,
+    "box": [
+     347.94,
+     202.00125000000003,
+     240,
+     16
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 1693,
+   "compared": 5727,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   558,
+   9,
+   16,
+   17
+  ],
+  "webkit": [
+   480,
+   8,
+   16,
+   16
+  ],
+  "vote": "split",
+  "group": "g007"
+ },
+ {
+  "id": "k267dde7579",
+  "key": "use|inline|static|none|block|height|svg",
+  "sites": [
+   "binance.com",
+   "bitrix24.ru",
+   "blogger.com",
+   "blogspot.com",
+   "independent.co.uk",
+   "npr.org",
+   "ok.ru"
+  ],
+  "site": "blogger.com",
+  "tag": "use",
+  "symptom": {
+   "axis": "height",
+   "sign": 1,
+   "delta": 8.25
+  },
+  "chrome": [
+   308,
+   8,
+   0,
+   0
+  ],
+  "ladybird": [
+   308,
+   8,
+   300,
+   150
+  ],
+  "initial_bytes": 108348,
+  "final_bytes": 1104,
+  "seconds": 170.9,
+  "oracle_calls": 73,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:height",
+   "tag:svg",
+   "tag:symbol",
+   "tag:use",
+   "target:use"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 96,
+    "box": [
+     1174,
+     204.25,
+     20,
+     11.75
+    ]
+   },
+   "ladybird": {
+    "top": 96,
+    "box": [
+     1174,
+     200.25,
+     20,
+     20
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 49,
+   "compared": 600,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   308,
+   8,
+   300,
+   150
+  ],
+  "webkit": [
+   308,
+   8,
+   0,
+   0
+  ],
+  "vote": "split",
+  "group": "g008"
+ },
+ {
+  "id": "k275c0a5339",
+  "key": "div|block|static|none|flex|x",
+  "sites": [
+   "cookielaw.org",
+   "flickr.com",
+   "unesco.org"
+  ],
+  "site": "cookielaw.org",
+  "tag": "div",
+  "symptom": {
+   "axis": "x",
+   "sign": 1,
+   "delta": 23.5
+  },
+  "chrome": [
+   8,
+   8,
+   0,
+   0
+  ],
+  "ladybird": [
+   40,
+   8,
+   0,
+   0
+  ],
+  "initial_bytes": 1877783,
+  "final_bytes": 1267,
+  "seconds": 164.6,
+  "oracle_calls": 81,
+  "status": "reduced",
+  "fingerprint": [
+   "align-items:baseline",
+   "axis:x",
+   "display:flex",
+   "flex-direction:column",
+   "tag:div",
+   "tag:p",
+   "target:div"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 114,
+    "box": [
+     656.2,
+     186.13999999999987,
+     336,
+     48
+    ]
+   },
+   "ladybird": {
+    "top": 114,
+    "box": [
+     679.7,
+     186.01937499999985,
+     336,
+     48
+    ]
+   }
+  },
+  "draws": false,
+  "page_pixels": {
+   "differing": 2706,
+   "compared": 19292,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   8,
+   0,
+   0
+  ],
+  "webkit": [
+   8,
+   8,
+   0,
+   0
+  ],
+  "vote": "ladybird-only",
+  "group": "g009"
+ },
+ {
+  "id": "k2b245f1b4f",
+  "key": "span|block|static|none|flex|height",
+  "sites": [
+   "netflix.com",
+   "netflix.net",
+   "perplexity.ai",
+   "safety.google",
+   "teamviewer.com",
+   "walmart.com"
+  ],
+  "site": "perplexity.ai",
+  "tag": "span",
+  "symptom": {
+   "axis": "height",
+   "sign": 1,
+   "delta": 14
+  },
+  "chrome": [
+   16,
+   11,
+   13.34375,
+   14
+  ],
+  "ladybird": [
+   17,
+   11,
+   13.328125,
+   26.65625
+  ],
+  "initial_bytes": 1139117,
+  "final_bytes": 1194,
+  "seconds": 447.6,
+  "oracle_calls": 168,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:height",
+   "display:flex",
+   "line-height",
+   "tag:button",
+   "tag:span",
+   "target:span",
+   "text-box-trim"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 194,
+    "box": [
+     35,
+     203.5,
+     209,
+     14
+    ]
+   },
+   "ladybird": {
+    "top": 194,
+    "box": [
+     35,
+     196.5,
+     209,
+     28
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 168,
+   "compared": 7029,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   14,
+   11,
+   13.333328247070312,
+   14
+  ],
+  "webkit": [
+   16,
+   10,
+   11,
+   11
+  ],
+  "vote": "ladybird-only",
+  "group": "g010"
+ },
+ {
+  "id": "k2b77cfa9ac",
+  "key": "span|inline|static|none|block|y",
+  "sites": [
+   "amazonalexa.com",
+   "app-ads-services.com",
+   "cloudns.net",
+   "google.co.uk",
+   "google.com",
+   "google.com.br",
+   "google.com.hk",
+   "google.de",
+   "googlesyndication.com",
+   "jotform.com",
+   "kick.com",
+   "mysql.com",
+   "posthog.com",
+   "samsung.com",
+   "shein.com",
+   "vercel.app",
+   "withgoogle.com"
+  ],
+  "site": "cloudns.net",
+  "tag": "span",
+  "symptom": {
+   "axis": "y",
+   "sign": 1,
+   "delta": 2.29
+  },
+  "chrome": [
+   8,
+   28045.40625,
+   204.8125,
+   13
+  ],
+  "ladybird": [
+   8,
+   28048.921875,
+   204.75,
+   13
+  ],
+  "initial_bytes": 352458,
+  "final_bytes": 157975,
+  "seconds": 1056.3,
+  "oracle_calls": 46,
+  "status": "partial",
+  "fingerprint": [
+   "axis:y",
+   "background",
+   "background-color",
+   "background-image",
+   "bottom",
+   "color",
+   "display:none",
+   "font-size",
+   "font-weight",
+   "height",
+   "left",
+   "line-height",
+   "margin",
+   "margin-left",
+   "opacity",
+   "padding",
+   "padding-bottom",
+   "position:fixed",
+   "position:relative",
+   "tag:a",
+   "tag:aside",
+   "tag:b",
+   "tag:br",
+   "tag:button",
+   "tag:div",
+   "tag:em",
+   "tag:footer",
+   "tag:form",
+   "tag:h1",
+   "tag:h2",
+   "tag:h3",
+   "tag:header",
+   "tag:img",
+   "tag:input",
+   "tag:li",
+   "tag:lite-youtube",
+   "tag:nav",
+   "tag:option",
+   "tag:p",
+   "tag:path",
+   "tag:section",
+   "tag:select",
+   "tag:span",
+   "tag:strong",
+   "tag:svg",
+   "tag:ul",
+   "target:span",
+   "top",
+   "width",
+   "z-index"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 380,
+    "box": [
+     30,
+     226.9400000000005,
+     256,
+     16
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": null,
+  "quirks": false,
+  "firefox": [
+   8,
+   14402.283203125,
+   204.8000030517578,
+   14
+  ],
+  "webkit": [
+   8,
+   14030.771484375,
+   204.80001831054688,
+   12.80078125
+  ],
+  "vote": "split",
+  "group": "g011"
  },
  {
   "id": "k45e3e4a14f",
@@ -311,6 +1183,7 @@
   "sites": [
    "brave.com",
    "debian.org",
+   "disneyplus.com",
    "dns.google",
    "dyndns.org",
    "fastly.net",
@@ -402,7 +1275,7 @@
    32
   ],
   "vote": "chrome-only",
-  "group": "g003"
+  "group": "g012"
  },
  {
   "id": "k461149e48b",
@@ -414,30 +1287,46 @@
    "amplitude.com",
    "azureedge.net",
    "azurefd.net",
+   "bol.com",
+   "bugsnag.com",
    "canva.com",
    "cnn.com",
+   "cpmstar.com",
    "docker.com",
+   "docker.io",
    "doubleclick.net",
    "duolingo.com",
    "eset.com",
+   "figma.com",
    "flickr.com",
    "google-analytics.com",
    "gravatar.com",
+   "hbr.org",
    "hotjar.com",
+   "ilovepdf.com",
+   "jetbrains.com",
    "jotform.com",
+   "kleinanzeigen.de",
    "launchdarkly.com",
    "netangels.ru",
    "netflix.com",
+   "netflix.net",
+   "nintendo.com",
+   "pbs.org",
+   "posthog.com",
    "publicnode.com",
    "sciencedirect.com",
    "snapchat.com",
    "speedtest.net",
    "surveymonkey.com",
+   "tailscale.com",
    "tumblr.com",
    "ui.com",
    "weebly.com",
    "wired.com",
-   "wordpress.org"
+   "wordpress.org",
+   "www.gov.br",
+   "xing.com"
   ],
   "site": "azureedge.net",
   "tag": "path",
@@ -509,7 +1398,1860 @@
    39
   ],
   "vote": "ladybird-only",
-  "group": "g004"
+  "group": "g013"
+ },
+ {
+  "id": "k47384d623e",
+  "key": "use|inline|static|none|inline|width|svg",
+  "sites": [
+   "afternic.com",
+   "biblegateway.com",
+   "blogger.com",
+   "blogspot.com",
+   "bol.com",
+   "gandi.net",
+   "linode.com",
+   "nationalgeographic.com",
+   "pikabu.ru",
+   "samsung.com",
+   "xiaohongshu.com"
+  ],
+  "site": "bol.com",
+  "tag": "use",
+  "symptom": {
+   "axis": "width",
+   "sign": 1,
+   "delta": 82.33
+  },
+  "chrome": [
+   8,
+   8,
+   0,
+   0
+  ],
+  "ladybird": [
+   8,
+   8,
+   300,
+   150
+  ],
+  "initial_bytes": 13956,
+  "final_bytes": 1082,
+  "seconds": 244.6,
+  "oracle_calls": 42,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:width",
+   "tag:svg",
+   "tag:symbol",
+   "tag:use",
+   "target:use"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 0,
+    "box": [
+     281.14,
+     17.02,
+     93.67,
+     36.71
+    ]
+   },
+   "ladybird": {
+    "top": 0,
+    "box": [
+     240,
+     0.66,
+     176,
+     69.06
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 27,
+   "compared": 12960,
+   "visible": false
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   8,
+   300,
+   150
+  ],
+  "webkit": [
+   8,
+   8,
+   0,
+   0
+  ],
+  "vote": "split",
+  "group": "g014"
+ },
+ {
+  "id": "k4c62da0d8a",
+  "key": "h2|block|static|none|block|height",
+  "sites": [
+   "cbsnews.com",
+   "cisco.com",
+   "gravatar.com",
+   "outbrain.com"
+  ],
+  "site": "outbrain.com",
+  "tag": "h2",
+  "symptom": {
+   "axis": "height",
+   "sign": -1,
+   "delta": -3.0
+  },
+  "chrome": [
+   48,
+   38.171875,
+   1184,
+   58.203125
+  ],
+  "ladybird": [
+   48,
+   38.171875,
+   1184,
+   55.203125
+  ],
+  "initial_bytes": 193177,
+  "final_bytes": 1226,
+  "seconds": 315.6,
+  "oracle_calls": 101,
+  "status": "reduced",
+  "fingerprint": [
+   "at:@media",
+   "axis:height",
+   "font-size",
+   "line-height",
+   "tag:blockquote",
+   "tag:h2",
+   "tag:span",
+   "target:h2"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 174,
+    "box": [
+     40,
+     125.76999999999998,
+     486,
+     168.61
+    ]
+   },
+   "ladybird": {
+    "top": 167,
+    "box": [
+     40,
+     128.00437499999998,
+     486,
+     165.61
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 7817,
+   "compared": 87710,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   48,
+   38.18333435058594,
+   1184,
+   58.19999694824219
+  ],
+  "webkit": [
+   48,
+   38.171875,
+   1184,
+   57.953125
+  ],
+  "vote": "ladybird-only",
+  "group": "g015"
+ },
+ {
+  "id": "k5bd30066cd",
+  "key": "circle|inline|static|none|block|width|svg",
+  "sites": [
+   "charter.net",
+   "digitalocean.com",
+   "digitaloceanspaces.com",
+   "intercom.io",
+   "nasa.gov",
+   "service.gov.uk",
+   "spamhaus.org",
+   "stanford.edu",
+   "wildberries.ru",
+   "wps.com",
+   "www.gov.uk"
+  ],
+  "site": "charter.net",
+  "tag": "circle",
+  "symptom": {
+   "axis": "width",
+   "sign": 1,
+   "delta": 4
+  },
+  "chrome": [
+   8,
+   8,
+   0,
+   0
+  ],
+  "ladybird": [
+   6,
+   6,
+   4,
+   4
+  ],
+  "initial_bytes": 339785,
+  "final_bytes": 1237,
+  "seconds": 168.0,
+  "oracle_calls": 155,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:width",
+   "stroke",
+   "stroke-width",
+   "tag:circle",
+   "tag:svg",
+   "target:circle"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 190,
+    "box": [
+     602,
+     172,
+     76,
+     76
+    ]
+   },
+   "ladybird": {
+    "top": 190,
+    "box": [
+     600,
+     170,
+     80,
+     80
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 88,
+   "compared": 7056,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   8,
+   0,
+   0
+  ],
+  "webkit": [
+   8,
+   8,
+   0,
+   0
+  ],
+  "vote": "ladybird-only",
+  "group": "g016"
+ },
+ {
+  "id": "k5cc7012a94",
+  "key": "use|inline|static|none|inline-block|width|svg",
+  "sites": [
+   "adtrafficquality.google",
+   "independent.co.uk",
+   "livejournal.com",
+   "pikabu.ru",
+   "springer.com",
+   "xiaohongshu.com"
+  ],
+  "site": "adtrafficquality.google",
+  "tag": "use",
+  "symptom": {
+   "axis": "width",
+   "sign": 1,
+   "delta": 3
+  },
+  "chrome": [
+   8,
+   8,
+   0,
+   0
+  ],
+  "ladybird": [
+   8,
+   8,
+   300,
+   150
+  ],
+  "initial_bytes": 283136,
+  "final_bytes": 1100,
+  "seconds": 102.4,
+  "oracle_calls": 60,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:width",
+   "tag:svg",
+   "tag:symbol",
+   "tag:use",
+   "target:use"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 97,
+    "box": [
+     494,
+     202.52999999999997,
+     15,
+     15
+    ]
+   },
+   "ladybird": {
+    "top": 97,
+    "box": [
+     492.5,
+     201.55874999999992,
+     18,
+     18
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 116,
+   "compared": 529,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   8,
+   300,
+   150
+  ],
+  "webkit": [
+   8,
+   8,
+   0,
+   0
+  ],
+  "vote": "split",
+  "group": "g014"
+ },
+ {
+  "id": "k5e208fed21",
+  "key": "img|inline|static|none|block|y",
+  "sites": [
+   "inmobi.com",
+   "nextcloud.com",
+   "ntp.org",
+   "uol.com.br"
+  ],
+  "site": "ntp.org",
+  "tag": "img",
+  "symptom": {
+   "axis": "y",
+   "sign": 1,
+   "delta": 3.2
+  },
+  "chrome": [
+   8,
+   14.59375,
+   0,
+   0
+  ],
+  "ladybird": [
+   8,
+   17,
+   0,
+   0
+  ],
+  "initial_bytes": 186524,
+  "final_bytes": 1063,
+  "seconds": 106.9,
+  "oracle_calls": 59,
+  "status": "reduced",
+  "fingerprint": [
+   "at:@media",
+   "axis:y",
+   "tag:img",
+   "target:img",
+   "vertical-align:middle"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 380,
+    "box": [
+     82.5,
+     385.02,
+     20,
+     20
+    ]
+   },
+   "ladybird": {
+    "top": 380,
+    "box": [
+     82.5,
+     388.204375,
+     20,
+     20
+    ]
+   }
+  },
+  "draws": false,
+  "page_pixels": {
+   "differing": 142,
+   "compared": 700,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   17,
+   0,
+   0
+  ],
+  "webkit": [
+   8,
+   14.390625,
+   0,
+   0
+  ],
+  "vote": "split",
+  "group": "g017"
+ },
+ {
+  "id": "k63314055b7",
+  "key": "img|block|static|none|flex|width",
+  "sites": [
+   "alibaba.com",
+   "appsflyer.com",
+   "creativecommons.org",
+   "dotomi.com",
+   "hcaptcha.com",
+   "kick.com",
+   "kwai.com",
+   "lemonde.fr",
+   "onelink.me",
+   "outlook.com",
+   "palmplaystore.com",
+   "wikimedia.org",
+   "wp.pl"
+  ],
+  "site": "wikimedia.org",
+  "tag": "img",
+  "symptom": {
+   "axis": "width",
+   "sign": -1,
+   "delta": -11
+  },
+  "chrome": [
+   8,
+   8,
+   48,
+   48
+  ],
+  "ladybird": [
+   8,
+   8,
+   37,
+   48
+  ],
+  "initial_bytes": 54194,
+  "final_bytes": 1263,
+  "seconds": 598.1,
+  "oracle_calls": 115,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:width",
+   "display:flex",
+   "tag:a",
+   "tag:div",
+   "tag:img",
+   "target:img",
+   "width"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 114,
+    "box": [
+     386.5,
+     186,
+     48,
+     48
+    ]
+   },
+   "ladybird": {
+    "top": 114,
+    "box": [
+     386.5,
+     186,
+     37,
+     48
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 2104,
+   "compared": 2756,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   8,
+   51,
+   51
+  ],
+  "webkit": [
+   8,
+   8,
+   0,
+   32
+  ],
+  "vote": "split",
+  "group": "g018"
+ },
+ {
+  "id": "k6bb34ba34e",
+  "key": "div|block|relative|none|flex|height",
+  "sites": [
+   "hcaptcha.com",
+   "stackoverflow.com",
+   "temu.com",
+   "xhamster.com",
+   "xhamster46.desi"
+  ],
+  "site": "temu.com",
+  "tag": "div",
+  "symptom": {
+   "axis": "height",
+   "sign": 1,
+   "delta": 4
+  },
+  "chrome": [
+   8,
+   8,
+   1264,
+   22
+  ],
+  "ladybird": [
+   8,
+   8,
+   1264,
+   25
+  ],
+  "initial_bytes": 891010,
+  "final_bytes": 1135,
+  "seconds": 286.0,
+  "oracle_calls": 101,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:height",
+   "font-size",
+   "tag:div",
+   "tag:span",
+   "target:div",
+   "vertical-align:middle"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 120,
+    "box": [
+     340,
+     180,
+     600,
+     60
+    ]
+   },
+   "ladybird": {
+    "top": 122,
+    "box": [
+     340,
+     178,
+     600,
+     64
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 6746,
+   "compared": 41072,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   8,
+   1264,
+   23
+  ],
+  "webkit": [
+   8,
+   8,
+   1264,
+   22
+  ],
+  "vote": "ladybird-only",
+  "group": "g019"
+ },
+ {
+  "id": "k70dbfae309",
+  "key": "span|inline|static|none|block|x",
+  "sites": [
+   "globalsign.com",
+   "meraki.com",
+   "paramountplus.com",
+   "tailscale.com",
+   "tencent.com"
+  ],
+  "site": "tencent.com",
+  "tag": "span",
+  "symptom": {
+   "axis": "x",
+   "sign": -1,
+   "delta": -8
+  },
+  "chrome": [
+   640,
+   8,
+   0,
+   0
+  ],
+  "ladybird": [
+   8,
+   8,
+   0,
+   16
+  ],
+  "initial_bytes": 10970,
+  "final_bytes": 1062,
+  "seconds": 98.0,
+  "oracle_calls": 38,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:x",
+   "tag:div",
+   "tag:span",
+   "target:span",
+   "text-align:center"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 219,
+    "box": [
+     64,
+     202.8,
+     1152,
+     16
+    ]
+   },
+   "ladybird": {
+    "top": 219,
+    "box": [
+     56,
+     202.8,
+     1152,
+     16
+    ]
+   }
+  },
+  "draws": false,
+  "page_pixels": {
+   "differing": 3072,
+   "compared": 24444,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   640,
+   8,
+   0,
+   0
+  ],
+  "webkit": [
+   640,
+   8,
+   0,
+   0
+  ],
+  "vote": "ladybird-only",
+  "group": "g020"
+ },
+ {
+  "id": "k78ee0ca6fb",
+  "key": "img|block|static|none|block|width",
+  "sites": [
+   "adjust.com",
+   "shopify.com",
+   "time.com",
+   "vungle.com"
+  ],
+  "site": "vungle.com",
+  "tag": "img",
+  "symptom": {
+   "axis": "width",
+   "sign": -1,
+   "delta": -275.95
+  },
+  "chrome": [
+   8,
+   8,
+   16,
+   16
+  ],
+  "ladybird": [
+   8,
+   21,
+   0,
+   0
+  ],
+  "initial_bytes": 832849,
+  "final_bytes": 1095,
+  "seconds": 306.8,
+  "oracle_calls": 98,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:width",
+   "tag:img",
+   "target:img"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 110,
+    "box": [
+     5222,
+     190.17000000000007,
+     275.95,
+     39.98
+    ]
+   },
+   "ladybird": {
+    "top": 89,
+    "box": [
+     5222,
+     210.99812500000007,
+     0,
+     0
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 0,
+   "compared": 0,
+   "visible": false
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   8,
+   24,
+   24
+  ],
+  "webkit": [
+   8,
+   20.796875,
+   0,
+   0
+  ],
+  "vote": "split",
+  "group": "g021"
+ },
+ {
+  "id": "k79e50e3727",
+  "key": "html|block|static|none||height",
+  "sites": [
+   "adform.net",
+   "aliyuncs.com",
+   "beget.ru",
+   "cmediahub.ru",
+   "juicyscore.com",
+   "mhverifier.ru",
+   "odoo.com",
+   "okcdn.ru",
+   "sendgrid.net",
+   "telecid.ru",
+   "tiktokv.com"
+  ],
+  "site": "odoo.com",
+  "tag": "html",
+  "symptom": {
+   "axis": "height",
+   "sign": 1,
+   "delta": 13.44
+  },
+  "chrome": [
+   0,
+   0,
+   1280,
+   800
+  ],
+  "ladybird": [
+   0,
+   0,
+   1280,
+   813.4375
+  ],
+  "initial_bytes": 4457,
+  "final_bytes": 997,
+  "seconds": 33.8,
+  "oracle_calls": 9,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:height",
+   "tag:h1"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 190,
+    "box": [
+     0,
+     -190,
+     1280,
+     800
+    ]
+   },
+   "ladybird": {
+    "top": 196,
+    "box": [
+     0,
+     -196,
+     1280,
+     813.44
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 27112,
+   "compared": 1024000,
+   "visible": true
+  },
+  "quirks": true,
+  "firefox": [
+   0,
+   0,
+   1280,
+   8
+  ],
+  "webkit": [
+   0,
+   0,
+   1280,
+   800
+  ],
+  "vote": "split",
+  "group": "g022"
+ },
+ {
+  "id": "k8222c8103e",
+  "key": "li|list-item|static|none|block|height",
+  "sites": [
+   "amazon.ca",
+   "amazon.co.uk",
+   "amazon.com.br",
+   "amazon.de",
+   "amazon.es",
+   "amazon.fr",
+   "amazon.it",
+   "googleblog.com"
+  ],
+  "site": "amazon.com.br",
+  "tag": "li",
+  "symptom": {
+   "axis": "height",
+   "sign": 1,
+   "delta": 3
+  },
+  "chrome": [
+   8,
+   8,
+   1264,
+   0
+  ],
+  "ladybird": [
+   8,
+   8,
+   1264,
+   16
+  ],
+  "initial_bytes": 493690,
+  "final_bytes": 1036,
+  "seconds": 182.2,
+  "oracle_calls": 30,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:height",
+   "tag:div",
+   "tag:li",
+   "tag:span",
+   "target:li"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 96,
+    "box": [
+     48,
+     203.6300000000001,
+     1224,
+     13
+    ]
+   },
+   "ladybird": {
+    "top": 170,
+    "box": [
+     48,
+     202.0050000000001,
+     1224,
+     16
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 50919,
+   "compared": 114204,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   8,
+   1264,
+   17
+  ],
+  "webkit": [
+   8,
+   8,
+   1264,
+   0
+  ],
+  "vote": "split",
+  "group": "g023"
+ },
+ {
+  "id": "k82849e5e36",
+  "key": "p|block|static|none|block|height",
+  "sites": [
+   "eset.com",
+   "googleblog.com",
+   "inkuai.com",
+   "stripchat.com",
+   "whatsapp.com",
+   "whatsapp.net"
+  ],
+  "site": "inkuai.com",
+  "tag": "p",
+  "symptom": {
+   "axis": "height",
+   "sign": -1,
+   "delta": -4
+  },
+  "chrome": [
+   8,
+   8,
+   1264,
+   28
+  ],
+  "ladybird": [
+   8,
+   8,
+   1264,
+   24
+  ],
+  "initial_bytes": 48568,
+  "final_bytes": 1272,
+  "seconds": 222.5,
+  "oracle_calls": 86,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:height",
+   "font-size",
+   "line-height",
+   "tag:div",
+   "tag:p",
+   "tag:span",
+   "target:p"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 380,
+    "box": [
+     160,
+     383,
+     960,
+     28
+    ]
+   },
+   "ladybird": {
+    "top": 380,
+    "box": [
+     160,
+     383,
+     960,
+     24
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 0,
+   "compared": 30848,
+   "visible": false
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   8,
+   1264,
+   27.5
+  ],
+  "webkit": [
+   8,
+   8,
+   1264,
+   27.59375
+  ],
+  "vote": "ladybird-only",
+  "group": "g024"
+ },
+ {
+  "id": "k83a1015ffe",
+  "key": "span|block|static|none|flex|width",
+  "sites": [
+   "adjust.com",
+   "b-cdn.net",
+   "kick.com",
+   "kwai.com",
+   "kwai.net",
+   "nasa.gov",
+   "palmplaystore.com",
+   "twilio.com",
+   "unisys.com",
+   "walmart.com",
+   "yahoo.com"
+  ],
+  "site": "kwai.com",
+  "tag": "span",
+  "symptom": {
+   "axis": "width",
+   "sign": 1,
+   "delta": 3.66
+  },
+  "chrome": [
+   48,
+   8,
+   453.328125,
+   0
+  ],
+  "ladybird": [
+   45.953125,
+   8,
+   455.375,
+   0
+  ],
+  "initial_bytes": 344786,
+  "final_bytes": 1734,
+  "seconds": 634.5,
+  "oracle_calls": 288,
+  "status": "partial",
+  "fingerprint": [
+   "axis:width",
+   "display:flex",
+   "flex-direction:column",
+   "height",
+   "tag:div",
+   "tag:img",
+   "tag:span",
+   "target:span",
+   "width"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 380,
+    "box": [
+     529.98,
+     1804.63,
+     359.34,
+     12
+    ]
+   },
+   "ladybird": {
+    "top": 380,
+    "box": [
+     526.34,
+     1804.63,
+     363,
+     12
+    ]
+   }
+  },
+  "draws": false,
+  "page_pixels": {
+   "differing": 0,
+   "compared": 0,
+   "visible": false
+  },
+  "quirks": false,
+  "firefox": [
+   48,
+   8,
+   453.33331298828125,
+   0
+  ],
+  "webkit": [
+   48,
+   8,
+   453.328125,
+   0
+  ],
+  "vote": "ladybird-only",
+  "group": "g025"
+ },
+ {
+  "id": "k844b2c12f6",
+  "key": "span|inline|static|none|block|height",
+  "sites": [
+   "atlassian.net",
+   "drom.ru",
+   "hcaptcha.com",
+   "statuspage.io",
+   "wpguardian.com",
+   "wpguardian.io"
+  ],
+  "site": "drom.ru",
+  "tag": "span",
+  "symptom": {
+   "axis": "height",
+   "sign": 1,
+   "delta": 25.29
+  },
+  "chrome": [
+   8,
+   8,
+   0,
+   0
+  ],
+  "ladybird": [
+   8,
+   8,
+   0,
+   16
+  ],
+  "initial_bytes": 172867,
+  "final_bytes": 1016,
+  "seconds": 338.9,
+  "oracle_calls": 102,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:height",
+   "tag:span",
+   "target:span"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 174,
+    "box": [
+     684.33,
+     126.13999999999987,
+     306,
+     169.13
+    ]
+   },
+   "ladybird": {
+    "top": 188,
+    "box": [
+     684.34,
+     112.79937500000005,
+     306,
+     194.42
+    ]
+   }
+  },
+  "draws": false,
+  "page_pixels": {
+   "differing": 6675,
+   "compared": 62200,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   8,
+   0,
+   0
+  ],
+  "webkit": [
+   8,
+   8,
+   0,
+   0
+  ],
+  "vote": "ladybird-only",
+  "group": "g026"
+ },
+ {
+  "id": "k84a3d5c8c1",
+  "key": "p|block|static|none|flex|width",
+  "sites": [
+   "ca.gov",
+   "digitalocean.com",
+   "digitaloceanspaces.com",
+   "line.me"
+  ],
+  "site": "line.me",
+  "tag": "p",
+  "symptom": {
+   "axis": "width",
+   "sign": -1,
+   "delta": -3
+  },
+  "chrome": [
+   8,
+   24,
+   260,
+   26
+  ],
+  "ladybird": [
+   8,
+   24,
+   256,
+   16
+  ],
+  "initial_bytes": 133522,
+  "final_bytes": 1164,
+  "seconds": 153.5,
+  "oracle_calls": 39,
+  "status": "reduced",
+  "fingerprint": [
+   "at:@media",
+   "axis:width",
+   "display:flex",
+   "tag:div",
+   "tag:footer",
+   "tag:p",
+   "target:p"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 380,
+    "box": [
+     60,
+     354.52000000000044,
+     211,
+     24.5
+    ]
+   },
+   "ladybird": {
+    "top": 380,
+    "box": [
+     60,
+     354.50125000000025,
+     208,
+     24.5
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 352,
+   "compared": 6450,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   24,
+   261,
+   21
+  ],
+  "webkit": [
+   8,
+   24,
+   320,
+   16
+  ],
+  "vote": "split",
+  "group": "g027"
+ },
+ {
+  "id": "k8ac47bc6e9",
+  "key": "div|flex|static|none|grid|height",
+  "sites": [
+   "cloudflare.com",
+   "deepl.com",
+   "fastly.net",
+   "globo.com",
+   "t-online.de"
+  ],
+  "site": "fastly.net",
+  "tag": "div",
+  "symptom": {
+   "axis": "height",
+   "sign": 1,
+   "delta": 4.78
+  },
+  "chrome": [
+   640,
+   8,
+   632,
+   80
+  ],
+  "ladybird": [
+   640,
+   8,
+   632,
+   83.1875
+  ],
+  "initial_bytes": 527725,
+  "final_bytes": 3281,
+  "seconds": 640.1,
+  "oracle_calls": 339,
+  "status": "partial",
+  "fingerprint": [
+   "at:@layer",
+   "axis:height",
+   "display:grid",
+   "display:inline-flex",
+   "padding",
+   "tag:a",
+   "tag:div",
+   "tag:main",
+   "tag:section",
+   "tag:span",
+   "tag:svg",
+   "tag:tabbed-content",
+   "target:div"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 380,
+    "box": [
+     49,
+     -79.57999999999993,
+     591,
+     968.06
+    ]
+   },
+   "ladybird": {
+    "top": 380,
+    "box": [
+     49,
+     -28.1418749999998,
+     591,
+     972.84
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 13241,
+   "compared": 298690,
+   "visible": true
+  },
+  "quirks": false,
+  "group": "g028"
+ },
+ {
+  "id": "k8f828aee8f",
+  "key": "svg|inline|static|none|block|y|svg",
+  "sites": [
+   "casalemedia.com",
+   "ngenix.net",
+   "tinyurl.com",
+   "xhamster.com",
+   "xhamster46.desi"
+  ],
+  "site": "tinyurl.com",
+  "tag": "svg",
+  "symptom": {
+   "axis": "y",
+   "sign": 1,
+   "delta": 3.06
+  },
+  "chrome": [
+   16,
+   35.640625,
+   0,
+   0
+  ],
+  "ladybird": [
+   17,
+   38.640625,
+   0,
+   0
+  ],
+  "initial_bytes": 869013,
+  "final_bytes": 1182,
+  "seconds": 318.4,
+  "oracle_calls": 98,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:y",
+   "line-height",
+   "tag:button",
+   "tag:h6",
+   "tag:svg",
+   "target:svg",
+   "vertical-align:middle"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 94,
+    "box": [
+     1128,
+     206.35999999999967,
+     12,
+     8
+    ]
+   },
+   "ladybird": {
+    "top": 97,
+    "box": [
+     1128,
+     206.06062500000007,
+     12,
+     8
+    ]
+   }
+  },
+  "draws": false,
+  "page_pixels": {
+   "differing": 56,
+   "compared": 256,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   14,
+   38.633331298828125,
+   0,
+   0
+  ],
+  "webkit": [
+   16,
+   34.109375,
+   0,
+   0
+  ],
+  "vote": "split",
+  "group": "g029"
+ },
+ {
+  "id": "k9152e3ea0b",
+  "key": "h2|block|static|none|block|width",
+  "sites": [
+   "deviantart.com",
+   "dyndns.org",
+   "mozilla.com",
+   "nist.gov"
+  ],
+  "site": "nist.gov",
+  "tag": "h2",
+  "symptom": {
+   "axis": "width",
+   "sign": 1,
+   "delta": 7.99
+  },
+  "chrome": [
+   8,
+   27.90625,
+   1024,
+   0
+  ],
+  "ladybird": [
+   8,
+   27.90625,
+   1040,
+   0
+  ],
+  "initial_bytes": 869606,
+  "final_bytes": 1244,
+  "seconds": 189.9,
+  "oracle_calls": 111,
+  "status": "reduced",
+  "fingerprint": [
+   "at:@media",
+   "axis:width",
+   "display:flex",
+   "flex",
+   "tag:div",
+   "tag:h2",
+   "tag:img",
+   "target:h2"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 122,
+    "box": [
+     56,
+     178.17000000000007,
+     425.34,
+     65.47
+    ]
+   },
+   "ladybird": {
+    "top": 122,
+    "box": [
+     56,
+     177.84812499999998,
+     433.33,
+     65.5
+    ]
+   }
+  },
+  "draws": false,
+  "page_pixels": {
+   "differing": 1596,
+   "compared": 30660,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   27.916671752929688,
+   1040,
+   0
+  ],
+  "webkit": [
+   8,
+   27.90625,
+   1036,
+   0
+  ],
+  "vote": "chrome-only",
+  "group": "g030"
+ },
+ {
+  "id": "k9f9f92f0a0",
+  "key": "h2|block|static|none|flex|height",
+  "sites": [
+   "android.com",
+   "moloco.com",
+   "vimeo.com"
+  ],
+  "site": "moloco.com",
+  "tag": "h2",
+  "symptom": {
+   "axis": "height",
+   "sign": 1,
+   "delta": 11.65
+  },
+  "chrome": [
+   8,
+   19.90625,
+   1264,
+   19.203125
+  ],
+  "ladybird": [
+   8,
+   19.90625,
+   1264,
+   24
+  ],
+  "initial_bytes": 620406,
+  "final_bytes": 1337,
+  "seconds": 178.4,
+  "oracle_calls": 52,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:height",
+   "tag:h2",
+   "target:h2",
+   "text-box"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 147,
+    "box": [
+     222.64,
+     152.67000000000007,
+     834.72,
+     116.13
+    ]
+   },
+   "ladybird": {
+    "top": 342,
+    "box": [
+     222.64,
+     146.80812499999956,
+     834.72,
+     127.78
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 114621,
+   "compared": 270480,
+   "visible": true
+  },
+  "quirks": false,
+  "group": "g031"
+ },
+ {
+  "id": "ka03069a6eb",
+  "key": "span|inline-block|static|none|block|x",
+  "sites": [
+   "character.ai",
+   "expireddomains.com",
+   "gumgum.com",
+   "hugedomains.com",
+   "life360.com",
+   "sentry.io",
+   "sourceforge.net",
+   "stanford.edu",
+   "wiley.com"
+  ],
+  "site": "life360.com",
+  "tag": "span",
+  "symptom": {
+   "axis": "x",
+   "sign": -1,
+   "delta": -6.5
+  },
+  "chrome": [
+   640,
+   8,
+   0,
+   0
+  ],
+  "ladybird": [
+   8,
+   8,
+   0,
+   16
+  ],
+  "initial_bytes": 34735,
+  "final_bytes": 1180,
+  "seconds": 321.9,
+  "oracle_calls": 89,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:x",
+   "tag:div",
+   "tag:span",
+   "target:span",
+   "text-align:center"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 380,
+    "box": [
+     217.5,
+     331.48,
+     455,
+     19.5
+    ]
+   },
+   "ladybird": {
+    "top": 380,
+    "box": [
+     211,
+     330.995625,
+     455,
+     19.5
+    ]
+   }
+  },
+  "draws": false,
+  "page_pixels": {
+   "differing": 2118,
+   "compared": 11184,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   640,
+   8,
+   0,
+   0
+  ],
+  "webkit": [
+   640,
+   8,
+   0,
+   0
+  ],
+  "vote": "ladybird-only",
+  "group": "g020"
+ },
+ {
+  "id": "ka05dcbde35",
+  "key": "div|flex|static|none|flex|x",
+  "sites": [
+   "duckduckgo.com",
+   "pinimg.com",
+   "pinterest.com",
+   "roku.com"
+  ],
+  "site": "roku.com",
+  "tag": "div",
+  "symptom": {
+   "axis": "x",
+   "sign": 1,
+   "delta": 400
+  },
+  "chrome": [
+   8,
+   8,
+   0,
+   0
+  ],
+  "ladybird": [
+   640,
+   8,
+   0,
+   0
+  ],
+  "initial_bytes": 1605226,
+  "final_bytes": 1179,
+  "seconds": 344.5,
+  "oracle_calls": 154,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:x",
+   "box-pack",
+   "display:flex",
+   "tag:div",
+   "target:div"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 165,
+    "box": [
+     140,
+     135.07999999999993,
+     200,
+     150
+    ]
+   },
+   "ladybird": {
+    "top": 165,
+    "box": [
+     540,
+     135.00187499999993,
+     200,
+     150
+    ]
+   }
+  },
+  "draws": false,
+  "page_pixels": {
+   "differing": 54538,
+   "compared": 93620,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   8,
+   0,
+   0
+  ],
+  "webkit": [
+   8,
+   8,
+   0,
+   0
+  ],
+  "vote": "ladybird-only",
+  "group": "g032"
+ },
+ {
+  "id": "ka701ee75fb",
+  "key": "li|inline-block|static|none|block|x",
+  "sites": [
+   "cloudinary.com",
+   "cloudns.net",
+   "cornell.edu",
+   "globalsign.com",
+   "python.org",
+   "ubuntu.com"
+  ],
+  "site": "cornell.edu",
+  "tag": "li",
+  "symptom": {
+   "axis": "x",
+   "sign": -1,
+   "delta": -8
+  },
+  "chrome": [
+   268,
+   16,
+   320,
+   16
+  ],
+  "ladybird": [
+   260,
+   16,
+   320,
+   16
+  ],
+  "initial_bytes": 418033,
+  "final_bytes": 1245,
+  "seconds": 292.0,
+  "oracle_calls": 100,
+  "status": "reduced",
+  "fingerprint": [
+   "at:@media",
+   "axis:x",
+   "display:inline-block",
+   "tag:li",
+   "tag:ul",
+   "target:li",
+   "text-align:center"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 380,
+    "box": [
+     150,
+     315.4200000000001,
+     288,
+     16
+    ]
+   },
+   "ladybird": {
+    "top": 380,
+    "box": [
+     142,
+     314.99625000000015,
+     288,
+     16
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": null,
+  "quirks": false,
+  "firefox": [
+   268,
+   16,
+   320,
+   17
+  ],
+  "webkit": [
+   268,
+   16,
+   320,
+   16
+  ],
+  "vote": "ladybird-only",
+  "group": "g033"
  },
  {
   "id": "ka854408aa9",
@@ -527,7 +3269,9 @@
    "mysql.com",
    "nature.com",
    "pki.goog",
-   "springer.com"
+   "readthedocs.io",
+   "springer.com",
+   "usps.com"
   ],
   "site": "casalemedia.com",
   "tag": "a",
@@ -600,7 +3344,193 @@
    16
   ],
   "vote": "split",
-  "group": "g005"
+  "group": "g034"
+ },
+ {
+  "id": "kaa09d0fa03",
+  "key": "span|inline|static|none|flow-root|width",
+  "sites": [
+   "adjust.com",
+   "alibaba.com",
+   "amazon.ca",
+   "amazon.co.uk",
+   "amazon.de",
+   "amazon.es",
+   "amazon.fr",
+   "cnn.com",
+   "nist.gov",
+   "spamhaus.org",
+   "target.com"
+  ],
+  "site": "nist.gov",
+  "tag": "span",
+  "symptom": {
+   "axis": "width",
+   "sign": -1,
+   "delta": -16.92
+  },
+  "chrome": [
+   228.703125,
+   26.71875,
+   149.6875,
+   76
+  ],
+  "ladybird": [
+   227.640625,
+   26.71875,
+   96.359375,
+   76
+  ],
+  "initial_bytes": 869606,
+  "final_bytes": 1530,
+  "seconds": 1038.3,
+  "oracle_calls": 240,
+  "status": "partial",
+  "fingerprint": [
+   "at:@media",
+   "axis:width",
+   "box-orient",
+   "display:-webkit-box",
+   "display:flex",
+   "min-width",
+   "tag:a",
+   "tag:article",
+   "tag:div",
+   "tag:h3",
+   "tag:img",
+   "tag:span",
+   "target:span",
+   "width"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 154,
+    "box": [
+     134,
+     146.15999999999985,
+     186.45,
+     128.84
+    ]
+   },
+   "ladybird": {
+    "top": 155,
+    "box": [
+     134,
+     146.00374999999985,
+     169.53,
+     128.94
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 2109,
+   "compared": 25785,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   227.39999389648438,
+   26.716659545898438,
+   149.73333740234375,
+   76
+  ],
+  "webkit": [
+   1036,
+   26.858749389648438,
+   149.760009765625,
+   75.72000122070312
+  ],
+  "vote": "ladybird-only",
+  "group": "g035"
+ },
+ {
+  "id": "kad9d2bd253",
+  "key": "strong|inline|static|none|block|width",
+  "sites": [
+   "eset.com",
+   "free.fr",
+   "itch.io",
+   "linktr.ee",
+   "smartadserver.com",
+   "wyzecam.com"
+  ],
+  "site": "smartadserver.com",
+  "tag": "strong",
+  "symptom": {
+   "axis": "width",
+   "sign": -1,
+   "delta": -165
+  },
+  "chrome": [
+   1103.203125,
+   24,
+   176,
+   16
+  ],
+  "ladybird": [
+   1103.203125,
+   24,
+   160,
+   16
+  ],
+  "initial_bytes": 592331,
+  "final_bytes": 1290,
+  "seconds": 600.6,
+  "oracle_calls": 203,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:width",
+   "display:flex",
+   "overflow:hidden",
+   "tag:div",
+   "tag:p",
+   "tag:strong",
+   "target:strong",
+   "text-overflow",
+   "white-space:nowrap"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 0,
+    "box": [
+     1251.75,
+     24.5,
+     165,
+     15
+    ]
+   },
+   "ladybird": {
+    "top": 0,
+    "box": [
+     876.75,
+     24.5,
+     0,
+     15
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 0,
+   "compared": 8120,
+   "visible": false
+  },
+  "quirks": false,
+  "firefox": [
+   1102.6500244140625,
+   24,
+   177,
+   17
+  ],
+  "webkit": [
+   1103.203125,
+   24,
+   176,
+   16
+  ],
+  "vote": "ladybird-only",
+  "group": "g036"
  },
  {
   "id": "kbba911aa4e",
@@ -608,17 +3538,26 @@
   "sites": [
    "afternic.com",
    "android.com",
+   "binance.com",
+   "bitrix24.ru",
    "doubleclick.net",
    "dzen.ru",
    "google-analytics.com",
    "hubspot.com",
+   "independent.co.uk",
+   "nationalgeographic.com",
    "nature.com",
+   "netlify.app",
    "npr.org",
+   "pikabu.ru",
    "playstation.com",
+   "safety.google",
    "samsung.com",
    "shopify.com",
    "springer.com",
    "triplinkintl.com",
+   "wyzecam.com",
+   "xiaohongshu.com",
    "yandex.ru"
   ],
   "site": "afternic.com",
@@ -692,7 +3631,267 @@
    0
   ],
   "vote": "split",
-  "group": "g006"
+  "group": "g014"
+ },
+ {
+  "id": "kc12672f450",
+  "key": "div|block|static|none|block|width",
+  "sites": [
+   "alibaba.com",
+   "datadoghq.com",
+   "dyndns.org",
+   "linktr.ee",
+   "qualtrics.com",
+   "ring.com",
+   "stripchat.com"
+  ],
+  "site": "dyndns.org",
+  "tag": "div",
+  "symptom": {
+   "axis": "width",
+   "sign": -1,
+   "delta": -278
+  },
+  "chrome": [
+   8,
+   8,
+   1200.796875,
+   0
+  ],
+  "ladybird": [
+   8,
+   8,
+   938,
+   0
+  ],
+  "initial_bytes": 127693,
+  "final_bytes": 1212,
+  "seconds": 70.4,
+  "oracle_calls": 67,
+  "status": "reduced",
+  "fingerprint": [
+   "at:@media",
+   "axis:width",
+   "tag:div",
+   "target:div",
+   "width"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 0,
+    "box": [
+     46,
+     163.38,
+     1187,
+     13.19
+    ]
+   },
+   "ladybird": {
+    "top": 0,
+    "box": [
+     185,
+     163.38,
+     909,
+     13.2
+    ]
+   }
+  },
+  "draws": false,
+  "page_pixels": {
+   "differing": 0,
+   "compared": 21438,
+   "visible": false
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   8,
+   938,
+   0
+  ],
+  "webkit": [
+   8,
+   8,
+   938,
+   0
+  ],
+  "vote": "chrome-only",
+  "group": "g037"
+ },
+ {
+  "id": "kc2ab4b07a5",
+  "key": "div|block|static|none|grid|height",
+  "sites": [
+   "dreamhost.com",
+   "elpais.com",
+   "n-tv.de",
+   "rackspace.com",
+   "spotify.com",
+   "t-online.de"
+  ],
+  "site": "rackspace.com",
+  "tag": "div",
+  "symptom": {
+   "axis": "height",
+   "sign": 1,
+   "delta": 9.75
+  },
+  "chrome": [
+   8,
+   8,
+   1264,
+   12.796875
+  ],
+  "ladybird": [
+   8,
+   8,
+   1264,
+   16
+  ],
+  "initial_bytes": 941200,
+  "final_bytes": 1155,
+  "seconds": 229.7,
+  "oracle_calls": 76,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:height",
+   "tag:div",
+   "tag:section",
+   "target:div",
+   "text-box"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 111,
+    "box": [
+     1033.33,
+     189.34000000000015,
+     191.31,
+     42.94
+    ]
+   },
+   "ladybird": {
+    "top": 106,
+    "box": [
+     1033.31,
+     184.59625000000005,
+     191.31,
+     52.69
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 2400,
+   "compared": 11368,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   8,
+   1264,
+   12.800003051757812
+  ],
+  "webkit": [
+   8,
+   8,
+   1264,
+   12.796875
+  ],
+  "vote": "ladybird-only",
+  "group": "g038"
+ },
+ {
+  "id": "kc49bfe3f7e",
+  "key": "span|inline|static|none|inline|width",
+  "sites": [
+   "kwai.com",
+   "kwai.net",
+   "roblox.com",
+   "stackoverflow.com",
+   "wix.com",
+   "wixsite.com",
+   "xvideos.com",
+   "youtu.be",
+   "youtube.com"
+  ],
+  "site": "roblox.com",
+  "tag": "span",
+  "symptom": {
+   "axis": "width",
+   "sign": -1,
+   "delta": -98
+  },
+  "chrome": [
+   8,
+   8,
+   368,
+   16
+  ],
+  "ladybird": [
+   8,
+   8,
+   304,
+   16
+  ],
+  "initial_bytes": 2898849,
+  "final_bytes": 1308,
+  "seconds": 436.5,
+  "oracle_calls": 161,
+  "status": "reduced",
+  "fingerprint": [
+   "at:@media",
+   "axis:width",
+   "overflow:hidden",
+   "tag:div",
+   "tag:span",
+   "target:span",
+   "text-overflow",
+   "white-space:nowrap",
+   "width"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 380,
+    "box": [
+     126,
+     366.4200000000001,
+     322,
+     14
+    ]
+   },
+   "ladybird": {
+    "top": 380,
+    "box": [
+     126,
+     366.004375,
+     224,
+     14
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 172,
+   "compared": 6194,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   8,
+   368,
+   17
+  ],
+  "webkit": [
+   8,
+   8,
+   368,
+   16
+  ],
+  "vote": "ladybird-only",
+  "group": "g039"
  },
  {
   "id": "kc70847f5e3",
@@ -703,11 +3902,21 @@
    "bit.ly",
    "bsky.app",
    "intercom.io",
+   "ipinfo.io",
+   "jetbrains.com",
    "jotform.com",
+   "kick.com",
+   "networkadvertising.org",
    "onetrust.com",
+   "pinimg.com",
    "pinterest.com",
+   "posthog.com",
+   "rackspace.com",
    "reg.ru",
    "sentry.io",
+   "tailscale.com",
+   "thenai.org",
+   "threema.ch",
    "weather.com",
    "wordpress.org",
    "youtube-nocookie.com"
@@ -777,21 +3986,378 @@
    0
   ],
   "vote": "ladybird-only",
-  "group": "g007"
+  "group": "g040"
+ },
+ {
+  "id": "kcd120ebc04",
+  "key": "div|block|absolute|none|block|height",
+  "sites": [
+   "atlassian.net",
+   "cloudflare.com",
+   "fastly.net",
+   "moloco.com",
+   "npr.org",
+   "playstation.com",
+   "sentry.io",
+   "stripchat.com",
+   "worldbank.org",
+   "wp.pl"
+  ],
+  "site": "moloco.com",
+  "tag": "div",
+  "symptom": {
+   "axis": "height",
+   "sign": 1,
+   "delta": 32.26
+  },
+  "chrome": [
+   8,
+   8,
+   0,
+   12.796875
+  ],
+  "ladybird": [
+   8,
+   8,
+   0,
+   16
+  ],
+  "initial_bytes": 620406,
+  "final_bytes": 1493,
+  "seconds": 566.4,
+  "oracle_calls": 191,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:height",
+   "height",
+   "position:absolute",
+   "position:relative",
+   "tag:div",
+   "target:div",
+   "text-box"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 380,
+    "box": [
+     0,
+     -79.65999999999985,
+     1280,
+     803.38
+    ]
+   },
+   "ladybird": {
+    "top": 380,
+    "box": [
+     0,
+     -23.653749999999945,
+     1280,
+     835.64
+    ]
+   }
+  },
+  "draws": false,
+  "page_pixels": {
+   "differing": 98199,
+   "compared": 642560,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   8,
+   0,
+   12.800003051757812
+  ],
+  "webkit": [
+   8,
+   8,
+   0,
+   12.796875
+  ],
+  "vote": "ladybird-only",
+  "group": "g041"
+ },
+ {
+  "id": "kcffe393fbd",
+  "key": "ul|block|static|none|block|height",
+  "sites": [
+   "atlassian.net",
+   "azureedge.net",
+   "azurefd.net",
+   "elpais.com",
+   "epa.gov",
+   "gitlab.com",
+   "mit.edu",
+   "nist.gov",
+   "onelink.me",
+   "seedtag.com",
+   "shein.com",
+   "statuspage.io",
+   "themoviedb.org",
+   "tp-link.com",
+   "zoom.com",
+   "zoom.us"
+  ],
+  "site": "azureedge.net",
+  "tag": "ul",
+  "symptom": {
+   "axis": "height",
+   "sign": -1,
+   "delta": -5.11
+  },
+  "chrome": [
+   8,
+   16,
+   1264,
+   20.203125
+  ],
+  "ladybird": [
+   8,
+   16,
+   1264,
+   18
+  ],
+  "initial_bytes": 269120,
+  "final_bytes": 1106,
+  "seconds": 905.5,
+  "oracle_calls": 132,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:height",
+   "font-size",
+   "tag:a",
+   "tag:li",
+   "tag:span",
+   "tag:ul",
+   "target:ul",
+   "vertical-align:middle"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 167,
+    "box": [
+     80,
+     141,
+     700,
+     138.61
+    ]
+   },
+   "ladybird": {
+    "top": 164,
+    "box": [
+     80,
+     144,
+     700,
+     133.5
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 1866,
+   "compared": 100672,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   16,
+   1264,
+   20
+  ],
+  "webkit": [
+   8,
+   16,
+   1264,
+   19.796875
+  ],
+  "vote": "ladybird-only",
+  "group": "g042"
+ },
+ {
+  "id": "kd2a0b360da",
+  "key": "div|flex|static|none|block|height",
+  "sites": [
+   "atlassian.net",
+   "bit.ly",
+   "ca.gov",
+   "okta.com",
+   "slack.com"
+  ],
+  "site": "slack.com",
+  "tag": "div",
+  "symptom": {
+   "axis": "height",
+   "sign": -1,
+   "delta": -9.48
+  },
+  "chrome": [
+   8,
+   8,
+   1264,
+   48
+  ],
+  "ladybird": [
+   8,
+   8,
+   1264,
+   32
+  ],
+  "initial_bytes": 1592507,
+  "final_bytes": 1535,
+  "seconds": 397.6,
+  "oracle_calls": 105,
+  "status": "reduced",
+  "fingerprint": [
+   "align-items:baseline",
+   "axis:height",
+   "display:flex",
+   "tag:div",
+   "tag:footer",
+   "tag:img",
+   "target:div"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 380,
+    "box": [
+     32,
+     90.04999999999927,
+     1216,
+     329.48
+    ]
+   },
+   "ladybird": {
+    "top": 380,
+    "box": [
+     32,
+     100.00250000000051,
+     1216,
+     320
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": null,
+  "quirks": false,
+  "firefox": [
+   8,
+   8,
+   1264,
+   34
+  ],
+  "webkit": [
+   8,
+   8,
+   1264,
+   39.203125
+  ],
+  "vote": "split",
+  "group": "g043"
+ },
+ {
+  "id": "kd57de0292b",
+  "key": "b|inline-block|static|none|block|y",
+  "sites": [
+   "ddnss.de",
+   "t.me",
+   "telegram.me",
+   "telegram.org"
+  ],
+  "site": "ddnss.de",
+  "tag": "b",
+  "symptom": {
+   "axis": "y",
+   "sign": 1,
+   "delta": 2.59
+  },
+  "chrome": [
+   8,
+   14.59375,
+   0,
+   0
+  ],
+  "ladybird": [
+   8,
+   17,
+   0,
+   0
+  ],
+  "initial_bytes": 227158,
+  "final_bytes": 1080,
+  "seconds": 181.3,
+  "oracle_calls": 71,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:y",
+   "display:inline-block",
+   "tag:b",
+   "target:b",
+   "vertical-align:middle"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 23,
+    "box": [
+     460,
+     208.41,
+     8,
+     4
+    ]
+   },
+   "ladybird": {
+    "top": 26,
+    "box": [
+     460,
+     208,
+     8,
+     4
+    ]
+   }
+  },
+  "draws": false,
+  "page_pixels": {
+   "differing": 32,
+   "compared": 132,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   17,
+   0,
+   0
+  ],
+  "webkit": [
+   8,
+   14.390625,
+   0,
+   0
+  ],
+  "vote": "split",
+  "group": "g044"
  },
  {
   "id": "kdf638ecc89",
   "key": "path|inline|static|none|block|width|svg",
   "sites": [
+   "arcgis.com",
    "atlassian.net",
+   "biblegateway.com",
    "bit.ly",
+   "bitrix24.ru",
    "bsky.app",
+   "bugsnag.com",
    "businessinsider.com",
    "calendly.com",
    "canva.com",
    "capcut.com",
    "cloudflare-dns.com",
+   "cootlogix.com",
+   "deepl.com",
    "docker.com",
+   "docker.io",
    "doubleverify.com",
    "dropbox.com",
    "duckduckgo.com",
@@ -799,46 +4365,69 @@
    "eventbrite.com",
    "example.com",
    "f5.com",
+   "flipkart.com",
    "forter.com",
+   "free.fr",
    "github.io",
    "gitlab.com",
+   "google.co.uk",
    "grammarly.com",
    "gravatar.com",
+   "healthline.com",
    "hotjar.com",
    "intercom.io",
    "intuit.com",
+   "ipinfo.io",
+   "jetbrains.com",
    "jotform.com",
+   "kick.com",
    "klaviyo.com",
+   "kwai.com",
    "kwai.net",
    "launchdarkly.com",
+   "meta.com",
    "nature.com",
    "netangels.ru",
+   "newrelic.com",
    "ok.ru",
    "onetrust.com",
    "pages.dev",
+   "palmplaystore.com",
+   "pinimg.com",
    "pinterest.com",
+   "posthog.com",
+   "prnewswire.com",
    "publicnode.com",
+   "redhat.com",
    "reg.ru",
    "researchgate.net",
+   "rfc-editor.org",
    "sagepub.com",
    "scribd.com",
    "selectel.ru",
+   "shopee.com.br",
    "soundcloud.com",
+   "spamhaus.org",
    "speedtest.net",
    "stackoverflow.com",
    "stripe.com",
    "surveymonkey.com",
+   "tailscale.com",
    "target.com",
    "tiktok.com",
+   "tiktokw.us",
    "tradingview.com",
    "userapi.com",
    "vercel.app",
    "vk.com",
    "vk.ru",
+   "washington.edu",
    "weather.com",
    "wix.com",
    "wixsite.com",
    "wordpress.com",
+   "xing.com",
+   "ya.ru",
    "yandex.net",
    "youtu.be",
    "youtube-nocookie.com",
@@ -910,18 +4499,22 @@
    212.91348266601562
   ],
   "vote": "ladybird-only",
-  "group": "g004"
+  "group": "g013"
  },
  {
   "id": "ke05fd5b240",
   "key": "path|inline|static|none|inline|height|svg",
   "sites": [
    "amazontrust.com",
+   "bol.com",
    "cisco.com",
    "discord.com",
    "discord.gg",
+   "discordapp.com",
    "docker.com",
+   "docker.io",
    "eset.com",
+   "jetbrains.com",
    "kaspersky.com",
    "launchdarkly.com",
    "meraki.com",
@@ -929,11 +4522,13 @@
    "oraclecloud.com",
    "pages.dev",
    "publicnode.com",
+   "tailscale.com",
    "tradingview.com",
    "vercel.app",
    "wordpress.com",
    "wordpress.org",
-   "workers.dev"
+   "workers.dev",
+   "xing.com"
   ],
   "site": "oracle.com",
   "tag": "path",
@@ -1004,32 +4599,208 @@
    0
   ],
   "vote": "ladybird-only",
-  "group": "g007"
+  "group": "g040"
+ },
+ {
+  "id": "ke70111464a",
+  "key": "div|flex|static|none|flex|width",
+  "sites": [
+   "amazonvideo.com",
+   "flickr.com",
+   "kwai.com"
+  ],
+  "site": "kwai.com",
+  "tag": "div",
+  "symptom": {
+   "axis": "width",
+   "sign": 1,
+   "delta": 3.66
+  },
+  "chrome": [
+   48,
+   8,
+   453.328125,
+   40
+  ],
+  "ladybird": [
+   44.8125,
+   8,
+   456.515625,
+   40
+  ],
+  "initial_bytes": 344786,
+  "final_bytes": 1559,
+  "seconds": 350.3,
+  "oracle_calls": 227,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:width",
+   "display:flex",
+   "height",
+   "tag:div",
+   "tag:img",
+   "target:div",
+   "width"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 380,
+    "box": [
+     529.98,
+     3390.27,
+     444.67,
+     40
+    ]
+   },
+   "ladybird": {
+    "top": 380,
+    "box": [
+     526.34,
+     3390.27,
+     448.33,
+     40
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 0,
+   "compared": 0,
+   "visible": false
+  },
+  "quirks": false,
+  "firefox": [
+   48,
+   8,
+   453.33331298828125,
+   40
+  ],
+  "webkit": [
+   48,
+   8,
+   453.328125,
+   40
+  ],
+  "vote": "ladybird-only",
+  "group": "g045"
+ },
+ {
+  "id": "ke879755be5",
+  "key": "ul|flex|static|none|block|height",
+  "sites": [
+   "3lift.com",
+   "deepl.com",
+   "duckduckgo.com",
+   "ikea.com",
+   "nic.ru",
+   "stanford.edu"
+  ],
+  "site": "nic.ru",
+  "tag": "ul",
+  "symptom": {
+   "axis": "height",
+   "sign": -1,
+   "delta": -3
+  },
+  "chrome": [
+   8,
+   16,
+   1264,
+   22
+  ],
+  "ladybird": [
+   8,
+   16,
+   1264,
+   16
+  ],
+  "initial_bytes": 1197837,
+  "final_bytes": 1140,
+  "seconds": 318.5,
+  "oracle_calls": 123,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:height",
+   "line-height",
+   "tag:li",
+   "tag:span",
+   "tag:ul",
+   "target:ul"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 219,
+    "box": [
+     30,
+     109,
+     200,
+     202
+    ]
+   },
+   "ladybird": {
+    "top": 223,
+    "box": [
+     30,
+     110.5,
+     200,
+     199
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": null,
+  "quirks": false,
+  "firefox": [
+   8,
+   16,
+   1264,
+   22
+  ],
+  "webkit": [
+   8,
+   16,
+   1264,
+   22
+  ],
+  "vote": "ladybird-only",
+  "group": "g046"
  },
  {
   "id": "kefca30e0d4",
   "key": "span|inline|static|none|block|width",
   "sites": [
+   "agora.io",
+   "bugsnag.com",
    "capcut.com",
    "cursor.sh",
    "dailymotion.com",
+   "disneyplus.com",
    "drom.ru",
    "espn.com",
    "f5.com",
    "foxnews.com",
    "ikea.com",
+   "ipinfo.io",
+   "lemonde.fr",
    "mail.ru",
    "nasa.gov",
    "naver.com",
+   "newrelic.com",
+   "ovh.net",
+   "posthog.com",
    "shopify.com",
+   "spiegel.de",
    "steamcommunity.com",
    "steampowered.com",
+   "stripchat.com",
    "stripe.com",
    "tp-link.com",
    "tradingview.com",
+   "twilio.com",
    "twitch.tv",
    "ubuntu.com",
-   "vercel.app"
+   "vercel.app",
+   "welt.de"
   ],
   "site": "f5.com",
   "tag": "span",
@@ -1110,6 +4881,250 @@
    48
   ],
   "vote": "ladybird-only",
-  "group": "g008"
+  "group": "g047"
+ },
+ {
+  "id": "kf04b944d34",
+  "key": "li|list-item|static|none|flex|height",
+  "sites": [
+   "dynatrace.com",
+   "github.com",
+   "nic.ru",
+   "outbrain.com",
+   "rakuten.co.jp",
+   "stanford.edu",
+   "statuspage.io",
+   "yahoo.com"
+  ],
+  "site": "statuspage.io",
+  "tag": "li",
+  "symptom": {
+   "axis": "height",
+   "sign": -1,
+   "delta": -3
+  },
+  "chrome": [
+   8,
+   8,
+   1264,
+   92
+  ],
+  "ladybird": [
+   8,
+   8,
+   1264,
+   16
+  ],
+  "initial_bytes": 1149888,
+  "final_bytes": 1031,
+  "seconds": 207.2,
+  "oracle_calls": 75,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:height",
+   "tag:img",
+   "tag:li",
+   "target:li"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 107,
+    "box": [
+     856.95,
+     192.69999999999982,
+     88.55,
+     35
+    ]
+   },
+   "ladybird": {
+    "top": 203,
+    "box": [
+     405.05,
+     194.99687499999982,
+     88.55,
+     32
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 12793,
+   "compared": 73575,
+   "visible": true
+  },
+  "quirks": true,
+  "firefox": [
+   8,
+   8,
+   1264,
+   17
+  ],
+  "webkit": [
+   8,
+   8,
+   1264,
+   16
+  ],
+  "vote": "chrome-only",
+  "group": "g048"
+ },
+ {
+  "id": "kf681a962d2",
+  "key": "span|block|absolute|none|block|x",
+  "sites": [
+   "bugsnag.com",
+   "foxnews.com",
+   "nasa.gov",
+   "rubiconproject.com"
+  ],
+  "site": "nasa.gov",
+  "tag": "span",
+  "symptom": {
+   "axis": "x",
+   "sign": -1,
+   "delta": -6.25
+  },
+  "chrome": [
+   -14385.59375,
+   16,
+   0,
+   0
+  ],
+  "ladybird": [
+   -14391.84375,
+   16,
+   0,
+   0
+  ],
+  "initial_bytes": 432865,
+  "final_bytes": 1186,
+  "seconds": 225.7,
+  "oracle_calls": 103,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:x",
+   "font-size",
+   "left",
+   "position:absolute",
+   "tag:span",
+   "tag:ul",
+   "target:span"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 114,
+    "box": [
+     -13910.94,
+     202.17000000000007,
+     259.2,
+     17.28
+    ]
+   },
+   "ladybird": {
+    "top": 114,
+    "box": [
+     -13917.19,
+     202.17374999999993,
+     259.31,
+     17.28
+    ]
+   }
+  },
+  "draws": false,
+  "page_pixels": {
+   "differing": 0,
+   "compared": 0,
+   "visible": false
+  },
+  "quirks": false,
+  "group": "g049"
+ },
+ {
+  "id": "kfb7c069619",
+  "key": "a|inline|static|none|flow-root|width",
+  "sites": [
+   "bilibili.com",
+   "foxnews.com",
+   "kleinanzeigen.de",
+   "patreon.com",
+   "techcrunch.com",
+   "yahoo.com"
+  ],
+  "site": "bilibili.com",
+  "tag": "a",
+  "symptom": {
+   "axis": "width",
+   "sign": -1,
+   "delta": -75
+  },
+  "chrome": [
+   8,
+   26.71875,
+   299.375,
+   38
+  ],
+  "ladybird": [
+   8,
+   26.71875,
+   205.90625,
+   38
+  ],
+  "initial_bytes": 915474,
+  "final_bytes": 1568,
+  "seconds": 561.6,
+  "oracle_calls": 211,
+  "status": "reduced",
+  "fingerprint": [
+   "at:@media",
+   "axis:width",
+   "display:grid",
+   "grid-template-columns",
+   "line-break",
+   "tag:a",
+   "tag:div",
+   "tag:h3",
+   "target:a"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 108,
+    "box": [
+     945,
+     192.38,
+     240,
+     37
+    ]
+   },
+   "ladybird": {
+    "top": 109,
+    "box": [
+     945,
+     191.505,
+     165,
+     37
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 2100,
+   "compared": 10248,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   26.716659545898438,
+   301.1166687011719,
+   38
+  ],
+  "webkit": [
+   8,
+   26.858749389648438,
+   299.5199890136719,
+   37.720001220703125
+  ],
+  "vote": "ladybird-only",
+  "group": "g050"
  }
 ]

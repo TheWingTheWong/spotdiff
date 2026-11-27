@@ -1,0 +1,147 @@
+{
+ "site": "slack.com",
+ "root": 1944,
+ "symptom": {
+  "axis": "height",
+  "sign": -1,
+  "delta": -9.48
+ },
+ "tag": "div",
+ "site_shots": {
+  "chrome": {
+   "scroll_y": 12724,
+   "box": [
+    32,
+    13194.05,
+    1216,
+    329.48
+   ]
+  },
+  "ladybird": {
+   "scroll_y": 12714.4375,
+   "box": [
+    32,
+    13194.44,
+    1216,
+    320
+   ]
+  }
+ },
+ "status": "reduced",
+ "initial_bytes": 1592507,
+ "final_bytes": 1535,
+ "oracle_calls": 105,
+ "seconds": 397.6,
+ "lb_failures": 0,
+ "passes": [
+  {
+   "pass": "css-prune",
+   "changed": 6949,
+   "bytes": 464393
+  },
+  {
+   "pass": "skeleton",
+   "changed": 8,
+   "bytes": 224214,
+   "calls": 2,
+   "t": 35.2
+  },
+  {
+   "pass": "css-rules",
+   "changed": 1353,
+   "bytes": 7070,
+   "calls": 25,
+   "t": 117.4
+  },
+  {
+   "pass": "dom",
+   "changed": 56,
+   "bytes": 2062,
+   "calls": 15,
+   "t": 163.0
+  },
+  {
+   "pass": "declarations",
+   "changed": 2,
+   "bytes": 2011,
+   "calls": 9,
+   "t": 184.1
+  },
+  {
+   "pass": "attributes",
+   "changed": 18,
+   "bytes": 1580,
+   "calls": 31,
+   "t": 261.1
+  },
+  {
+   "pass": "unwrap",
+   "changed": 3,
+   "bytes": 1547,
+   "calls": 5,
+   "t": 272.6
+  },
+  {
+   "pass": "text",
+   "changed": 1,
+   "bytes": 1535,
+   "calls": 2,
+   "t": 277.0
+  },
+  {
+   "pass": "css-rules",
+   "changed": 0,
+   "bytes": 1535,
+   "calls": 3,
+   "t": 288.1
+  },
+  {
+   "pass": "dom",
+   "changed": 0,
+   "bytes": 1535,
+   "calls": 3,
+   "t": 295.8
+  },
+  {
+   "pass": "declarations",
+   "changed": 0,
+   "bytes": 1535,
+   "calls": 0,
+   "t": 295.8
+  },
+  {
+   "pass": "attributes",
+   "changed": 0,
+   "bytes": 1535,
+   "calls": 5,
+   "t": 307.3
+  },
+  {
+   "pass": "unwrap",
+   "changed": 0,
+   "bytes": 1535,
+   "calls": 1,
+   "t": 309.5
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 1535,
+   "calls": 1,
+   "t": 311.9
+  }
+ ],
+ "verified": true,
+ "chrome": [
+  8,
+  8,
+  1264,
+  48
+ ],
+ "ladybird": [
+  8,
+  8,
+  1264,
+  32
+ ]
+}

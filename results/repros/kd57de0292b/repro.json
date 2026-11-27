@@ -1,0 +1,147 @@
+{
+ "site": "ddnss.de",
+ "root": 37,
+ "symptom": {
+  "axis": "y",
+  "sign": 1,
+  "delta": 2.59
+ },
+ "tag": "b",
+ "site_shots": {
+  "chrome": {
+   "scroll_y": 0,
+   "box": [
+    460,
+    231.41,
+    8,
+    4
+   ]
+  },
+  "ladybird": {
+   "scroll_y": 0,
+   "box": [
+    460,
+    234,
+    8,
+    4
+   ]
+  }
+ },
+ "status": "reduced",
+ "initial_bytes": 227158,
+ "final_bytes": 1080,
+ "oracle_calls": 71,
+ "seconds": 181.3,
+ "lb_failures": 0,
+ "passes": [
+  {
+   "pass": "css-prune",
+   "changed": 2226,
+   "bytes": 44588
+  },
+  {
+   "pass": "skeleton",
+   "changed": 38,
+   "bytes": 31750,
+   "calls": 3,
+   "t": 12.1
+  },
+  {
+   "pass": "css-rules",
+   "changed": 339,
+   "bytes": 6981,
+   "calls": 35,
+   "t": 87.6
+  },
+  {
+   "pass": "dom",
+   "changed": 118,
+   "bytes": 2051,
+   "calls": 1,
+   "t": 89.8
+  },
+  {
+   "pass": "declarations",
+   "changed": 7,
+   "bytes": 1881,
+   "calls": 13,
+   "t": 119.3
+  },
+  {
+   "pass": "attributes",
+   "changed": 58,
+   "bytes": 1138,
+   "calls": 6,
+   "t": 132.7
+  },
+  {
+   "pass": "unwrap",
+   "changed": 6,
+   "bytes": 1080,
+   "calls": 6,
+   "t": 146.9
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 1080,
+   "calls": 0,
+   "t": 146.9
+  },
+  {
+   "pass": "css-rules",
+   "changed": 0,
+   "bytes": 1080,
+   "calls": 1,
+   "t": 149.0
+  },
+  {
+   "pass": "dom",
+   "changed": 0,
+   "bytes": 1080,
+   "calls": 0,
+   "t": 149.0
+  },
+  {
+   "pass": "declarations",
+   "changed": 0,
+   "bytes": 1080,
+   "calls": 2,
+   "t": 153.8
+  },
+  {
+   "pass": "attributes",
+   "changed": 0,
+   "bytes": 1080,
+   "calls": 1,
+   "t": 155.9
+  },
+  {
+   "pass": "unwrap",
+   "changed": 0,
+   "bytes": 1080,
+   "calls": 0,
+   "t": 155.9
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 1080,
+   "calls": 0,
+   "t": 155.9
+  }
+ ],
+ "verified": true,
+ "chrome": [
+  8,
+  14.59375,
+  0,
+  0
+ ],
+ "ladybird": [
+  8,
+  17,
+  0,
+  0
+ ]
+}

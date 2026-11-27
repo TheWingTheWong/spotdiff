@@ -1,0 +1,147 @@
+{
+ "site": "outbrain.com",
+ "root": 164,
+ "symptom": {
+  "axis": "height",
+  "sign": -1,
+  "delta": -3.0
+ },
+ "tag": "h2",
+ "site_shots": {
+  "chrome": {
+   "scroll_y": 3276,
+   "box": [
+    40,
+    3575.77,
+    486,
+    168.61
+   ]
+  },
+  "ladybird": {
+   "scroll_y": 3275.765625,
+   "box": [
+    40,
+    3570.77,
+    486,
+    165.61
+   ]
+  }
+ },
+ "status": "reduced",
+ "initial_bytes": 193177,
+ "final_bytes": 1226,
+ "oracle_calls": 101,
+ "seconds": 315.6,
+ "lb_failures": 0,
+ "passes": [
+  {
+   "pass": "css-prune",
+   "changed": 694,
+   "bytes": 88834
+  },
+  {
+   "pass": "skeleton",
+   "changed": 11,
+   "bytes": 62471,
+   "calls": 3,
+   "t": 16.9
+  },
+  {
+   "pass": "css-rules",
+   "changed": 386,
+   "bytes": 5192,
+   "calls": 47,
+   "t": 135.5
+  },
+  {
+   "pass": "dom",
+   "changed": 43,
+   "bytes": 1611,
+   "calls": 4,
+   "t": 145.1
+  },
+  {
+   "pass": "declarations",
+   "changed": 7,
+   "bytes": 1432,
+   "calls": 23,
+   "t": 211.0
+  },
+  {
+   "pass": "attributes",
+   "changed": 8,
+   "bytes": 1290,
+   "calls": 4,
+   "t": 220.7
+  },
+  {
+   "pass": "unwrap",
+   "changed": 4,
+   "bytes": 1236,
+   "calls": 6,
+   "t": 235.1
+  },
+  {
+   "pass": "text",
+   "changed": 1,
+   "bytes": 1226,
+   "calls": 1,
+   "t": 237.8
+  },
+  {
+   "pass": "css-rules",
+   "changed": 0,
+   "bytes": 1226,
+   "calls": 5,
+   "t": 251.4
+  },
+  {
+   "pass": "dom",
+   "changed": 0,
+   "bytes": 1226,
+   "calls": 2,
+   "t": 256.3
+  },
+  {
+   "pass": "declarations",
+   "changed": 0,
+   "bytes": 1226,
+   "calls": 0,
+   "t": 256.4
+  },
+  {
+   "pass": "attributes",
+   "changed": 0,
+   "bytes": 1226,
+   "calls": 1,
+   "t": 258.3
+  },
+  {
+   "pass": "unwrap",
+   "changed": 0,
+   "bytes": 1226,
+   "calls": 2,
+   "t": 271.2
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 1226,
+   "calls": 0,
+   "t": 271.2
+  }
+ ],
+ "verified": true,
+ "chrome": [
+  48,
+  38.171875,
+  1184,
+  58.203125
+ ],
+ "ladybird": [
+  48,
+  38.171875,
+  1184,
+  55.203125
+ ]
+}

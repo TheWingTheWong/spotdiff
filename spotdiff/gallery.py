@@ -173,6 +173,7 @@ def _site_crop(rel: str, eng: str, crop: dict, label: str) -> str:
 def entry_card(e: dict, repro_dir: Path, rel: str) -> str:
     src = repro_source((repro_dir / "repro.html").read_text())
     src = re.sub(r"url\(data:font/ttf;base64,[^)]*\)", "url(SpotdiffBlock.ttf)", src)
+    src = re.sub(r"(data:[a-z+/.-]+;base64,)[A-Za-z0-9+/=]{60,}", r"\1…", src)
     info = {"chrome": e["chrome"], "ladybird": e["ladybird"], "symptom": e["symptom"], "tag": e["tag"]}
     c, l = e["chrome"] or [0, 0, 0, 0], e["ladybird"] or [0, 0, 0, 0]
     shots = (_crop(f"{rel}/chrome.png", c, l, "Chrome, repro", "c")

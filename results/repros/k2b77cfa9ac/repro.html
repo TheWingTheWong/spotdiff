@@ -1,0 +1,3135 @@
+<!DOCTYPE html><html lang="en"><head><style id="spotdiff-normalise">@layer spotdiff-normalise {
+  *, *::before, *::after, ::marker, ::placeholder {
+    font-family: SpotdiffBlock !important;
+    animation: none !important;
+    transition: none !important;
+    caret-color: transparent !important;
+    scroll-behavior: auto !important;
+  }
+  html { scrollbar-width: none !important; }
+}
+@font-face { font-family: SpotdiffBlock; src: url(data:font/ttf;base64,AAEAAAAKAIAAAwAgT1MvMlYCYYgAAACsAAAAYGNtYXAIZOLUAAABDAAABJRnbHlmBrYQGAAABaAAAABIaGVhZGMHQz4AAAXoAAAANmhoZWEHCgMlAAAGIAAAACRobXR4C7gAAAAABkQAAAAQbG9jYQAAANgAAAZUAAAAFG1heHAABgAGAAAGaAAAACBuYW1lH744rQAABogAAAGAcG9zdP+fADMAAAgIAAAAIAAEA+gBkAAFAAACigK8AAAAjAKKArwAAAHgADIA+gAAAAAAAAAAAAAAAP////////////////////9TUERGAMAAIP//AyD/OAAAAyAAyP//////////AfQDIAAAACAAAAAAAAIAAwABAAAAFAADAAoAAAJoAAQCUgAAABIAEAADAAIAHwAgAH4AnwCgAKwArQD///8AAAAAACAAIQB/AKAAoQCtAK7//wAA/+EAAAAA/2EAAP9WAAAAAQASAAAATgEIAAABRgAAAVoAAAADAAMAAwADAAMAAwADAAMAAwADAAMAAwADAAMAAwADAAMAAwADAAMAAwADAAMAAwADAAMAAwADAAMAAwADAAMAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgADAAMAAwADAAMAAwADAAMAAwADAAMAAwADAAMAAwADAAMAAwADAAMAAwADAAMAAwADAAMAAwADAAMAAwADAAMAAwACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAAADQAAAAACLAAAAAAAAAAtAAAAAAAAAB8AAAADAAAAIAAAACAAAAABAAAAIQAAAH4AAAACAAAAfwAAAJ8AAAADAAAAoAAAAKAAAAABAAAAoQAAAKwAAAACAAAArQAAAK0AAAADAAAArgAAA04AAAACAAADTwAAA08AAAADAAADUAAABhsAAAACAAAGHAAABhwAAAADAAAGHQAAEV4AAAACAAARXwAAEWAAAAADAAARYQAAFn8AAAACAAAWgAAAFoAAAAABAAAWgQAAF7MAAAACAAAXtAAAF7UAAAADAAAXtgAAGAoAAAACAAAYCwAAGA8AAAADAAAYEAAAH/8AAAACAAAgAAAAIAoAAAABAAAgCwAAIA8AAAADAAAgEAAAICkAAAACAAAgKgAAIC4AAAADAAAgLwAAIC8AAAABAAAgMAAAIF4AAAACAAAgXwAAIF8AAAABAAAgYAAAIG8AAAADAAAgcAAAL/8AAAACAAAwAAAAMAAAAAABAAAwAQAAMWMAAAACAAAxZAAAMWQAAAADAAAxZQAA1/8AAAACAADYAAAA3/8AAAADAADgAAAA/f8AAAACAAD+AAAA/g8AAAADAAD+EAAA/v4AAAACAAD+/wAA/v8AAAADAAD/AAAA/58AAAACAAD/oAAA/6AAAAADAAD/oQAA/+8AAAACAAD/8AAA//gAAAADAAD/+QAN//8AAAACAA4AAAAOD/8AAAADAA4QAAAQ//8AAAACAAEAAP84A+gDIAADAAABAQEBAAAAAAPoAAD/OAPoAAD8GAAAAAEAAP84A+gDIAADAAABAQEBAAAAAAPoAAD/OAPoAAD8GAAAAAEAAAABAACxBMeXXw889QALA+gAAAAAAAAAAAAAAAAAAAAAAAD/OAPoAyAAAAAIAAIAAQAAAAAAAQAAAyD/OAAAA+gAAAAAA+gAAQAAAAAAAAAAAAAAAAAAAAQD6AAAA+gAAAPoAAAAAAAAAAAAAAAAACQAAAAkAAAASAAAAEgAAQAAAAQABAABAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAcAWgADAAEECQAAAHYAAAADAAEECQABABoAdgADAAEECQACAA4AkAADAAEECQADACoAngADAAEECQAEABoAyAADAAEECQAFABoA4gADAAEECQAGACoA/ABHAGUAbgBlAHIAYQB0AGUAZAAgAGIAeQAgAHMAcABvAHQAZABpAGYAZgA7ACAAZABlAGQAaQBjAGEAdABlAGQAIAB0AG8AIAB0AGgAZQAgAHAAdQBiAGwAaQBjACAAZABvAG0AYQBpAG4AIAAoAEMAQwAwACkAUwBwAG8AdABkAGkAZgBmAEIAbABvAGMAawBSAGUAZwB1AGwAYQByAFMAcABvAHQAZABpAGYAZgBCAGwAbwBjAGsALQBSAGUAZwB1AGwAYQByAFMAcABvAHQAZABpAGYAZgBCAGwAbwBjAGsAVgBlAHIAcwBpAG8AbgAgADEALgAwADAAMABTAHAAbwB0AGQAaQBmAGYAQgBsAG8AYwBrAC0AUgBlAGcAdQBsAGEAcgADAAAAAAAA/5wAMgAAAAEAAAAAAAAAAAAAAAAAAAAA) format("truetype"); }
+::-webkit-scrollbar { display: none !important; width: 0 !important; height: 0 !important; }
+</style><script id="spotdiff-define">(function(){const d=()=>{for(const e of document.querySelectorAll('*')){const n=e.localName;if(n.includes('-')&&!customElements.get(n)){try{customElements.define(n,class extends HTMLElement{})}catch(_){}}}};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',d);else d()})()</script><style id="spotdiff-css">
+.upper-text { position: relative; bottom: 1.5ex; font-size: 60%; margin-left: 3px; color: rgb(217, 36, 0); font-weight: bold }
+footer { background:  0% 0% / 1px 1px rgb(18, 18, 18); color: rgb(215, 215, 215); font-size: 0.8em; line-height: 1.2; padding: 5em 0px 30px }
+footer section { margin: 0px auto 3em }
+div#cloudOverlay { position: fixed; top: 0px; left: 0px; height: 100%; width: 100%; z-index: 100; background-color: rgb(0, 0, 0); opacity: 0.7; display: none }
+.w-100 { width: 100% }
+p.pb-0 { padding-bottom: 0px }
+#loadNewStyle { display: none }
+</style><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+				<title>Free DNS hosting, Cloud DNS hosting and Domain names | ClouDNS</title>
+		
+				<meta name="description" content="ClouDNS provides Free DNS, Cloud DNS, Managed DNS, GeoDNS and DDoS Protected DNS hosting with included web redirects, mail forwards and Round-Robin load balancing. Instant updates in Europe, North and South America, Asia and Australia.">
+		
+		
+		
+				
+				<link rel="canonical" href="/o/https/www.cloudns.net/">
+		
+		<meta name="distribution" content="Global">
+		<meta name="rating" content="General">
+		<meta name="google-site-verification" content="V8FW4BSR7VgKb8hrBu28Xyr4Vm2LqyCM6DxN7uOfzHQ">
+		<meta name="robots" content="index, follow">
+		<meta name="language" content="en">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		
+				<link rel="alternate" href="/o/https/www.cloudns.net/" hreflang="en">
+						<link rel="alternate" href="/o/https/www.cloudns.net/index/lang/bg/" hreflang="bg">
+				<link rel="alternate" href="/o/https/www.cloudns.net/index/lang/ru/" hreflang="ru">
+				<link rel="alternate" href="/o/https/www.cloudns.net/index/lang/ua/" hreflang="uk">
+				<link rel="alternate" href="/o/https/www.cloudns.net/index/lang/tr/" hreflang="tr">
+				<link rel="alternate" href="/o/https/www.cloudns.net/index/lang/fr/" hreflang="fr">
+				<link rel="alternate" href="/o/https/www.cloudns.net/index/lang/ro/" hreflang="ro">
+				<link rel="alternate" href="/o/https/www.cloudns.net/index/lang/es/" hreflang="es">
+				<link rel="alternate" href="/o/https/www.cloudns.net/index/lang/de/" hreflang="de">
+				<link rel="alternate" href="/o/https/www.cloudns.net/index/lang/jp/" hreflang="ja">
+				<link rel="alternate" href="/o/https/www.cloudns.net/index/lang/id/" hreflang="id">
+				<link rel="alternate" href="/o/https/www.cloudns.net/index/lang/pt/" hreflang="pt">
+				<link rel="alternate" href="/o/https/www.cloudns.net/index/lang/hi/" hreflang="hi">
+				<link rel="alternate" href="/o/https/www.cloudns.net/index/lang/it/" hreflang="it">
+				<link rel="alternate" href="/o/https/www.cloudns.net/index/lang/pl/" hreflang="pl">
+				<link rel="alternate" href="/o/https/www.cloudns.net/index/lang/sk/" hreflang="sk">
+				<link rel="alternate" href="/o/https/www.cloudns.net/index/lang/he/" hreflang="he">
+				<link rel="alternate" href="/o/https/www.cloudns.net/index/lang/chs/" hreflang="zh-Hans">
+				<link rel="alternate" href="/o/https/www.cloudns.net/index/lang/cht/" hreflang="zh-Hant">
+				<link rel="alternate" href="/o/https/www.cloudns.net/index/lang/vn/" hreflang="vi">
+				<link rel="alternate" href="/o/https/www.cloudns.net/index/lang/ir/" hreflang="fa">
+						<link rel="alternate" href="/o/https/www.cloudns.net/" hreflang="x-default"> 
+				<link rel="icon" type="image/png" href="/o/https/www.cloudns.net/images/web/favicon.gif">
+		<link rel="shortcut icon" href="/o/https/www.cloudns.net/favicon.ico">
+		<link rel="apple-touch-icon" sizes="180x180" href="/o/https/www.cloudns.net/i/apple-touch-icon.png">
+		<link rel="apple-touch-icon-precomposed" href="/o/https/www.cloudns.net/apple-touch-icon-precomposed.png">
+		<meta name="theme-color" content="#111111">
+		<link rel="image_src" href="/o/https/www.cloudns.net/images/logo/social.png">
+		
+		
+		
+		
+				
+				
+				
+		
+		
+					
+				
+		
+		
+				
+				
+				
+				
+		 
+		
+		
+								
+							
+		<meta property="og:title" content="Free DNS hosting, Cloud DNS hosting and Domain names | ClouDNS">
+				<meta property="og:description" content="ClouDNS provides Free DNS, Cloud DNS, Managed DNS, GeoDNS and DDoS Protected DNS hosting with included web redirects, mail forwards and Round-Robin load balancing. Instant updates in Europe, North and South America, Asia and Australia.">
+						<meta property="og:image" content="/images/logo/social.png">
+		
+		
+		<meta name="twitter:card" content="summary">
+		<meta name="twitter:title" content="Free DNS hosting, Cloud DNS hosting and Domain names | ClouDNS">
+				<meta name="twitter:description" content="ClouDNS provides Free DNS, Cloud DNS, Managed DNS, GeoDNS and DDoS Protected DNS hosting with included web redirects, mail forwards and Round-Robin load balancing. Instant updates in Europe, North and South America, Asia and Australia.">
+		
+				
+								
+
+		
+				
+		
+	</head><body class="lang-en">
+					<a class="noDecoration white" id="headerPromoBar">
+				<div class="promoBannerContainer a-c valign-text-top pointer bold">
+					Black Friday promo up to -50% Time left: <span id="headerPromoTimer">10 days 02:53:38</span>
+				</div>
+			</a>
+			
+                			
+					
+		
+		<header>
+			<div class="wraper">
+				<a href="/o/https/www.cloudns.net/" class="logo"></a>
+				<div class="mobile-settings-bar">
+														<div class="lang-bar mobile-lang-bar">
+						<a class="drop-down">
+							<span class="lang lang-en"></span>
+						</a>
+						<ul class="drop-down-menu">
+																																							<li>
+										<a href="/o/https/www.cloudns.net/index/lang/ru/">
+											<span class="lang lang-ru"></span>
+											<span>Русский</span>
+										</a>
+									</li>
+																																<li>
+										<a href="/o/https/www.cloudns.net/index/lang/de/">
+											<span class="lang lang-de"></span>
+											<span>Deutsch</span>
+										</a>
+									</li>
+																																<li>
+										<a href="/o/https/www.cloudns.net/index/lang/fr/">
+											<span class="lang lang-fr"></span>
+											<span>Français</span>
+										</a>
+									</li>
+																																<li>
+										<a href="/o/https/www.cloudns.net/index/lang/ro/">
+											<span class="lang lang-ro"></span>
+											<span>Română</span>
+										</a>
+									</li>
+																																<li>
+										<a href="/o/https/www.cloudns.net/index/lang/bg/">
+											<span class="lang lang-bg"></span>
+											<span>Български</span>
+										</a>
+									</li>
+																																<li>
+										<a href="/o/https/www.cloudns.net/index/lang/es/">
+											<span class="lang lang-es"></span>
+											<span>Español</span>
+										</a>
+									</li>
+																																<li>
+										<a href="/o/https/www.cloudns.net/index/lang/pt/">
+											<span class="lang lang-pt"></span>
+											<span>Português</span>
+										</a>
+									</li>
+																																<li>
+										<a href="/o/https/www.cloudns.net/index/lang/it/">
+											<span class="lang lang-it"></span>
+											<span>Italiano</span>
+										</a>
+									</li>
+																																<li>
+										<a href="/o/https/www.cloudns.net/index/lang/pl/">
+											<span class="lang lang-pl"></span>
+											<span>Polski</span>
+										</a>
+									</li>
+																																<li>
+										<a href="/o/https/www.cloudns.net/index/lang/sk/">
+											<span class="lang lang-sk"></span>
+											<span>Slovenský</span>
+										</a>
+									</li>
+																																<li>
+										<a href="/o/https/www.cloudns.net/index/lang/ua/">
+											<span class="lang lang-ua"></span>
+											<span>Українська</span>
+										</a>
+									</li>
+																																<li>
+										<a href="/o/https/www.cloudns.net/index/lang/tr/">
+											<span class="lang lang-tr"></span>
+											<span>Türkçe</span>
+										</a>
+									</li>
+																																<li>
+										<a href="/o/https/www.cloudns.net/index/lang/jp/">
+											<span class="lang lang-jp"></span>
+											<span>日本語</span>
+										</a>
+									</li>
+																																<li>
+										<a href="/o/https/www.cloudns.net/index/lang/hi/">
+											<span class="lang lang-hi"></span>
+											<span>हिंदी</span>
+										</a>
+									</li>
+																																<li class="font-smaller">
+										<a href="/o/https/www.cloudns.net/index/lang/id/">
+											<span class="lang lang-id"></span>
+											<span>Bahasa Indonesia</span>
+										</a>
+									</li>
+																																<li>
+										<a href="/o/https/www.cloudns.net/index/lang/he/">
+											<span class="lang lang-he"></span>
+											<span>עברית</span>
+										</a>
+									</li>
+																																<li>
+										<a href="/o/https/www.cloudns.net/index/lang/chs/">
+											<span class="lang lang-chs"></span>
+											<span>简体中文</span>
+										</a>
+									</li>
+																																<li>
+										<a href="/o/https/www.cloudns.net/index/lang/cht/">
+											<span class="lang lang-cht"></span>
+											<span>繁體中文</span>
+										</a>
+									</li>
+																																<li>
+										<a href="/o/https/www.cloudns.net/index/lang/vn/">
+											<span class="lang lang-vn"></span>
+											<span>Tiếng Việt</span>
+										</a>
+									</li>
+																																<li>
+										<a href="/o/https/www.cloudns.net/index/lang/ir/">
+											<span class="lang lang-ir"></span>
+											<span>فارسی</span>
+										</a>
+									</li>
+																					</ul>
+					</div>
+								</div>
+				<nav>
+					<ul>
+						<li>
+							<a class="drop-down cursor-default">DNS Hosting</a>
+							<ul class="drop-down-menu">
+								<li><a href="/o/https/www.cloudns.net/premium/">Premium DNS</a></li>
+								<li><a href="/o/https/www.cloudns.net/ddos-protected-plans/">DDoS Protected DNS</a></li>
+								<li><a href="/o/https/www.cloudns.net/geodns/">GeoDNS</a></li>
+								<li><a href="/o/https/www.cloudns.net/enterprise-dns/">Enterprise DNS</a></li>
+							</ul>
+						</li>
+						<li>
+							<a href="/o/https/www.cloudns.net/dns-services/" class="drop-down">Services</a>
+							<ul class="drop-down-menu drop-down-menu-services">
+								<li><a href="/o/https/www.cloudns.net/dynamic-dns/">Dynamic DNS</a></li>
+								<li><a href="/o/https/www.cloudns.net/secondary-dns/">Secondary DNS</a></li>
+								<li><a href="/o/https/www.cloudns.net/reverse-dns/">Reverse DNS</a></li>
+								<li><a href="/o/https/www.cloudns.net/dnssec/">DNSSEC</a></li>
+								<li><a href="/o/https/www.cloudns.net/dns-failover/">DNS Failover</a></li>
+								<li><a href="/o/https/www.cloudns.net/dns-backups/">DNS backups<span class="upper-text"><strong>NEW</strong></span></a></li>
+								<li><a href="/o/https/www.cloudns.net/managed-dns/">Managed DNS</a></li>
+								<li><a href="/o/https/www.cloudns.net/anycast-dns/">Anycast DNS</a></li>
+								<li><a href="/o/https/www.cloudns.net/monitoring/">Monitoring</a></li>
+								<li><a href="/o/https/www.cloudns.net/email-forwarding/">Email Forwarding</a></li>
+								<li><a href="/o/https/www.cloudns.net/google-workspace/">Google Workspace</a></li>
+								<li><a href="/o/https/www.cloudns.net/domain-names/">Domain names</a></li>
+								<li><a href="/o/https/www.cloudns.net/ssl-certificates/">SSL Certificates</a></li>
+								<li><a href="/o/https/www.cloudns.net/private-dns-servers/">Private DNS servers</a></li>
+								<li><a href="/o/https/www.cloudns.net/domain-parking/">Domain Parking</a></li>
+								<li><a href="/o/https/www.cloudns.net/dns-for-tlds/">DNS for TLDs</a></li>
+								<li><a href="/o/https/www.cloudns.net/email-hosting/">Email Hosting</a></li>
+							</ul>
+						</li>
+						<li>
+							<a href="/o/https/www.cloudns.net/monitoring/" class="drop-down">Monitoring</a>
+							<ul class="drop-down-menu drop-down-menu-services">
+								<li><a href="/o/https/www.cloudns.net/dns-monitoring/">DNS</a></li>
+								<li><a href="/o/https/www.cloudns.net/ping-monitoring/">ICMP Ping</a></li>
+								<li><a href="/o/https/www.cloudns.net/web-monitoring/">Web</a></li>
+								<li><a href="/o/https/www.cloudns.net/keyword-monitoring/">Keyword</a></li>
+								<li><a href="/o/https/www.cloudns.net/heartbeat-monitoring/">Heartbeat</a></li>
+								<li><a href="/o/https/www.cloudns.net/udp-monitoring/">UDP</a></li>
+								<li><a href="/o/https/www.cloudns.net/ssl-monitoring/">SSL/TLS</a></li>
+								<li><a href="/o/https/www.cloudns.net/tcp-monitoring/">TCP</a></li>
+								<li><a href="/o/https/www.cloudns.net/firewall-monitoring/">Firewall</a></li>
+								<li><a href="/o/https/www.cloudns.net/smtp-monitoring/">SMTP</a></li>
+								<li><a href="/o/https/www.cloudns.net/streaming-monitoring/">Streaming</a></li>
+								<li><a href="/o/https/www.cloudns.net/imap-monitoring/">IMAP</a></li>
+							</ul>
+						</li>
+						<li>
+							<a class="drop-down cursor-default">Company</a>
+							<ul class="drop-down-menu">
+								<li><a href="/o/https/www.cloudns.net/about-us/">About Us</a></li>
+								<li><a href="/o/https/www.cloudns.net/news/">News</a></li>
+								<li><a href="/o/https/www.cloudns.net/contact/">Contacts</a></li>
+								<li><a href="/o/https/www.cloudns.net/data-centers/">Data centers</a></li>
+								<li><a href="/o/https/www.cloudns.net/media-and-reviews/">Media and Reviews</a></li>
+								<li><a href="/o/https/www.cloudns.net/feedback/">Feedback</a></li>
+								<li><a href="/o/https/www.cloudns.net/careers/">Careers</a></li>
+							</ul>
+						</li>
+						<li>
+							<a class="drop-down cursor-default">Partnership</a>
+							<ul class="drop-down-menu">
+								<li><a href="/o/https/www.cloudns.net/affiliate/">Affiliate Program</a></li>
+								<li><a href="/o/https/www.cloudns.net/resellers-api/">Resellers</a></li>
+							</ul>
+						</li>
+					</ul>
+				</nav>
+				<aside>
+					<div>
+						<a href="/o/https/www.cloudns.net/order/step/1/" class="icon icon-cart icon-white header-tooltip hidden" aria-label="Cart (0)" id="cartHeaderProductsTitle">
+							<span id="cartHeaderProducts" class="counter">0</span>
+						</a>
+						<a class="icon icon-person icon-white header-tooltip hidden" aria-label="Sign In" id="cartLogin"></a>
+						
+						<button type="button" id="sign-in" class="sign-in round-btn dark-btn s-btn">Sign In</button>
+
+
+																		<div class="lang-bar desktop-lang-bar">
+							<a class="drop-down">
+								<span class="lang lang-en"></span>
+							</a>
+							<ul class="drop-down-menu">
+																																												<li>
+											<a href="/o/https/www.cloudns.net/index/lang/ru/">
+												<span class="lang lang-ru"></span>
+												<span>Русский</span>
+											</a>
+										</li>
+																																				<li>
+											<a href="/o/https/www.cloudns.net/index/lang/de/">
+												<span class="lang lang-de"></span>
+												<span>Deutsch</span>
+											</a>
+										</li>
+																																				<li>
+											<a href="/o/https/www.cloudns.net/index/lang/fr/">
+												<span class="lang lang-fr"></span>
+												<span>Français</span>
+											</a>
+										</li>
+																																				<li>
+											<a href="/o/https/www.cloudns.net/index/lang/ro/">
+												<span class="lang lang-ro"></span>
+												<span>Română</span>
+											</a>
+										</li>
+																																				<li>
+											<a href="/o/https/www.cloudns.net/index/lang/bg/">
+												<span class="lang lang-bg"></span>
+												<span>Български</span>
+											</a>
+										</li>
+																																				<li>
+											<a href="/o/https/www.cloudns.net/index/lang/es/">
+												<span class="lang lang-es"></span>
+												<span>Español</span>
+											</a>
+										</li>
+																																				<li>
+											<a href="/o/https/www.cloudns.net/index/lang/pt/">
+												<span class="lang lang-pt"></span>
+												<span>Português</span>
+											</a>
+										</li>
+																																				<li>
+											<a href="/o/https/www.cloudns.net/index/lang/it/">
+												<span class="lang lang-it"></span>
+												<span>Italiano</span>
+											</a>
+										</li>
+																																				<li>
+											<a href="/o/https/www.cloudns.net/index/lang/pl/">
+												<span class="lang lang-pl"></span>
+												<span>Polski</span>
+											</a>
+										</li>
+																																				<li>
+											<a href="/o/https/www.cloudns.net/index/lang/sk/">
+												<span class="lang lang-sk"></span>
+												<span>Slovenský</span>
+											</a>
+										</li>
+																																				<li>
+											<a href="/o/https/www.cloudns.net/index/lang/ua/">
+												<span class="lang lang-ua"></span>
+												<span>Українська</span>
+											</a>
+										</li>
+																																				<li>
+											<a href="/o/https/www.cloudns.net/index/lang/tr/">
+												<span class="lang lang-tr"></span>
+												<span>Türkçe</span>
+											</a>
+										</li>
+																																				<li>
+											<a href="/o/https/www.cloudns.net/index/lang/jp/">
+												<span class="lang lang-jp"></span>
+												<span>日本語</span>
+											</a>
+										</li>
+																																				<li>
+											<a href="/o/https/www.cloudns.net/index/lang/hi/">
+												<span class="lang lang-hi"></span>
+												<span>हिंदी</span>
+											</a>
+										</li>
+																																				<li class="font-smaller">
+											<a href="/o/https/www.cloudns.net/index/lang/id/">
+												<span class="lang lang-id"></span>
+												<span>Bahasa Indonesia</span>
+											</a>
+										</li>
+																																				<li>
+											<a href="/o/https/www.cloudns.net/index/lang/he/">
+												<span class="lang lang-he"></span>
+												<span>עברית</span>
+											</a>
+										</li>
+																																				<li>
+											<a href="/o/https/www.cloudns.net/index/lang/chs/">
+												<span class="lang lang-chs"></span>
+												<span>简体中文</span>
+											</a>
+										</li>
+																																				<li>
+											<a href="/o/https/www.cloudns.net/index/lang/cht/">
+												<span class="lang lang-cht"></span>
+												<span>繁體中文</span>
+											</a>
+										</li>
+																																				<li>
+											<a href="/o/https/www.cloudns.net/index/lang/vn/">
+												<span class="lang lang-vn"></span>
+												<span>Tiếng Việt</span>
+											</a>
+										</li>
+																																				<li>
+											<a href="/o/https/www.cloudns.net/index/lang/ir/">
+												<span class="lang lang-ir"></span>
+												<span>فارسی</span>
+											</a>
+										</li>
+																								</ul>
+						</div>
+												<div class="theme-bar desktop-lang-bar">
+							<a class="drop-down">
+								<span class="theme icon icon-white icon-moon"></span>
+							</a>
+							<ul class="drop-down-menu">
+																	<li>
+										<a>
+											<span class="theme icon icon-white icon-sun"></span>
+											<span>Light theme</span>
+										</a>
+									</li>
+																	<li>
+										<a>
+											<span class="theme icon icon-white icon-moon"></span>
+											<span>Dark theme</span>
+										</a>
+									</li>
+															</ul>
+						</div>
+					</div>
+				</aside>
+				<button class="mobile-nav-btn" id="mobileNavBtn"><span></span></button>
+				<div class="mobile-nav a-c">
+					<ul>
+						<li>
+														<a>
+								<span class="theme icon icon-white icon-sun"></span>
+								<span>Light theme</span>
+							</a>
+						</li>
+						<li>
+							<a class="drop-down cursor-default">DNS Hosting</a>
+							<ul class="drop-down-menu">
+								<li><a href="/o/https/www.cloudns.net/premium/">Premium DNS</a></li>
+								<li><a href="/o/https/www.cloudns.net/ddos-protected-plans/">DDoS Protected DNS</a></li>
+								<li><a href="/o/https/www.cloudns.net/geodns/">GeoDNS</a></li>
+								<li><a href="/o/https/www.cloudns.net/enterprise-dns/">Enterprise DNS</a></li>
+							</ul>
+						</li>
+						<li>
+							<a class="drop-down cursor-default">Services</a>
+							<ul class="drop-down-menu">
+								<li><a href="/o/https/www.cloudns.net/dns-services/">DNS Services</a></li>
+								<li><a href="/o/https/www.cloudns.net/dynamic-dns/">Dynamic DNS</a></li>
+								<li><a href="/o/https/www.cloudns.net/secondary-dns/">Secondary DNS</a></li>
+								<li><a href="/o/https/www.cloudns.net/reverse-dns/">Reverse DNS</a></li>
+								<li><a href="/o/https/www.cloudns.net/dnssec/">DNSSEC</a></li>
+								<li><a href="/o/https/www.cloudns.net/dns-failover/">DNS Failover</a></li>
+								<li><a href="/o/https/www.cloudns.net/dns-backups/">DNS backups<span class="upper-text"><strong>NEW</strong></span></a></li>
+								<li><a href="/o/https/www.cloudns.net/managed-dns/">Managed DNS</a></li>
+								<li><a href="/o/https/www.cloudns.net/anycast-dns/">Anycast DNS</a></li>
+								<li><a href="/o/https/www.cloudns.net/monitoring/">Monitoring</a></li>
+								<li><a href="/o/https/www.cloudns.net/email-forwarding/">Email Forwarding</a></li>
+								<li><a href="/o/https/www.cloudns.net/google-workspace/">Google Workspace</a></li>
+								<li><a href="/o/https/www.cloudns.net/domain-names/">Domain names</a></li>
+								<li><a href="/o/https/www.cloudns.net/ssl-certificates/">SSL Certificates</a></li>
+								<li><a href="/o/https/www.cloudns.net/private-dns-servers/">Private DNS servers</a></li>
+								<li><a href="/o/https/www.cloudns.net/domain-parking/">Domain Parking</a></li>
+								<li><a href="/o/https/www.cloudns.net/dns-for-tlds/">DNS for TLDs<span class="upper-text"><strong>NEW</strong></span></a></li>
+							</ul>
+						</li>
+						
+						<li>
+							<a class="drop-down">Monitoring</a>
+							<ul class="drop-down-menu">
+								<li><a href="/o/https/www.cloudns.net/dns-monitoring/">DNS</a></li>
+								<li><a href="/o/https/www.cloudns.net/web-monitoring/">Web</a></li>
+								<li><a href="/o/https/www.cloudns.net/udp-monitoring/">UDP</a></li>
+								<li><a href="/o/https/www.cloudns.net/tcp-monitoring/">TCP</a></li>
+								<li><a href="/o/https/www.cloudns.net/ping-monitoring/">ICMP Ping</a></li>
+								<li><a href="/o/https/www.cloudns.net/keyword-monitoring/">Keyword</a></li>
+								<li><a href="/o/https/www.cloudns.net/heartbeat-monitoring/">Heartbeat</a></li>
+								<li><a href="/o/https/www.cloudns.net/ssl-monitoring/">SSL/TLS</a></li>
+								<li><a href="/o/https/www.cloudns.net/firewall-monitoring/">Firewall</a></li>
+								<li><a href="/o/https/www.cloudns.net/smtp-monitoring/">SMTP</a></li>
+								<li><a href="/o/https/www.cloudns.net/streaming-monitoring/">Streaming</a></li>
+								<li><a href="/o/https/www.cloudns.net/imap-monitoring/">IMAP</a></li>
+							</ul>
+						</li>
+						
+						<li>
+							<a class="drop-down cursor-default">Company</a>
+							<ul class="drop-down-menu">
+								<li><a href="/o/https/www.cloudns.net/about-us/">About Us</a></li>
+								<li><a href="/o/https/www.cloudns.net/news/">News</a></li>
+								<li><a href="/o/https/www.cloudns.net/contact/">Contacts</a></li>
+								<li><a href="/o/https/www.cloudns.net/data-centers/">Data centers</a></li>
+								<li><a href="/o/https/www.cloudns.net/media-and-reviews/">Media and Reviews</a></li>
+								<li><a href="/o/https/www.cloudns.net/feedback/">Feedback</a></li>
+								<li><a href="/o/https/www.cloudns.net/careers/">Careers</a></li>
+							</ul>
+						</li>
+						<li>
+							<a class="drop-down cursor-default">Partnership</a>
+							<ul class="drop-down-menu">
+								<li><a href="/o/https/www.cloudns.net/affiliate/">Affiliate Program</a></li>
+								<li><a href="/o/https/www.cloudns.net/resellers-api/">Resellers</a></li>
+							</ul>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</header>
+
+		<div id="cloudOverlay"></div>
+		<div id="cloudPage">
+			<div id="cloudPageClose"></div>
+			<div id="cloudPageContent"></div>
+		</div>
+		<div id="cloudSecondOverlay"></div>
+		<div id="cloudMessage">
+			<div id="cloudMessageClose"></div>
+			<div id="cloudMessageContent"></div>
+		</div>
+		
+		<div class="popup" id="cloudnspop">
+			<div id="popupOverlay" class="overlay"></div>
+			<div class="popup-wraper">
+				<button type="button" class="close-btn close-popup" aria-label="close">
+					<svg xmlns="/o/http/www.w3.org/2000/svg" version="1.1" viewbox="0 0 40 40"><path class="close-x" d="M 10,10 L 30,30 M 30,10 L 10,30"></path></svg>
+				</button>
+				<div class="popup-content"></div>
+			</div>
+		</div>
+		
+		<div class="popup popup-message" id="popup-message">
+			<div id="popupSecondOverlay" class="overlay"></div>
+			<div class="popup-wraper">
+				<button type="button" class="close-btn close-popup" aria-label="close">
+					<svg xmlns="/o/http/www.w3.org/2000/svg" version="1.1" viewbox="0 0 40 40"><path class="close-x" d="M 10,10 L 30,30 M 30,10 L 10,30"></path></svg>
+				</button>
+				<div class="popup-content"></div>
+			</div>
+		</div>
+		
+		<div class="popup popup-confirmation a-c" id="popup-confirmation">
+			<div id="popupConfirmationOverlay" class="overlay"></div>
+			<div class="popup-wraper">
+				<button type="button" class="close-btn close-popup" aria-label="close">
+					<svg xmlns="/o/http/www.w3.org/2000/svg" version="1.1" viewbox="0 0 40 40"><path class="close-x" d="M 10,10 L 30,30 M 30,10 L 10,30"></path></svg>
+				</button>
+			<div class="popup-content a-c"></div>
+			<div class="popup-buttons a-c">
+				<button class="round-btn m-btn x-bright-btn">cancel</button>
+				<button class="round-btn m-btn color-btn">Okay</button>
+			</div>
+		    </div>
+		</div>
+
+<section>
+	<div class="home-top-banner wraper flex-2-col">
+		<div class="col-40 site-title">
+			<h1 class="h1-bottom-side-decor">
+				ClouDNS provides fast and secure Free DNS Hosting &amp; Premium DNS Hosting with Global Anycast DNS Network.			</h1>
+			<p>
+				Forever Free DNS Hosting with <a href="/o/https/www.cloudns.net/dynamic-dns/">Dynamic DNS</a><br>
+				Managed DNS with <a href="/o/https/www.cloudns.net/anycast-dns/">Anycast DNS</a>, <a href="/o/https/www.cloudns.net/ddos-protected-plans/">DDoS Protected DNS</a> and <a href="/o/https/www.cloudns.net/geodns/">GeoDNS</a>  
+			</p>
+		</div>
+		<div class="world-map a-r">
+	<img src="/o/https/www.cloudns.net/i/map_optimized.png" alt="Anycast data centers" title="Anycast data centers">
+	<span data-href="/data-centers/#dc-us7" class="a pin animated pin1"></span>
+	<span data-href="/data-centers/" class="a pin animated pin2"></span>
+	<span data-href="/data-centers/#dc-us16" class="a pin animated pin3"></span>
+	<span data-href="/data-centers/#dc-us10" class="a pin animated pin5"></span>
+	<span data-href="/data-centers/#dc-us5" class="a pin animated pin6"></span>
+	<span data-href="/data-centers/#dc-us9" class="a pin pin8"></span>
+	<span data-href="/data-centers/#dc-ca1" class="a pin animated pin9"></span>
+	<span data-href="/data-centers/#dc-us2" class="a pin animated pin10"></span>
+	
+	<span data-href="/data-centers/#dc-br2" class="a pin animated pin12"></span>
+	<span data-href="/data-centers/#dc-uk1" class="a pin pin13"></span>
+	<span data-href="/data-centers/#dc15" class="a pin animated pin14"></span>
+	<span data-href="/data-centers/#dc-fr1" class="a pin pin15"></span>
+	<span data-href="/data-centers/#dc-za1" class="a pin animated pin16"></span>
+	<span data-href="/data-centers/#dc-de1" class="a pin animated pin18"></span>
+	<span data-href="/data-centers/#dc-bg1" class="a pin pin19"></span>
+	<span data-href="/data-centers/#dc-ru1" class="a pin animated pin20"></span>
+	<span data-href="/data-centers/#dc-dc10" class="a pin animated pin21"></span>
+	<span data-href="/data-centers/#dc-hk1" class="a pin animated pin22"></span>
+	<span data-href="/data-centers/#dc-au1" class="a pin animated pin23"></span>
+	<span data-href="/data-centers/#dc-in1" class="a pin animated pin24"></span>
+	<span data-href="/data-centers/#dc-jp1" class="a pin animated pin25"></span>
+	<span data-href="/data-centers/#dc-it1" class="a pin pin26"></span>
+	<span data-href="/data-centers/#dc-ch1" class="a pin pin27"></span>
+	<span data-href="/data-centers/#dc-se1" class="a pin animated pin28"></span>
+	<span data-href="/data-centers/#dc-ua1" class="a pin pin29"></span>
+	<span data-href="/data-centers/#dc-tr1" class="a pin animated pin30"></span>
+	<span data-href="/data-centers/#dc-es1" class="a pin animated pin31"></span>
+	<span data-href="/data-centers/#dc-ro1" class="a pin pin32"></span>
+	<span data-href="/data-centers/#dc-fi1" class="a pin pin33"></span>
+	<span data-href="/data-centers/#dc-tw1" class="a pin pin34"></span>
+	<span data-href="/data-centers/#dc-pl3" class="a pin pin35"></span>
+	<span data-href="/data-centers/#dc-no1" class="a pin pin36"></span>
+	<span data-href="/data-centers/#dc-us11" class="a pin pin37"></span>
+	<span data-href="/data-centers/#dc-us15" class="a pin pin38"></span>
+	<span data-href="/data-centers/#dc-sa1" class="a pin pin39"></span>
+	<span data-href="/data-centers/#dc-il1" class="a pin pin40"></span>
+	<span data-href="/data-centers/#dc-ar1" class="a pin pin41"></span>
+	<span data-href="/data-centers/#dc-cl1" class="a pin pin42"></span>
+	<span data-href="/data-centers/#dc-us17" class="a pin pin43"></span>
+	<span data-href="/data-centers/#dc-pl2" class="a pin pin44"></span>
+	<span data-href="/data-centers/#dc-pt1" class="a pin pin45"></span>
+	<span data-href="/data-centers/#dc-au3" class="a pin pin46"></span>
+	<span data-href="/data-centers/#dc-nz1" class="a pin pin47"></span>
+	<span data-href="/data-centers/#dc-us18" class="a pin pin48"></span>
+	<span data-href="/data-centers/#dc-ca3" class="a pin pin49"></span>
+	<span data-href="/data-centers/#dc-in1" class="a pin pin50"></span>
+	<span data-href="/data-centers/#dc-us20" class="a pin pin51"></span>
+	<span data-href="/data-centers/#dc-us19" class="a pin pin52"></span>
+	<span data-href="/data-centers/#dc-at1" class="a pin pin53"></span>
+	<span data-href="/data-centers/#dc-us22" class="a pin pin54"></span>
+	<span data-href="/data-centers/#dc-ee1" class="a pin pin55"></span>
+	<span data-href="/data-centers/#dc-us37" class="a pin pin56"></span>
+</div>
+	</div>
+</section>
+
+
+<div class="small-section-margin">
+<section>
+	<div class="wraper flex-4-col main-services">
+		<div class="card service-card free-plan-card a-c col">
+			<div class="card-title"><span>Free DNS</span></div>
+			<div class="card-head">
+				<span>
+					
+					<strong>Free Forever</strong>
+
+				</span>
+			</div>
+			<ul class="a-l s-t ls-1">
+				<li>4 Unicast DNS servers</li>
+				<li>1 DNS zone</li>
+				<li>50 DNS Records</li>
+				<li>500K DNS queries per month</li>
+				<li>1 Mail forward</li>
+				<li>1 Dynamic DNS hostname</li>
+				<li>24/7 Live chat support</li>
+			</ul>
+						<a href="/o/https/www.cloudns.net/index/show/signup/" class="round-btn color-btn m-btn">Sign Up for free</a>
+					</div>
+		<div class="card service-card premium-plan-card a-c col">
+			<div class="card-title">
+				<span>Premium DNS </span>
+			</div>
+			<div class="card-head">
+				<span>
+					<span class="xs-t">Starting from:</span><br>
+					<strong>$2.95/month</strong>
+				</span>
+			</div>
+			<ul class="a-l s-t ls-1">
+				<li>
+					All free and extended features				</li>
+				<li>
+					+4 Anycast Premium Servers				</li>
+				<li>
+					More zones, records, mail forwards and Dynamic DNS hosts				</li>
+				<li>
+					Up to 500M queries per month				</li>
+				<li>
+					DNS Failover &amp; DNSSEC				</li>
+				<li>
+					Free zones migration				</li>
+				<li>
+					Free SSL				</li>
+				<li>
+					24/7 Live chat support				</li>
+				<li>
+					1,000% Uptime SLA
+				</li>
+				<li>
+					Starting from $2.95/month				</li>
+			</ul>
+			<a href="/o/https/www.cloudns.net/premium/" class="round-btn x-bright-btn m-btn">Compare plans</a>
+		</div>
+		<div class="card service-card ddos-plan-card a-c col">
+			<div class="card-title">
+				<span>DDoS Protected DNS </span>
+			</div>
+			<div class="card-head">
+				<span>
+					<span class="xs-t">Starting from:</span><br>
+					<strong>$5.95/month</strong>
+				</span>
+			</div>
+			<ul class="a-l s-t ls-1">
+				<li>
+					All free and extended features				</li>
+				<li>
+					+4 Anycast Protected Servers				</li>
+				<li>More zones, records, mail forwards and Dynamic DNS hosts</li>
+				<li>
+					Up to 1B queries per month				</li>
+				<li>
+					DNS Failover &amp; DNSSEC				</li>
+				<li>
+					Free zones migration				</li>
+				<li>
+					Free SSL				</li>
+				<li>
+					24/7 Live chat support				</li>
+				<li>
+					10,000% Uptime SLA
+				</li>
+				<li>
+									Starting from $5.95/month								</li>
+			</ul>
+			<a href="/o/https/www.cloudns.net/ddos-protected-plans/" class="round-btn x-bright-btn m-btn">Compare plans</a>
+		</div>
+		<div class="card service-card geodns-plan-card a-c col">
+			<div class="card-title">
+				<span>GeoDNS </span>
+			</div>
+			<div class="card-head">
+				<span>
+					<span class="xs-t">Starting from:</span><br>
+					<strong>$9.95/month</strong>
+				</span>
+			</div>
+			<ul class="a-l s-t ls-1">
+				<li>4 Anycast DNS servers</li>
+				<li>
+					Cost Effective. No overbilling.				</li>
+				<li>
+					Multiple Geolocation target options				</li>
+				<li>
+					EDNS-client-subnet support				</li>
+				<li>
+					DDoS Protected				</li>
+				<li>
+					DNS Failover &amp; DNSSEC				</li>
+				<li>
+					Free zones migration				</li>
+				<li>
+					Free SSL				</li>
+				<li>
+					24/7 Live chat support				</li>
+				<li>
+					10,000% Uptime SLA
+				</li>
+				<li>
+									Starting from $9.95/month								</li>
+			</ul>
+			<a href="/o/https/www.cloudns.net/geodns/" class="round-btn x-bright-btn m-btn">Compare plans</a>
+		</div>
+	</div>
+</section>
+
+
+</div>
+
+<div class="no-section-margin">
+	<section class="section-wraper">
+		<p class="a-c">
+			<strong>FREE DNS zone migration</strong> with NO limit on the number of zones! 			<br><span class="font-smaller italic"><em>*Works with standard zone files</em></span>
+		</p>
+	</section>
+</div>
+
+
+<section class="wraper">
+	<h2 class="h2-side-decor"><span>Why ClouDNS?</span></h2>
+	<div class="flex-2-col">
+		<div class="col stretch-txt align-center">
+			<p class="a-c">Cloud DNS is the most cost-effective way to manage your domain names. You can use it with Free DNS or <a href="/o/https/www.cloudns.net/premium/">Premium DNS</a>, depending on your needs. Our Cloud DNS service provides up to 10,000% uptime Service Level Agreement (SLA). And as your needs expand, you can upgrade at any time. The price is automatically recalculated and you don't need to pay upfront.</p>
+			<a class="a-c mt-20 presentation-wrap" href="/o/https/www.cloudns.net/download/cloudns-overview-presentation.pdf" target="_blank">
+				<div class="a-c icon icon-download"></div>
+				<span>Download presentation</span>
+			</a>
+		</div>
+		<div class="col first-col card card-gradient">
+			<lite-youtube videoid="d8WfCGG3flY" params="rel=0" style="background-image: url('/o/https/www.cloudns.net/i/cloudns_yt_image-fs8.png')"><button type="button" class="lty-playbtn"><span class="lyt-visually-hidden">Play</span></button></lite-youtube>
+		</div>
+	</div>
+	<p class="a-c mt-40 mbl-mt-0"><strong>ClouDNS holds the #1 spot for raw DNS performance according to <span class="a" data-href="/o/https/www.dnsperf.com/" data-target="_blank">DNSPerf</span>.</strong><br><span class="italic">With unmatched speed and precisely built infrastructure, we outperform the biggest names in the industry.</span><br><span class="font-smaller italic"><em>*As of October 2026, ranked #1 for raw performance by DNSPerf.</em></span></p>
+</section>
+
+<section class="wraper">
+	<h2 class="h2-side-decor"><span>Trusted by:</span></h2>
+	<ul class="a-c logos">
+		
+	
+        <li>
+		<span class="logos-background logos-kde"></span>
+	</li>
+	<li>
+		<span class="logos-background logos-jsdelivr"></span>
+	</li>
+        <li>
+		<span class="logos-background logos-hostway"></span>
+        </li>
+	<li>
+		<span class="logos-background logos-slides"></span>
+	</li>
+	<li>
+		<span class="logos-background logos-kia"></span>
+	</li>
+	<li>
+		<span class="logos-background logos-spam-experts"></span>
+	</li>
+	<li>
+		<span class="logos-background logos-avira"></span>
+	</li>
+	<li>
+		<span class="logos-background logos-airbitz"></span>
+	</li>
+	<li>
+		<span class="logos-background logos-box"></span>
+	</li>
+	<li>
+		<span class="logos-background logos-comm100"></span>
+	</li>
+	<li>
+		<span class="logos-background logos-easyblog"></span>
+	</li>
+	<li>
+		<span class="logos-background logos-riverbed"></span>
+	</li>
+	<li>
+		<span class="logos-background logos-goldenfrog"></span>
+	</li>
+	<li>
+		<span class="logos-background logos-adxperience"></span>
+	</li>
+	<li>
+		<span class="logos-background logos-exads"></span>
+	</li>
+	<li>
+		<span class="logos-background logos-derspeigel"></span>
+	</li>
+	<li>
+		<span class="logos-background logos-sendvid"></span>
+	</li>
+	<li>
+		<span class="logos-background logos-traderbg"></span>
+	</li>
+	<li>
+		<span class="logos-background logos-gnome"></span>
+	</li>
+		<li>
+		<span class="logos-background logos-bundeswehr"></span>
+	</li>
+		</ul>
+</section>
+
+<section class="section-wraper">
+	<div class="card service-card service-card-big wraper a-c">
+		<div class="card-head"> 
+			<h2 class="bold">Custom Cloud DNS</h2>
+		</div>
+		<div>
+			<ul class="ls-2">
+				<li>DNS outsourcing for Hosting Companies</li>
+				<li>DDoS protection for DNS</li>
+				<li>Dedicated Anycast IPs and custom server names</li>
+			</ul>
+			<ul class="ls-2">
+				<li>Custom Server Locations</li>
+				<li>White-Label DNS service and control panel</li>
+				<li>DNS manager for WHMCS</li>
+			</ul>
+		</div>
+		<a href="/o/https/www.cloudns.net/get-offer/" class="round-btn x-bright-btn m-btn">Get an offer</a>
+	</div>
+</section>
+<section class="section-wraper">
+	<div class="flex-4-col main-services index-services">
+		<div class="wraper a-c">
+			<h2 class="h2-bottom-decor">Explore our additional services:</h2>
+		</div>
+		<div class="card card-gradient col">
+			<div class="card-title a-c icon icon-monitoring"><span>Monitoring</span></div>
+			<p class="s-t a-c">Check your server status in real-time!</p>
+			<p class="s-t a-c">ClouDNS Monitoring check types:</p>
+			<div class="flex-2-col s-t mb-40 a-c mobile-2-col">
+				<ul class="ls-6 col-47">
+					<li><a href="/o/https/www.cloudns.net/dns-monitoring/">DNS</a></li>
+					<li><a href="/o/https/www.cloudns.net/web-monitoring/">Web</a></li>
+					<li><a href="/o/https/www.cloudns.net/heartbeat-monitoring/">Heartbeat</a></li>
+					<li><a href="/o/https/www.cloudns.net/ssl-monitoring/">SSL/TLS</a></li>
+					<li><a href="/o/https/www.cloudns.net/firewall-monitoring/">Firewall</a></li>
+					<li><a href="/o/https/www.cloudns.net/streaming-monitoring/">Streaming</a></li>
+				</ul>
+				<ul class="ls-6 col-47">
+					<li><a href="/o/https/www.cloudns.net/ping-monitoring/">ICMP Ping</a></li>
+					<li><a href="/o/https/www.cloudns.net/keyword-monitoring/">Keyword</a></li>
+					<li><a href="/o/https/www.cloudns.net/udp-monitoring/">UDP</a></li>
+					<li><a href="/o/https/www.cloudns.net/tcp-monitoring/">TCP</a></li>
+					<li><a href="/o/https/www.cloudns.net/smtp-monitoring/">SMTP</a></li>
+					<li><a href="/o/https/www.cloudns.net/imap-monitoring/">IMAP</a></li>
+				</ul>
+			</div>
+			<br>
+			<a href="/o/https/www.cloudns.net/monitoring/" class="round-btn m-btn color-btn">Try Monitoring service!</a>
+		</div>
+		<div class="card card-gradient col">
+			<div class="card-title a-c icon icon-domains"><span>Domain names</span></div>
+			<p class="s-t a-c">Buy your preferred domain name!</p>
+			<p class="s-t a-c pb-0 mb-40">More than 1,000 TLDs to choose from.</p>
+			<div class="s-input-wraper">
+				<form class="a-c">
+					<input class="search-domain remove-chars w-100 mb-10" type="text" autocapitalize="off" spellcheck="false" autocorrect="off" placeholder="example" id="domainIndexNewName">
+					<select class="search-domain w-100" id="domainIndexNewTld">
+																				<option value="5g.in">5g.in</option>
+																				<option value="6g.in">6g.in</option>
+																				<option value="aaa.pro">aaa.pro</option>
+																																		<option value="abogado">abogado</option>
+																				<option value="ac">ac</option>
+																				<option value="ac.bw">ac.bw</option>
+																				<option value="ac.ci">ac.ci</option>
+																				<option value="ac.cy">ac.cy</option>
+																				<option value="ac.mu">ac.mu</option>
+																											<option value="ac.nz">ac.nz</option>
+																				<option value="ac.pk">ac.pk</option>
+																				<option value="ac.rw">ac.rw</option>
+																				<option value="ac.tz">ac.tz</option>
+																											<option value="aca.pro">aca.pro</option>
+																				<option value="academy">academy</option>
+																				<option value="accountant">accountant</option>
+																				<option value="accountants">accountants</option>
+																				<option value="acct.pro">acct.pro</option>
+																				<option value="actor">actor</option>
+																				<option value="ad">ad</option>
+																				<option value="adult">adult</option>
+																				<option value="adv.br">adv.br</option>
+																				<option value="ae">ae</option>
+																				<option value="ae.org">ae.org</option>
+																				<option value="aero">aero</option>
+																											<option value="africa">africa</option>
+																				<option value="africa.com">africa.com</option>
+																				<option value="ag">ag</option>
+																				<option value="agency">agency</option>
+																											<option value="agro.pl">agro.pl</option>
+																											<option value="ai">ai</option>
+																				<option value="ai.in">ai.in</option>
+																				<option value="aid.pl">aid.pl</option>
+																				<option value="airforce">airforce</option>
+																				<option value="al">al</option>
+																				<option value="alsace">alsace</option>
+																				<option value="am">am</option>
+																				<option value="am.in">am.in</option>
+																				<option value="amsterdam">amsterdam</option>
+																																		<option value="apartments">apartments</option>
+																				<option value="app">app</option>
+																				<option value="ar">ar</option>
+																											<option value="archi">archi</option>
+																											<option value="army">army</option>
+																				<option value="arq.br">arq.br</option>
+																				<option value="art">art</option>
+																				<option value="art.br">art.br</option>
+																				<option value="arts.ro">arts.ro</option>
+																				<option value="as">as</option>
+																				<option value="asia">asia</option>
+																				<option value="asn.au">asn.au</option>
+																																		<option value="associates">associates</option>
+																				<option value="at">at</option>
+																				<option value="atm.pl">atm.pl</option>
+																				<option value="attorney">attorney</option>
+																				<option value="au">au</option>
+																				<option value="auction">auction</option>
+																				<option value="audio">audio</option>
+																				<option value="augustow.pl">augustow.pl</option>
+																				<option value="auto">auto</option>
+																				<option value="auto.pl">auto.pl</option>
+																				<option value="autos">autos</option>
+																											<option value="avocat.pro">avocat.pro</option>
+																				<option value="ax">ax</option>
+																				<option value="az">az</option>
+																				<option value="ba">ba</option>
+																				<option value="babia-gora.pl">babia-gora.pl</option>
+																				<option value="baby">baby</option>
+																				<option value="band">band</option>
+																				<option value="bar">bar</option>
+																				<option value="bar.pro">bar.pro</option>
+																				<option value="barcelona">barcelona</option>
+																				<option value="bargains">bargains</option>
+																																									<option value="basketball">basketball</option>
+																											<option value="bayern">bayern</option>
+																				<option value="bbs.tr">bbs.tr</option>
+																											<option value="be">be</option>
+																				<option value="beauty">beauty</option>
+																											<option value="bedzin.pl">bedzin.pl</option>
+																				<option value="beer">beer</option>
+																				<option value="berlin">berlin</option>
+																				<option value="beskidy.pl">beskidy.pl</option>
+																				<option value="best">best</option>
+																				<option value="bet">bet</option>
+																											<option value="bg">bg</option>
+																				<option value="bh">bh</option>
+																																		<option value="bi">bi</option>
+																				<option value="bialowieza.pl">bialowieza.pl</option>
+																				<option value="bialystok.pl">bialystok.pl</option>
+																				<option value="bible">bible</option>
+																				<option value="bid">bid</option>
+																				<option value="bielawa.pl">bielawa.pl</option>
+																				<option value="bieszczady.pl">bieszczady.pl</option>
+																				<option value="bihar.in">bihar.in</option>
+																				<option value="bike">bike</option>
+																				<option value="bingo">bingo</option>
+																				<option value="bio">bio</option>
+																				<option value="biz">biz</option>
+																				<option value="biz.az">biz.az</option>
+																				<option value="biz.cy">biz.cy</option>
+																				<option value="biz.id">biz.id</option>
+																				<option value="biz.in">biz.in</option>
+																											<option value="biz.pl">biz.pl</option>
+																				<option value="biz.pr">biz.pr</option>
+																				<option value="biz.tr">biz.tr</option>
+																											<option value="black">black</option>
+																											<option value="blackfriday">blackfriday</option>
+																																		<option value="blog">blog</option>
+																				<option value="blog.br">blog.br</option>
+																				<option value="blue">blue</option>
+																											<option value="boats">boats</option>
+																				<option value="boleslawiec.pl">boleslawiec.pl</option>
+																											<option value="bond">bond</option>
+																				<option value="boo">boo</option>
+																				<option value="boston">boston</option>
+																				<option value="bot">bot</option>
+																											<option value="boutique">boutique</option>
+																				<option value="br.com">br.com</option>
+																																																														<option value="broker">broker</option>
+																											<option value="brussels">brussels</option>
+																											<option value="build">build</option>
+																				<option value="builders">builders</option>
+																											<option value="business">business</option>
+																				<option value="business.in">business.in</option>
+																				<option value="buzz">buzz</option>
+																				<option value="by">by</option>
+																				<option value="bydgoszcz.pl">bydgoszcz.pl</option>
+																				<option value="bytom.pl">bytom.pl</option>
+																				<option value="bz">bz</option>
+																				<option value="bzh">bzh</option>
+																				<option value="ca">ca</option>
+																											<option value="cab">cab</option>
+																											<option value="cafe">cafe</option>
+																											<option value="cam">cam</option>
+																																		<option value="camera">camera</option>
+																				<option value="camp">camp</option>
+																				<option value="capetown">capetown</option>
+																				<option value="capital">capital</option>
+																				<option value="car">car</option>
+																											<option value="cards">cards</option>
+																				<option value="care">care</option>
+																				<option value="career">career</option>
+																				<option value="careers">careers</option>
+																											<option value="cars">cars</option>
+																				<option value="casa">casa</option>
+																				<option value="cash">cash</option>
+																				<option value="casino">casino</option>
+																											<option value="cat">cat</option>
+																				<option value="catering">catering</option>
+																				<option value="cc">cc</option>
+																				<option value="cd">cd</option>
+																				<option value="center">center</option>
+																				<option value="ceo">ceo</option>
+																																		<option value="cfd">cfd</option>
+																				<option value="cg">cg</option>
+																				<option value="ch">ch</option>
+																				<option value="channel">channel</option>
+																				<option value="charity">charity</option>
+																				<option value="chat">chat</option>
+																				<option value="cheap">cheap</option>
+																											<option value="christmas">christmas</option>
+																				<option value="church">church</option>
+																				<option value="ci">ci</option>
+																				<option value="cieszyn.pl">cieszyn.pl</option>
+																				<option value="city">city</option>
+																											<option value="cl">cl</option>
+																											<option value="claims">claims</option>
+																				<option value="cleaning">cleaning</option>
+																				<option value="click">click</option>
+																				<option value="clinic">clinic</option>
+																				<option value="clothing">clothing</option>
+																				<option value="cloud">cloud</option>
+																				<option value="club">club</option>
+																				<option value="club.tw">club.tw</option>
+																				<option value="cm">cm</option>
+																				<option value="cn">cn</option>
+																				<option value="cn.com">cn.com</option>
+																				<option value="cn.in">cn.in</option>
+																				<option value="co">co</option>
+																											<option value="co.ag">co.ag</option>
+																				<option value="co.am">co.am</option>
+																				<option value="co.at">co.at</option>
+																				<option value="co.bi">co.bi</option>
+																				<option value="co.bw">co.bw</option>
+																				<option value="co.bz">co.bz</option>
+																				<option value="co.ci">co.ci</option>
+																				<option value="co.cm">co.cm</option>
+																				<option value="co.com">co.com</option>
+																				<option value="co.cr">co.cr</option>
+																																									<option value="co.gg">co.gg</option>
+																				<option value="co.gl">co.gl</option>
+																											<option value="co.hu">co.hu</option>
+																				<option value="co.id">co.id</option>
+																				<option value="co.il">co.il</option>
+																				<option value="co.im">co.im</option>
+																				<option value="co.in">co.in</option>
+																				<option value="co.je">co.je</option>
+																				<option value="co.jp">co.jp</option>
+																				<option value="co.ke">co.ke</option>
+																				<option value="co.kr">co.kr</option>
+																				<option value="co.lc">co.lc</option>
+																				<option value="co.ma">co.ma</option>
+																				<option value="co.mg">co.mg</option>
+																				<option value="co.mu">co.mu</option>
+																				<option value="co.mw">co.mw</option>
+																				<option value="co.mz">co.mz</option>
+																											<option value="co.nl">co.nl</option>
+																				<option value="co.no">co.no</option>
+																				<option value="co.nz">co.nz</option>
+																				<option value="co.rs">co.rs</option>
+																				<option value="co.rw">co.rw</option>
+																				<option value="co.ss">co.ss</option>
+																				<option value="co.th">co.th</option>
+																				<option value="co.tz">co.tz</option>
+																				<option value="co.ua">co.ua</option>
+																				<option value="co.ug">co.ug</option>
+																				<option value="co.uk">co.uk</option>
+																				<option value="co.ve">co.ve</option>
+																				<option value="co.za">co.za</option>
+																				<option value="coach">coach</option>
+																				<option value="codes">codes</option>
+																				<option value="coffee">coffee</option>
+																				<option value="college">college</option>
+																				<option value="cologne">cologne</option>
+																				<option value="com" selected="selected">com</option>
+																											<option value="com.ag">com.ag</option>
+																				<option value="com.ai">com.ai</option>
+																				<option value="com.al">com.al</option>
+																				<option value="com.am">com.am</option>
+																				<option value="com.ar">com.ar</option>
+																				<option value="com.au">com.au</option>
+																				<option value="com.az">com.az</option>
+																				<option value="com.bi">com.bi</option>
+																											<option value="com.br">com.br</option>
+																				<option value="com.by">com.by</option>
+																				<option value="com.bz">com.bz</option>
+																											<option value="com.ci">com.ci</option>
+																				<option value="com.cm">com.cm</option>
+																				<option value="com.cn">com.cn</option>
+																				<option value="com.co">com.co</option>
+																				<option value="com.cy">com.cy</option>
+																				<option value="com.de">com.de</option>
+																											<option value="com.do">com.do</option>
+																				<option value="com.ec">com.ec</option>
+																				<option value="com.ee">com.ee</option>
+																											<option value="com.es">com.es</option>
+																				<option value="com.et">com.et</option>
+																											<option value="com.ge">com.ge</option>
+																				<option value="com.gl">com.gl</option>
+																				<option value="com.gn">com.gn</option>
+																											<option value="com.gr">com.gr</option>
+																																									<option value="com.hn">com.hn</option>
+																				<option value="com.hr">com.hr</option>
+																											<option value="com.im">com.im</option>
+																				<option value="com.in">com.in</option>
+																											<option value="com.lc">com.lc</option>
+																				<option value="com.lk">com.lk</option>
+																				<option value="com.lr">com.lr</option>
+																				<option value="com.lv">com.lv</option>
+																				<option value="com.ly">com.ly</option>
+																				<option value="com.mg">com.mg</option>
+																				<option value="com.mk">com.mk</option>
+																											<option value="com.mt">com.mt</option>
+																				<option value="com.mu">com.mu</option>
+																				<option value="com.mw">com.mw</option>
+																				<option value="com.mx">com.mx</option>
+																				<option value="com.my">com.my</option>
+																											<option value="com.ng">com.ng</option>
+																											<option value="com.pe">com.pe</option>
+																				<option value="com.ph">com.ph</option>
+																				<option value="com.pk">com.pk</option>
+																				<option value="com.pl">com.pl</option>
+																				<option value="com.pr">com.pr</option>
+																				<option value="com.ps">com.ps</option>
+																				<option value="com.pt">com.pt</option>
+																				<option value="com.py">com.py</option>
+																											<option value="com.ro">com.ro</option>
+																																		<option value="com.sc">com.sc</option>
+																				<option value="com.se">com.se</option>
+																				<option value="com.sg">com.sg</option>
+																				<option value="com.sl">com.sl</option>
+																				<option value="com.sn">com.sn</option>
+																				<option value="com.so">com.so</option>
+																				<option value="com.ss">com.ss</option>
+																				<option value="com.sv">com.sv</option>
+																				<option value="com.tc">com.tc</option>
+																																		<option value="com.tr">com.tr</option>
+																				<option value="com.tw">com.tw</option>
+																				<option value="com.ua">com.ua</option>
+																											<option value="com.uy">com.uy</option>
+																				<option value="com.vc">com.vc</option>
+																				<option value="com.ve">com.ve</option>
+																											<option value="community">community</option>
+																				<option value="company">company</option>
+																				<option value="compare">compare</option>
+																				<option value="computer">computer</option>
+																				<option value="condos">condos</option>
+																											<option value="construction">construction</option>
+																				<option value="consulting">consulting</option>
+																				<option value="contact">contact</option>
+																				<option value="contractors">contractors</option>
+																											<option value="cooking">cooking</option>
+																				<option value="cool">cool</option>
+																				<option value="coop">coop</option>
+																				<option value="coop.in">coop.in</option>
+																											<option value="corsica">corsica</option>
+																				<option value="country">country</option>
+																				<option value="coupons">coupons</option>
+																				<option value="courses">courses</option>
+																											<option value="cpa.pro">cpa.pro</option>
+																				<option value="cr">cr</option>
+																				<option value="credit">credit</option>
+																				<option value="creditcard">creditcard</option>
+																				<option value="cricket">cricket</option>
+																											<option value="cruises">cruises</option>
+																				<option value="cs.in">cs.in</option>
+																											<option value="cv">cv</option>
+																				<option value="cx">cx</option>
+																				<option value="cy">cy</option>
+																				<option value="cymru">cymru</option>
+																				<option value="cyou">cyou</option>
+																				<option value="cz">cz</option>
+																				<option value="czeladz.pl">czeladz.pl</option>
+																				<option value="czest.pl">czest.pl</option>
+																				<option value="dad">dad</option>
+																				<option value="dance">dance</option>
+																											<option value="date">date</option>
+																				<option value="dating">dating</option>
+																				<option value="day">day</option>
+																				<option value="de">de</option>
+																				<option value="de.com">de.com</option>
+																				<option value="deal">deal</option>
+																				<option value="deals">deals</option>
+																				<option value="degree">degree</option>
+																				<option value="delhi.in">delhi.in</option>
+																				<option value="delivery">delivery</option>
+																				<option value="democrat">democrat</option>
+																											<option value="dental">dental</option>
+																				<option value="dentist">dentist</option>
+																																																<option value="design">design</option>
+																				<option value="dev">dev</option>
+																											<option value="diamonds">diamonds</option>
+																				<option value="diet">diet</option>
+																				<option value="digital">digital</option>
+																				<option value="direct">direct</option>
+																				<option value="directory">directory</option>
+																				<option value="discount">discount</option>
+																				<option value="diy">diy</option>
+																				<option value="dj">dj</option>
+																				<option value="dk">dk</option>
+																				<option value="dlugoleka.pl">dlugoleka.pl</option>
+																											<option value="do">do</option>
+																				<option value="doctor">doctor</option>
+																				<option value="dog">dog</option>
+																				<option value="domains">domains</option>
+																																		<option value="download">download</option>
+																				<option value="dr.in">dr.in</option>
+																																																<option value="durban">durban</option>
+																											<option value="dz">dz</option>
+																																																																					<option value="earth">earth</option>
+																				<option value="eat">eat</option>
+																				<option value="ebiz.tw">ebiz.tw</option>
+																				<option value="ec">ec</option>
+																				<option value="eco">eco</option>
+																				<option value="eco.br">eco.br</option>
+																				<option value="ed.ci">ed.ci</option>
+																											<option value="edu.ci">edu.ci</option>
+																				<option value="edu.gr">edu.gr</option>
+																																		<option value="edu.mu">edu.mu</option>
+																				<option value="edu.pl">edu.pl</option>
+																																		<option value="education">education</option>
+																				<option value="ee">ee</option>
+																																		<option value="elblag.pl">elblag.pl</option>
+																				<option value="elk.pl">elk.pl</option>
+																				<option value="email">email</option>
+																				<option value="energy">energy</option>
+																											<option value="eng.br">eng.br</option>
+																				<option value="eng.pro">eng.pro</option>
+																				<option value="engineer">engineer</option>
+																				<option value="engineering">engineering</option>
+																				<option value="enterprises">enterprises</option>
+																				<option value="equipment">equipment</option>
+																				<option value="er.in">er.in</option>
+																				<option value="es">es</option>
+																				<option value="esq">esq</option>
+																											<option value="estate">estate</option>
+																				<option value="et">et</option>
+																				<option value="eu">eu</option>
+																				<option value="eu.com">eu.com</option>
+																				<option value="eus">eus</option>
+																				<option value="events">events</option>
+																				<option value="exchange">exchange</option>
+																				<option value="expert">expert</option>
+																				<option value="exposed">exposed</option>
+																				<option value="express">express</option>
+																				<option value="fail">fail</option>
+																				<option value="faith">faith</option>
+																											<option value="family">family</option>
+																				<option value="fan">fan</option>
+																				<option value="fans">fans</option>
+																				<option value="farm">farm</option>
+																				<option value="fashion">fashion</option>
+																				<option value="fast">fast</option>
+																				<option value="feedback">feedback</option>
+																				<option value="fi">fi</option>
+																											<option value="film">film</option>
+																				<option value="fin.ec">fin.ec</option>
+																				<option value="finance">finance</option>
+																				<option value="financial">financial</option>
+																				<option value="firm.in">firm.in</option>
+																				<option value="firm.ro">firm.ro</option>
+																				<option value="fish">fish</option>
+																				<option value="fishing">fishing</option>
+																				<option value="fit">fit</option>
+																				<option value="fitness">fitness</option>
+																				<option value="flights">flights</option>
+																											<option value="florist">florist</option>
+																				<option value="flowers">flowers</option>
+																				<option value="fly">fly</option>
+																				<option value="fm">fm</option>
+																				<option value="fo">fo</option>
+																				<option value="foo">foo</option>
+																				<option value="food">food</option>
+																				<option value="football">football</option>
+																				<option value="forex">forex</option>
+																				<option value="forsale">forsale</option>
+																				<option value="forum">forum</option>
+																				<option value="foundation">foundation</option>
+																				<option value="fr">fr</option>
+																				<option value="free">free</option>
+																				<option value="frl">frl</option>
+																				<option value="fun">fun</option>
+																				<option value="fund">fund</option>
+																				<option value="furniture">furniture</option>
+																				<option value="futbol">futbol</option>
+																				<option value="fyi">fyi</option>
+																				<option value="ga">ga</option>
+																				<option value="gal">gal</option>
+																				<option value="gallery">gallery</option>
+																				<option value="game">game</option>
+																				<option value="game.tw">game.tw</option>
+																				<option value="games">games</option>
+																				<option value="garden">garden</option>
+																											<option value="gay">gay</option>
+																											<option value="gb.net">gb.net</option>
+																				<option value="gd">gd</option>
+																											<option value="ge">ge</option>
+																				<option value="geek.nz">geek.nz</option>
+																				<option value="gen.in">gen.in</option>
+																				<option value="gen.nz">gen.nz</option>
+																				<option value="gen.tr">gen.tr</option>
+																				<option value="gent">gent</option>
+																				<option value="gf">gf</option>
+																				<option value="gg">gg</option>
+																				<option value="gift">gift</option>
+																				<option value="gifts">gifts</option>
+																				<option value="gives">gives</option>
+																				<option value="giving">giving</option>
+																				<option value="gl">gl</option>
+																											<option value="glass">glass</option>
+																				<option value="global">global</option>
+																				<option value="glogow.pl">glogow.pl</option>
+																											<option value="gmbh">gmbh</option>
+																				<option value="gmina.pl">gmina.pl</option>
+																				<option value="gniezno.pl">gniezno.pl</option>
+																				<option value="go.ci">go.ci</option>
+																				<option value="gold">gold</option>
+																				<option value="golf">golf</option>
+																				<option value="gorlice.pl">gorlice.pl</option>
+																																		<option value="gp">gp</option>
+																											<option value="gr">gr</option>
+																											<option value="gr.jp">gr.jp</option>
+																				<option value="grajewo.pl">grajewo.pl</option>
+																				<option value="graphics">graphics</option>
+																				<option value="gratis">gratis</option>
+																				<option value="green">green</option>
+																											<option value="gripe">gripe</option>
+																				<option value="group">group</option>
+																				<option value="gs">gs</option>
+																				<option value="gsm.pl">gsm.pl</option>
+																											<option value="guide">guide</option>
+																				<option value="guitars">guitars</option>
+																				<option value="gujarat.in">gujarat.in</option>
+																				<option value="guru">guru</option>
+																				<option value="gw">gw</option>
+																											<option value="gy">gy</option>
+																											<option value="hair">hair</option>
+																																		<option value="hamburg">hamburg</option>
+																																																<option value="haus">haus</option>
+																											<option value="health">health</option>
+																											<option value="healthcare">healthcare</option>
+																				<option value="help">help</option>
+																				<option value="here">here</option>
+																																																<option value="hiphop">hiphop</option>
+																				<option value="hiv">hiv</option>
+																				<option value="hk">hk</option>
+																											<option value="hn">hn</option>
+																				<option value="hockey">hockey</option>
+																				<option value="holdings">holdings</option>
+																				<option value="holiday">holiday</option>
+																				<option value="homes">homes</option>
+																				<option value="horse">horse</option>
+																				<option value="hospital">hospital</option>
+																				<option value="host">host</option>
+																				<option value="hosting">hosting</option>
+																				<option value="hot">hot</option>
+																											<option value="house">house</option>
+																				<option value="how">how</option>
+																											<option value="ht">ht</option>
+																				<option value="hu">hu</option>
+																											<option value="hu.net">hu.net</option>
+																											<option value="icu">icu</option>
+																				<option value="id">id</option>
+																				<option value="id.au">id.au</option>
+																				<option value="id.ly">id.ly</option>
+																				<option value="idv.tw">idv.tw</option>
+																				<option value="ie">ie</option>
+																				<option value="ilawa.pl">ilawa.pl</option>
+																				<option value="im">im</option>
+																				<option value="immo">immo</option>
+																				<option value="immobilien">immobilien</option>
+																				<option value="in">in</option>
+																				<option value="in.ci">in.ci</option>
+																				<option value="in.net">in.net</option>
+																				<option value="in.rs">in.rs</option>
+																				<option value="in.ua">in.ua</option>
+																				<option value="ind.br">ind.br</option>
+																				<option value="ind.in">ind.in</option>
+																				<option value="industries">industries</option>
+																				<option value="info">info</option>
+																				<option value="info.az">info.az</option>
+																				<option value="info.ec">info.ec</option>
+																				<option value="info.in">info.in</option>
+																				<option value="info.ke">info.ke</option>
+																											<option value="info.pl">info.pl</option>
+																				<option value="info.pr">info.pr</option>
+																				<option value="info.ro">info.ro</option>
+																											<option value="info.tr">info.tr</option>
+																				<option value="info.ve">info.ve</option>
+																											<option value="ing">ing</option>
+																				<option value="ink">ink</option>
+																				<option value="institute">institute</option>
+																				<option value="insure">insure</option>
+																				<option value="int.az">int.az</option>
+																				<option value="int.ci">int.ci</option>
+																				<option value="int.in">int.in</option>
+																											<option value="international">international</option>
+																				<option value="internet.in">internet.in</option>
+																											<option value="investments">investments</option>
+																				<option value="io">io</option>
+																				<option value="io.in">io.in</option>
+																																		<option value="irish">irish</option>
+																				<option value="is">is</option>
+																				<option value="isla.pr">isla.pr</option>
+																											<option value="ist">ist</option>
+																				<option value="istanbul">istanbul</option>
+																				<option value="it">it</option>
+																											<option value="jaworzno.pl">jaworzno.pl</option>
+																				<option value="je">je</option>
+																				<option value="jelenia-gora.pl">jelenia-gora.pl</option>
+																				<option value="jetzt">jetzt</option>
+																				<option value="jewelry">jewelry</option>
+																				<option value="jgora.pl">jgora.pl</option>
+																				<option value="jobs">jobs</option>
+																				<option value="joburg">joburg</option>
+																				<option value="jp">jp</option>
+																				<option value="jp.net">jp.net</option>
+																				<option value="jpn.com">jpn.com</option>
+																				<option value="juegos">juegos</option>
+																				<option value="jur.pro">jur.pro</option>
+																				<option value="kalisz.pl">kalisz.pl</option>
+																											<option value="karpacz.pl">karpacz.pl</option>
+																				<option value="kartuzy.pl">kartuzy.pl</option>
+																				<option value="kaszuby.pl">kaszuby.pl</option>
+																				<option value="katowice.pl">katowice.pl</option>
+																				<option value="kaufen">kaufen</option>
+																				<option value="kazimierz-dolny.pl">kazimierz-dolny.pl</option>
+																				<option value="ke">ke</option>
+																																									<option value="kepno.pl">kepno.pl</option>
+																				<option value="ketrzyn.pl">ketrzyn.pl</option>
+																				<option value="kg">kg</option>
+																											<option value="kids">kids</option>
+																				<option value="kiev.ua">kiev.ua</option>
+																				<option value="kim">kim</option>
+																																		<option value="kitchen">kitchen</option>
+																				<option value="kiwi">kiwi</option>
+																				<option value="kiwi.nz">kiwi.nz</option>
+																				<option value="klodzko.pl">klodzko.pl</option>
+																											<option value="kobierzyce.pl">kobierzyce.pl</option>
+																				<option value="koeln">koeln</option>
+																				<option value="kolobrzeg.pl">kolobrzeg.pl</option>
+																				<option value="konin.pl">konin.pl</option>
+																				<option value="konskowola.pl">konskowola.pl</option>
+																				<option value="kr">kr</option>
+																											<option value="kred">kred</option>
+																				<option value="kutno.pl">kutno.pl</option>
+																				<option value="kyoto">kyoto</option>
+																				<option value="kz">kz</option>
+																				<option value="l.lc">l.lc</option>
+																				<option value="la">la</option>
+																																		<option value="land">land</option>
+																				<option value="lapy.pl">lapy.pl</option>
+																				<option value="lat">lat</option>
+																				<option value="latino">latino</option>
+																				<option value="law">law</option>
+																				<option value="law.pro">law.pro</option>
+																				<option value="lawyer">lawyer</option>
+																											<option value="lc">lc</option>
+																				<option value="lease">lease</option>
+																				<option value="lebork.pl">lebork.pl</option>
+																											<option value="legal">legal</option>
+																				<option value="legnica.pl">legnica.pl</option>
+																																									<option value="lezajsk.pl">lezajsk.pl</option>
+																				<option value="lgbt">lgbt</option>
+																				<option value="li">li</option>
+																											<option value="life">life</option>
+																				<option value="lifestyle">lifestyle</option>
+																				<option value="lighting">lighting</option>
+																				<option value="limanowa.pl">limanowa.pl</option>
+																				<option value="limited">limited</option>
+																				<option value="limo">limo</option>
+																											<option value="link">link</option>
+																											<option value="live">live</option>
+																											<option value="living">living</option>
+																				<option value="lk">lk</option>
+																				<option value="llc">llc</option>
+																				<option value="loan">loan</option>
+																				<option value="loans">loans</option>
+																				<option value="locker">locker</option>
+																				<option value="lol">lol</option>
+																				<option value="lomza.pl">lomza.pl</option>
+																				<option value="london">london</option>
+																											<option value="love">love</option>
+																				<option value="lowicz.pl">lowicz.pl</option>
+																											<option value="lt">lt</option>
+																				<option value="ltd">ltd</option>
+																				<option value="ltd.cy">ltd.cy</option>
+																											<option value="ltd.uk">ltd.uk</option>
+																				<option value="ltda">ltda</option>
+																				<option value="lu">lu</option>
+																				<option value="lubin.pl">lubin.pl</option>
+																				<option value="lukow.pl">lukow.pl</option>
+																											<option value="luxe">luxe</option>
+																				<option value="luxury">luxury</option>
+																				<option value="lv">lv</option>
+																				<option value="ly">ly</option>
+																				<option value="ma">ma</option>
+																				<option value="madrid">madrid</option>
+																				<option value="mail.pl">mail.pl</option>
+																											<option value="maison">maison</option>
+																				<option value="makeup">makeup</option>
+																				<option value="malbork.pl">malbork.pl</option>
+																				<option value="malopolska.pl">malopolska.pl</option>
+																				<option value="management">management</option>
+																											<option value="maori.nz">maori.nz</option>
+																				<option value="market">market</option>
+																				<option value="marketing">marketing</option>
+																				<option value="markets">markets</option>
+																				<option value="mazowsze.pl">mazowsze.pl</option>
+																				<option value="mazury.pl">mazury.pl</option>
+																				<option value="mba">mba</option>
+																				<option value="mc">mc</option>
+																				<option value="md">md</option>
+																				<option value="me">me</option>
+																				<option value="me.in">me.in</option>
+																				<option value="me.ke">me.ke</option>
+																				<option value="me.uk">me.uk</option>
+																				<option value="med.ec">med.ec</option>
+																				<option value="med.pro">med.pro</option>
+																				<option value="media">media</option>
+																				<option value="media.pl">media.pl</option>
+																											<option value="melbourne">melbourne</option>
+																				<option value="meme">meme</option>
+																				<option value="memorial">memorial</option>
+																				<option value="men">men</option>
+																				<option value="menu">menu</option>
+																																		<option value="mex.com">mex.com</option>
+																				<option value="mg">mg</option>
+																				<option value="miami">miami</option>
+																				<option value="miasta.pl">miasta.pl</option>
+																																		<option value="mielec.pl">mielec.pl</option>
+																				<option value="mielno.pl">mielno.pl</option>
+																																		<option value="minsk.by">minsk.by</option>
+																				<option value="mk">mk</option>
+																											<option value="mn">mn</option>
+																				<option value="mobi">mobi</option>
+																				<option value="mobile">mobile</option>
+																				<option value="moda">moda</option>
+																				<option value="moe">moe</option>
+																				<option value="moi">moi</option>
+																				<option value="mom">mom</option>
+																				<option value="money">money</option>
+																											<option value="monster">monster</option>
+																											<option value="mortgage">mortgage</option>
+																											<option value="motorcycles">motorcycles</option>
+																				<option value="mov">mov</option>
+																				<option value="movie">movie</option>
+																				<option value="mq">mq</option>
+																				<option value="mr">mr</option>
+																				<option value="mragowo.pl">mragowo.pl</option>
+																				<option value="ms">ms</option>
+																											<option value="mt">mt</option>
+																				<option value="mu">mu</option>
+																				<option value="mus.br">mus.br</option>
+																				<option value="museum">museum</option>
+																				<option value="music">music</option>
+																				<option value="mw">mw</option>
+																				<option value="mx">mx</option>
+																				<option value="my">my</option>
+																				<option value="my.id">my.id</option>
+																																																														<option value="nagoya">nagoya</option>
+																				<option value="naklo.pl">naklo.pl</option>
+																				<option value="name">name</option>
+																				<option value="name.az">name.az</option>
+																				<option value="name.cy">name.cy</option>
+																				<option value="name.pr">name.pr</option>
+																				<option value="name.tr">name.tr</option>
+																											<option value="navy">navy</option>
+																											<option value="ne.jp">ne.jp</option>
+																				<option value="ne.ke">ne.ke</option>
+																				<option value="ne.kr">ne.kr</option>
+																				<option value="ne.tz">ne.tz</option>
+																																		<option value="net">net</option>
+																											<option value="net.ag">net.ag</option>
+																				<option value="net.ai">net.ai</option>
+																				<option value="net.al">net.al</option>
+																				<option value="net.am">net.am</option>
+																				<option value="net.ar">net.ar</option>
+																				<option value="net.au">net.au</option>
+																				<option value="net.br">net.br</option>
+																				<option value="net.bw">net.bw</option>
+																				<option value="net.by">net.by</option>
+																				<option value="net.bz">net.bz</option>
+																				<option value="net.cd">net.cd</option>
+																				<option value="net.ci">net.ci</option>
+																				<option value="net.cm">net.cm</option>
+																				<option value="net.cn">net.cn</option>
+																				<option value="net.co">net.co</option>
+																																		<option value="net.do">net.do</option>
+																				<option value="net.ec">net.ec</option>
+																											<option value="net.et">net.et</option>
+																				<option value="net.ge">net.ge</option>
+																				<option value="net.gg">net.gg</option>
+																				<option value="net.gl">net.gl</option>
+																				<option value="net.gn">net.gn</option>
+																											<option value="net.gr">net.gr</option>
+																																		<option value="net.hn">net.hn</option>
+																				<option value="net.in">net.in</option>
+																				<option value="net.je">net.je</option>
+																											<option value="net.lc">net.lc</option>
+																				<option value="net.lv">net.lv</option>
+																				<option value="net.ly">net.ly</option>
+																				<option value="net.ma">net.ma</option>
+																				<option value="net.mg">net.mg</option>
+																				<option value="net.mk">net.mk</option>
+																				<option value="net.mt">net.mt</option>
+																				<option value="net.mu">net.mu</option>
+																				<option value="net.my">net.my</option>
+																				<option value="net.mz">net.mz</option>
+																				<option value="net.ng">net.ng</option>
+																											<option value="net.nz">net.nz</option>
+																				<option value="net.pe">net.pe</option>
+																											<option value="net.pk">net.pk</option>
+																				<option value="net.pl">net.pl</option>
+																				<option value="net.pr">net.pr</option>
+																				<option value="net.ps">net.ps</option>
+																											<option value="net.rw">net.rw</option>
+																											<option value="net.sc">net.sc</option>
+																				<option value="net.sl">net.sl</option>
+																				<option value="net.so">net.so</option>
+																				<option value="net.ss">net.ss</option>
+																				<option value="net.tc">net.tc</option>
+																											<option value="net.tr">net.tr</option>
+																				<option value="net.tw">net.tw</option>
+																				<option value="net.ua">net.ua</option>
+																											<option value="net.vc">net.vc</option>
+																				<option value="net.ve">net.ve</option>
+																											<option value="net.za">net.za</option>
+																				<option value="network">network</option>
+																				<option value="new">new</option>
+																																									<option value="news">news</option>
+																				<option value="nexus">nexus</option>
+																				<option value="ng">ng</option>
+																				<option value="ngo">ngo</option>
+																																		<option value="nieruchomosci.pl">nieruchomosci.pl</option>
+																				<option value="ninja">ninja</option>
+																				<option value="nl">nl</option>
+																				<option value="no">no</option>
+																											<option value="nom.ag">nom.ag</option>
+																				<option value="nom.ci">nom.ci</option>
+																				<option value="nom.co">nom.co</option>
+																				<option value="nom.es">nom.es</option>
+																				<option value="nom.fr">nom.fr</option>
+																				<option value="nom.mu">nom.mu</option>
+																				<option value="nom.pl">nom.pl</option>
+																				<option value="nom.ro">nom.ro</option>
+																																																							<option value="now">now</option>
+																				<option value="nowaruda.pl">nowaruda.pl</option>
+																				<option value="nrw">nrw</option>
+																				<option value="nt.ro">nt.ro</option>
+																				<option value="nu">nu</option>
+																				<option value="nyc">nyc</option>
+																				<option value="nysa.pl">nysa.pl</option>
+																				<option value="nz">nz</option>
+																				<option value="observer">observer</option>
+																				<option value="off.ai">off.ai</option>
+																				<option value="okinawa">okinawa</option>
+																				<option value="olawa.pl">olawa.pl</option>
+																											<option value="olecko.pl">olecko.pl</option>
+																				<option value="olkusz.pl">olkusz.pl</option>
+																				<option value="olsztyn.pl">olsztyn.pl</option>
+																				<option value="one">one</option>
+																				<option value="ong">ong</option>
+																				<option value="onl">onl</option>
+																				<option value="online">online</option>
+																				<option value="ooo">ooo</option>
+																				<option value="opoczno.pl">opoczno.pl</option>
+																				<option value="opole.pl">opole.pl</option>
+																				<option value="or.at">or.at</option>
+																				<option value="or.ci">or.ci</option>
+																				<option value="or.id">or.id</option>
+																				<option value="or.ke">or.ke</option>
+																											<option value="or.mu">or.mu</option>
+																				<option value="or.tz">or.tz</option>
+																																		<option value="org">org</option>
+																											<option value="org.ag">org.ag</option>
+																				<option value="org.ai">org.ai</option>
+																				<option value="org.al">org.al</option>
+																				<option value="org.am">org.am</option>
+																				<option value="org.au">org.au</option>
+																				<option value="org.az">org.az</option>
+																				<option value="org.bi">org.bi</option>
+																				<option value="org.br">org.br</option>
+																				<option value="org.bw">org.bw</option>
+																				<option value="org.bz">org.bz</option>
+																				<option value="org.cd">org.cd</option>
+																				<option value="org.ci">org.ci</option>
+																				<option value="org.cn">org.cn</option>
+																				<option value="org.cy">org.cy</option>
+																											<option value="org.do">org.do</option>
+																				<option value="org.es">org.es</option>
+																				<option value="org.et">org.et</option>
+																				<option value="org.ge">org.ge</option>
+																				<option value="org.gg">org.gg</option>
+																				<option value="org.gl">org.gl</option>
+																				<option value="org.gr">org.gr</option>
+																											<option value="org.hn">org.hn</option>
+																											<option value="org.hu">org.hu</option>
+																				<option value="org.il">org.il</option>
+																				<option value="org.im">org.im</option>
+																				<option value="org.in">org.in</option>
+																				<option value="org.je">org.je</option>
+																											<option value="org.lc">org.lc</option>
+																				<option value="org.lv">org.lv</option>
+																				<option value="org.ly">org.ly</option>
+																				<option value="org.ma">org.ma</option>
+																				<option value="org.mg">org.mg</option>
+																				<option value="org.mk">org.mk</option>
+																											<option value="org.mt">org.mt</option>
+																				<option value="org.mu">org.mu</option>
+																				<option value="org.mw">org.mw</option>
+																				<option value="org.mx">org.mx</option>
+																				<option value="org.my">org.my</option>
+																				<option value="org.mz">org.mz</option>
+																				<option value="org.ng">org.ng</option>
+																											<option value="org.nz">org.nz</option>
+																				<option value="org.pe">org.pe</option>
+																											<option value="org.pk">org.pk</option>
+																				<option value="org.pl">org.pl</option>
+																				<option value="org.pr">org.pr</option>
+																				<option value="org.ps">org.ps</option>
+																				<option value="org.ro">org.ro</option>
+																				<option value="org.rs">org.rs</option>
+																											<option value="org.rw">org.rw</option>
+																											<option value="org.sc">org.sc</option>
+																				<option value="org.sk">org.sk</option>
+																				<option value="org.sl">org.sl</option>
+																				<option value="org.so">org.so</option>
+																				<option value="org.tc">org.tc</option>
+																																		<option value="org.tr">org.tr</option>
+																				<option value="org.tw">org.tw</option>
+																				<option value="org.ua">org.ua</option>
+																											<option value="org.uk">org.uk</option>
+																				<option value="org.vc">org.vc</option>
+																				<option value="org.ve">org.ve</option>
+																											<option value="org.za">org.za</option>
+																				<option value="organic">organic</option>
+																											<option value="osaka">osaka</option>
+																				<option value="ostroda.pl">ostroda.pl</option>
+																				<option value="ostroleka.pl">ostroleka.pl</option>
+																				<option value="ostrowiec.pl">ostrowiec.pl</option>
+																				<option value="ostrowwlkp.pl">ostrowwlkp.pl</option>
+																											<option value="p.lc">p.lc</option>
+																				<option value="page">page</option>
+																				<option value="paris">paris</option>
+																				<option value="partners">partners</option>
+																				<option value="parts">parts</option>
+																				<option value="party">party</option>
+																				<option value="pc.pl">pc.pl</option>
+																				<option value="pe">pe</option>
+																				<option value="pe.kr">pe.kr</option>
+																																		<option value="pet">pet</option>
+																											<option value="pg.in">pg.in</option>
+																				<option value="ph">ph</option>
+																				<option value="phd">phd</option>
+																											<option value="photo">photo</option>
+																				<option value="photography">photography</option>
+																				<option value="photos">photos</option>
+																				<option value="physio">physio</option>
+																				<option value="pics">pics</option>
+																				<option value="pictures">pictures</option>
+																				<option value="pila.pl">pila.pl</option>
+																				<option value="pink">pink</option>
+																				<option value="pisz.pl">pisz.pl</option>
+																				<option value="pizza">pizza</option>
+																				<option value="pk">pk</option>
+																											<option value="pl">pl</option>
+																				<option value="place">place</option>
+																				<option value="plc.uk">plc.uk</option>
+																				<option value="plumbing">plumbing</option>
+																				<option value="plus">plus</option>
+																											<option value="pm">pm</option>
+																				<option value="podhale.pl">podhale.pl</option>
+																				<option value="podlasie.pl">podlasie.pl</option>
+																				<option value="poker">poker</option>
+																				<option value="polkowice.pl">polkowice.pl</option>
+																				<option value="pomorskie.pl">pomorskie.pl</option>
+																				<option value="pomorze.pl">pomorze.pl</option>
+																											<option value="porn">porn</option>
+																											<option value="post.in">post.in</option>
+																				<option value="powiat.pl">powiat.pl</option>
+																											<option value="pp.az">pp.az</option>
+																											<option value="pr">pr</option>
+																				<option value="press">press</option>
+																				<option value="press.cy">press.cy</option>
+																											<option value="priv.pl">priv.pl</option>
+																				<option value="pro">pro</option>
+																				<option value="pro.az">pro.az</option>
+																				<option value="pro.br">pro.br</option>
+																				<option value="pro.cy">pro.cy</option>
+																				<option value="pro.ec">pro.ec</option>
+																				<option value="pro.in">pro.in</option>
+																				<option value="pro.pr">pro.pr</option>
+																				<option value="pro.tc">pro.tc</option>
+																											<option value="prochowice.pl">prochowice.pl</option>
+																				<option value="productions">productions</option>
+																				<option value="prof">prof</option>
+																				<option value="promo">promo</option>
+																				<option value="properties">properties</option>
+																				<option value="property">property</option>
+																				<option value="protection">protection</option>
+																				<option value="pruszkow.pl">pruszkow.pl</option>
+																				<option value="przeworsk.pl">przeworsk.pl</option>
+																				<option value="ps">ps</option>
+																				<option value="pt">pt</option>
+																				<option value="pub">pub</option>
+																				<option value="pulawy.pl">pulawy.pl</option>
+																				<option value="pw">pw</option>
+																																									<option value="qpon">qpon</option>
+																				<option value="quebec">quebec</option>
+																				<option value="quest">quest</option>
+																											<option value="racing">racing</option>
+																				<option value="radio">radio</option>
+																				<option value="radio.am">radio.am</option>
+																				<option value="radio.fm">radio.fm</option>
+																				<option value="radom.pl">radom.pl</option>
+																				<option value="rawa-maz.pl">rawa-maz.pl</option>
+																				<option value="re">re</option>
+																				<option value="re.kr">re.kr</option>
+																											<option value="realestate">realestate</option>
+																				<option value="realestate.pl">realestate.pl</option>
+																				<option value="realty">realty</option>
+																				<option value="rec.ro">rec.ro</option>
+																											<option value="recht.pro">recht.pro</option>
+																				<option value="recipes">recipes</option>
+																				<option value="red">red</option>
+																											<option value="rehab">rehab</option>
+																				<option value="reise">reise</option>
+																				<option value="reisen">reisen</option>
+																				<option value="rel.pl">rel.pl</option>
+																											<option value="rent">rent</option>
+																				<option value="rentals">rentals</option>
+																				<option value="repair">repair</option>
+																				<option value="report">report</option>
+																				<option value="republican">republican</option>
+																				<option value="rest">rest</option>
+																				<option value="restaurant">restaurant</option>
+																				<option value="review">review</option>
+																				<option value="reviews">reviews</option>
+																											<option value="rich">rich</option>
+																											<option value="rip">rip</option>
+																				<option value="ro">ro</option>
+																											<option value="rocks">rocks</option>
+																				<option value="rodeo">rodeo</option>
+																											<option value="rs">rs</option>
+																				<option value="rsvp">rsvp</option>
+																											<option value="ru.com">ru.com</option>
+																				<option value="rugby">rugby</option>
+																				<option value="ruhr">ruhr</option>
+																				<option value="run">run</option>
+																											<option value="rw">rw</option>
+																				<option value="rybnik.pl">rybnik.pl</option>
+																				<option value="ryukyu">ryukyu</option>
+																				<option value="rzeszow.pl">rzeszow.pl</option>
+																																									<option value="sa.com">sa.com</option>
+																				<option value="saarland">saarland</option>
+																											<option value="sale">sale</option>
+																											<option value="salon">salon</option>
+																																		<option value="sanok.pl">sanok.pl</option>
+																											<option value="sarl">sarl</option>
+																											<option value="sb">sb</option>
+																				<option value="sbs">sbs</option>
+																				<option value="sc">sc</option>
+																											<option value="school">school</option>
+																				<option value="school.nz">school.nz</option>
+																				<option value="schule">schule</option>
+																				<option value="science">science</option>
+																											<option value="scot">scot</option>
+																																		<option value="se">se</option>
+																											<option value="se.net">se.net</option>
+																																		<option value="security">security</option>
+																											<option value="sejny.pl">sejny.pl</option>
+																				<option value="select">select</option>
+																				<option value="seoul.kr">seoul.kr</option>
+																				<option value="services">services</option>
+																				<option value="sex">sex</option>
+																				<option value="sex.pl">sex.pl</option>
+																				<option value="sexy">sexy</option>
+																				<option value="sg">sg</option>
+																				<option value="sh">sh</option>
+																																		<option value="shiksha">shiksha</option>
+																				<option value="shoes">shoes</option>
+																				<option value="shop">shop</option>
+																				<option value="shop.pl">shop.pl</option>
+																				<option value="shopping">shopping</option>
+																				<option value="show">show</option>
+																											<option value="si">si</option>
+																				<option value="singles">singles</option>
+																																																<option value="site">site</option>
+																				<option value="sk">sk</option>
+																				<option value="ski">ski</option>
+																				<option value="skin">skin</option>
+																				<option value="sklep.pl">sklep.pl</option>
+																				<option value="skoczow.pl">skoczow.pl</option>
+																				<option value="sl">sl</option>
+																				<option value="slask.pl">slask.pl</option>
+																											<option value="slupsk.pl">slupsk.pl</option>
+																				<option value="sn">sn</option>
+																				<option value="so">so</option>
+																				<option value="soccer">soccer</option>
+																				<option value="social">social</option>
+																				<option value="software">software</option>
+																				<option value="solar">solar</option>
+																											<option value="solutions">solutions</option>
+																											<option value="sos.pl">sos.pl</option>
+																				<option value="sosnowiec.pl">sosnowiec.pl</option>
+																																									<option value="soy">soy</option>
+																				<option value="spa">spa</option>
+																				<option value="space">space</option>
+																																									<option value="spot">spot</option>
+																											<option value="srl">srl</option>
+																				<option value="ss">ss</option>
+																				<option value="st">st</option>
+																																		<option value="stalowa-wola.pl">stalowa-wola.pl</option>
+																				<option value="starachowice.pl">starachowice.pl</option>
+																				<option value="stargard.pl">stargard.pl</option>
+																																																<option value="storage">storage</option>
+																				<option value="store">store</option>
+																				<option value="store.ro">store.ro</option>
+																											<option value="stream">stream</option>
+																				<option value="studio">studio</option>
+																				<option value="study">study</option>
+																				<option value="style">style</option>
+																																									<option value="supplies">supplies</option>
+																				<option value="supply">supply</option>
+																				<option value="support">support</option>
+																				<option value="surf">surf</option>
+																				<option value="surgery">surgery</option>
+																																		<option value="suwalki.pl">suwalki.pl</option>
+																											<option value="swidnica.pl">swidnica.pl</option>
+																				<option value="swiebodzin.pl">swiebodzin.pl</option>
+																											<option value="swinoujscie.pl">swinoujscie.pl</option>
+																				<option value="swiss">swiss</option>
+																				<option value="sx">sx</option>
+																				<option value="sydney">sydney</option>
+																				<option value="systems">systems</option>
+																				<option value="szczecin.pl">szczecin.pl</option>
+																				<option value="szczytno.pl">szczytno.pl</option>
+																				<option value="szkola.pl">szkola.pl</option>
+																				<option value="talk">talk</option>
+																											<option value="targi.pl">targi.pl</option>
+																				<option value="tarnobrzeg.pl">tarnobrzeg.pl</option>
+																				<option value="tattoo">tattoo</option>
+																				<option value="tax">tax</option>
+																				<option value="taxi">taxi</option>
+																				<option value="tc">tc</option>
+																				<option value="td">td</option>
+																				<option value="team">team</option>
+																				<option value="tech">tech</option>
+																				<option value="technology">technology</option>
+																				<option value="tel">tel</option>
+																				<option value="tel.tr">tel.tr</option>
+																											<option value="tennis">tennis</option>
+																				<option value="tf">tf</option>
+																				<option value="tg">tg</option>
+																				<option value="tgory.pl">tgory.pl</option>
+																				<option value="theater">theater</option>
+																				<option value="theatre">theatre</option>
+																											<option value="tickets">tickets</option>
+																				<option value="tienda">tienda</option>
+																				<option value="tips">tips</option>
+																				<option value="tires">tires</option>
+																				<option value="tirol">tirol</option>
+																																									<option value="tm.cy">tm.cy</option>
+																				<option value="tm.dz">tm.dz</option>
+																				<option value="tm.fr">tm.fr</option>
+																											<option value="tm.pl">tm.pl</option>
+																				<option value="tm.ro">tm.ro</option>
+																											<option value="to">to</option>
+																				<option value="today">today</option>
+																				<option value="tokyo">tokyo</option>
+																				<option value="tools">tools</option>
+																				<option value="top">top</option>
+																																		<option value="tourism.pl">tourism.pl</option>
+																											<option value="tours">tours</option>
+																											<option value="town">town</option>
+																				<option value="toys">toys</option>
+																				<option value="tr">tr</option>
+																				<option value="trade">trade</option>
+																				<option value="trading">trading</option>
+																											<option value="training">training</option>
+																				<option value="travel">travel</option>
+																				<option value="travel.in">travel.in</option>
+																				<option value="travel.pl">travel.pl</option>
+																				<option value="tube">tube</option>
+																				<option value="turek.pl">turek.pl</option>
+																				<option value="turystyka.pl">turystyka.pl</option>
+																				<option value="tv">tv</option>
+																				<option value="tv.in">tv.in</option>
+																				<option value="tv.tr">tv.tr</option>
+																				<option value="tw">tw</option>
+																				<option value="tychy.pl">tychy.pl</option>
+																				<option value="tz">tz</option>
+																				<option value="ua">ua</option>
+																				<option value="ug">ug</option>
+																				<option value="uk">uk</option>
+																				<option value="uk.com">uk.com</option>
+																				<option value="uk.in">uk.in</option>
+																				<option value="uk.net">uk.net</option>
+																				<option value="university">university</option>
+																				<option value="uno">uno</option>
+																				<option value="up.in">up.in</option>
+																				<option value="us">us</option>
+																				<option value="us.com">us.com</option>
+																				<option value="us.in">us.in</option>
+																				<option value="us.org">us.org</option>
+																				<option value="ustka.pl">ustka.pl</option>
+																				<option value="uy">uy</option>
+																											<option value="uz">uz</option>
+																				<option value="vacations">vacations</option>
+																											<option value="vana">vana</option>
+																				<option value="vc">vc</option>
+																				<option value="vegas">vegas</option>
+																				<option value="ventures">ventures</option>
+																				<option value="versicherung">versicherung</option>
+																				<option value="vet">vet</option>
+																				<option value="vg">vg</option>
+																				<option value="viajes">viajes</option>
+																				<option value="video">video</option>
+																				<option value="villas">villas</option>
+																				<option value="vin">vin</option>
+																				<option value="vip">vip</option>
+																				<option value="vision">vision</option>
+																																		<option value="vodka">vodka</option>
+																				<option value="vote">vote</option>
+																				<option value="voto">voto</option>
+																				<option value="voyage">voyage</option>
+																				<option value="vu">vu</option>
+																																																<option value="walbrzych.pl">walbrzych.pl</option>
+																				<option value="wales">wales</option>
+																																									<option value="wang">wang</option>
+																				<option value="warmia.pl">warmia.pl</option>
+																											<option value="warszawa.pl">warszawa.pl</option>
+																											<option value="watch">watch</option>
+																				<option value="watches">watches</option>
+																				<option value="waw.pl">waw.pl</option>
+																				<option value="web.id">web.id</option>
+																				<option value="web.tr">web.tr</option>
+																				<option value="web.ve">web.ve</option>
+																				<option value="web.za">web.za</option>
+																				<option value="webcam">webcam</option>
+																				<option value="website">website</option>
+																				<option value="wedding">wedding</option>
+																				<option value="wegrow.pl">wegrow.pl</option>
+																																		<option value="wf">wf</option>
+																				<option value="wielun.pl">wielun.pl</option>
+																				<option value="wien">wien</option>
+																											<option value="wiki">wiki</option>
+																				<option value="wiki.br">wiki.br</option>
+																											<option value="win">win</option>
+																											<option value="wine">wine</option>
+																											<option value="wlocl.pl">wlocl.pl</option>
+																				<option value="wloclawek.pl">wloclawek.pl</option>
+																				<option value="wodzislaw.pl">wodzislaw.pl</option>
+																											<option value="wolomin.pl">wolomin.pl</option>
+																																		<option value="work">work</option>
+																				<option value="works">works</option>
+																				<option value="world">world</option>
+																																		<option value="wroclaw.pl">wroclaw.pl</option>
+																				<option value="ws">ws</option>
+																				<option value="wtf">wtf</option>
+																				<option value="www.ro">www.ro</option>
+																				<option value="xn--3ds443g">在线</option>
+																				<option value="xn--5tzm5g">网站</option>
+																				<option value="xn--6frz82g">移动</option>
+																																									<option value="xn--90a3ac">срб</option>
+																				<option value="xn--90ais">бел</option>
+																				<option value="xn--9dbq2a">קום</option>
+																				<option value="xn--c1avg">орг</option>
+																				<option value="xn--czrs0t">商店</option>
+																				<option value="xn--d1alf">мкд</option>
+																				<option value="xn--e1a4c">ею</option>
+																				<option value="xn--fiq228c5hs">中文网</option>
+																				<option value="xn--fjq720a">娱乐</option>
+																											<option value="xn--i1b6b1a6a2e">संगठन</option>
+																											<option value="xn--kpry57d">台灣</option>
+																				<option value="xn--mk1bu44c">닷컴</option>
+																				<option value="xn--ngbc5azd">شبكة</option>
+																				<option value="xn--nqv7f">机构</option>
+																																		<option value="xn--q9jyb4c">みんな</option>
+																				<option value="xn--qxa6a">ευ</option>
+																				<option value="xn--qxam">ελ</option>
+																				<option value="xn--t60b56a">닷넷</option>
+																				<option value="xn--tckwe">コム</option>
+																											<option value="xn--vhquv">企业</option>
+																				<option value="xxx">xxx</option>
+																				<option value="xyz">xyz</option>
+																				<option value="yachts">yachts</option>
+																											<option value="yoga">yoga</option>
+																				<option value="yokohama">yokohama</option>
+																											<option value="you">you</option>
+																				<option value="yt">yt</option>
+																											<option value="za.com">za.com</option>
+																				<option value="zachpomor.pl">zachpomor.pl</option>
+																				<option value="zagan.pl">zagan.pl</option>
+																				<option value="zarow.pl">zarow.pl</option>
+																				<option value="zgora.pl">zgora.pl</option>
+																				<option value="zgorzelec.pl">zgorzelec.pl</option>
+																				<option value="zip">zip</option>
+																				<option value="zone">zone</option>
+											</select>
+					<button type="button" class="domain-check round-btn bright-btn h-c">check</button>
+				</form>
+			</div>
+						<a href="/o/https/www.cloudns.net/domain-pricing-list/" class="round-btn m-btn color-btn domain-off-btn">Up to 93% OFF on new domains</a>
+					</div>
+		<div class="card card-gradient col">
+			<div class="card-title a-c icon icon-ssl"><span>SSL Certificates</span></div>
+			<p class="s-t a-c">Choose the best Comodo SSL certificate for your needs!</p>
+			<p class="s-t a-c">Increase your customer's trust.</p>
+			<ul class="ls-6 s-t mb-1-5-em a-c">
+				<li>Positive SSL</li>
+				<li>Positive SSL Wildcard</li>
+				<li>EV SSL</li>
+			</ul>
+			<a href="/o/https/www.cloudns.net/ssl-certificates/" class="round-btn m-btn color-btn">Buy SSL certificate!</a>
+		</div>
+		<div class="card card-gradient col">
+			<div class="card-title a-c icon icon-geodns-zone"><span>Google Workspace </span></div>
+			<p class="s-t a-c">Explore Google Workspace plans at an affordable price!</p>
+			<p class="s-t a-c">Take advantage of enterprise-level features.</p>
+			<ul class="ls-6 s-t mb-1-5-em a-c">
+				<li>Business Starter</li>
+				<li>Business Standard</li>
+				<li>Business Plus</li>
+				<li>Enterprise Plus</li>
+			</ul>
+			<br>
+			<a href="/o/https/www.cloudns.net/google-workspace/" class="round-btn m-btn color-btn">View pricing</a>
+		</div>
+	</div>
+</section>
+<section class="w-b a-c section-stack">
+	<div class="wraper">
+		<h2 class="h2-bottom-decor">ClouDNS customer testimonials</h2>
+		<div class="carousel wraper">
+			<button class="carousel-left" type="button"></button>
+			<button class="carousel-right" type="button"></button>
+			<div class="carousel-viewport a-l">
+				<div class="carousel-overview" style="width: 25520px; left: 0px">
+					
+									<ul style="width: 1155px">
+						<li class="comment" style="margin: auto">
+							<img src="/o/https/www.cloudns.net/i/avatar.png" class="comment-avatar f-l" alt="Dion Vogliqi">
+							<div class="comment-content a-l">
+								<ul>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+								</ul>
+																	<p class="p-bottom-side-decor">
+										"Amazing support, great services, and best prices."									</p>
+																<p class="s-t">
+									<b>Dion Vogliqi</b>
+																											<b><br>Source: <span class="a" data-href="/o/https/www.trustpilot.com/reviews/674d8f8fd3830e29471077cc" data-target="_blank"><img src="/o/https/www.cloudns.net/i/trustpilot_logo-fs8.png" alt="Trustpilot" class="trustpilot-icon"></span></b>
+																	</p>
+							</div>
+						</li>
+						
+					</ul>
+									<ul style="width: 1155px">
+						<li class="comment" style="margin: auto">
+							<img src="/o/https/www.cloudns.net/i/avatar.png" class="comment-avatar f-l" alt="Shouvik Pal">
+							<div class="comment-content a-l">
+								<ul>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+								</ul>
+																	<p class="p-bottom-side-decor">
+										"Even during the trail period and free service their customer service is top tier. I've used other premium services but very few of them can match the quality with ClouDNS. "									</p>
+																<p class="s-t">
+									<b>Shouvik Pal</b>
+																											<b><br>Source: <span class="a" data-href="/o/https/www.trustpilot.com/reviews/66b9d64f0b5e5dcb75b212c5" data-target="_blank"><img src="/o/https/www.cloudns.net/i/trustpilot_logo-fs8.png" alt="Trustpilot" class="trustpilot-icon"></span></b>
+																	</p>
+							</div>
+						</li>
+						
+					</ul>
+									<ul style="width: 1155px">
+						<li class="comment" style="margin: auto">
+							<img src="/o/https/www.cloudns.net/i/avatar.png" class="comment-avatar f-l" alt="Phillip McMahon">
+							<div class="comment-content a-l">
+								<ul>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+								</ul>
+																<a class="color-black" href="/o/https/www.cloudns.net/testimonials/selected/145/">
+									<p class="p-bottom-side-decor">
+										"Got frustrated with the lack of knowledgeable support at GoDaddy, searched for alternate DNS providers and found ClouDNS. Could. Not. Be. Happier..."									</p>
+								</a>
+																<p class="s-t">
+									<b>Phillip McMahon</b>
+																										</p>
+							</div>
+						</li>
+						
+					</ul>
+									<ul style="width: 1155px">
+						<li class="comment" style="margin: auto">
+							<img src="/o/https/www.cloudns.net/i/feedback-salskeaoy.jpeg" class="comment-avatar f-l" alt="Sami Sälö">
+							<div class="comment-content a-l">
+								<ul>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+								</ul>
+																<a class="color-black" href="/o/https/www.cloudns.net/testimonials/selected/106/">
+									<p class="p-bottom-side-decor">
+										"Your customer service is at the top of my list, keep up the good work!"									</p>
+								</a>
+																<p class="s-t">
+									<b>Sami Sälö</b>
+									<br>Chairman of the Board @ Salskea Oy																	</p>
+							</div>
+						</li>
+						
+					</ul>
+									<ul style="width: 1155px">
+						<li class="comment" style="margin: auto">
+							<img src="/o/https/www.cloudns.net/i/feedback-explait.jpg" class="comment-avatar f-l" alt="James Aker">
+							<div class="comment-content a-l">
+								<ul>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+								</ul>
+																<a class="color-black" href="/o/https/www.cloudns.net/testimonials/selected/146/">
+									<p class="p-bottom-side-decor">
+										"ClouDNS provides the best in class DNS services. Prior to ClouDNS we were hosting and managing our DNS servers which was not core to our business so when we compared alternatives ClouDNS was the right fit..."									</p>
+								</a>
+																<p class="s-t">
+									<b>James Aker</b>
+									<br>President at Explait @ EXPLAIT, LLC																	</p>
+							</div>
+						</li>
+						
+					</ul>
+									<ul style="width: 1155px">
+						<li class="comment" style="margin: auto">
+							<img src="/o/https/www.cloudns.net/i/avatar.png" class="comment-avatar f-l" alt="JORGE B">
+							<div class="comment-content a-l">
+								<ul>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+								</ul>
+																	<p class="p-bottom-side-decor">
+										"I haven't had any issue in 10 years and the support service is amazingly fast!"									</p>
+																<p class="s-t">
+									<b>JORGE B</b>
+																											<b><br>Source: <span class="a" data-href="/o/https/www.trustpilot.com/reviews/674ce4cf44986e9497bcc69e" data-target="_blank"><img src="/o/https/www.cloudns.net/i/trustpilot_logo-fs8.png" alt="Trustpilot" class="trustpilot-icon"></span></b>
+																	</p>
+							</div>
+						</li>
+						
+					</ul>
+									<ul style="width: 1155px">
+						<li class="comment" style="margin: auto">
+							<img src="/o/https/www.cloudns.net/i/avatar.png" class="comment-avatar f-l" alt="Helinton Dias">
+							<div class="comment-content a-l">
+								<ul>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+								</ul>
+																<a class="color-black" href="/o/https/www.cloudns.net/testimonials/selected/29/">
+									<p class="p-bottom-side-decor">
+										"ClouDNS is amazing I've been using for a while now and it just works great. I want to say thank you for your fantastic solution for DNS services."									</p>
+								</a>
+																<p class="s-t">
+									<b>Helinton Dias</b>
+									<br>@ CloudExperts Consultoria																	</p>
+							</div>
+						</li>
+						
+					</ul>
+									<ul style="width: 1155px">
+						<li class="comment" style="margin: auto">
+							<img src="/o/https/www.cloudns.net/i/avatar.png" class="comment-avatar f-l" alt="Mel">
+							<div class="comment-content a-l">
+								<ul>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+								</ul>
+																	<p class="p-bottom-side-decor">
+										"Fantastic customer service always!
+New customer with this company and I can't believe how well you are treated. Hard to find a great company like this one which provides such a great service and products."									</p>
+																<p class="s-t">
+									<b>Mel</b>
+																											<b><br>Source: <span class="a" data-href="/o/https/www.trustpilot.com/reviews/6705a5e97337d2d7e383298b" data-target="_blank"><img src="/o/https/www.cloudns.net/i/trustpilot_logo-fs8.png" alt="Trustpilot" class="trustpilot-icon"></span></b>
+																	</p>
+							</div>
+						</li>
+						
+					</ul>
+									<ul style="width: 1155px">
+						<li class="comment" style="margin: auto">
+							<img src="/o/https/www.cloudns.net/i/feedback-wish-development.jpeg" class="comment-avatar f-l" alt="Iskren Slavov">
+							<div class="comment-content a-l">
+								<ul>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+								</ul>
+																<a class="color-black" href="/o/https/www.cloudns.net/testimonials/selected/89/">
+									<p class="p-bottom-side-decor">
+										"Thank you guys for all the good work!<br><br>
+I've been using the free version of your DNS service for about 4 years and there has been zero downtime...									</p>
+								</a>
+																<p class="s-t">
+									<b>Iskren Slavov</b>
+									<br>Founder/Full Stack Developer @ Wish Development Ltd																	</p>
+							</div>
+						</li>
+						
+					</ul>
+									<ul style="width: 1155px">
+						<li class="comment" style="margin: auto">
+							<img src="/o/https/www.cloudns.net/i/avatar.png" class="comment-avatar f-l" alt="Todor Tsankov">
+							<div class="comment-content a-l">
+								<ul>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+								</ul>
+																	<p class="p-bottom-side-decor">
+										"I've been using ClouDNS for the last ten years and I've never had a single issue. I only log in to tweak DNS settings or renew my domain, and it’s always super easy."									</p>
+																<p class="s-t">
+									<b>Todor Tsankov</b>
+																											<b><br>Source: <span class="a" data-href="/o/https/www.trustpilot.com/reviews/68449176abd509a433a3a65d" data-target="_blank"><img src="/o/https/www.cloudns.net/i/trustpilot_logo-fs8.png" alt="Trustpilot" class="trustpilot-icon"></span></b>
+																	</p>
+							</div>
+						</li>
+						
+					</ul>
+									<ul style="width: 1155px">
+						<li class="comment" style="margin: auto">
+							<img src="/o/https/www.cloudns.net/i/avatar.png" class="comment-avatar f-l" alt="Răzvan Birișan">
+							<div class="comment-content a-l">
+								<ul>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+								</ul>
+																	<p class="p-bottom-side-decor">
+										"I have been using ClouDNS for over a year now, and I couldn't be more satisfied with their services. From the start, their platform has been user-friendly and intuitive, making the process of registering and managing domains straightforward and hassle-free."									</p>
+																<p class="s-t">
+									<b>Răzvan Birișan</b>
+																											<b><br>Source: <span class="a" data-href="/o/https/www.trustpilot.com/reviews/66b34120085556ccba7aa2b6" data-target="_blank"><img src="/o/https/www.cloudns.net/i/trustpilot_logo-fs8.png" alt="Trustpilot" class="trustpilot-icon"></span></b>
+																	</p>
+							</div>
+						</li>
+						
+					</ul>
+									<ul style="width: 1155px">
+						<li class="comment" style="margin: auto">
+							<img src="/o/https/www.cloudns.net/i/avatar.png" class="comment-avatar f-l" alt="Molepool.">
+							<div class="comment-content a-l">
+								<ul>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+								</ul>
+																	<p class="p-bottom-side-decor">
+										"The best DNS hosting on the GeoDNS Start tariff significantly accelerated and increased the availability of the resource"									</p>
+																<p class="s-t">
+									<b>Molepool.</b>
+																											<b><br>Source: <span class="a" data-href="/o/https/www.trustpilot.com/reviews/672dde7ea74418012029cea9" data-target="_blank"><img src="/o/https/www.cloudns.net/i/trustpilot_logo-fs8.png" alt="Trustpilot" class="trustpilot-icon"></span></b>
+																	</p>
+							</div>
+						</li>
+						
+					</ul>
+									<ul style="width: 1155px">
+						<li class="comment" style="margin: auto">
+							<img src="/o/https/www.cloudns.net/i/avatar.png" class="comment-avatar f-l" alt="Brad B.">
+							<div class="comment-content a-l">
+								<ul>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+								</ul>
+																	<p class="p-bottom-side-decor">
+										"I wrote to their live chat support about a phishing website that was active, they took it down in 5 minutes! They care about security and their network reputation."									</p>
+																<p class="s-t">
+									<b>Brad B.</b>
+																											<b><br>Source: <span class="a" data-href="/o/https/www.trustpilot.com/reviews/675ea084f92cf5916e8c76b6" data-target="_blank"><img src="/o/https/www.cloudns.net/i/trustpilot_logo-fs8.png" alt="Trustpilot" class="trustpilot-icon"></span></b>
+																	</p>
+							</div>
+						</li>
+						
+					</ul>
+									<ul style="width: 1155px">
+						<li class="comment" style="margin: auto">
+							<img src="/o/https/www.cloudns.net/i/feedback-dreamlab-new.jpg" class="comment-avatar f-l" alt="Christopher Nofal">
+							<div class="comment-content a-l">
+								<ul>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+								</ul>
+																<a class="color-black" href="/o/https/www.cloudns.net/testimonials/selected/76/">
+									<p class="p-bottom-side-decor">
+										"I am so very happy with your company. You are truly the BEST DNS provider on the Internet. Your customer support, pricing, and features are top notch."									</p>
+								</a>
+																<p class="s-t">
+									<b>Christopher Nofal</b>
+									<br>Manager @ DreamLab LLC																	</p>
+							</div>
+						</li>
+						
+					</ul>
+									<ul style="width: 1155px">
+						<li class="comment" style="margin: auto">
+							<img src="/o/https/www.cloudns.net/i/feedback-daniel.jpg" class="comment-avatar f-l" alt="Daniel Ives">
+							<div class="comment-content a-l">
+								<ul>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+								</ul>
+																<a class="color-black" href="/o/https/www.cloudns.net/testimonials/selected/93/">
+									<p class="p-bottom-side-decor">
+										"I have been using ClouDNS since 2014, and I have to say they are a truly amazing. The service they have provided to me and my clients has been second to none. They offer really good value services especially the DDoS subscriptions...									</p>
+								</a>
+																<p class="s-t">
+									<b>Daniel Ives</b>
+									<br>CEO @ Ives Network t/a Daniel Ives																	</p>
+							</div>
+						</li>
+						
+					</ul>
+									<ul style="width: 1155px">
+						<li class="comment" style="margin: auto">
+							<img src="/o/https/www.cloudns.net/i/avatar.png" class="comment-avatar f-l" alt="Stanislav Filavtev">
+							<div class="comment-content a-l">
+								<ul>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+								</ul>
+																<a class="color-black" href="/o/https/www.cloudns.net/testimonials/selected/132/">
+									<p class="p-bottom-side-decor">
+										"Outstanding Service.
+I'm using ClouDNS since 2015 for personal domains. In 2018 moved the domains of the company were i work and we use your services since then. Would never though to go back!!!..."									</p>
+								</a>
+																<p class="s-t">
+									<b>Stanislav Filavtev</b>
+																										</p>
+							</div>
+						</li>
+						
+					</ul>
+									<ul style="width: 1155px">
+						<li class="comment" style="margin: auto">
+							<img src="/o/https/www.cloudns.net/i/avatar.png" class="comment-avatar f-l" alt="Salomé Barao">
+							<div class="comment-content a-l">
+								<ul>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+								</ul>
+																	<p class="p-bottom-side-decor">
+										"Prompt efficient service every time! Very responsive and reliable company! Thank you!!!"									</p>
+																<p class="s-t">
+									<b>Salomé Barao</b>
+																											<b><br>Source: <span class="a" data-href="/o/https/www.trustpilot.com/reviews/67344bf0a04e3374becd8815" data-target="_blank"><img src="/o/https/www.cloudns.net/i/trustpilot_logo-fs8.png" alt="Trustpilot" class="trustpilot-icon"></span></b>
+																	</p>
+							</div>
+						</li>
+						
+					</ul>
+									<ul style="width: 1155px">
+						<li class="comment" style="margin: auto">
+							<img src="/o/https/www.cloudns.net/i/avatar.png" class="comment-avatar f-l" alt="Mikhail Chutowski">
+							<div class="comment-content a-l">
+								<ul>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+								</ul>
+																<a class="color-black" href="/o/https/www.cloudns.net/testimonials/selected/34/">
+									<p class="p-bottom-side-decor">
+										"Thank you for the opportunity to pay for services in Bitcoins. It is very important for your customers from Ukraine at a time when the banking system of Ukraine is now destroyed."									</p>
+								</a>
+																<p class="s-t">
+									<b>Mikhail Chutowski</b>
+																										</p>
+							</div>
+						</li>
+						
+					</ul>
+									<ul style="width: 1155px">
+						<li class="comment" style="margin: auto">
+							<img src="/o/https/www.cloudns.net/i/feedback-grigor.jpg" class="comment-avatar f-l" alt="Grigor Yosifov">
+							<div class="comment-content a-l">
+								<ul>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+								</ul>
+																<a class="color-black" href="/o/https/www.cloudns.net/testimonials/selected/2/">
+									<p class="p-bottom-side-decor">
+										"As a web agency we offer our clients shared hosting and we want to guarantee them that even if our server experiences any issues, their detached services would be kept running. That is why I turned to ClouDNS...									</p>
+								</a>
+																<p class="s-t">
+									<b>Grigor Yosifov</b>
+									<br>CEO @ Forci Web Consulting Ltd																	</p>
+							</div>
+						</li>
+						
+					</ul>
+									<ul style="width: 1155px">
+						<li class="comment" style="margin: auto">
+							<img src="/o/https/www.cloudns.net/i/avatar.png" class="comment-avatar f-l" alt="Boe VPN">
+							<div class="comment-content a-l">
+								<ul>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+								</ul>
+																	<p class="p-bottom-side-decor">
+										"Knowledgeable and friendly
+Their tech support is always friendly and knowledgeable. I have never had any issue with downtime."
+									</p>
+																<p class="s-t">
+									<b>Boe VPN</b>
+																											<b><br>Source: <span class="a" data-href="/o/https/www.trustpilot.com/reviews/6854c427751e19c9fdb8081d" data-target="_blank"><img src="/o/https/www.cloudns.net/i/trustpilot_logo-fs8.png" alt="Trustpilot" class="trustpilot-icon"></span></b>
+																	</p>
+							</div>
+						</li>
+						
+					</ul>
+									<ul style="width: 1155px">
+						<li class="comment" style="margin: auto">
+							<img src="/o/https/www.cloudns.net/i/avatar.png" class="comment-avatar f-l" alt="Bandit">
+							<div class="comment-content a-l">
+								<ul>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+								</ul>
+																	<p class="p-bottom-side-decor">
+										"DNS Ninjas. Real People. Real Help.
+If you're looking for a DNS provider that actually talks to you like a human and not a ticket-bot, ClouDNS is the real deal."									</p>
+																<p class="s-t">
+									<b>Bandit</b>
+																											<b><br>Source: <span class="a" data-href="/o/https/www.trustpilot.com/reviews/6875651d51eefe155f4260d1" data-target="_blank"><img src="/o/https/www.cloudns.net/i/trustpilot_logo-fs8.png" alt="Trustpilot" class="trustpilot-icon"></span></b>
+																	</p>
+							</div>
+						</li>
+						
+					</ul>
+									<ul style="width: 1155px">
+						<li class="comment" style="margin: auto">
+							<img src="/o/https/www.cloudns.net/i/feedback-amaze.png" class="comment-avatar f-l" alt="J. May">
+							<div class="comment-content a-l">
+								<ul>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+									<li class="active"></li>
+								</ul>
+																<a class="color-black" href="/o/https/www.cloudns.net/testimonials/selected/150/">
+									<p class="p-bottom-side-decor">
+										"Working with the team at ClouDNS has been very supportive. My experience has been excellent. The team is attentive, knowledgeable and skilled when it comes to Cloud DNS, and I can recommend their professionalism."									</p>
+								</a>
+																<p class="s-t">
+									<b>J. May</b>
+									<br>Marketing Chief @ Amaze Communication																	</p>
+							</div>
+						</li>
+						
+					</ul>
+								</div>
+			</div>
+			<div class="f-l feedback-btn feedback-send-btn"><a href="/o/https/www.cloudns.net/feedback-send/" class="round-btn s-btn x-bright2-btn">Send us a feedback</a></div>
+			<div class="f-r feedback-btn feedback-testimonials-btn"><a href="/o/https/www.cloudns.net/feedback/" class="round-btn s-btn x-bright2-btn">Read all testimonials</a></div>
+			<div class="carousel-indicator" id="carousel-indicator"><span class="active"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+		</div>
+	</div>
+	<div class="comment-content tp-container">
+		<ul>
+			<li class="active"></li>
+			<li class="active"></li>
+			<li class="active"></li>
+			<li class="active"></li>
+			<li class="active"></li>
+		</ul>
+		<p>4.7 out of 5 stars on Trustpilot based on over <span class="a" data-href="/o/https/www.trustpilot.com/review/cloudns.net" data-target="_blank">130 reviews</span></p>
+	</div>	
+</section>
+
+
+<section class="section-wraper index-support-section">
+	<div class="card service-card service-card-big wraper a-c">
+		<div class="card-head"> 
+			<h2 class="bold">Professional Technical Support That Boost Your Team’s Strength!</h2>
+		</div>
+		<section class="section-wraper flex-3-col index-support-box">
+			<div class="card col support-box">
+				<div class="card-title a-c icon icon-dark icon-stopwatch"></div>
+				<div class="a-c bold">40 sec</div>
+				<div class="a-c wb-bw bold">Average Response Time</div>
+			</div>
+			<div class="card col support-box">
+				<div class="card-title a-c icon icon-dark icon-smile"></div>
+				<div class="a-c bold">92%</div>
+				<div class="a-c wb-bw bold">Satisfaction</div>
+			</div>
+			<div class="card col support-box">
+				<div class="card-title a-c icon icon-dark icon-support"></div>
+				<div class="a-c bold">24/7</div>
+				<div class="a-c wb-bw bold">Top Level Support</div>
+			</div>
+		</section>
+		<a class="round-btn m-btn color-btn" href="/o/https/www.cloudns.net/livechat/">Contact our Support</a>
+	</div>
+</section>
+
+<section class="section-wraper">
+	<h2 class="h2-side-decor"><span>Resources</span></h2>
+	<div class="flex-2-col s-t">
+		<ul class="ls-1 col-47">
+			<li><a href="/o/https/www.cloudns.net/wiki/article/10/">What is DNS A record?</a> - The A Record points your hostname to an IP address. This is one of the most frequently used records in the DNS Zones.</li>
+			<li><a href="/o/https/www.cloudns.net/wiki/article/40/">What is PTR record?</a> - PTR records are used for the Reverse DNS (Domain Name System) lookup. Using the IP address you can get the associated domain/hostname.</li>
+			<li><a href="/o/https/www.cloudns.net/wiki/article/13/">What is the CNAME record?</a> - The CNAME record is also known as a canonical name record. It is used for specifying that a domain name is an alias for another domain, the "canonical" domain.</li>
+		</ul>
+		<ul class="ls-1 col-47">
+			<li><a href="/o/https/www.cloudns.net/wiki/article/29/">Master DNS zone</a> - The Master Zone also known as Primary Zone in the DNS server is the read or write copy of the DNS database.</li>
+			<li><a href="/o/https/www.cloudns.net/wiki/article/30/">Slave DNS zone</a> - The Slave/Backup DNS zone also known as Secondary is the read-only copy of the DNS records. This means that the DNS records cannot be added directly to the Slave/Backup DNS zone.</li>
+			<li><a href="/o/https/www.cloudns.net/wiki/article/254/">What is a DNS query?</a> - A DNS query (also known as a DNS request) is a demand for information sent from a user's computer (DNS client) to a DNS server.</li>
+		</ul>
+	</div>
+</section><div class="desktop-index-bottom">
+<section>
+	<div class="wraper flex-4-col main-services">
+		<div class="card service-card free-plan-card a-c col">
+			<div class="card-title"><span>Free DNS</span></div>
+			<div class="card-head">
+				<span>
+					
+					<strong>Free Forever</strong>
+
+				</span>
+			</div>
+			<ul class="a-l s-t ls-1">
+				<li>4 Unicast DNS servers</li>
+				<li>1 DNS zone</li>
+				<li>50 DNS Records</li>
+				<li>500K DNS queries per month</li>
+				<li>1 Mail forward</li>
+				<li>1 Dynamic DNS hostname</li>
+				<li>24/7 Live chat support</li>
+			</ul>
+						<a href="/o/https/www.cloudns.net/index/show/signup/" class="round-btn color-btn m-btn">Sign Up for free</a>
+					</div>
+		<div class="card service-card premium-plan-card a-c col">
+			<div class="card-title">
+				<span>Premium DNS </span>
+			</div>
+			<div class="card-head">
+				<span>
+					<span class="xs-t">Starting from:</span><br>
+					<strong>$2.95/month</strong>
+				</span>
+			</div>
+			<ul class="a-l s-t ls-1">
+				<li>
+					All free and extended features				</li>
+				<li>
+					+4 Anycast Premium Servers				</li>
+				<li>
+					More zones, records, mail forwards and Dynamic DNS hosts				</li>
+				<li>
+					Up to 500M queries per month				</li>
+				<li>
+					DNS Failover &amp; DNSSEC				</li>
+				<li>
+					Free zones migration				</li>
+				<li>
+					Free SSL				</li>
+				<li>
+					24/7 Live chat support				</li>
+				<li>
+					1,000% Uptime SLA
+				</li>
+				<li>
+					Starting from $2.95/month				</li>
+			</ul>
+			<a href="/o/https/www.cloudns.net/premium/" class="round-btn x-bright-btn m-btn">Compare plans</a>
+		</div>
+		<div class="card service-card ddos-plan-card a-c col">
+			<div class="card-title">
+				<span>DDoS Protected DNS </span>
+			</div>
+			<div class="card-head">
+				<span>
+					<span class="xs-t">Starting from:</span><br>
+					<strong>$5.95/month</strong>
+				</span>
+			</div>
+			<ul class="a-l s-t ls-1">
+				<li>
+					All free and extended features				</li>
+				<li>
+					+4 Anycast Protected Servers				</li>
+				<li>More zones, records, mail forwards and Dynamic DNS hosts</li>
+				<li>
+					Up to 1B queries per month				</li>
+				<li>
+					DNS Failover &amp; DNSSEC				</li>
+				<li>
+					Free zones migration				</li>
+				<li>
+					Free SSL				</li>
+				<li>
+					24/7 Live chat support				</li>
+				<li>
+					10,000% Uptime SLA
+				</li>
+				<li>
+									Starting from $5.95/month								</li>
+			</ul>
+			<a href="/o/https/www.cloudns.net/ddos-protected-plans/" class="round-btn x-bright-btn m-btn">Compare plans</a>
+		</div>
+		<div class="card service-card geodns-plan-card a-c col">
+			<div class="card-title">
+				<span>GeoDNS </span>
+			</div>
+			<div class="card-head">
+				<span>
+					<span class="xs-t">Starting from:</span><br>
+					<strong>$9.95/month</strong>
+				</span>
+			</div>
+			<ul class="a-l s-t ls-1">
+				<li>4 Anycast DNS servers</li>
+				<li>
+					Cost Effective. No overbilling.				</li>
+				<li>
+					Multiple Geolocation target options				</li>
+				<li>
+					EDNS-client-subnet support				</li>
+				<li>
+					DDoS Protected				</li>
+				<li>
+					DNS Failover &amp; DNSSEC				</li>
+				<li>
+					Free zones migration				</li>
+				<li>
+					Free SSL				</li>
+				<li>
+					24/7 Live chat support				</li>
+				<li>
+					10,000% Uptime SLA
+				</li>
+				<li>
+									Starting from $9.95/month								</li>
+			</ul>
+			<a href="/o/https/www.cloudns.net/geodns/" class="round-btn x-bright-btn m-btn">Compare plans</a>
+		</div>
+	</div>
+</section>
+
+
+</div>
+<section class="a-c section-dark mobile-index-bottom">
+	<div class="wraper">
+		<a href="/o/https/www.cloudns.net/dns-services/" class="round-btn xl-btn color-btn">
+			DNS Services		</a>
+	</div>
+</section>
+
+				
+			<div class="clear"></div>
+			
+		<footer>
+			<section class="section-wraper flex-4-col">
+				<div class="col">
+					<ul class="a-l">
+						<li>DNS Hosting</li>
+						<li><a href="/o/https/www.cloudns.net/premium/">Premium DNS</a></li>
+						<li><a href="/o/https/www.cloudns.net/ddos-protected-plans/">DDoS Protected DNS</a></li>
+						<li><a href="/o/https/www.cloudns.net/geodns/">GeoDNS</a></li>
+						<li><a href="/o/https/www.cloudns.net/enterprise-dns/">Enterprise DNS</a></li>
+					</ul>
+				</div>
+				<div class="col off on-870">
+					<div class="footer-mbl-link">
+						<a href="/o/https/www.cloudns.net/monitoring/" class="a-title">Monitoring</a>
+					</div>
+					<ul class="a-l">
+						<li class="footer-mbl-link-list"></li>
+						<li><a href="/o/https/www.cloudns.net/dns-monitoring/">DNS</a></li>
+						<li><a href="/o/https/www.cloudns.net/web-monitoring/">Web</a></li>
+						<li><a href="/o/https/www.cloudns.net/udp-monitoring/">UDP</a></li>
+						<li><a href="/o/https/www.cloudns.net/tcp-monitoring/">TCP</a></li>
+						<li><a href="/o/https/www.cloudns.net/ping-monitoring/">ICMP Ping</a></li>
+						<li><a href="/o/https/www.cloudns.net/keyword-monitoring/">Keyword</a></li>
+						<li><a href="/o/https/www.cloudns.net/heartbeat-monitoring/">Heartbeat</a></li>
+						<li><a href="/o/https/www.cloudns.net/ssl-monitoring/">SSL/TLS</a></li>
+						<li><a href="/o/https/www.cloudns.net/firewall-monitoring/">Firewall</a></li>
+						<li><a href="/o/https/www.cloudns.net/smtp-monitoring/">SMTP</a></li>
+						<li><a href="/o/https/www.cloudns.net/streaming-monitoring/">Streaming</a></li>
+						<li><a href="/o/https/www.cloudns.net/imap-monitoring/">IMAP</a></li>
+					</ul>
+				</div>
+				<div class="col">
+					<div class="footer-mbl-link">
+						<a href="/o/https/www.cloudns.net/dns-services/" class="a-title">Services</a>
+					</div>
+					<ul class="a-l">
+						<li class="footer-mbl-link-list"></li>
+						<li><a href="/o/https/www.cloudns.net/dynamic-dns/">Dynamic DNS</a></li>
+						<li><a href="/o/https/www.cloudns.net/reverse-dns/">Reverse DNS</a></li>
+						<li><a href="/o/https/www.cloudns.net/dns-failover/">DNS Failover</a></li>
+						<li><a href="/o/https/www.cloudns.net/managed-dns/">Managed DNS</a></li>
+						<li><a href="/o/https/www.cloudns.net/monitoring/">Monitoring</a></li>
+						<li><a href="/o/https/www.cloudns.net/google-workspace/">Google Workspace</a></li>
+						<li><a href="/o/https/www.cloudns.net/ssl-certificates/">SSL Certificates</a></li>
+						<li><a href="/o/https/www.cloudns.net/domain-parking/">Domain Parking</a></li>
+						<li><a href="/o/https/www.cloudprima.com/?utm_source=footer&utm_campaign=ClouDNS+Web" target="_blank">DDoS Protected VPS</a></li>
+					</ul>
+				</div>
+				<div class="col">
+					<div class="footer-mbl-link">&nbsp;</div>
+					<ul class="a-l">
+						<li class="footer-mbl-link-list"></li>
+						<li><a href="/o/https/www.cloudns.net/secondary-dns/">Secondary DNS</a></li>
+						<li><a href="/o/https/www.cloudns.net/dnssec/">DNSSEC</a></li>
+						<li><a href="/o/https/www.cloudns.net/dns-backups/">DNS backups</a></li>
+						<li><a href="/o/https/www.cloudns.net/anycast-dns/">Anycast DNS</a></li>
+						<li><a href="/o/https/www.cloudns.net/email-forwarding/">Email Forwarding</a></li>
+						<li><a href="/o/https/www.cloudns.net/domain-names/">Domain names</a></li>
+						<li><a href="/o/https/www.cloudns.net/private-dns-servers/">Private DNS servers</a></li>
+						<li><a href="/o/https/www.cloudns.net/dns-for-tlds/">DNS for TLDs</a></li>
+						<li><a href="/o/https/www.cloudns.net/email-hosting/">Email Hosting</a></li>
+					</ul>
+				</div>
+				<div class="col off-870">
+					<div>
+						<a href="/o/https/www.cloudns.net/monitoring/" class="a-title">Monitoring</a>
+					</div>
+					<ul class="a-l">
+						<li></li>
+						<li><a href="/o/https/www.cloudns.net/dns-monitoring/">DNS</a></li>
+						<li><a href="/o/https/www.cloudns.net/web-monitoring/">Web</a></li>
+						<li><a href="/o/https/www.cloudns.net/udp-monitoring/">UDP</a></li>
+						<li><a href="/o/https/www.cloudns.net/tcp-monitoring/">TCP</a></li>
+						<li><a href="/o/https/www.cloudns.net/ping-monitoring/">ICMP Ping</a></li>
+						<li><a href="/o/https/www.cloudns.net/keyword-monitoring/">Keyword</a></li>
+						<li><a href="/o/https/www.cloudns.net/heartbeat-monitoring/">Heartbeat</a></li>
+						<li><a href="/o/https/www.cloudns.net/ssl-monitoring/">SSL/TLS</a></li>
+						<li><a href="/o/https/www.cloudns.net/firewall-monitoring/">Firewall</a></li>
+						<li><a href="/o/https/www.cloudns.net/smtp-monitoring/">SMTP</a></li>
+						<li><a href="/o/https/www.cloudns.net/streaming-monitoring/">Streaming</a></li>
+						<li><a href="/o/https/www.cloudns.net/imap-monitoring/">IMAP</a></li>
+					</ul>
+				</div>
+			</section>
+
+			<section class="section-wraper flex-4-col">
+				<div class="col">
+					<ul>
+						<li>Company</li>
+						<li><a href="/o/https/www.cloudns.net/about-us/">About Us</a></li>
+						<li><a href="/o/https/www.cloudns.net/news/">News</a></li>
+						<li><a href="/o/https/www.cloudns.net/contact/">Contacts</a></li>
+						<li><a href="/o/https/www.cloudns.net/data-centers/">Data centers</a></li>
+						<li><a href="/o/https/www.cloudns.net/media-and-reviews/">Media and Reviews</a></li>
+						<li><span class="a" data-href="/feedback/">Feedback</span></li>
+						<li><span class="a" data-href="/careers/">Careers</span></li>
+					</ul>
+				</div>
+				<div class="col">
+					<ul>
+						<li>KnowledgeBase</li>
+						<li><a href="/o/https/www.cloudns.net/blog/">Blog</a></li>
+						<li><a href="/o/https/www.cloudns.net/wiki/">Wiki</a></li>
+						<li><a href="/o/https/www.cloudns.net/case-studies/">Case studies</a></li>
+						<li><a href="/o/https/www.cloudns.net/features/">Features</a></li>
+						<li><a href="/o/https/www.cloudns.net/faq/">FAQ</a></li>
+						<li><span class="a" data-href="/api-help/">HTTP API</span></li>
+						<li><span class="a" data-href="/billing-platform-integrations/"> Billing platform integrations</span></li>
+						<li><span class="a" data-href="/payment-methods/">Payment methods</span></li>
+						<li><span class="a" data-href="/tools/">DNS tool</span></li>
+						<li><span class="a" data-href="/spf-generator/">SPF generator</span></li>
+						<li><span class="a" data-href="/dmarc-generator/">DMARC generator</span></li>
+						<li><span class="a" data-href="/nslookup-tool/">NSlookup tool</span></li>
+					</ul>
+				</div>
+				<div class="col">
+					<ul class="a-l">
+						<li>Partnership</li>
+						<li><a href="/o/https/www.cloudns.net/affiliate/">Affiliate Program</a></li>
+						<li><a href="/o/https/www.cloudns.net/resellers-api/">Resellers</a></li>
+					</ul>
+					<br>
+					<ul class="a-l">
+						<li></li>
+						<li><span class="a" data-href="/wiki/article/92/" data-target="_blank">Registrant Educational Materials</span></li>
+						<li><span class="a" data-href="/wiki/article/92/" data-target="_blank">Registrant Benefits and Responsibilities</span></li>
+						<li><span class="a" data-href="/wiki/article/92/" data-target="_blank">Whois</span></li>
+					</ul>
+				</div>
+								<div class="col a-r social-links">
+					<ul>
+						<li>Social connection</li>
+						<li>
+							<span class="a sl-fb" data-href="/o/http/www.facebook.com/cloudns" data-target="_blank"></span>
+							<span class="a sl-twitter" data-href="/o/http/www.twitter.com/ClouDNS" data-target="_blank"></span>
+							<span class="a sl-git-hub" data-href="/o/https/github.com/ClouDNS" data-target="_blank"></span>
+							<span class="a sl-li" data-href="/o/https/www.linkedin.com/company/cloud-dns-ltd" data-target="_blank"></span>
+							<span class="a sl-v-kontakt" data-href="/o/https/vk.com/cloudns" data-target="_blank"></span>
+							<span class="a sl-youtube" data-href="/o/https/www.youtube.com/c/CloudnsNet" data-target="_blank"></span>
+						</li>
+						<li>
+							<span class="icann-footer-logo"></span>
+							<a href="/o/https/www.cloudns.net/certificates/" class="footer-certificate"></a>
+						</li>
+					</ul>
+				</div>
+							</section>
+
+			<section class="wraper flex-2-col">
+				<div class="col-60">
+					<span class="a" data-href="/tos/" data-spotdiff-target>Terms of service</span>&nbsp; | &nbsp;
+					<span class="a" data-href="/privacy-policy/">Privacy Policy</span>&nbsp; | &nbsp;
+					<span class="a" data-href="/cookie-policy/">Cookie Policy</span>&nbsp; | &nbsp;
+					<span class="a" data-href="/content-monitoring-policy/">Content Monitoring Policy</span>&nbsp; | &nbsp;
+					<span class="a" data-href="/licenses/">Licenses</span><br><br>
+					<p class="pb-0">©2026  ClouDNS</p>
+				</div>
+				<div class="col-40 a-r">
+					<a href="/o/https/www.cloudns.net/" class="footer-logo"></a><br>
+				</div>
+			</section>
+			<section class="wraper">
+				<p class="a-c">
+					All prices are final and include all required taxes. No other hidden charges!				</p>
+			</section>
+		</footer>
+		
+				<a href="/o/https/www.cloudns.net/livechat/">
+			<div class="livechat-footer">
+				Online - Live Chat
+			</div>
+		</a>
+				
+				<div id="cookiesAlert" class="a-c">
+			<strong>We value your privacy!</strong> We use cookies to enhance your browsing experience, and analyze our traffic. By clicking "Accept All", you consent to our use of cookies. <a href="/o/https/www.cloudns.net/cookie-policy">Cookie Policy.</a> <button class="round-btn s-btn color-btn first-btn">Accept All</button> <button class="round-btn s-btn white-btn second-btn">Customize</button>
+		</div>
+		
+		
+		
+				
+		
+		
+				
+				
+				
+					
+				<div id="loadadditionalmin"></div>
+			<div id="loadfonts"></div>
+			<div id="loadNewStyle"></div>
+		<div id="loadIcons"></div>
+			
+													<div id="loadjsDatePick_ltr.min"></div>
+													<div id="loadjsdatepick"></div>
+													<div id="loadindex"></div>
+			
+		<div id="loadresponsive"></div>
+		<div id="loadpopup"></div>
+		<div id="loadheader-responsive"></div>
+		
+			
+								
+				
+
+
+<div id="tooltip" style="display: none"><h3></h3><div class="body"></div><div class="url"></div></div></body></html>

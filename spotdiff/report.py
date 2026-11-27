@@ -50,7 +50,7 @@ def final_bucket(v: dict) -> str:
     b = v["bucket"]
     if b == "crawl-failed":
         return "harness-error" if v.get("error", "").startswith("internal:") else "crawl-failed"
-    if b in ("ladybird-crash", "ladybird-timeout", "render-unstable"):
+    if b in ("ladybird-crash", "ladybird-timeout", "render-unstable", "not-html"):
         return b
     if v.get("dom"):
         return "dom-differs"
@@ -153,7 +153,7 @@ def summarize(run: Path, top: int = 1000) -> dict:
     return s, verdicts
 
 
-FINAL_BUCKETS = ["layout-match", "layout-differs", "snapshot-unfaithful", "dom-differs",
+FINAL_BUCKETS = ["layout-match", "layout-differs", "snapshot-unfaithful", "not-html", "dom-differs",
                  "render-unstable", "ladybird-timeout", "ladybird-crash", "harness-error"]
 
 
@@ -218,6 +218,7 @@ def markdown(s: dict) -> str:
     names = {"layout-match": "No box differs by more than 2 px (outside UA-styled widgets)",
              "layout-differs": "At least one box differs by more than 2 px",
              "snapshot-unfaithful": "Frozen copy did not match the live page (excluded)",
+             "not-html": "The site served an XML or other non-HTML document (excluded)",
              "dom-differs": "Parsers built different DOM trees from the same bytes (excluded)",
              "render-unstable": "Layout kept changing between measurements (excluded)",
              "ladybird-timeout": "Ladybird timed out or a content process hung (excluded)",

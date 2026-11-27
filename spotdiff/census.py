@@ -74,6 +74,9 @@ def process_site(site: str, out: Path, ce: ChromeEngine, le: LadybirdEngine, ser
         v.update(bucket="crawl-failed", error=str(e)[:300])
         return v
     v["url"], v["final_url"] = cap.url, cap.final_url
+    if cap.snap.main.content_type not in ("text/html", "application/xhtml+xml"):
+        v.update(bucket="not-html", error=f"main document is {cap.snap.main.content_type}")
+        return v
     with gzip.open(out / "snapshot.mhtml.gz", "wt", encoding="utf-8", errors="surrogateescape") as f:
         f.write(cap.mhtml)
     server.snapshots.clear()

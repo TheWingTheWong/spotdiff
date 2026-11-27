@@ -103,5 +103,14 @@ class InlineTest(unittest.TestCase):
         self.assertNotIn("/o/", out)
 
 
+
+class FragmentTest(unittest.TestCase):
+    def test_main_url_with_fragment_resolves(self):
+        from spotdiff.snapshot import Part, Snapshot
+        s = Snapshot("https://osm.example/#map=5/51/0")
+        s.parts[s.main_url] = Part(s.main_url, "text/html", b"<p>x</p>")
+        self.assertIs(resolve(s, "https://osm.example/"), s.main)
+
+
 if __name__ == "__main__":
     unittest.main()

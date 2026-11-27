@@ -220,10 +220,15 @@ def fingerprint(snap: Snapshot) -> str:
 
 
 def resolve(snap: Snapshot, url: str) -> Part | None:
-    """Look up a part, tolerating the small spelling differences HTML and CSS introduce."""
+    """Look up a part, tolerating the small spelling differences HTML and CSS introduce, and
+    fragments (a page whose final URL is https://x/#map=... is stored under that full URL)."""
     for cand in (url, html.unescape(url), url.split("#")[0], unquote(url)):
         if cand in snap.parts:
             return snap.parts[cand]
+    base = url.split("#")[0]
+    for key, part in snap.parts.items():
+        if "#" in key and key.split("#")[0] == base:
+            return part
     return None
 
 

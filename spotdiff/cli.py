@@ -70,7 +70,7 @@ def cmd_report(a) -> int:
     from . import charts, gallery, report
 
     run, out = Path(a.run), Path(a.out)
-    s = report.write(run, out, first_n=a.first)
+    s = report.write(run, out, top=a.top)
     b = s["buckets"]
     (out / "buckets.svg").write_text(charts.hbars(
         [("Layout matches Chrome", b["layout-match"], ""),
@@ -80,12 +80,11 @@ def cmd_report(a) -> int:
          ("Parsers built different DOMs", b["dom-differs"], ""),
          ("Ladybird crashed", b["ladybird-crash"], ""),
          ("Ladybird timed out", b["ladybird-timeout"], "")],
-        f"{s['population']} top sites, frozen and rendered in Chrome and Ladybird",
+        f"{s['population']} of the Tranco top {s['domains']:,} domains serve a page; each frozen and rendered in both engines",
         f"Ladybird {s['meta'].get('ladybird', '?')} vs {s['meta'].get('chrome', '?')}; boxes compared within "
         f"{s['tolerance_px']:g} px, fonts normalised"))
     shares = [v["match_share"] for v in report.load_verdicts(run)
-              if report.layout_verdict(v) and v.get("fidelity", 0) >= report.FIDELITY_MIN
-              and v.get("bucket") != "crawl-failed"][: s["comparable"]]
+              if v.get("bucket") in ("layout-match", "layout-differs") and v.get("rank", 10**9) <= a.top]
     (out / "match-share.svg").write_text(charts.histogram(
         shares, [0, 0.5, 0.8, 0.9, 0.95, 0.98, 0.99, 0.999, 1.0001],
         "How much of each page lands in the same place",
@@ -174,7 +173,7 @@ def main(argv: list[str] | None = None) -> int:
     rp = sub.add_parser("report", help="summary.json and charts from a census run")
     rp.add_argument("--run", default="runs/census")
     rp.add_argument("--out", default="results")
-    rp.add_argument("--first", type=int, default=1000, help="population: first N sites that loaded")
+    rp.add_argument("--top", type=int, default=1000, help="population: Tranco top N domains")
     rp.set_defaults(fn=cmd_report)
     ex = sub.add_parser("export", help="copy verified repros into results/ and group them")
     ex.add_argument("--repros", default="runs/census/repros")

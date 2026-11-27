@@ -73,22 +73,23 @@ def fidelity_sensitivity(pop: list[dict]) -> dict:
     return out
 
 
-def summarize(run: Path, first_n: int = 1000) -> dict:
-    verdicts = load_verdicts(run)
+def summarize(run: Path, top: int = 1000) -> dict:
+    verdicts = [v for v in load_verdicts(run) if v.get("rank", 10**9) <= top]
     loaded = [v for v in verdicts if v["bucket"] != "crawl-failed"]
-    # The census population: the first `first_n` sites (by Tranco rank) that served a page.
-    pop = loaded[:first_n]
+    # The census population: every domain in the Tranco top `top` that served a page.
+    pop = loaded
     counts = Counter(v["bucket"] for v in pop)
     comparable = [v for v in pop if v["bucket"] in ("layout-match", "layout-differs")]
     matches = [v for v in comparable if v["bucket"] == "layout-match"]
     control = [v["control"] for v in verdicts if "control" in v]
     s = {
         "meta": json.loads((run / "meta.json").read_text()) if (run / "meta.json").exists() else {},
-        "sites_attempted": len(verdicts[: verdicts.index(pop[-1]) + 1]) if pop else 0,
+        "domains": top,
+        "sites_attempted": len(verdicts),
+        "missing": top - len(verdicts),
         "population": len(pop),
         "buckets": {b: counts.get(b, 0) for b in BUCKETS if b != "crawl-failed"},
-        "crawl_failed_before_population_filled": sum(
-            1 for v in verdicts[: verdicts.index(pop[-1]) + 1] if v["bucket"] == "crawl-failed") if pop else 0,
+        "crawl_failed": len(verdicts) - len(loaded),
         "comparable": len(comparable),
         "layout_match": len(matches),
         "layout_match_share": round(len(matches) / len(comparable), 4) if comparable else None,
@@ -126,9 +127,9 @@ def summarize(run: Path, first_n: int = 1000) -> dict:
     return s
 
 
-def write(run: Path, out: Path, first_n: int = 1000) -> dict:
+def write(run: Path, out: Path, top: int = 1000) -> dict:
     out.mkdir(parents=True, exist_ok=True)
-    s = summarize(run, first_n)
+    s = summarize(run, top)
     (out / "summary.json").write_text(json.dumps(s, indent=1))
     return s
 
@@ -176,7 +177,7 @@ def markdown(s: dict) -> str:
              "ladybird-crash": "Ladybird crashed", "ladybird-timeout": "Ladybird timed out"}
     for k, label in names.items():
         lines.append(f"| {label} | {b.get(k, 0)} | {100 * b.get(k, 0) / pop:.1f}% |")
-    lines.append(f"| **Total** (first {pop} Tranco sites that served a page) | **{pop}** | |")
+    lines.append(f"| **Total**: the Tranco top {s['domains']:,} domains that served a page | **{pop}** | |")
     sens = s["sensitivity"]
     lines += ["", "| Tolerance | Sites with no author-CSS difference |", "|---|---:|"]
     for tol in ("1.0", "2.0", "5.0"):

@@ -57,8 +57,19 @@ def page_pixels(src: Path, ss: dict) -> dict | None:
             "visible": diff >= 20 and diff >= 0.01 * max(total, 1)}
 
 
+def _ua_only(fp) -> bool:
+    from .baseline import ALWAYS_UA
+
+    tags = {f[4:] for f in fp if f.startswith("tag:")} | {f[7:] for f in fp if f.startswith("target:")}
+    props = [f for f in fp if not f.startswith(("tag:", "target:", "axis:", "at:"))]
+    return bool(tags) and tags <= ALWAYS_UA and not props
+
+
 def export(repro_root: Path, out: Path, votes: dict | None = None) -> list[dict]:
     clusters = gallery.load_cluster_dirs(repro_root)
+    if not clusters:
+        raise SystemExit(f"no verified repros under {repro_root}: run `spotdiff reduce-all` first "
+                         "(the published results/ are left untouched)")
     votes = votes or {}
     dest = out / "repros"
     dest.mkdir(parents=True, exist_ok=True)
@@ -82,6 +93,8 @@ def export(repro_root: Path, out: Path, votes: dict | None = None) -> list[dict]
                                                       s["box"][2], s["box"][3]]}
         entry_pixels = page_pixels(src, ss)
         fp = fingerprint((src / "reduced.html").read_text(), info["symptom"]["axis"])
+        if _ua_only(fp):
+            continue  # what is left is a default-styled widget (an <input>'s width): not layout
         v = votes.get(c["id"])
         entry = {
             "id": c["id"], "key": c["key"], "sites": c["sites"], "site": info.get("site"),

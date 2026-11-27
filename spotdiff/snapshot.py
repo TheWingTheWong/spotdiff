@@ -76,7 +76,8 @@ def to_local(url: str) -> str:
     if u.scheme not in ("http", "https") or not u.netloc:
         return url
     path = u.path or "/"
-    local = f"/o/{u.scheme}/{u.netloc}{quote(path, safe="/%:@!$&'()*+,;=~-._")}"
+    safe = "/%:@!$&'()*+,;=~-._"
+    local = f"/o/{u.scheme}/{u.netloc}{quote(path, safe=safe)}"
     if u.query:
         local += "?" + u.query
     return local

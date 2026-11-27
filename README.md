@@ -180,7 +180,7 @@ Each card shows the repro source, both engines rendering the repro, and both eng
 
 ## Quickstart
 
-Needs Python 3.11+, Google Chrome, and the Ladybird alpha
+Needs Python 3.12+, Google Chrome, and the Ladybird alpha
 ([download](https://ladybird.org/#download); on macOS put `Ladybird.app` in `/Applications` or
 point `SPOTDIFF_LADYBIRD` at it). No Python dependencies.
 

@@ -31,7 +31,9 @@ def cmd_check(a) -> int:
     for r in v.get("roots", [])[:8]:
         from .cluster import visible
         origin = (r["ua"] or "author") + ("" if visible(r) else ", draws nothing")
-        print(f"  <{r['tag']}> {r['kind']:6s} delta {r['delta']}  ({origin})")
+        dx, dy, dw, dh = r["delta"]
+        print(f"  <{r['tag']}> differs in {r['kind']:6s} (Ladybird minus Chrome: x {dx:+g}, y {dy:+g}, "
+              f"w {dw:+g}, h {dh:+g} px; {origin})")
     print(f"  report       {out / 'report.html'}")
     return 0 if v["bucket"] == "layout-match" else 1
 

@@ -15,12 +15,16 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-DEFAULT_APP = os.environ.get(
-    "SPOTDIFF_LADYBIRD",
-    "/Users/Shared/daily-builder-work/tools/Ladybird.app"
-    if os.path.exists("/Users/Shared/daily-builder-work/tools/Ladybird.app")
-    else "/Applications/Ladybird.app",
-)
+def _default_app() -> str:
+    for cand in (os.environ.get("SPOTDIFF_LADYBIRD", ""), "/Applications/Ladybird.app",
+                 os.path.expanduser("~/Applications/Ladybird.app"), "/usr/bin/Ladybird",
+                 "/usr/local/bin/Ladybird"):
+        if cand and os.path.exists(cand):
+            return cand
+    return os.environ.get("SPOTDIFF_LADYBIRD", "/Applications/Ladybird.app")
+
+
+DEFAULT_APP = _default_app()
 
 
 class LadybirdError(RuntimeError):

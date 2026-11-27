@@ -85,7 +85,7 @@ def check(target: str, out: Path, reduce: int = 0, seconds: float = 600, log=pri
 
     out.mkdir(parents=True, exist_ok=True)
     site = target.split("://", 1)[-1].split("/", 1)[0] or "page"
-    site_dir = out / "site"
+    site_dir = out / site
     if site_dir.exists():
         shutil.rmtree(site_dir)
     site_dir.mkdir()

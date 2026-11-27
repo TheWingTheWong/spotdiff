@@ -89,7 +89,7 @@ def cmd_report(a) -> int:
         shares, [0, 0.5, 0.8, 0.9, 0.95, 0.98, 0.99, 0.999, 1.0001],
         "How much of each page lands in the same place",
         "Share of the first three screens covered by boxes that match Chrome within 2 px, per site",
-        "matching area (bin lower bound)"))
+        "matching area"))
     print(json.dumps({k: s[k] for k in ("population", "buckets", "comparable", "layout_match",
                                         "layout_match_share", "visually_equivalent_share", "control")},
                      indent=1))

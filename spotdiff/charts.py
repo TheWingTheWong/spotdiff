@@ -58,6 +58,8 @@ def histogram(values: list[float], bins: list[float], title: str, subtitle: str,
     bw = pw / len(counts)
     out = [f"<text x='16' y='26' font-size='16' font-weight='600' fill='{INK}'>{html.escape(title)}</text>",
            f"<text x='16' y='46' font-size='12.5' fill='{INK2}'>{html.escape(subtitle)}</text>"]
+    step = next(x for x in (1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000) if x * 4 >= cmax)
+    cmax = step * 4
     for t in range(0, 5):
         val = cmax * t / 4
         y = top + ph - ph * t / 4
@@ -75,10 +77,14 @@ def histogram(values: list[float], bins: list[float], title: str, subtitle: str,
             out.append(f"<text x='{x + bw / 2 - 1:.1f}' y='{y - 5:.1f}' font-size='11' text-anchor='middle' "
                        f"fill='{INK2}'>{c}</text>")
         out.append(f"<text x='{x + bw / 2 - 1:.1f}' y='{top + ph + 16}' font-size='10.5' text-anchor='middle' "
-                   f"fill='{INK2}'>{_pct(bins[i])}</text>")
+                   f"fill='{INK2}'>{_rng(bins[i], bins[i + 1])}</text>")
     out.append(f"<text x='{left + pw / 2}' y='{height - 12}' font-size='12' text-anchor='middle' "
                f"fill='{INK2}'>{html.escape(xlabel)}</text>")
     return _svg(width, height, "".join(out), title)
+
+
+def _rng(lo: float, hi: float) -> str:
+    return f"≥{_pct(lo)}" if hi > 1 else f"{_pct(lo)}–{_pct(hi)}"
 
 
 def _pct(x: float) -> str:

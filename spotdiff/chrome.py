@@ -138,6 +138,7 @@ class Chrome:
         self.call(
             "Emulation.setDeviceMetricsOverride",
             width=width, height=height, deviceScaleFactor=1, mobile=False,
+            screenWidth=width, screenHeight=height,  # headless default is 800x600 (device-width queries)
         )
 
     # -- protocol -----------------------------------------------------------------------

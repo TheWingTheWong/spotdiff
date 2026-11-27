@@ -23,12 +23,12 @@ def pre_key(root: dict) -> str:
     return "|".join(str(x) for x in root.get("key", [])) + ("" if visible(root) else "|invisible")
 
 
-def collect(run: Path, buckets=("layout-differs", "snapshot-unfaithful")) -> dict[str, list[dict]]:
+def collect(run: Path, buckets=("layout-differs",), top: int = 1000) -> dict[str, list[dict]]:
     """Pre-clusters of author-CSS root differences across all sites of a census run."""
     groups: dict[str, list[dict]] = {}
     for vf in sorted((run / "sites").glob("*/verdict.json")):
         v = json.loads(vf.read_text())
-        if v.get("bucket") not in buckets:
+        if v.get("bucket") not in buckets or v.get("rank", 10**9) > top:
             continue
         if not (vf.parent / "snapshot.mhtml.gz").exists():
             continue

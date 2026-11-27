@@ -146,6 +146,12 @@ def reduce_site_root(site_dir: Path, root_index: int, out_dir: Path, chrome, lad
     if markup is None:
         info["status"] = "prepare-failed"
         return info
+    # pin the target's namespace and tag: an SVG <path> must not drift into an HTML <path>
+    chrome.load(server.add_html("tagcheck", markup))
+    sym.tag = (chrome.eval("(() => { const t = document.querySelector('[data-spotdiff-target]'); "
+                           "return t ? (t.namespaceURI === 'http://www.w3.org/2000/svg' ? 'svg:' : 'html:')"
+                           " + t.localName : '' })()") or "")
+    info["symptom"] = sym.__dict__
     oracle = Oracle(chrome, ladybird, server, sym)
     doc = build_doc(markup)
     start = doc.render()

@@ -47,7 +47,8 @@ TARGET_JS = r"""(function () {
     && [...document.images].every(i => i.complete || i.loading === 'lazy');
   if (!t) return {h, n, fontsOk, t: null};
   const r = t.getBoundingClientRect();
-  return {h, n, fontsOk, t: [r.left + scrollX, r.top + scrollY, r.width, r.height]};
+  const tag = (t.namespaceURI === 'http://www.w3.org/2000/svg' ? 'svg:' : 'html:') + t.localName;
+  return {h, n, fontsOk, tag, t: [r.left + scrollX, r.top + scrollY, r.width, r.height]};
 })()"""
 
 AXES = {"x": 0, "y": 1, "width": 2, "height": 3}
@@ -58,11 +59,20 @@ class Symptom:
     axis: str       # x, y, width or height
     sign: int       # +1 if Ladybird's value is larger than Chrome's
     delta: float    # Ladybird minus Chrome, at the start
+    tag: str = ""   # namespace-qualified tag of the target ("svg:path", "html:span")
 
     def holds(self, c: list[float], l: list[float], tol: float) -> bool:
+        """Same axis, same direction, and a magnitude within 3x of the original either way, so
+        the reduction cannot drift to a different, bigger or smaller, difference."""
         i = AXES[self.axis]
         d = l[i] - c[i]
-        return abs(d) > tol and (d > 0) == (self.sign > 0)
+        if abs(d) <= tol or (d > 0) != (self.sign > 0):
+            return False
+        if self.delta:
+            lo, hi = max(tol, abs(self.delta) / 3), 3 * abs(self.delta) + tol
+            if not lo <= abs(d) <= hi:
+                return False
+        return True
 
 
 @dataclass
@@ -113,6 +123,7 @@ class Oracle:
                         pass
                     lb = None
                 ok = bool(lb and lb["t"] is not None and lb["h"] == c["h"]
+                          and (not self.symptom.tag or c.get("tag") == self.symptom.tag)
                           and self.symptom.holds(c["t"], lb["t"], self.tol))
         except Exception:
             ok = False

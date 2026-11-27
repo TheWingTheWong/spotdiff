@@ -60,6 +60,7 @@ class Symptom:
     sign: int       # +1 if Ladybird's value is larger than Chrome's
     delta: float    # Ladybird minus Chrome, at the start
     tag: str = ""   # namespace-qualified tag of the target ("svg:path", "html:span")
+    drawn: bool = False  # the target had a non-empty box in Chrome at the start: keep it that way
 
     def holds(self, c: list[float], l: list[float], tol: float) -> bool:
         """Same axis, same direction, and a magnitude within 3x of the original either way, so
@@ -68,6 +69,8 @@ class Symptom:
         d = l[i] - c[i]
         if abs(d) <= tol or (d > 0) != (self.sign > 0):
             return False
+        if self.drawn and (c[2] <= 0 or c[3] <= 0):
+            return False  # drifted to an empty element (e.g. an SVG path with no d)
         if self.delta:
             lo, hi = max(tol, abs(self.delta) / 3), 3 * abs(self.delta) + tol
             if not lo <= abs(d) <= hi:

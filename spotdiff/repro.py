@@ -153,6 +153,7 @@ def reduce_site_root(site_dir: Path, root_index: int, out_dir: Path, chrome, lad
     sym.tag = (chrome.eval("(() => { const t = document.querySelector('[data-spotdiff-target]'); "
                            "return t ? (t.namespaceURI === 'http://www.w3.org/2000/svg' ? 'svg:' : 'html:')"
                            " + t.localName : '' })()") or "")
+    sym.drawn = a.boxes[root_index][2] > 0 and a.boxes[root_index][3] > 0
     info["symptom"] = sym.__dict__
     oracle = Oracle(chrome, ladybird, server, sym)
     doc = build_doc(markup)

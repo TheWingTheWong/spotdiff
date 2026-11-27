@@ -82,5 +82,12 @@ class HtmlTreeTest(unittest.TestCase):
         self.assertEqual(root.at(t.path()), t)
 
 
+
+class EscapeTest(unittest.TestCase):
+    def test_escaped_quotes_and_parens_in_selectors(self):
+        rules = cssm.parse(r".a\'b { x: 1 } .bg-\[url\(\'\~\/i\.png\'\)\] { background: url('/i.png') } .d { z: 3 }")
+        self.assertEqual([r.prelude for r in rules], [r".a\'b", r".bg-\[url\(\'\~\/i\.png\'\)\]", ".d"])
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -105,5 +105,14 @@ class SymptomTest(unittest.TestCase):
         self.assertFalse(s.holds(c, [0, 0, 100, 40], 2))     # different axis only
 
 
+
+class DrawnTest(unittest.TestCase):
+    def test_drawn_target_may_not_become_empty(self):
+        from spotdiff.reduce import Symptom
+        s = Symptom("width", 1, 16.0, drawn=True)
+        self.assertTrue(s.holds([0, 0, 85, 121], [0, 0, 101, 139], 2))
+        self.assertFalse(s.holds([8, 8, 0, 0], [-4, -4, 24, 24], 2))
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -76,6 +76,10 @@ def _match_block(s: str, i: int) -> int:
 def strip_comments(s: str) -> str:
     out, i, n = [], 0, len(s)
     while i < n:
+        if s[i] == "\\" and i + 1 < n:
+            out.append(s[i:i + 2])
+            i += 2
+            continue
         if s.startswith("/*", i):
             i = _skip_comment(s, i)
             continue
@@ -129,6 +133,9 @@ def parse(css: str) -> list[Rule]:
         j, depth = i, 0
         while j < n:
             c = css[j]
+            if c == "\\":
+                j += 2  # an escaped character (Tailwind: .bg-\[url\(\'x\'\)\]) is never syntax
+                continue
             if c in "\"'":
                 j = _skip_string(css, j)
                 continue
@@ -172,6 +179,9 @@ def _split_body(body: str) -> tuple[list[str], list[str]]:
     depth = 0
     while i < n:
         c = body[i]
+        if c == "\\":
+            i += 2
+            continue
         if c in "\"'":
             i = _skip_string(body, i)
             continue

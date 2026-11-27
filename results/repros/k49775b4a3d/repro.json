@@ -1,0 +1,147 @@
+{
+ "site": "mysql.com",
+ "root": 246,
+ "symptom": {
+  "axis": "x",
+  "sign": 1,
+  "delta": 14.72
+ },
+ "tag": "a",
+ "site_shots": {
+  "chrome": {
+   "scroll_y": 1824,
+   "box": [
+    182.5,
+    2123.8,
+    120,
+    80
+   ]
+  },
+  "ladybird": {
+   "scroll_y": 1823.796875,
+   "box": [
+    197.22,
+    2124.41,
+    120,
+    80
+   ]
+  }
+ },
+ "status": "reduced",
+ "initial_bytes": 194027,
+ "final_bytes": 1222,
+ "oracle_calls": 88,
+ "seconds": 126.0,
+ "lb_failures": 0,
+ "passes": [
+  {
+   "pass": "css-prune",
+   "changed": 1015,
+   "bytes": 95750
+  },
+  {
+   "pass": "skeleton",
+   "changed": 39,
+   "bytes": 60275,
+   "calls": 3,
+   "t": 8.4
+  },
+  {
+   "pass": "css-rules",
+   "changed": 448,
+   "bytes": 6365,
+   "calls": 16,
+   "t": 29.0
+  },
+  {
+   "pass": "dom",
+   "changed": 79,
+   "bytes": 1986,
+   "calls": 10,
+   "t": 41.4
+  },
+  {
+   "pass": "declarations",
+   "changed": 14,
+   "bytes": 1566,
+   "calls": 26,
+   "t": 71.2
+  },
+  {
+   "pass": "attributes",
+   "changed": 19,
+   "bytes": 1255,
+   "calls": 13,
+   "t": 85.5
+  },
+  {
+   "pass": "unwrap",
+   "changed": 3,
+   "bytes": 1222,
+   "calls": 7,
+   "t": 93.1
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 1222,
+   "calls": 0,
+   "t": 93.1
+  },
+  {
+   "pass": "css-rules",
+   "changed": 0,
+   "bytes": 1222,
+   "calls": 3,
+   "t": 96.3
+  },
+  {
+   "pass": "dom",
+   "changed": 0,
+   "bytes": 1222,
+   "calls": 2,
+   "t": 98.6
+  },
+  {
+   "pass": "declarations",
+   "changed": 0,
+   "bytes": 1222,
+   "calls": 2,
+   "t": 100.4
+  },
+  {
+   "pass": "attributes",
+   "changed": 0,
+   "bytes": 1222,
+   "calls": 3,
+   "t": 103.4
+  },
+  {
+   "pass": "unwrap",
+   "changed": 0,
+   "bytes": 1222,
+   "calls": 0,
+   "t": 103.4
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 1222,
+   "calls": 0,
+   "t": 103.4
+  }
+ ],
+ "verified": true,
+ "chrome": [
+  635.5,
+  15,
+  0,
+  0
+ ],
+ "ladybird": [
+  639.203125,
+  9,
+  0,
+  0
+ ]
+}

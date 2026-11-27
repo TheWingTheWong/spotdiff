@@ -29,9 +29,9 @@
  },
  "status": "partial",
  "initial_bytes": 527725,
- "final_bytes": 3281,
- "oracle_calls": 339,
- "seconds": 640.1,
+ "final_bytes": 3327,
+ "oracle_calls": 318,
+ "seconds": 662.7,
  "lb_failures": 0,
  "passes": [
   {
@@ -44,49 +44,49 @@
    "changed": 17,
    "bytes": 161870,
    "calls": 3,
-   "t": 14.8
+   "t": 20.8
   },
   {
    "pass": "css-rules",
    "changed": 555,
    "bytes": 16576,
    "calls": 92,
-   "t": 174.0
+   "t": 247.3
   },
   {
    "pass": "dom",
    "changed": 60,
    "bytes": 10033,
    "calls": 28,
-   "t": 214.9
+   "t": 299.4
   },
   {
    "pass": "declarations",
-   "changed": 114,
-   "bytes": 3281,
-   "calls": 213,
-   "t": 603.8
+   "changed": 113,
+   "bytes": 3327,
+   "calls": 192,
+   "t": 602.0
   },
   {
    "pass": "attributes",
    "changed": 0,
-   "bytes": 3281,
+   "bytes": 3327,
    "calls": 0,
-   "t": 603.8
+   "t": 602.0
   },
   {
    "pass": "unwrap",
    "changed": 0,
-   "bytes": 3281,
+   "bytes": 3327,
    "calls": 0,
-   "t": 603.8
+   "t": 602.0
   },
   {
    "pass": "text",
    "changed": 0,
-   "bytes": 3281,
+   "bytes": 3327,
    "calls": 0,
-   "t": 603.8
+   "t": 602.0
   }
  ],
  "verified": true,

@@ -31,7 +31,7 @@
  "initial_bytes": 54194,
  "final_bytes": 1263,
  "oracle_calls": 115,
- "seconds": 598.1,
+ "seconds": 178.2,
  "lb_failures": 0,
  "passes": [
   {
@@ -44,91 +44,91 @@
    "changed": 39,
    "bytes": 34012,
    "calls": 3,
-   "t": 17.1
+   "t": 7.7
   },
   {
    "pass": "css-rules",
    "changed": 99,
    "bytes": 2422,
    "calls": 21,
-   "t": 58.2
+   "t": 34.0
   },
   {
    "pass": "dom",
    "changed": 20,
    "bytes": 1799,
    "calls": 14,
-   "t": 138.8
+   "t": 44.1
   },
   {
    "pass": "declarations",
    "changed": 5,
    "bytes": 1662,
    "calls": 17,
-   "t": 221.7
+   "t": 60.9
   },
   {
    "pass": "attributes",
    "changed": 16,
    "bytes": 1342,
    "calls": 29,
-   "t": 375.2
+   "t": 109.9
   },
   {
    "pass": "unwrap",
    "changed": 6,
    "bytes": 1272,
    "calls": 8,
-   "t": 466.2
+   "t": 123.3
   },
   {
    "pass": "text",
    "changed": 2,
    "bytes": 1263,
    "calls": 3,
-   "t": 491.5
+   "t": 127.4
   },
   {
    "pass": "css-rules",
    "changed": 0,
    "bytes": 1263,
    "calls": 3,
-   "t": 505.2
+   "t": 131.8
   },
   {
    "pass": "dom",
    "changed": 0,
    "bytes": 1263,
    "calls": 3,
-   "t": 508.1
+   "t": 136.4
   },
   {
    "pass": "declarations",
    "changed": 0,
    "bytes": 1263,
    "calls": 3,
-   "t": 510.5
+   "t": 140.6
   },
   {
    "pass": "attributes",
    "changed": 0,
    "bytes": 1263,
    "calls": 5,
-   "t": 514.7
+   "t": 146.4
   },
   {
    "pass": "unwrap",
    "changed": 0,
    "bytes": 1263,
    "calls": 2,
-   "t": 518.4
+   "t": 155.5
   },
   {
    "pass": "text",
    "changed": 0,
    "bytes": 1263,
    "calls": 1,
-   "t": 521.1
+   "t": 158.1
   }
  ],
  "verified": true,

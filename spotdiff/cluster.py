@@ -63,6 +63,9 @@ KEYWORD_PROPS = {"display", "position", "float", "clear", "box-sizing", "flex-di
                  "container-type", "aspect-ratio", "grid-auto-flow", "place-items",
                  "justify-items", "align-content"}
 
+REPLACED = {"img", "svg", "video", "audio", "iframe", "input", "select", "textarea", "button",
+            "canvas", "object", "embed", "picture"}
+
 PROP_RE = re.compile(r"^\s*([-a-zA-Z]+)\s*:\s*(.*?)\s*(?:!important)?\s*$", re.S)
 
 
@@ -83,13 +86,16 @@ def fingerprint(markup: str, axis: str) -> frozenset[str]:
             feats.add("at:" + r.prelude.split()[0].lower())
     body = next((n for n in root.elements() if n.tag == "body"), None)
     for n in (body.elements() if body else []):
-        if n.tag != "body":
+        # The target's own tag is left out (the same bug shows up on <a>, <span>, <div>...),
+        # except for replaced elements, whose box comes from their content.
+        if n.get(TARGET_ATTR) is not None:
+            if n.tag in REPLACED:
+                feats.add("target:" + n.tag)
+        elif n.tag != "body":
             feats.add("tag:" + n.tag)
         st = n.get("style")
         if st:
             decls += cssm.split_top(st, ";")
-        if n.get(TARGET_ATTR) is not None:
-            feats.add("target:" + n.tag)
     for d in decls:
         m = PROP_RE.match(d)
         if not m:
@@ -109,11 +115,11 @@ def jaccard(a: frozenset, b: frozenset) -> float:
     return len(a & b) / len(a | b) if a or b else 1.0
 
 
-FRAME = ("axis:", "target:", "display:", "position:", "float:", "writing-mode:")
+FRAME = ("axis:", "display:", "position:", "float:", "writing-mode:")
 
 
 def _frame(fp: frozenset) -> frozenset:
-    """Features that must agree exactly: the axis, target tag and the layout modes involved."""
+    """Features that must agree exactly: the axis and the layout modes involved."""
     return frozenset(f for f in fp if f.startswith(FRAME))
 
 

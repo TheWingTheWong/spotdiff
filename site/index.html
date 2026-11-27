@@ -25,142 +25,41 @@ pre { margin: 0; background: #f6f6f4; border: 1px solid var(--line); border-radi
 a { color: var(--chrome); }
 </style></head><body><main>
 <h1>spotdiff: Ladybird vs Chrome on the top sites</h1><p class="lede">Each card is a difference between Chrome and the Ladybird alpha found on a real top site, reduced automatically to a minimal HTML file that still shows it. Text is drawn in a block font so that only layout differs. The pill says which engine is the odd one out when the same file is also rendered in Firefox and WebKit.</p>
-<div class="stats"><div class="stat"><b>175</b><span>top sites compared</span></div><div class="stat"><b>22%</b><span>with every box within 2 px of Chrome</span></div><div class="stat"><b>18</b><span>reduced, verified repros</span></div><div class="stat"><b>16</b><span>distinct differences</span></div><div class="stat"><b>6</b><span>where Firefox and WebKit side with Chrome</span></div></div>
-<section class="card" id="k461149e48b">
-<h2>&lt;path&gt; width: Chrome 25.2px, Ladybird 28.375px</h2>
-<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">changes pixels on the page</span><br>seen on 15 sites (amplitude.com, azureedge.net, azurefd.net, cnn.com, doubleclick.net, flickr.com +9) &middot;
-reduced from 626,231 to 899 bytes in 71 s with
-45 two-engine renders &middot; <a href="repros/k461149e48b/repro.html">repro.html</a></div>
-<div class="grid"><pre>&lt;svg&gt;
-&lt;path d=&quot;M57.6709 15.3516C63.1044 21.2807 63.9858 29.2883 59.6386 33.2371C55.2916 37.186 47.3628 35.5806 41.9292 29.6515C36.4954 23.7224 35.6145 15.7148 39.9615 11.766C44.3084 7.81716 52.2372 9.42252 57.6709 15.3516Z&quot; data-spotdiff-target&gt;
-&lt;/path&gt;
-&lt;/svg&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k461149e48b/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:45.2px;top:17.6px;width:25.2px;height:25.8px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 45.2, 17.6016, 25.2, 25.8</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k461149e48b/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:43.6px;top:15.8px;width:28.4px;height:29.4px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 43.6094, 15.8125, 28.375, 29.375</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k461149e48b/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:68.22%;top:47.05%;width:1.97%;height:6.14%"></div></div><div class="tag"><b>Chrome on netflix.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k461149e48b/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:68.09%;top:46.72%;width:2.22%;height:7.00%"></div></div><div class="tag"><b>Ladybird on netflix.com</b></div></div></div></div>
-</section><section class="card" id="ke05fd5b240">
-<h2>&lt;path&gt; height: Chrome 0px, Ladybird 16px</h2>
-<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">changes pixels on the page</span><br>seen on 11 sites (cisco.com, discord.com, discord.gg, kaspersky.com, meraki.com, oracle.com +5) &middot;
-reduced from 17,921 to 676 bytes in 69.3 s with
-25 two-engine renders &middot; <a href="repros/ke05fd5b240/repro.html">repro.html</a></div>
-<div class="grid"><pre>&lt;path data-spotdiff-target&gt;
-&lt;/path&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/ke05fd5b240/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:8.0px;top:8.0px;width:2.0px;height:2.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 0, 0</div></div><div class="shot"><div class="crop" style="background-image:url(repros/ke05fd5b240/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:8.0px;top:8.0px;width:2.0px;height:16.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 8, 0, 16</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/ke05fd5b240/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:40.95%;top:16.67%;width:18.05%;height:7.15%"></div></div><div class="tag"><b>Chrome on oracle.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/ke05fd5b240/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:40.95%;top:15.92%;width:18.05%;height:7.98%"></div></div><div class="tag"><b>Ladybird on oracle.com</b></div></div></div></div>
-</section><section class="card" id="k110151de6c">
+<div class="stats"><div class="stat"><b>458</b><span>top sites compared</span></div><div class="stat"><b>24%</b><span>with every box within 2 px of Chrome</span></div><div class="stat"><b>75</b><span>reduced, verified repros</span></div><div class="stat"><b>63</b><span>distinct differences</span></div><div class="stat"><b>31</b><span>where Firefox and WebKit side with Chrome</span></div></div>
+<section class="card" id="k110151de6c">
 <h2>&lt;a&gt; width: Chrome 16px, Ladybird 0px</h2>
-<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">changes pixels on the page</span><br>seen on 9 sites (brave.com, creativecommons.org, nist.gov, t-online.de, twitch.tv, ubuntu.com +3) &middot;
-reduced from 179,283 to 690 bytes in 69.4 s with
-26 two-engine renders &middot; <a href="repros/k110151de6c/repro.html">repro.html</a></div>
+<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it differ</span><br>seen on 68 sites (360.cn, agora.io, alibaba.com, atlassian.net, bitrix24.ru, brave.com +62) &middot;
+reduced from 179,283 to 1,030 bytes in 49.2 s with
+23 two-engine renders &middot; <a href="repros/k110151de6c/repro.html">repro.html</a> &middot; same difference, other repros: <a href="repros/kefca30e0d4/repro.html">kefca30e0d4</a>, <a href="repros/k35513680f2/repro.html">k35513680f2</a></div>
 <div class="grid"><pre>&lt;details&gt;
 &lt;a data-spotdiff-target&gt;x&lt;/a&gt;
 &lt;/details&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k110151de6c/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:8.0px;top:24.0px;width:16.0px;height:16.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 24, 16, 16</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k110151de6c/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:0.0px;top:0.0px;width:2.0px;height:2.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 0, 0, 0, 0</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k110151de6c/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:82.62%;top:45.73%;width:12.38%;height:8.71%"></div></div><div class="tag"><b>Chrome on creativecommons.org (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k110151de6c/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:0.00%;top:-1106.45%;width:0.40%;height:0.60%"></div></div><div class="tag"><b>Ladybird on creativecommons.org</b></div></div></div></div>
-</section><section class="card" id="kcd120ebc04">
-<h2>&lt;div&gt; height: Chrome 62.3438px, Ladybird 60.3281px</h2>
-<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">changes pixels on the page</span><br>seen on 2 sites (cloudflare.com, fastly.net) &middot;
-reduced from 2,462,718 to 1,303 bytes in 1160.7 s with
-768 two-engine renders &middot; <a href="repros/kcd120ebc04/repro.html">repro.html</a></div>
+</section><section class="card" id="ke05fd5b240">
+<h2>&lt;path&gt; height: Chrome 0px, Ladybird 16px</h2>
+<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it differ</span><br>seen on 53 sites (addtoany.com, amazontrust.com, atlassian.net, bbc.com, bit.ly, bol.com +47) &middot;
+reduced from 17,921 to 1,016 bytes in 17.9 s with
+20 two-engine renders &middot; <a href="repros/ke05fd5b240/repro.html">repro.html</a> &middot; same difference, other repros: <a href="repros/kc70847f5e3/repro.html">kc70847f5e3</a>, <a href="repros/k844b2c12f6/repro.html">k844b2c12f6</a>, <a href="repros/ke8231daed7/repro.html">ke8231daed7</a></div>
+<div class="grid"><pre>&lt;path data-spotdiff-target&gt;
+&lt;/path&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/ke05fd5b240/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:8.0px;top:8.0px;width:2.0px;height:2.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 0, 0</div></div><div class="shot"><div class="crop" style="background-image:url(repros/ke05fd5b240/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:8.0px;top:8.0px;width:2.0px;height:16.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 8, 0, 16</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/ke05fd5b240/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:40.95%;top:16.67%;width:18.05%;height:7.15%"></div></div><div class="tag"><b>Chrome on oracle.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/ke05fd5b240/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:40.95%;top:15.92%;width:18.05%;height:7.98%"></div></div><div class="tag"><b>Ladybird on oracle.com</b></div></div></div></div>
+</section><section class="card" id="k2b77cfa9ac">
+<h2>&lt;span&gt; y: Chrome 42.6406px, Ladybird 44.6562px</h2>
+<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it differ</span><br>seen on 17 sites (amazonalexa.com, app-ads-services.com, cloudns.net, google.co.uk, google.com, google.com.br +11) &middot;
+reduced from 194,027 to 1,092 bytes in 138.6 s with
+113 two-engine renders &middot; <a href="repros/k2b77cfa9ac/repro.html">repro.html</a></div>
 <div class="grid"><pre>&lt;style&gt;
-:root, :host { --spacing: .25rem }
-@layer utilities {
-  .absolute { position: absolute }
-  .relative { position: relative }
-  .inset-0 { inset: calc(var(--spacing) * 0) }
-  .flex { display: flex }
-  .grid { display: grid }
-  .items-baseline { align-items: baseline }
-  @media (min-width: 48rem) {
-    .md\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0px, 1fr)) }
-  }
-}
+#main { line-height: 1.3em; font-size: 90% }
 &lt;/style&gt;
-&lt;div class=&quot;relative&quot;&gt;
-&lt;div class=&quot;absolute inset-0&quot; data-spotdiff-target&gt;
-&lt;/div&gt;
-&lt;div class=&quot;flex&quot;&gt;
-&lt;div&gt;
-&lt;svg viewbox=&quot;0 0 28 28&quot;&gt;
-&lt;/svg&gt;
-&lt;small&gt;x&lt;/small&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;div class=&quot;grid md:grid-cols-4&quot;&gt;
-&lt;div class=&quot;flex items-baseline&quot;&gt;$200&lt;small&gt;xxx xxxxxx xxxxxxxx&lt;/small&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;/div&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/kcd120ebc04/chrome.png);background-size:518px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:3.2px;top:3.2px;width:511.4px;height:25.2px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 1264, 62.3438</div></div><div class="shot"><div class="crop" style="background-image:url(repros/kcd120ebc04/ladybird.png);background-size:518px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:3.2px;top:3.2px;width:511.4px;height:24.4px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 8, 1264, 60.3281</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kcd120ebc04/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:3.12%;top:-18.98%;width:93.75%;height:170.44%"></div></div><div class="tag"><b>Chrome on cloudflare.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kcd120ebc04/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:3.12%;top:-19.00%;width:93.75%;height:167.11%"></div></div><div class="tag"><b>Ladybird on cloudflare.com</b></div></div></div></div>
-</section><section class="card" id="k30f2aaade1">
-<h2>&lt;a&gt; width: Chrome 416px, Ladybird 432px</h2>
-<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">changes pixels on the page</span><br>seen on 1 site (cloudflare.com) &middot;
-reduced from 2,462,718 to 830 bytes in 133.4 s with
-147 two-engine renders &middot; <a href="repros/k30f2aaade1/repro.html">repro.html</a></div>
-<div class="grid"><pre>&lt;style&gt;
-:root, :host { --spacing: .25rem }
-@layer utilities {
-  .px-6 { padding-inline: calc(var(--spacing) * 6) }
-}
-&lt;/style&gt;
-&lt;a class=&quot;px-6&quot; data-spotdiff-target&gt;
-&lt;span&gt; Start building for free &lt;/span&gt;
-&lt;/a&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k30f2aaade1/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:8.0px;top:8.0px;width:416.0px;height:16.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 416, 16</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k30f2aaade1/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:8.0px;top:8.0px;width:432.0px;height:16.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 8, 432, 16</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k30f2aaade1/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:25.94%;top:44.10%;width:32.66%;height:11.90%"></div></div><div class="tag"><b>Chrome on cloudflare.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k30f2aaade1/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:24.69%;top:44.13%;width:33.91%;height:11.90%"></div></div><div class="tag"><b>Ladybird on cloudflare.com</b></div></div></div></div>
-</section><section class="card" id="k1071f020d8">
-<h2>&lt;body&gt; height: Chrome 776px, Ladybird 784px</h2>
-<div class="meta"><span class="pill">engines disagree among themselves</span><span class="pill">quirks mode (the site has no doctype)</span><span class="pill">changes pixels on the page</span><br>seen on 7 sites (adobe.com, comcast.net, firefox-portal-detection.com, godaddy.com, macromedia.com, unity3d.com +1) &middot;
-reduced from 4,509 to 660 bytes in 14.1 s with
-16 two-engine renders &middot; <a href="repros/k1071f020d8/repro.html">repro.html</a></div>
-<div class="grid"><pre>&lt;pre&gt;x&lt;/pre&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k1071f020d8/chrome.png);background-size:518px auto;background-position:-0.0px -63.5px"><div class="box c" style="left:3.2px;top:-60.2px;width:511.4px;height:314.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 1264, 776</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k1071f020d8/ladybird.png);background-size:518px auto;background-position:-0.0px -63.5px"><div class="box l" style="left:3.2px;top:-57.0px;width:511.4px;height:317.2px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 16, 1264, 784</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k1071f020d8/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:0.62%;top:-42.38%;width:98.75%;height:184.76%"></div></div><div class="tag"><b>Chrome on firefox-portal-detection.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k1071f020d8/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:0.62%;top:-43.33%;width:98.75%;height:186.67%"></div></div><div class="tag"><b>Ladybird on firefox-portal-detection.com</b></div></div></div></div>
-</section><section class="card" id="kefca30e0d4">
-<h2>&lt;span&gt; width: Chrome 320px, Ladybird 272px</h2>
-<div class="meta"><span class="pill">not voted</span><span class="pill">changes pixels on the page</span><br>seen on 6 sites (f5.com, mail.ru, shopify.com, stripe.com, twitch.tv, ubuntu.com) &middot;
-reduced from 481,673 to 3,320 bytes in 937.3 s with
-282 two-engine renders &middot; <a href="repros/kefca30e0d4/repro.html">repro.html</a></div>
-<div class="grid"><pre>&lt;style&gt;
-@layer theme {
-  :host, :root { --container-max-width-xl: 71.25rem; --container-padding-xl: 12px; --spacing-gutter-lg: calc(var(--gutter)*1) }
-}
-@layer base {
-  *, ::backdrop, ::after, ::before { box-sizing: border-box }
-}
-@layer utilities {
-  @media (min-width: 75rem) {
-    .container { max-width: var(--container-max-width-xl); padding-inline: var(--container-padding-xl) }
-  }
-  .flex { display: flex }
-  .px-gutter-md { padding-inline: calc(var(--gutter)*.75) }
-  @media (min-width: 62rem) {
-    .lg\:w-\[calc\(100\%\/3-\(2\/3\*var\(--spacing-gutter-lg\)\)\)\] { width: calc(100%/3 - (2/3*var(--spacing-gutter-lg))) }
-  }
-}
-@media (min-width: 75rem) {
-  :root { --gutter: 24px }
-}
-&lt;/style&gt;
-&lt;main class=&quot;flow-root&quot;&gt;
-&lt;div class=&quot;generic-page &quot;&gt;
-&lt;div class=&quot;with-container&quot;&gt;
-&lt;div class=&quot;container py-6 text-left mb-16&quot;&gt;
-&lt;div class&gt;
-&lt;div class=&quot;flex flex-wrap lg:flex-row content-start items-stretch! justify-center md:justify-start gap-gutter-lg&quot;&gt;
-&lt;span class=&quot;w-full lg:w-[calc(100%/3-(2/3*var(--spacing-gutter-lg)))]&quot;&gt;
-&lt;div class=&quot;h-full min-h-0 justify-self-stretch&quot;&gt;
-&lt;a class=&quot;group relative z-10 block h-full cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2&quot; aria-label=&quot;AI attackers are already here: Why layered defense wins (Open)&quot; data-tealium-class=&quot;card-link&quot; data-aa=&quot;c:click,t:card&quot; href=&quot;/o/https/www.f5.com/company/blog/ai-attackers-are-already-here-why-layered-defense-wins&quot;&gt;
-&lt;div data-slot=&quot;card&quot; class=&quot;text-carbon! flex size-full w-full flex-col items-center rounded bg-white shadow-z1 focus-within:outline-4 focus-within:outline-offset-3 focus-within:outline-primary hover:shadow-z3 active:bg-ash active:shadow-z3 relative h-full gap-y-[0px] pb-gutter-2xl group cursor-pointer transition-shadow hover:shadow-lg&quot;&gt;
-&lt;div data-slot=&quot;card-content&quot; class=&quot;font-primary font-normal flex size-full flex-col gap-y-3 px-gutter-md pt-nudge-lg text-left text-lg leading-[27px]&quot;&gt;
-&lt;div data-slot=&quot;card-title&quot; class=&quot;d-card-title w-full font-secondary font-bold m-0 text-left&quot;&gt;
-&lt;span class=&quot;group-hover:underline group-hover:underline-offset-5&quot; data-spotdiff-target&gt;AI attackers are already here: Why layered defense wins&lt;/span&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;/a&gt;
-&lt;/div&gt;
-&lt;/span&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;/main&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/kefca30e0d4/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:38.0px;top:8.0px;width:320.0px;height:48.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 38, 8, 320, 48</div></div><div class="shot"><div class="crop" style="background-image:url(repros/kefca30e0d4/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:38.0px;top:8.0px;width:272.0px;height:64.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 38, 8, 272, 64</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kefca30e0d4/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:37.50%;top:38.75%;width:25.00%;height:22.62%"></div></div><div class="tag"><b>Chrome on f5.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kefca30e0d4/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:37.50%;top:35.83%;width:23.44%;height:28.57%"></div></div><div class="tag"><b>Ladybird on f5.com</b></div></div></div></div>
+&lt;div id=&quot;main&quot;&gt;x&lt;h2&gt;
+&lt;span data-spotdiff-target&gt;
+&lt;/span&gt;x&lt;/h2&gt;
+&lt;/div&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k2b77cfa9ac/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:8.0px;top:42.6px;width:2.0px;height:21.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 42.6406, 0, 21</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k2b77cfa9ac/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:8.0px;top:44.7px;width:2.0px;height:18.7px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 44.6562, 0, 18.7344</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k2b77cfa9ac/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:8.59%;top:46.91%;width:2.81%;height:6.19%"></div></div><div class="tag"><b>Chrome on mysql.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k2b77cfa9ac/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:8.59%;top:46.97%;width:2.81%;height:6.19%"></div></div><div class="tag"><b>Ladybird on mysql.com</b></div></div></div></div>
 </section><section class="card" id="kcffe393fbd">
-<h2>&lt;ul&gt; height: Chrome 34.8125px, Ladybird 32px</h2>
-<div class="meta"><span class="pill">not voted</span><span class="pill">changes pixels on the page</span><br>seen on 5 sites (azureedge.net, azurefd.net, mit.edu, nist.gov, zoom.us) &middot;
-reduced from 269,120 to 769 bytes in 190 s with
-85 two-engine renders &middot; <a href="repros/kcffe393fbd/repro.html">repro.html</a></div>
+<h2>&lt;ul&gt; height: Chrome 20.2031px, Ladybird 18px</h2>
+<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it differ</span><br>seen on 16 sites (atlassian.net, azureedge.net, azurefd.net, elpais.com, epa.gov, gitlab.com +10) &middot;
+reduced from 269,120 to 1,106 bytes in 905.5 s with
+132 two-engine renders &middot; <a href="repros/kcffe393fbd/repro.html">repro.html</a></div>
 <div class="grid"><pre>&lt;style&gt;
+ul li { font-size: 18px }
 ul li a span { vertical-align: middle }
 &lt;/style&gt;
 &lt;ul data-spotdiff-target&gt;
@@ -170,30 +69,282 @@ ul li a span { vertical-align: middle }
 &lt;/span&gt;
 &lt;/a&gt;
 &lt;/li&gt;
-&lt;li&gt;
-&lt;a&gt;
-&lt;span&gt;
-&lt;/span&gt;
-&lt;/a&gt;
-&lt;/li&gt;
-&lt;/ul&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/kcffe393fbd/chrome.png);background-size:518px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:3.2px;top:6.5px;width:511.4px;height:14.1px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 16, 1264, 34.8125</div></div><div class="shot"><div class="crop" style="background-image:url(repros/kcffe393fbd/ladybird.png);background-size:518px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:3.2px;top:6.5px;width:511.4px;height:12.9px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 16, 1264, 32</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kcffe393fbd/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:6.25%;top:33.57%;width:54.69%;height:33.00%"></div></div><div class="tag"><b>Chrome on azureedge.net (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kcffe393fbd/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:6.25%;top:34.29%;width:54.69%;height:31.79%"></div></div><div class="tag"><b>Ladybird on azureedge.net</b></div></div></div></div>
-</section><section class="card" id="k040a724e0c">
-<h2>&lt;div&gt; height: Chrome 23px, Ladybird 20px</h2>
-<div class="meta"><span class="pill">not voted</span><span class="pill">changes pixels on the page</span><br>seen on 4 sites (azure.com, b-cdn.net, kaspersky.com, nic.ru) &middot;
-reduced from 1,197,837 to 810 bytes in 422.7 s with
-116 two-engine renders &middot; <a href="repros/k040a724e0c/repro.html">repro.html</a></div>
+&lt;/ul&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/kcffe393fbd/chrome.png);background-size:518px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:3.2px;top:6.5px;width:511.4px;height:8.2px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 16, 1264, 20.2031</div></div><div class="shot"><div class="crop" style="background-image:url(repros/kcffe393fbd/ladybird.png);background-size:518px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:3.2px;top:6.5px;width:511.4px;height:7.3px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 16, 1264, 18</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kcffe393fbd/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:6.25%;top:33.57%;width:54.69%;height:33.00%"></div></div><div class="tag"><b>Chrome on azureedge.net (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kcffe393fbd/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:6.25%;top:34.29%;width:54.69%;height:31.79%"></div></div><div class="tag"><b>Ladybird on azureedge.net</b></div></div></div></div>
+</section><section class="card" id="ka03069a6eb">
+<h2>&lt;span&gt; x: Chrome 640px, Ladybird 8px</h2>
+<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it differ</span><br>seen on 14 sites (character.ai, expireddomains.com, globalsign.com, gumgum.com, hugedomains.com, life360.com +8) &middot;
+reduced from 34,735 to 1,180 bytes in 321.9 s with
+89 two-engine renders &middot; <a href="repros/ka03069a6eb/repro.html">repro.html</a> &middot; same difference, other repros: <a href="repros/k70dbfae309/repro.html">k70dbfae309</a></div>
 <div class="grid"><pre>&lt;style&gt;
-html { font-size: 13px; line-height: 20px }
-._0_14_1_text__base___1jep0 { display: inline }
+#cf-wrapper #cf-error-details .cf-error-footer { text-align: center }
 &lt;/style&gt;
+&lt;div id=&quot;cf-wrapper&quot;&gt;
+&lt;div id=&quot;cf-error-details&quot;&gt;
+&lt;div class=&quot;cf-error-footer&quot;&gt;
+&lt;span data-spotdiff-target&gt;
+&lt;/span&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/ka03069a6eb/chrome.png);background-size:953px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:476.6px;top:6.0px;width:2.0px;height:2.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 640, 8, 0, 0</div></div><div class="shot"><div class="crop" style="background-image:url(repros/ka03069a6eb/ladybird.png);background-size:953px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:6.0px;top:6.0px;width:2.0px;height:11.9px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 8, 0, 16</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/ka03069a6eb/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:16.99%;top:78.92%;width:35.55%;height:4.64%"></div></div><div class="tag"><b>Chrome on life360.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/ka03069a6eb/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:16.48%;top:78.81%;width:35.55%;height:4.64%"></div></div><div class="tag"><b>Ladybird on life360.com</b></div></div></div></div>
+</section><section class="card" id="k5bd30066cd">
+<h2>&lt;circle&gt; width: Chrome 0px, Ladybird 4px</h2>
+<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it differ</span><br>seen on 11 sites (charter.net, digitalocean.com, digitaloceanspaces.com, intercom.io, nasa.gov, service.gov.uk +5) &middot;
+reduced from 339,785 to 1,237 bytes in 168 s with
+155 two-engine renders &middot; <a href="repros/k5bd30066cd/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+svg.init-ngk-loader circle { stroke: var(--kite-color-primary) }
+.kite-theme { --kite-color-primary: var(--kite-color-blue-20, #0073d1) }
+&lt;/style&gt;
+&lt;svg class=&quot;init-ngk-loader&quot;&gt;
+&lt;circle style=&quot;stroke-width: 4px&quot; data-spotdiff-target&gt;
+&lt;/circle&gt;
+&lt;/svg&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k5bd30066cd/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:8.0px;top:8.0px;width:2.0px;height:2.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 0, 0</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k5bd30066cd/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:6.0px;top:6.0px;width:4.0px;height:4.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 6, 6, 4, 4</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k5bd30066cd/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:47.03%;top:40.95%;width:5.94%;height:18.10%"></div></div><div class="tag"><b>Chrome on charter.net (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k5bd30066cd/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:46.88%;top:40.48%;width:6.25%;height:19.05%"></div></div><div class="tag"><b>Ladybird on charter.net</b></div></div></div></div>
+</section><section class="card" id="kaa09d0fa03">
+<h2>&lt;span&gt; width: Chrome 149.688px, Ladybird 96.3594px</h2>
+<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it differ</span><br>seen on 11 sites (adjust.com, alibaba.com, amazon.ca, amazon.co.uk, amazon.de, amazon.es +5) &middot;
+reduced from 869,606 to 1,530 bytes in 1038.3 s with
+240 two-engine renders &middot; <a href="repros/kaa09d0fa03/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+@media screen {
+  .grid-row { display: flex }
+  .grid-col-fill { min-width: 1px }
+  @media (min-width: 75em) {
+    .desktop-lg\:grid-col-3 { width: 25% }
+  }
+}
+@media screen {
+  .circle-teaser__title a { display: -webkit-box; -webkit-box-orient: vertical }
+}
+&lt;/style&gt;
+&lt;div class=&quot;desktop-lg:grid-col-3&quot;&gt;
+&lt;article class=&quot;grid-row&quot;&gt;
+&lt;img alt=&quot;A man poses smiling on the curved staircase of the NIST library. &quot;&gt;
+&lt;div class=&quot;grid-col-fill&quot;&gt;
+&lt;h3 class=&quot;circle-teaser__title&quot;&gt;
+&lt;a&gt;
+&lt;span data-spotdiff-target&gt;xxxx xx xxxxxxx xxxxxxxx&lt;/span&gt;
+&lt;/a&gt;
+&lt;/h3&gt;
+&lt;/div&gt;
+&lt;/article&gt;
+&lt;/div&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/kaa09d0fa03/chrome.png);background-size:1280px auto;background-position:-167.6px -0.0px"><div class="box c" style="left:61.1px;top:26.7px;width:149.7px;height:76.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 228.703, 26.7188, 149.688, 76</div></div><div class="shot"><div class="crop" style="background-image:url(repros/kaa09d0fa03/ladybird.png);background-size:1280px auto;background-position:-167.6px -0.0px"><div class="box l" style="left:60.0px;top:26.7px;width:96.4px;height:76.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 227.641, 26.7188, 96.3594, 76</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kaa09d0fa03/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:10.47%;top:34.80%;width:14.57%;height:30.68%"></div></div><div class="tag"><b>Chrome on nist.gov (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kaa09d0fa03/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:10.47%;top:34.76%;width:13.24%;height:30.70%"></div></div><div class="tag"><b>Ladybird on nist.gov</b></div></div></div></div>
+</section><section class="card" id="kcd120ebc04">
+<h2>&lt;div&gt; height: Chrome 12.7969px, Ladybird 16px</h2>
+<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it differ</span><br>seen on 10 sites (atlassian.net, cloudflare.com, fastly.net, moloco.com, npr.org, playstation.com +4) &middot;
+reduced from 620,406 to 1,493 bytes in 566.4 s with
+191 two-engine renders &middot; <a href="repros/kcd120ebc04/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+:is(.text-title-h0, .text-title-h1, .text-title-h1-underline, .text-title-h2, .text-title-h3, .text-title-h4, .text-title-h5, .text-title-h6, .text-title-md, .text-body, .eyebrow), .button, .locale-item, .filter-list, [text-trim], [text-trim] :is(h1, h2, h3, h4, h5, h6, p) { text-box: cap alphabetic }
+.anchor-wrap { position: relative }
+.anchor-element { height: 100%; position: absolute }
+&lt;/style&gt;
+&lt;div class=&quot;anchor-wrap&quot;&gt;
+&lt;div class=&quot;anchor-element&quot; data-spotdiff-target&gt;
+&lt;/div&gt;
+&lt;div class=&quot;text-title-h5&quot;&gt;x&lt;/div&gt;
+&lt;/div&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/kcd120ebc04/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:8.0px;top:8.0px;width:2.0px;height:12.8px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 0, 12.7969</div></div><div class="shot"><div class="crop" style="background-image:url(repros/kcd120ebc04/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:8.0px;top:8.0px;width:2.0px;height:16.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 8, 0, 16</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kcd120ebc04/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:0.00%;top:-18.97%;width:100.00%;height:191.28%"></div></div><div class="tag"><b>Chrome on moloco.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kcd120ebc04/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:0.00%;top:-5.63%;width:100.00%;height:198.96%"></div></div><div class="tag"><b>Ladybird on moloco.com</b></div></div></div></div>
+</section><section class="card" id="kc49bfe3f7e">
+<h2>&lt;span&gt; width: Chrome 368px, Ladybird 304px</h2>
+<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it differ</span><br>seen on 9 sites (kwai.com, kwai.net, roblox.com, stackoverflow.com, wix.com, wixsite.com +3) &middot;
+reduced from 2,898,849 to 1,308 bytes in 436.5 s with
+161 two-engine renders &middot; <a href="repros/kc49bfe3f7e/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+.text-no-wrap { white-space: nowrap }
+.text-truncate-split, .text-truncate-end { text-overflow: ellipsis; overflow: hidden }
+@media (min-width: 992px) {
+  .col-md-3 { width: 25% }
+}
+&lt;/style&gt;
+&lt;div class=&quot;col-md-3&quot;&gt;
+&lt;div class=&quot;text-truncate-split&quot;&gt;
+&lt;span class=&quot;text-no-wrap&quot; data-spotdiff-target&gt;xxxxxxx xxxxxxx xxxxxxx&lt;/span&gt;
+&lt;/div&gt;
+&lt;/div&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/kc49bfe3f7e/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:8.0px;top:8.0px;width:368.0px;height:16.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 368, 16</div></div><div class="shot"><div class="crop" style="background-image:url(repros/kc49bfe3f7e/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:8.0px;top:8.0px;width:304.0px;height:16.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 8, 304, 16</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kc49bfe3f7e/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:9.84%;top:87.24%;width:25.16%;height:3.33%"></div></div><div class="tag"><b>Chrome on roblox.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kc49bfe3f7e/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:9.84%;top:87.14%;width:17.50%;height:3.33%"></div></div><div class="tag"><b>Ladybird on roblox.com</b></div></div></div></div>
+</section><section class="card" id="k2b245f1b4f">
+<h2>&lt;span&gt; height: Chrome 14px, Ladybird 26.6562px</h2>
+<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it differ</span><br>seen on 6 sites (netflix.com, netflix.net, perplexity.ai, safety.google, teamviewer.com, walmart.com) &middot;
+reduced from 1,139,117 to 1,194 bytes in 447.6 s with
+168 two-engine renders &middot; <a href="repros/k2b245f1b4f/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+.flex { display: flex }
+.leading-loose { line-height: 2 }
+.text-box-trim-both { text-box-trim: trim-both }
+&lt;/style&gt;
+&lt;button class=&quot;leading-loose flex&quot;&gt;
+&lt;span class=&quot;text-box-trim-both&quot; data-spotdiff-target&gt;x&lt;/span&gt;
+&lt;/button&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k2b245f1b4f/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:16.0px;top:11.0px;width:13.3px;height:14.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 16, 11, 13.3438, 14</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k2b245f1b4f/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:17.0px;top:11.0px;width:13.3px;height:26.7px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 17, 11, 13.3281, 26.6562</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k2b245f1b4f/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:2.73%;top:48.45%;width:16.33%;height:3.33%"></div></div><div class="tag"><b>Chrome on perplexity.ai (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k2b245f1b4f/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:2.73%;top:46.79%;width:16.33%;height:6.67%"></div></div><div class="tag"><b>Ladybird on perplexity.ai</b></div></div></div></div>
+</section><section class="card" id="kc2ab4b07a5">
+<h2>&lt;div&gt; height: Chrome 12.7969px, Ladybird 16px</h2>
+<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it differ</span><br>seen on 6 sites (dreamhost.com, elpais.com, n-tv.de, rackspace.com, spotify.com, t-online.de) &middot;
+reduced from 941,200 to 1,155 bytes in 229.7 s with
+76 two-engine renders &middot; <a href="repros/kc2ab4b07a5/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+#brxe-lkpnjf .rs-stat &gt; :nth-child(2) { text-box: cap alphabetic }
+&lt;/style&gt;
+&lt;section id=&quot;brxe-lkpnjf&quot;&gt;
+&lt;div class=&quot;rs-stat&quot;&gt;
+&lt;div&gt;
+&lt;/div&gt;
+&lt;div data-spotdiff-target&gt;x&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/kc2ab4b07a5/chrome.png);background-size:518px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:3.2px;top:3.2px;width:511.4px;height:5.2px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 1264, 12.7969</div></div><div class="shot"><div class="crop" style="background-image:url(repros/kc2ab4b07a5/ladybird.png);background-size:518px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:3.2px;top:3.2px;width:511.4px;height:6.5px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 8, 1264, 16</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kc2ab4b07a5/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:80.73%;top:45.08%;width:14.95%;height:10.22%"></div></div><div class="tag"><b>Chrome on rackspace.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kc2ab4b07a5/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:80.73%;top:43.95%;width:14.95%;height:12.55%"></div></div><div class="tag"><b>Ladybird on rackspace.com</b></div></div></div></div>
+</section><section class="card" id="kfb7c069619">
+<h2>&lt;a&gt; width: Chrome 299.375px, Ladybird 205.906px</h2>
+<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it differ</span><br>seen on 6 sites (bilibili.com, foxnews.com, kleinanzeigen.de, patreon.com, techcrunch.com, yahoo.com) &middot;
+reduced from 915,474 to 1,568 bytes in 561.6 s with
+211 two-engine renders &middot; <a href="repros/kfb7c069619/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+.bili-video-card .bili-video-card__info--tit { line-break: anywhere }
+@media (min-width: 1140px) and (max-width: 1299.9px) {
+  .recommended-container_overseas .container { display: grid }
+}
+@media (min-width: 1140px) and (max-width: 1299.9px) and (min-width: 1140px) and (max-width: 1299.9px) {
+  .recommended-container_overseas .container { grid-template-columns: repeat(4, 1fr) }
+}
+&lt;/style&gt;
+&lt;div class=&quot;recommended-container_overseas&quot;&gt;
+&lt;div class=&quot;container&quot;&gt;
+&lt;div class=&quot;bili-video-card&quot;&gt;
+&lt;h3 class=&quot;bili-video-card__info--tit&quot;&gt;
+&lt;a data-spotdiff-target&gt;xxxx xx xxx xxxxx&lt;/a&gt;
+&lt;/h3&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/kfb7c069619/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:8.0px;top:26.7px;width:299.4px;height:38.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 26.7188, 299.375, 38</div></div><div class="shot"><div class="crop" style="background-image:url(repros/kfb7c069619/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:8.0px;top:26.7px;width:205.9px;height:38.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 26.7188, 205.906, 38</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kfb7c069619/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:73.83%;top:45.80%;width:18.75%;height:8.81%"></div></div><div class="tag"><b>Chrome on bilibili.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kfb7c069619/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:73.83%;top:45.60%;width:12.89%;height:8.81%"></div></div><div class="tag"><b>Ladybird on bilibili.com</b></div></div></div></div>
+</section><section class="card" id="k6bb34ba34e">
+<h2>&lt;div&gt; height: Chrome 22px, Ladybird 25px</h2>
+<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it differ</span><br>seen on 5 sites (hcaptcha.com, stackoverflow.com, temu.com, xhamster.com, xhamster46.desi) &middot;
+reduced from 891,010 to 1,135 bytes in 286 s with
+101 two-engine renders &middot; <a href="repros/k6bb34ba34e/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+._3ImgCvsv ._154hPNC8 { vertical-align: middle }
+&lt;/style&gt;
+&lt;div class=&quot;_3ImgCvsv&quot; data-spotdiff-target&gt;
+&lt;span class=&quot;_154hPNC8&quot; style=&quot;font-size:22px&quot;&gt;x&lt;/span&gt;
+&lt;/div&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k6bb34ba34e/chrome.png);background-size:518px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:3.2px;top:3.2px;width:511.4px;height:8.9px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 1264, 22</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k6bb34ba34e/ladybird.png);background-size:518px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:3.2px;top:3.2px;width:511.4px;height:10.1px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 8, 1264, 25</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k6bb34ba34e/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:26.56%;top:42.86%;width:46.88%;height:14.29%"></div></div><div class="tag"><b>Chrome on temu.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k6bb34ba34e/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:26.56%;top:42.38%;width:46.88%;height:15.24%"></div></div><div class="tag"><b>Ladybird on temu.com</b></div></div></div></div>
+</section><section class="card" id="k79b7e5a449">
+<h2>&lt;span&gt; y: Chrome 26px, Ladybird 16px</h2>
+<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it differ</span><br>seen on 5 sites (baidu.com, tnaflix.com, tp-link.com, xhamster.com, xhamster46.desi) &middot;
+reduced from 760,858 to 1,217 bytes in 172.9 s with
+89 two-engine renders &middot; <a href="repros/k79b7e5a449/repro.html">repro.html</a> &middot; same difference, other repros: <a href="repros/kce1d3375a5/repro.html">kce1d3375a5</a></div>
+<div class="grid"><pre>&lt;style&gt;
+.s-hotsearch-wrapper .s-hotsearch-content .title-content { line-height: 36px }
+&lt;/style&gt;
+&lt;div class=&quot;s-hotsearch-wrapper&quot;&gt;
+&lt;ul class=&quot;s-hotsearch-content&quot;&gt;
+&lt;a class=&quot;title-content&quot;&gt;
+&lt;span style=&quot;display:&quot; data-spotdiff-target&gt;5&lt;/span&gt;
+&lt;/a&gt;
+&lt;/ul&gt;
+&lt;/div&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k79b7e5a449/chrome.png);background-size:533px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:20.0px;top:10.8px;width:6.7px;height:6.7px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 48, 26, 16, 16</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k79b7e5a449/ladybird.png);background-size:533px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:20.0px;top:6.7px;width:510.0px;height:15.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 48, 16, 1224, 36</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k79b7e5a449/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:50.70%;top:47.86%;width:1.72%;height:4.29%"></div></div><div class="tag"><b>Chrome on baidu.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k79b7e5a449/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:50.70%;top:47.86%;width:1.72%;height:4.29%"></div></div><div class="tag"><b>Ladybird on baidu.com</b></div></div></div></div>
+</section><section class="card" id="k4c62da0d8a">
+<h2>&lt;h2&gt; height: Chrome 58.2031px, Ladybird 55.2031px</h2>
+<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it differ</span><br>seen on 4 sites (cbsnews.com, cisco.com, gravatar.com, outbrain.com) &middot;
+reduced from 193,177 to 1,226 bytes in 315.6 s with
+101 two-engine renders &middot; <a href="repros/k4c62da0d8a/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+h2 { line-height: 120% }
+@media (min-width: 1280px) {
+  h2 { font-size: 46px }
+}
+.featured-section__blockquote h2 span { font-size: 120% }
+&lt;/style&gt;
+&lt;blockquote class=&quot;featured-section__blockquote&quot;&gt;
+&lt;h2 data-spotdiff-target&gt;
+&lt;span&gt;x&lt;/span&gt;
+&lt;/h2&gt;
+&lt;/blockquote&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k4c62da0d8a/chrome.png);background-size:550px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:20.6px;top:16.4px;width:508.5px;height:25.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 48, 38.1719, 1184, 58.2031</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k4c62da0d8a/ladybird.png);background-size:550px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:20.6px;top:16.4px;width:508.5px;height:23.7px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 48, 38.1719, 1184, 55.2031</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k4c62da0d8a/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:3.12%;top:29.95%;width:37.97%;height:40.15%"></div></div><div class="tag"><b>Chrome on outbrain.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k4c62da0d8a/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:3.12%;top:30.48%;width:37.97%;height:39.43%"></div></div><div class="tag"><b>Ladybird on outbrain.com</b></div></div></div></div>
+</section><section class="card" id="ka05dcbde35">
+<h2>&lt;div&gt; x: Chrome 8px, Ladybird 640px</h2>
+<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it differ</span><br>seen on 4 sites (duckduckgo.com, pinimg.com, pinterest.com, roku.com) &middot;
+reduced from 1,605,226 to 1,179 bytes in 344.5 s with
+154 two-engine renders &middot; <a href="repros/ka05dcbde35/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+.channel-store-category .channel-container { display: flex; -webkit-box-pack: center }
+&lt;/style&gt;
+&lt;div class=&quot;channel-store-category&quot;&gt;
+&lt;div class=&quot;channel-container&quot;&gt;
 &lt;div data-spotdiff-target&gt;
-&lt;h2 class=&quot;_0_14_1_text__base___1jep0&quot;&gt;x&lt;/h2&gt;
-&lt;/div&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k040a724e0c/chrome.png);background-size:518px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:3.2px;top:3.2px;width:511.4px;height:9.3px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 1264, 23</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k040a724e0c/ladybird.png);background-size:518px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:3.2px;top:3.2px;width:511.4px;height:8.1px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 8, 1264, 20</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k040a724e0c/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:21.09%;top:14.52%;width:15.62%;height:71.19%"></div></div><div class="tag"><b>Chrome on nic.ru (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k040a724e0c/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:21.09%;top:15.12%;width:15.62%;height:69.76%"></div></div><div class="tag"><b>Ladybird on nic.ru</b></div></div></div></div>
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/ka05dcbde35/chrome.png);background-size:953px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:6.0px;top:6.0px;width:2.0px;height:2.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 0, 0</div></div><div class="shot"><div class="crop" style="background-image:url(repros/ka05dcbde35/ladybird.png);background-size:953px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:476.6px;top:6.0px;width:2.0px;height:2.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 640, 8, 0, 0</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/ka05dcbde35/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:10.94%;top:32.16%;width:15.62%;height:35.71%"></div></div><div class="tag"><b>Chrome on roku.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/ka05dcbde35/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:42.19%;top:32.14%;width:15.62%;height:35.71%"></div></div><div class="tag"><b>Ladybird on roku.com</b></div></div></div></div>
+</section><section class="card" id="k275c0a5339">
+<h2>&lt;div&gt; x: Chrome 8px, Ladybird 40px</h2>
+<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it differ</span><br>seen on 3 sites (cookielaw.org, flickr.com, unesco.org) &middot;
+reduced from 1,877,783 to 1,267 bytes in 164.6 s with
+81 two-engine renders &middot; <a href="repros/k275c0a5339/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+.cmp-teaser .cmp-teaser__content-container .cmp-teaser__content { display: flex; flex-direction: column; align-items: baseline }
+&lt;/style&gt;
+&lt;div class=&quot;cmp-teaser&quot;&gt;
+&lt;div class=&quot;cmp-teaser__content-container&quot;&gt;
+&lt;div class=&quot;cmp-teaser__content&quot;&gt;
+&lt;div data-spotdiff-target&gt;
+&lt;/div&gt;
+&lt;p&gt;
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k275c0a5339/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:8.0px;top:8.0px;width:2.0px;height:2.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 0, 0</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k275c0a5339/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:40.0px;top:8.0px;width:2.0px;height:2.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 40, 8, 0, 0</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k275c0a5339/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:51.27%;top:44.32%;width:26.25%;height:11.43%"></div></div><div class="tag"><b>Chrome on cookielaw.org (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k275c0a5339/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:53.10%;top:44.29%;width:26.25%;height:11.43%"></div></div><div class="tag"><b>Ladybird on cookielaw.org</b></div></div></div></div>
+</section><section class="card" id="k30f2aaade1">
+<h2>&lt;a&gt; width: Chrome 416px, Ladybird 432px</h2>
+<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it differ</span><br>seen on 3 sites (cloudflare.com, pages.dev, workers.dev) &middot;
+reduced from 1,531,147 to 1,170 bytes in 332.9 s with
+138 two-engine renders &middot; <a href="repros/k30f2aaade1/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+:root, :host { --spacing: .25rem }
+@layer utilities {
+  .px-6 { padding-inline: calc(var(--spacing) * 6) }
+}
+&lt;/style&gt;
+&lt;a class=&quot;px-6&quot; data-spotdiff-target&gt;
+&lt;span&gt; Start building for free &lt;/span&gt;
+&lt;/a&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k30f2aaade1/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:8.0px;top:8.0px;width:416.0px;height:16.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 416, 16</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k30f2aaade1/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:8.0px;top:8.0px;width:432.0px;height:16.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 8, 432, 16</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k30f2aaade1/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:25.94%;top:44.19%;width:32.66%;height:11.90%"></div></div><div class="tag"><b>Chrome on pages.dev (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k30f2aaade1/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:24.69%;top:44.19%;width:33.91%;height:11.90%"></div></div><div class="tag"><b>Ladybird on pages.dev</b></div></div></div></div>
+</section><section class="card" id="k5a5f862afc">
+<h2>&lt;b&gt; y: Chrome 8px, Ladybird 11px</h2>
+<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it differ</span><br>seen on 3 sites (t.me, telegram.me, telegram.org) &middot;
+reduced from 218,361 to 1,135 bytes in 145.5 s with
+54 two-engine renders &middot; <a href="repros/k5a5f862afc/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+@media screen {
+  .icon-android, .icon-ios { display: inline-block; vertical-align: text-top }
+}
+&lt;/style&gt;
+&lt;i class=&quot;icon-android&quot;&gt;
+&lt;/i&gt;
+&lt;b data-spotdiff-target&gt;x&lt;/b&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k5a5f862afc/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:8.0px;top:8.0px;width:16.0px;height:16.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 16, 16</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k5a5f862afc/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:8.0px;top:11.0px;width:16.0px;height:16.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 11, 16, 16</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k5a5f862afc/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:28.63%;top:48.38%;width:8.20%;height:3.57%"></div></div><div class="tag"><b>Chrome on t.me (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k5a5f862afc/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:28.63%;top:48.21%;width:8.20%;height:3.57%"></div></div><div class="tag"><b>Ladybird on t.me</b></div></div></div></div>
+</section><section class="card" id="k69f09eb3d2">
+<h2>&lt;span&gt; width: Chrome 0px, Ladybird 1264px</h2>
+<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it differ</span><br>seen on 3 sites (aliyun.com, kwai.com, kwai.net) &middot;
+reduced from 344,786 to 1,141 bytes in 150.8 s with
+61 two-engine renders &middot; <a href="repros/k69f09eb3d2/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+.new-warp[data-v-ee170d84] { display: -webkit-box; -webkit-box-orient: vertical }
+&lt;/style&gt;
+&lt;div data-v-ee170d84 class=&quot;new-warp&quot;&gt;
+&lt;span data-spotdiff-target&gt;
+&lt;/span&gt;
+&lt;/div&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k69f09eb3d2/chrome.png);background-size:518px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:3.2px;top:3.2px;width:2.0px;height:2.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 0, 0</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k69f09eb3d2/ladybird.png);background-size:518px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:3.2px;top:3.2px;width:511.4px;height:2.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 8, 1264, 0</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k69f09eb3d2/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:41.40%;top:24.13%;width:2.50%;height:2.62%"></div></div><div class="tag"><b>Chrome on kwai.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k69f09eb3d2/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:41.41%;top:24.13%;width:28.07%;height:3.02%"></div></div><div class="tag"><b>Ladybird on kwai.com</b></div></div></div></div>
+</section><section class="card" id="k9f9f92f0a0">
+<h2>&lt;h2&gt; height: Chrome 19.2031px, Ladybird 24px</h2>
+<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it differ</span><br>seen on 3 sites (android.com, moloco.com, vimeo.com) &middot;
+reduced from 620,406 to 1,337 bytes in 178.4 s with
+52 two-engine renders &middot; <a href="repros/k9f9f92f0a0/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+:is(.text-title-h0, .text-title-h1, .text-title-h1-underline, .text-title-h2, .text-title-h3, .text-title-h4, .text-title-h5, .text-title-h6, .text-title-md, .text-body, .eyebrow), .button, .locale-item, .filter-list, [text-trim], [text-trim] :is(h1, h2, h3, h4, h5, h6, p) { text-box: cap alphabetic }
+&lt;/style&gt;
+&lt;h2 class=&quot;text-title-h1&quot; data-spotdiff-target&gt;x&lt;/h2&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k9f9f92f0a0/chrome.png);background-size:518px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:3.2px;top:8.1px;width:511.4px;height:7.8px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 19.9062, 1264, 19.2031</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k9f9f92f0a0/ladybird.png);background-size:518px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:3.2px;top:8.1px;width:511.4px;height:9.7px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 19.9062, 1264, 24</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k9f9f92f0a0/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:17.39%;top:36.35%;width:65.21%;height:27.65%"></div></div><div class="tag"><b>Chrome on moloco.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k9f9f92f0a0/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:17.39%;top:34.95%;width:65.21%;height:30.42%"></div></div><div class="tag"><b>Ladybird on moloco.com</b></div></div></div></div>
+</section><section class="card" id="k1071f020d8">
+<h2>&lt;body&gt; height: Chrome 770.562px, Ladybird 784px</h2>
+<div class="meta"><span class="pill">engines disagree among themselves</span><span class="pill">quirks mode (the site has no doctype)</span><span class="pill">on the site, pixels around it differ</span><br>seen on 68 sites (accuweather.com, adform.net, adobe.com, agkn.com, aliyuncs.com, arubanetworks.com +62) &middot;
+reduced from 4,452 to 998 bytes in 48.3 s with
+16 two-engine renders &middot; <a href="repros/k1071f020d8/repro.html">repro.html</a> &middot; same difference, other repros: <a href="repros/k79e50e3727/repro.html">k79e50e3727</a></div>
+<div class="grid"><pre>&lt;h1&gt;x&lt;/h1&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k1071f020d8/chrome.png);background-size:518px auto;background-position:-0.0px -64.6px"><div class="box c" style="left:3.2px;top:-61.3px;width:511.4px;height:311.8px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 1264, 770.562</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k1071f020d8/ladybird.png);background-size:518px auto;background-position:-0.0px -64.6px"><div class="box l" style="left:3.2px;top:-55.9px;width:511.4px;height:317.2px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 21.4375, 1264, 784</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k1071f020d8/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:0.62%;top:-41.67%;width:98.75%;height:183.47%"></div></div><div class="tag"><b>Chrome on skyhigh.cloud (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k1071f020d8/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:0.62%;top:-43.23%;width:98.75%;height:186.67%"></div></div><div class="tag"><b>Ladybird on skyhigh.cloud</b></div></div></div></div>
 </section><section class="card" id="k0d3e79b6a7">
 <h2>&lt;div&gt; height: Chrome 170.5px, Ladybird 168px</h2>
-<div class="meta"><span class="pill">not voted</span><span class="pill">changes pixels on the page</span><br>seen on 4 sites (lencr.org, t.me, telegram.org, windows.com) &middot;
-reduced from 200,959 to 941 bytes in 425.3 s with
-208 two-engine renders &middot; <a href="repros/k0d3e79b6a7/repro.html">repro.html</a></div>
+<div class="meta"><span class="pill">Chrome is the odd one out (Ladybird, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it differ</span><br>seen on 20 sites (adriver.ru, atlassian.net, bfmtv.com, hbr.org, lencr.org, myspace.com +14) &middot;
+reduced from 200,959 to 1,281 bytes in 810.9 s with
+202 two-engine renders &middot; <a href="repros/k0d3e79b6a7/repro.html">repro.html</a></div>
 <div class="grid"><pre>&lt;style&gt;
 @layer base {
   html, :host { line-height: 1.5 }
@@ -212,109 +363,785 @@ reduced from 200,959 to 941 bytes in 425.3 s with
 &lt;code&gt;x&lt;/code&gt;
 &lt;/p&gt;
 &lt;/div&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k0d3e79b6a7/chrome.png);background-size:518px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:3.2px;top:3.2px;width:511.4px;height:69.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 1264, 170.5</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k0d3e79b6a7/ladybird.png);background-size:518px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:3.2px;top:3.2px;width:511.4px;height:68.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 8, 1264, 168</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k0d3e79b6a7/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:13.28%;top:-30.71%;width:73.44%;height:399.29%"></div></div><div class="tag"><b>Chrome on lencr.org (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k0d3e79b6a7/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:13.28%;top:-30.71%;width:73.44%;height:398.10%"></div></div><div class="tag"><b>Ladybird on lencr.org</b></div></div></div></div>
+</section><section class="card" id="ka854408aa9">
+<h2>&lt;a&gt; y: Chrome 76.4062px, Ladybird 74px</h2>
+<div class="meta"><span class="pill">engines disagree among themselves</span><span class="pill">on the site, pixels around it differ</span><br>seen on 15 sites (apache.org, casalemedia.com, doi.org, duckdns.org, f5.com, facebook.com +9) &middot;
+reduced from 1,611,588 to 1,056 bytes in 134.9 s with
+39 two-engine renders &middot; <a href="repros/ka854408aa9/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+img, svg { vertical-align: middle }
+&lt;/style&gt;
+&lt;a data-spotdiff-target&gt;
+&lt;svg&gt;
+&lt;/svg&gt;
+&lt;/a&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/ka854408aa9/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:8.0px;top:76.4px;width:300.0px;height:16.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 76.4062, 300, 16</div></div><div class="shot"><div class="crop" style="background-image:url(repros/ka854408aa9/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:8.0px;top:74.0px;width:300.0px;height:16.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 74, 300, 16</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/ka854408aa9/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:3.12%;top:82.30%;width:9.84%;height:3.81%"></div></div><div class="tag"><b>Chrome on casalemedia.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/ka854408aa9/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:3.12%;top:81.67%;width:9.84%;height:3.81%"></div></div><div class="tag"><b>Ladybird on casalemedia.com</b></div></div></div></div>
+</section><section class="card" id="k63314055b7">
+<h2>&lt;img&gt; width: Chrome 48px, Ladybird 37px</h2>
+<div class="meta"><span class="pill">engines disagree among themselves</span><span class="pill">on the site, pixels around it differ</span><br>seen on 13 sites (alibaba.com, appsflyer.com, creativecommons.org, dotomi.com, hcaptcha.com, kick.com +7) &middot;
+reduced from 54,194 to 1,263 bytes in 178.2 s with
+115 two-engine renders &middot; <a href="repros/k63314055b7/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+.project-row { display: flex }
+.project-wrapper { width: 230px; display: flex }
+&lt;/style&gt;
+&lt;div class=&quot;project-row&quot;&gt;
+&lt;a class=&quot;project-wrapper&quot;&gt;
+&lt;img src=&quot;data:image/svg+xml;base64,…&quot; data-spotdiff-target&gt;xxxxx xxxxxxx xxxxxxx&lt;/a&gt;
+&lt;/div&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k63314055b7/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:8.0px;top:8.0px;width:48.0px;height:48.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 48, 48</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k63314055b7/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:8.0px;top:8.0px;width:37.0px;height:48.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 8, 37, 48</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k63314055b7/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:30.20%;top:44.29%;width:3.75%;height:11.43%"></div></div><div class="tag"><b>Chrome on wikimedia.org (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k63314055b7/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:30.20%;top:44.29%;width:2.89%;height:11.43%"></div></div><div class="tag"><b>Ladybird on wikimedia.org</b></div></div></div></div>
+</section><section class="card" id="k45e3e4a14f">
+<h2>&lt;p&gt; width: Chrome 480px, Ladybird 449.984px</h2>
+<div class="meta"><span class="pill">Chrome is the odd one out (Ladybird, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it differ</span><br>seen on 12 sites (brave.com, debian.org, disneyplus.com, dns.google, dyndns.org, fastly.net +6) &middot;
+reduced from 374,456 to 1,636 bytes in 955.3 s with
+197 two-engine renders &middot; <a href="repros/k45e3e4a14f/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+@media (min-width: 1024px) {
+  ._adhc h2 { font-size: 60px }
+}
+@media (min-width: 1024px) {
+  ._9t33._9bik { width: 41.666% }
+}
+._9vd6 { display: flex; flex-wrap: wrap }
+._9v12 { flex-direction: column }
+._9taw { align-items: flex-start }
+._afhu { max-width: 1080px }
+&lt;/style&gt;
+&lt;div&gt;
+&lt;div&gt;
+&lt;div&gt;
+&lt;div class=&quot;_adhc&quot;&gt;
+&lt;div class=&quot;_adhc&quot;&gt;
+&lt;div&gt;
+&lt;section&gt;
+&lt;div class=&quot;_afhu&quot;&gt;
+&lt;div class=&quot;_9tar _a8ow&quot;&gt;
+&lt;div class=&quot;_9vd6 _9t33 _9bik _9v12 _9taw _9tay _9u6w&quot;&gt;
+&lt;div&gt;
+&lt;div&gt;
+&lt;h2&gt;Get WhatsApp for Mac&lt;/h2&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;span&gt;
+&lt;div&gt;
+&lt;p data-spotdiff-target&gt;Chat and call on a larger screen with the desktop app.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/span&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k45e3e4a14f/chrome.png);background-size:1195px auto;background-position:-0.0px -198.3px"><div class="box c" style="left:7.5px;top:85.1px;width:448.0px;height:29.9px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 303.594, 480, 32</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k45e3e4a14f/ladybird.png);background-size:1195px auto;background-position:-0.0px -198.3px"><div class="box l" style="left:7.5px;top:85.1px;width:420.0px;height:29.9px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 303.594, 449.984, 32</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k45e3e4a14f/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:57.03%;top:41.09%;width:37.50%;height:17.86%"></div></div><div class="tag"><b>Chrome on whatsapp.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k45e3e4a14f/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:57.03%;top:41.11%;width:35.15%;height:17.86%"></div></div><div class="tag"><b>Ladybird on whatsapp.com</b></div></div></div></div>
+</section><section class="card" id="k8222c8103e">
+<h2>&lt;li&gt; height: Chrome 0px, Ladybird 16px</h2>
+<div class="meta"><span class="pill">engines disagree among themselves</span><span class="pill">on the site, pixels around it differ</span><br>seen on 8 sites (amazon.ca, amazon.co.uk, amazon.com.br, amazon.de, amazon.es, amazon.fr +2) &middot;
+reduced from 493,690 to 1,036 bytes in 182.2 s with
+30 two-engine renders &middot; <a href="repros/k8222c8103e/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;li data-spotdiff-target&gt;
+&lt;span&gt;
+&lt;div&gt;
+&lt;/div&gt;
+&lt;/span&gt;
+&lt;/li&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k8222c8103e/chrome.png);background-size:518px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:3.2px;top:3.2px;width:511.4px;height:2.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 1264, 0</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k8222c8103e/ladybird.png);background-size:518px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:3.2px;top:3.2px;width:511.4px;height:6.5px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 8, 1264, 16</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k8222c8103e/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:3.75%;top:48.48%;width:95.62%;height:3.10%"></div></div><div class="tag"><b>Chrome on amazon.com.br (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k8222c8103e/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:3.75%;top:48.10%;width:95.62%;height:3.81%"></div></div><div class="tag"><b>Ladybird on amazon.com.br</b></div></div></div></div>
+</section><section class="card" id="kf04b944d34">
+<h2>&lt;li&gt; height: Chrome 92px, Ladybird 16px</h2>
+<div class="meta"><span class="pill">Chrome is the odd one out (Ladybird, Firefox and WebKit agree)</span><span class="pill">quirks mode (the site has no doctype)</span><span class="pill">on the site, pixels around it differ</span><br>seen on 8 sites (dynatrace.com, github.com, nic.ru, outbrain.com, rakuten.co.jp, stanford.edu +2) &middot;
+reduced from 1,149,888 to 1,031 bytes in 207.2 s with
+75 two-engine renders &middot; <a href="repros/kf04b944d34/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;li data-spotdiff-target&gt;
+&lt;img alt=&quot;Reddit logo&quot; width=&quot;89&quot;&gt;
+&lt;/li&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/kf04b944d34/chrome.png);background-size:518px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:3.2px;top:3.2px;width:511.4px;height:37.2px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 1264, 92</div></div><div class="shot"><div class="crop" style="background-image:url(repros/kf04b944d34/ladybird.png);background-size:518px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:3.2px;top:3.2px;width:511.4px;height:6.5px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 8, 1264, 16</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kf04b944d34/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:66.95%;top:45.88%;width:6.92%;height:8.33%"></div></div><div class="tag"><b>Chrome on statuspage.io (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kf04b944d34/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:31.64%;top:46.43%;width:6.92%;height:7.62%"></div></div><div class="tag"><b>Ladybird on statuspage.io</b></div></div></div></div>
+</section><section class="card" id="k267dde7579">
+<h2>&lt;use&gt; height: Chrome 0px, Ladybird 150px</h2>
+<div class="meta"><span class="pill">engines disagree among themselves</span><span class="pill">on the site, pixels around it differ</span><br>seen on 7 sites (binance.com, bitrix24.ru, blogger.com, blogspot.com, independent.co.uk, npr.org +1) &middot;
+reduced from 108,348 to 1,104 bytes in 170.9 s with
+73 two-engine renders &middot; <a href="repros/k267dde7579/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;svg&gt;
+&lt;symbol id=&quot;icon-arrow-down&quot;&gt;
+&lt;/symbol&gt;
+&lt;/svg&gt;
+&lt;svg&gt;
+&lt;use xlink:href=&quot;#icon-arrow-down&quot; data-spotdiff-target&gt;
+&lt;/use&gt;
+&lt;/svg&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k267dde7579/chrome.png);background-size:1280px auto;background-position:-248.0px -0.0px"><div class="box c" style="left:60.0px;top:8.0px;width:2.0px;height:2.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 308, 8, 0, 0</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k267dde7579/ladybird.png);background-size:1280px auto;background-position:-248.0px -0.0px"><div class="box l" style="left:60.0px;top:8.0px;width:300.0px;height:150.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 308, 8, 300, 150</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k267dde7579/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:91.72%;top:48.63%;width:1.56%;height:2.80%"></div></div><div class="tag"><b>Chrome on blogger.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k267dde7579/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:91.72%;top:47.68%;width:1.56%;height:4.76%"></div></div><div class="tag"><b>Ladybird on blogger.com</b></div></div></div></div>
+</section><section class="card" id="k029704a151">
+<h2>&lt;picture&gt; y: Chrome 495.906px, Ladybird 493.5px</h2>
+<div class="meta"><span class="pill">engines disagree among themselves</span><span class="pill">on the site, pixels around it differ</span><br>seen on 6 sites (afternic.com, doubleclick.net, google-analytics.com, nature.com, safety.google, springer.com) &middot;
+reduced from 441,420 to 1,220 bytes in 116.5 s with
+46 two-engine renders &middot; <a href="repros/k029704a151/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+img { vertical-align: middle }
+&lt;/style&gt;
+&lt;picture data-spotdiff-target&gt;
+&lt;img src=&quot;data:image/jpeg;base64,…&quot;&gt;
+&lt;/picture&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k029704a151/chrome.png);background-size:512px auto;background-position:-0.0px -101.1px"><div class="box c" style="left:3.2px;top:97.3px;width:512.0px;height:6.4px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 495.906, 1280, 16</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k029704a151/ladybird.png);background-size:512px auto;background-position:-0.0px -101.1px"><div class="box l" style="left:3.2px;top:96.3px;width:512.0px;height:6.4px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 493.5, 1280, 16</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k029704a151/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:51.00%;top:47.86%;width:46.47%;height:4.29%"></div></div><div class="tag"><b>Chrome on google-analytics.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k029704a151/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:51.00%;top:47.95%;width:46.47%;height:4.29%"></div></div><div class="tag"><b>Ladybird on google-analytics.com</b></div></div></div></div>
+</section><section class="card" id="k0db453669a">
+<h2>&lt;a&gt; width: Chrome 112px, Ladybird 176px</h2>
+<div class="meta"><span class="pill">Chrome is the odd one out (Ladybird, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it differ</span><br>seen on 6 sites (360.cn, b-cdn.net, cdc.gov, crashlytics.com, dreamhost.com, themoviedb.org) &middot;
+reduced from 1,735,782 to 1,941 bytes in 635.4 s with
+463 two-engine renders &middot; <a href="repros/k0db453669a/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+@media screen and (min-width: 1000px) {
+  .products-footer-wrapper { padding: 80px }
+}
+.products-footer-wrapper__right-container { display: flex }
+.products-footer-wrapper__linkbox-list { display: grid; grid-auto-flow: column; grid-template-rows: repeat(6, 1fr); grid-auto-columns: 1fr; padding: 0px }
+@media screen and (min-width: 1000px) {
+  .products-footer-wrapper__linkbox-list { column-gap: 32px }
+}
+.products-footer-wrapper__linkbox a { margin: 6px 10px 6px 0px }
+&lt;/style&gt;
+&lt;div class=&quot;products-footer-wrapper&quot;&gt;
+&lt;div class=&quot;products-footer-wrapper__right-container&quot;&gt;
+&lt;div class=&quot;products-footer-wrapper__linkbox&quot;&gt;
+&lt;ul class=&quot;products-footer-wrapper__linkbox-list&quot;&gt;
+&lt;li&gt;
+&lt;a data-spotdiff-target&gt;
+           App Hosting
+          &lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;ul class=&quot;products-footer-wrapper__linkbox-list&quot;&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+           Performance Monitoring
+          &lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k0db453669a/chrome.png);background-size:1280px auto;background-position:-28.0px -20.0px"><div class="box c" style="left:60.0px;top:84.0px;width:112.0px;height:32.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 88, 104, 112, 32</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k0db453669a/ladybird.png);background-size:1280px auto;background-position:-28.0px -20.0px"><div class="box l" style="left:60.0px;top:84.0px;width:176.0px;height:16.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 88, 104, 176, 16</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k0db453669a/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:34.38%;top:45.29%;width:8.75%;height:9.52%"></div></div><div class="tag"><b>Chrome on crashlytics.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k0db453669a/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:34.38%;top:48.17%;width:13.75%;height:3.81%"></div></div><div class="tag"><b>Ladybird on crashlytics.com</b></div></div></div></div>
 </section><section class="card" id="k8ac47bc6e9">
 <h2>&lt;div&gt; height: Chrome 80px, Ladybird 83.1875px</h2>
-<div class="meta"><span class="pill">Chrome is the odd one out (Ladybird, Firefox and WebKit agree)</span><span class="pill">changes pixels on the page</span><br>seen on 2 sites (cloudflare.com, fastly.net) &middot;
-reduced from 527,725 to 1,389 bytes in 799.5 s with
-547 two-engine renders &middot; <a href="repros/k8ac47bc6e9/repro.html">repro.html</a></div>
+<div class="meta"><span class="pill">Chrome is the odd one out (Ladybird, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it differ</span><br>seen on 5 sites (cloudflare.com, deepl.com, fastly.net, globo.com, t-online.de) &middot;
+reduced from 527,725 to 3,327 bytes in 662.7 s with
+318 two-engine renders &middot; <a href="repros/k8ac47bc6e9/repro.html">repro.html</a></div>
 <div class="grid"><pre>&lt;style&gt;
 @layer base {
   ._button_1kkyc_5 { padding: var(--LAYOUT--size--2xs) var(--LAYOUT--size--xs); display: inline-flex; @media (width &gt;= 768px) {
   line-height: var(--TYPOGRAPHY--line-height--sm);
 }; &amp; ._label_1kkyc_63 { text-box-trim: trim-end; } }
 }
-:root { --LAYOUT--size--2xs: .75rem; --LAYOUT--size--xs: 1rem }
+:root { --LAYOUT--size--2xs: .75rem; --LAYOUT--size--xs: 1rem; --LAYOUT--size--xl: 4rem; --LAYOUT--size--2xl: 5rem }
 :root { --TYPOGRAPHY--line-height--sm: 110% }
+._header-container_mffkn_3 { @media (width &gt;= 1024px) {
+  padding-inline-start: var(--LAYOUT--size--2xl); padding-inline-end: var(--LAYOUT--size--xl);
+} }
 ._image-content-split_11adk_11 { display: grid; @media (width &gt;= 768px) {
   grid-template-columns: repeat(2, 1fr);
 } }
 &lt;/style&gt;
+&lt;div class=&quot;_container_1xd3m_1&quot;&gt;
+&lt;main&gt;
+&lt;section data-section-theme=&quot;dark&quot; class=&quot;_container_1e6qm_4 _container-box_1e6qm_8&quot;&gt;
+&lt;div class=&quot;_inner_1e6qm_12 _inner-box_1e6qm_17 _grid_1e6qm_21 _container_11adk_1&quot;&gt;
+&lt;div class=&quot;_header-container_11adk_5&quot;&gt;
+&lt;tabbed-content class=&quot;_container_lita2_4&quot; data-auto-advance=&quot;true&quot; data-paused=&quot;true&quot;&gt;
+&lt;div class=&quot;_panel-wrapper_lita2_133&quot;&gt;
+&lt;div data-tab-id=&quot;revamp-0&quot; id=&quot;panel-revamp-0&quot; class=&quot;_panel_lita2_133&quot; role=&quot;tabpanel&quot; aria-labelledby=&quot;tab-revamp-0&quot; data-active=&quot;true&quot;&gt;
 &lt;div class=&quot;_image-content-split_11adk_11&quot;&gt;
-&lt;div&gt;
-&lt;a class=&quot;_button_1kkyc_5&quot;&gt;
-&lt;span class=&quot;_label_1kkyc_63&quot;&gt;xxxxxx&lt;/span&gt;
+&lt;div class=&quot;_header-container_mffkn_3&quot; data-image-position=&quot;left&quot;&gt;
+&lt;div class=&quot;_button-container_mffkn_42&quot;&gt;
+&lt;div class=&quot;_buttons_mffkn_52&quot;&gt;
+&lt;a data-variant=&quot;transparent&quot; data-size=&quot;normal&quot; href=&quot;data:,&quot; url=&quot;/products/storage&quot; class=&quot;_button_1kkyc_5 _button-class_mffkn_61&quot;&gt;
+&lt;span class=&quot;_label_1kkyc_63&quot;&gt;Object Storage&lt;/span&gt;
+&lt;svg width=&quot;1em&quot; height=&quot;1em&quot; viewbox=&quot;0 0 24 24&quot; data-icon=&quot;arrow-right&quot;&gt;
+&lt;/svg&gt;
 &lt;/a&gt;
-&lt;a class=&quot;_button_1kkyc_5&quot;&gt;
-&lt;span class=&quot;_label_1kkyc_63&quot;&gt;xxxx xxxxxxxx&lt;/span&gt;
-&lt;svg height=&quot;1em&quot;&gt;
+&lt;a data-variant=&quot;transparent&quot; data-size=&quot;normal&quot; href=&quot;data:,&quot; url=&quot;/products/live-streaming&quot; class=&quot;_button_1kkyc_5 _button-class_mffkn_61&quot;&gt;
+&lt;span class=&quot;_label_1kkyc_63&quot;&gt;Live Streaming&lt;/span&gt;
+&lt;svg width=&quot;1em&quot; height=&quot;1em&quot; viewbox=&quot;0 0 24 24&quot; data-icon=&quot;arrow-right&quot;&gt;
 &lt;/svg&gt;
 &lt;/a&gt;
 &lt;/div&gt;
-&lt;div data-spotdiff-target&gt;
 &lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;_embedded-image-container_mffkn_146&quot; data-image-position=&quot;left&quot; data-show-bg=&quot;false&quot; data-spotdiff-target&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/tabbed-content&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;/main&gt;
 &lt;/div&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k8ac47bc6e9/chrome.png);background-size:953px auto;background-position:-431.9px -0.0px"><div class="box c" style="left:44.7px;top:6.0px;width:470.6px;height:59.6px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 640, 8, 632, 80</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k8ac47bc6e9/ladybird.png);background-size:953px auto;background-position:-431.9px -0.0px"><div class="box l" style="left:44.7px;top:6.0px;width:470.6px;height:61.9px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 640, 8, 632, 83.1875</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k8ac47bc6e9/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:3.83%;top:-18.95%;width:46.17%;height:230.49%"></div></div><div class="tag"><b>Chrome on fastly.net (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k8ac47bc6e9/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:3.83%;top:-6.70%;width:46.17%;height:231.63%"></div></div><div class="tag"><b>Ladybird on fastly.net</b></div></div></div></div>
-</section><section class="card" id="kba0e416e3d">
-<h2>&lt;div&gt; y: Chrome 72px, Ladybird 8px</h2>
-<div class="meta"><span class="pill">engines disagree among themselves</span><span class="pill">changes pixels on the page</span><br>seen on 2 sites (azure.com, live.com) &middot;
-reduced from 2,343,346 to 1,034 bytes in 141.1 s with
-135 two-engine renders &middot; <a href="repros/kba0e416e3d/repro.html">repro.html</a></div>
+</section><section class="card" id="k8f828aee8f">
+<h2>&lt;svg&gt; y: Chrome 35.6406px, Ladybird 38.6406px</h2>
+<div class="meta"><span class="pill">engines disagree among themselves</span><span class="pill">on the site, pixels around it differ</span><br>seen on 5 sites (casalemedia.com, ngenix.net, tinyurl.com, xhamster.com, xhamster46.desi) &middot;
+reduced from 869,013 to 1,182 bytes in 318.4 s with
+98 two-engine renders &middot; <a href="repros/k8f828aee8f/repro.html">repro.html</a></div>
 <div class="grid"><pre>&lt;style&gt;
-.ocr-img { display: var(--image-display) }
+body { line-height: 1.5 }
+svg { vertical-align: middle }
+input, button, select, optgroup, textarea { line-height: inherit }
 &lt;/style&gt;
-&lt;div class=&quot;ocr-img&quot; data-spotdiff-target&gt;
-&lt;/div&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/kba0e416e3d/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:120.0px;top:72.0px;width:2.0px;height:16.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 120, 72, 0, 16</div></div><div class="shot"><div class="crop" style="background-image:url(repros/kba0e416e3d/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:8.0px;top:8.0px;width:2.0px;height:16.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 8, 0, 16</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kba0e416e3d/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:0.00%;top:48.19%;width:100.00%;height:3.81%"></div></div><div class="tag"><b>Chrome on azure.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kba0e416e3d/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:0.00%;top:48.24%;width:100.00%;height:3.81%"></div></div><div class="tag"><b>Ladybird on azure.com</b></div></div></div></div>
-</section><section class="card" id="kdf638ecc89">
-<h2>&lt;path&gt; width: Chrome 22.2108px, Ladybird 31.2812px</h2>
-<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">box only: no pixel change on the page</span><br>seen on 24 sites (bit.ly, cloudflare-dns.com, dropbox.com, example.com, f5.com, forter.com +18) &middot;
-reduced from 821,679 to 782 bytes in 49.7 s with
-30 two-engine renders &middot; <a href="repros/kdf638ecc89/repro.html">repro.html</a></div>
-<div class="grid"><pre>&lt;svg&gt;
-&lt;path d=&quot;M17.33 18.74a10 10 0 1 1 1.41-1.41l4.47 4.47-1.41 1.41zM11 3a8 8 0 1 0 0 16 8 8 0 0 0 0-16&quot; data-spotdiff-target&gt;
-&lt;/path&gt;
-&lt;/svg&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/kdf638ecc89/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:9.0px;top:9.0px;width:22.2px;height:22.2px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8.99916, 8.99916, 22.2108, 22.2108</div></div><div class="shot"><div class="crop" style="background-image:url(repros/kdf638ecc89/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:5.6px;top:5.6px;width:31.3px;height:31.3px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 5.625, 5.625, 31.2812, 31.2812</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kdf638ecc89/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:24.58%;top:7.78%;width:1.16%;height:3.53%"></div></div><div class="tag"><b>Chrome on pinterest.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kdf638ecc89/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:24.41%;top:7.24%;width:1.63%;height:4.97%"></div></div><div class="tag"><b>Ladybird on pinterest.com</b></div></div></div></div>
-</section><section class="card" id="kc70847f5e3">
-<h2>&lt;path&gt; height: Chrome 0px, Ladybird 16px</h2>
-<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">quirks mode (the site has no doctype)</span><br>seen on 8 sites (bbc.com, bit.ly, pinterest.com, reg.ru, sentry.io, weather.com +2) &middot;
-reduced from 10,665 to 661 bytes in 30.5 s with
-19 two-engine renders &middot; <a href="repros/kc70847f5e3/repro.html">repro.html</a></div>
-<div class="grid"><pre>&lt;path data-spotdiff-target&gt;
-&lt;/path&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/kc70847f5e3/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:8.0px;top:8.0px;width:2.0px;height:2.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 0, 0</div></div><div class="shot"><div class="crop" style="background-image:url(repros/kc70847f5e3/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:8.0px;top:8.0px;width:2.0px;height:16.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 8, 0, 16</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kc70847f5e3/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:52.10%;top:27.86%;width:4.06%;height:44.61%"></div></div><div class="tag"><b>Chrome on youtube-nocookie.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kc70847f5e3/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:52.10%;top:27.14%;width:4.06%;height:46.12%"></div></div><div class="tag"><b>Ladybird on youtube-nocookie.com</b></div></div></div></div>
-</section><section class="card" id="kc49bfe3f7e">
-<h2>&lt;span&gt; width: Chrome 1248px, Ladybird 1232px</h2>
-<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">box only: no pixel change on the page</span><br>seen on 2 sites (youtu.be, youtube.com) &middot;
-reduced from 4,486,509 to 883 bytes in 117.9 s with
-93 two-engine renders &middot; <a href="repros/kc49bfe3f7e/repro.html">repro.html</a></div>
+&lt;h6&gt;
+&lt;button&gt;
+&lt;svg viewbox=&quot;0 0 12 8&quot; data-spotdiff-target&gt;
+&lt;/svg&gt;
+&lt;/button&gt;
+&lt;/h6&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k8f828aee8f/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:16.0px;top:35.6px;width:2.0px;height:2.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 16, 35.6406, 0, 0</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k8f828aee8f/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:17.0px;top:38.6px;width:2.0px;height:2.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 17, 38.6406, 0, 0</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k8f828aee8f/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:88.12%;top:49.13%;width:0.94%;height:1.90%"></div></div><div class="tag"><b>Chrome on tinyurl.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k8f828aee8f/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:88.12%;top:49.06%;width:0.94%;height:1.90%"></div></div><div class="tag"><b>Ladybird on tinyurl.com</b></div></div></div></div>
+</section><section class="card" id="k229e60a801">
+<h2>&lt;span&gt; x: Chrome 558px, Ladybird 561.125px</h2>
+<div class="meta"><span class="pill">engines disagree among themselves</span><span class="pill">on the site, pixels around it differ</span><br>seen on 4 sites (amazon.co.uk, amazon.es, amazon.fr, amazonalexa.com) &middot;
+reduced from 552,027 to 1,031 bytes in 171.8 s with
+42 two-engine renders &middot; <a href="repros/k229e60a801/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;input&gt;
+&lt;input&gt;
+&lt;span data-spotdiff-target&gt;x&lt;/span&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k229e60a801/chrome.png);background-size:1280px auto;background-position:-437.6px -0.0px"><div class="box c" style="left:120.4px;top:9.0px;width:16.0px;height:16.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 558, 9, 16, 16</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k229e60a801/ladybird.png);background-size:1280px auto;background-position:-437.6px -0.0px"><div class="box l" style="left:123.6px;top:9.0px;width:16.0px;height:16.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 561.125, 9, 16, 16</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k229e60a801/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:26.87%;top:48.33%;width:18.75%;height:3.81%"></div></div><div class="tag"><b>Chrome on amazonalexa.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k229e60a801/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:27.18%;top:48.10%;width:18.75%;height:3.81%"></div></div><div class="tag"><b>Ladybird on amazonalexa.com</b></div></div></div></div>
+</section><section class="card" id="k5e208fed21">
+<h2>&lt;img&gt; y: Chrome 14.5938px, Ladybird 17px</h2>
+<div class="meta"><span class="pill">engines disagree among themselves</span><span class="pill">on the site, pixels around it differ</span><br>seen on 4 sites (inmobi.com, nextcloud.com, ntp.org, uol.com.br) &middot;
+reduced from 186,524 to 1,063 bytes in 106.9 s with
+59 two-engine renders &middot; <a href="repros/k5e208fed21/repro.html">repro.html</a></div>
 <div class="grid"><pre>&lt;style&gt;
-yt-formatted-string[split-lines] { white-space: pre-wrap }
+@media screen {
+  img, svg { vertical-align: middle }
+}
 &lt;/style&gt;
-&lt;yt-formatted-string split-lines&gt;
-&lt;span data-spotdiff-target&gt;xxx xxx xxxx xx xxxxx xxx xxxxxx xxxxxxx xx xxx xxxx xx xxx xxx xxxxxx xxxxxx xxxxxxxx xx xxxx&lt;/span&gt;
-&lt;/yt-formatted-string&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/kc49bfe3f7e/chrome.png);background-size:524px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:3.3px;top:3.3px;width:510.9px;height:13.1px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 1248, 32</div></div><div class="shot"><div class="crop" style="background-image:url(repros/kc49bfe3f7e/ladybird.png);background-size:524px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:3.3px;top:3.3px;width:504.3px;height:13.1px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 8, 1232, 32</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kc49bfe3f7e/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:29.30%;top:34.05%;width:48.12%;height:31.90%"></div></div><div class="tag"><b>Chrome on youtu.be (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kc49bfe3f7e/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:29.30%;top:34.05%;width:47.03%;height:31.90%"></div></div><div class="tag"><b>Ladybird on youtu.be</b></div></div></div></div>
-</section><section class="card" id="ka854408aa9">
-<h2>&lt;a&gt; y: Chrome 8px, Ladybird 10.7188px</h2>
-<div class="meta"><span class="pill">Chrome is the odd one out (Ladybird, Firefox and WebKit agree)</span><span class="pill">box only: no pixel change on the page</span><br>seen on 8 sites (apache.org, doi.org, duckdns.org, f5.com, facebook.com, fbcdn.net +2) &middot;
-reduced from 2,304,610 to 829 bytes in 190.1 s with
-172 two-engine renders &middot; <a href="repros/ka854408aa9/repro.html">repro.html</a></div>
+&lt;img data-spotdiff-target&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k5e208fed21/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:8.0px;top:14.6px;width:2.0px;height:2.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 14.5938, 0, 0</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k5e208fed21/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:8.0px;top:17.0px;width:2.0px;height:2.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 17, 0, 0</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k5e208fed21/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:6.45%;top:91.67%;width:1.56%;height:4.76%"></div></div><div class="tag"><b>Chrome on ntp.org (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k5e208fed21/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:6.45%;top:92.43%;width:1.56%;height:4.76%"></div></div><div class="tag"><b>Ladybird on ntp.org</b></div></div></div></div>
+</section><section class="card" id="k84a3d5c8c1">
+<h2>&lt;p&gt; width: Chrome 260px, Ladybird 256px</h2>
+<div class="meta"><span class="pill">engines disagree among themselves</span><span class="pill">on the site, pixels around it differ</span><br>seen on 4 sites (ca.gov, digitalocean.com, digitaloceanspaces.com, line.me) &middot;
+reduced from 133,522 to 1,164 bytes in 153.5 s with
+39 two-engine renders &middot; <a href="repros/k84a3d5c8c1/repro.html">repro.html</a></div>
 <div class="grid"><pre>&lt;style&gt;
-.x1n2onr6 { position: relative }
-.x1qiirwl { top: -2px }
-body { line-height: 1.34 }
+@media only screen and (min-width: 879px) {
+  footer .externalLinks { display: flex }
+}
+&lt;/style&gt;
+&lt;footer&gt;
+&lt;div class=&quot;externalLinks&quot;&gt;
+&lt;p data-spotdiff-target&gt;©️ LY Corporation&lt;/p&gt;
+&lt;/div&gt;
+&lt;/footer&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k84a3d5c8c1/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:8.0px;top:24.0px;width:260.0px;height:26.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 24, 260, 26</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k84a3d5c8c1/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:8.0px;top:24.0px;width:256.0px;height:16.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 24, 256, 16</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k84a3d5c8c1/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:4.69%;top:84.41%;width:16.48%;height:5.83%"></div></div><div class="tag"><b>Chrome on line.me (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k84a3d5c8c1/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:4.69%;top:84.41%;width:16.25%;height:5.83%"></div></div><div class="tag"><b>Ladybird on line.me</b></div></div></div></div>
+</section><section class="card" id="k9152e3ea0b">
+<h2>&lt;h2&gt; width: Chrome 1024px, Ladybird 1040px</h2>
+<div class="meta"><span class="pill">Chrome is the odd one out (Ladybird, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it differ</span><br>seen on 4 sites (deviantart.com, dyndns.org, mozilla.com, nist.gov) &middot;
+reduced from 869,606 to 1,244 bytes in 189.9 s with
+111 two-engine renders &middot; <a href="repros/k9152e3ea0b/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+@media screen {
+  .grid-row { display: flex }
+  @media (min-width: 40em) {
+    .tablet\:grid-col, .tablet\:grid-col-fill { flex: 1 1 0% }
+  }
+}
+&lt;/style&gt;
+&lt;div class=&quot;grid-row&quot;&gt;
+&lt;div class=&quot;tablet:grid-col&quot;&gt;
+&lt;h2 data-spotdiff-target&gt;
+&lt;/h2&gt;
+&lt;/div&gt;
+&lt;img alt=&quot;CHIPS.gov logo&quot;&gt;
+&lt;/div&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k9152e3ea0b/chrome.png);background-size:618px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:3.9px;top:13.5px;width:494.3px;height:2.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 27.9062, 1024, 0</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k9152e3ea0b/ladybird.png);background-size:618px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:3.9px;top:13.5px;width:502.1px;height:2.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 27.9062, 1040, 0</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k9152e3ea0b/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:4.38%;top:42.42%;width:33.23%;height:15.59%"></div></div><div class="tag"><b>Chrome on nist.gov (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k9152e3ea0b/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:4.38%;top:42.34%;width:33.85%;height:15.60%"></div></div><div class="tag"><b>Ladybird on nist.gov</b></div></div></div></div>
+</section><section class="card" id="kd57de0292b">
+<h2>&lt;b&gt; y: Chrome 14.5938px, Ladybird 17px</h2>
+<div class="meta"><span class="pill">engines disagree among themselves</span><span class="pill">on the site, pixels around it differ</span><br>seen on 4 sites (ddnss.de, t.me, telegram.me, telegram.org) &middot;
+reduced from 227,158 to 1,080 bytes in 181.3 s with
+71 two-engine renders &middot; <a href="repros/kd57de0292b/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+.caret { display: inline-block; vertical-align: middle }
+&lt;/style&gt;
+&lt;b class=&quot;caret&quot; data-spotdiff-target&gt;
+&lt;/b&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/kd57de0292b/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:8.0px;top:14.6px;width:2.0px;height:2.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 14.5938, 0, 0</div></div><div class="shot"><div class="crop" style="background-image:url(repros/kd57de0292b/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:8.0px;top:17.0px;width:2.0px;height:2.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 17, 0, 0</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kd57de0292b/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:35.94%;top:49.62%;width:0.62%;height:0.95%"></div></div><div class="tag"><b>Chrome on ddnss.de (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kd57de0292b/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:35.94%;top:49.52%;width:0.62%;height:0.95%"></div></div><div class="tag"><b>Ladybird on ddnss.de</b></div></div></div></div>
+</section><section class="card" id="kdf5e55efce">
+<h2>&lt;a&gt; height: Chrome 32px, Ladybird 16px</h2>
+<div class="meta"><span class="pill">Chrome is the odd one out (Ladybird, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it differ</span><br>seen on 4 sites (crashlytics.com, stanford.edu, zoom.com, zoom.us) &middot;
+reduced from 1,735,782 to 1,444 bytes in 606.4 s with
+379 two-engine renders &middot; <a href="repros/kdf5e55efce/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+@media screen and (min-width: 1000px) {
+  .products-footer-wrapper { display: flex; padding: 80px }
+}
+.products-footer-wrapper__linkbox a { margin: 6px 10px 6px 0px }
+&lt;/style&gt;
+&lt;div class=&quot;products-footer-wrapper&quot;&gt;xxx xxxxxxxx xxxxxxxx&lt;div class=&quot;products-footer-wrapper__linkbox&quot;&gt;
+&lt;a&gt;
+           Phone Number Verification
+          &lt;/a&gt;
+&lt;/div&gt;
+&lt;div class=&quot;products-footer-wrapper__linkbox&quot;&gt;
+&lt;a data-spotdiff-target&gt;
+           Performance Monitoring
+          &lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/kdf5e55efce/chrome.png);background-size:1280px auto;background-position:-771.3px -4.0px"><div class="box c" style="left:60.0px;top:84.0px;width:176.0px;height:32.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 831.312, 88, 176, 32</div></div><div class="shot"><div class="crop" style="background-image:url(repros/kdf5e55efce/ladybird.png);background-size:1280px auto;background-position:-771.3px -4.0px"><div class="box l" style="left:60.0px;top:84.0px;width:352.0px;height:16.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 831.312, 88, 352, 16</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kdf5e55efce/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:81.04%;top:39.58%;width:12.50%;height:20.95%"></div></div><div class="tag"><b>Chrome on crashlytics.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kdf5e55efce/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:81.04%;top:42.46%;width:12.50%;height:15.24%"></div></div><div class="tag"><b>Ladybird on crashlytics.com</b></div></div></div></div>
+</section><section class="card" id="k0bd7e5d9c9">
+<h2>&lt;a&gt; y: Chrome 24.4062px, Ladybird 22px</h2>
+<div class="meta"><span class="pill">engines disagree among themselves</span><span class="pill">on the site, pixels around it differ</span><br>seen on 3 sites (cloudns.net, roblox.com, seedtag.com) &middot;
+reduced from 2,898,849 to 1,099 bytes in 158.9 s with
+42 two-engine renders &middot; <a href="repros/k0bd7e5d9c9/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+img { vertical-align: middle }
 &lt;/style&gt;
 &lt;a data-spotdiff-target&gt;
-&lt;span class=&quot;x1n2onr6 x1qiirwl&quot;&gt;
-&lt;i style=&quot;display: inline-block&quot;&gt;
-&lt;/i&gt;
+&lt;img src=&quot;data:image/svg+xml;base64,…&quot;&gt;
+&lt;/a&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k0bd7e5d9c9/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:8.0px;top:24.4px;width:164.0px;height:16.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 24.4062, 164, 16</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k0bd7e5d9c9/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:8.0px;top:22.0px;width:164.0px;height:16.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 22, 164, 16</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k0bd7e5d9c9/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:31.08%;top:48.19%;width:13.37%;height:3.81%"></div></div><div class="tag"><b>Chrome on roblox.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k0bd7e5d9c9/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:31.08%;top:48.33%;width:13.37%;height:3.81%"></div></div><div class="tag"><b>Ladybird on roblox.com</b></div></div></div></div>
+</section><section class="card" id="k38a323874d">
+<h2>&lt;img&gt; height: Chrome 16px, Ladybird 0px</h2>
+<div class="meta"><span class="pill">engines disagree among themselves</span><span class="pill">on the site, pixels around it differ</span><br>seen on 3 sites (chess.com, shein.com, telekom.net) &middot;
+reduced from 668,614 to 1,095 bytes in 111.6 s with
+26 two-engine renders &middot; <a href="repros/k38a323874d/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;img src=&quot;data:,&quot; data-spotdiff-target&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k38a323874d/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:8.0px;top:8.0px;width:16.0px;height:16.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 16, 16</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k38a323874d/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:8.0px;top:21.0px;width:2.0px;height:2.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 21, 0, 0</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k38a323874d/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:57.58%;top:47.72%;width:26.88%;height:4.76%"></div></div><div class="tag"><b>Chrome on chess.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k38a323874d/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:57.58%;top:50.02%;width:26.88%;height:0.60%"></div></div><div class="tag"><b>Ladybird on chess.com</b></div></div></div></div>
+</section><section class="card" id="k53bce3106a">
+<h2>&lt;div&gt; y: Chrome 400px, Ladybird 8px</h2>
+<div class="meta"><span class="pill">engines disagree among themselves</span><span class="pill">quirks mode (the site has no doctype)</span><span class="pill">on the site, pixels around it differ</span><br>seen on 3 sites (cloudflareinsights.com, google-analytics.com, loc.gov) &middot;
+reduced from 4,860 to 1,042 bytes in 43.3 s with
+15 two-engine renders &middot; <a href="repros/k53bce3106a/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;div data-spotdiff-target&gt;
+&lt;/div&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k53bce3106a/chrome.png);background-size:1280px auto;background-position:-0.0px -104.0px"><div class="box c" style="left:8.0px;top:296.0px;width:2.0px;height:2.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 400, 0, 0</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k53bce3106a/ladybird.png);background-size:1280px auto;background-position:-0.0px -104.0px"><div class="box l" style="left:8.0px;top:-96.0px;width:2.0px;height:2.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 8, 0, 0</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k53bce3106a/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:24.38%;top:17.74%;width:51.25%;height:64.52%"></div></div><div class="tag"><b>Chrome on cloudflareinsights.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k53bce3106a/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:24.38%;top:1.90%;width:51.25%;height:64.52%"></div></div><div class="tag"><b>Ladybird on cloudflareinsights.com</b></div></div></div></div>
+</section><section class="card" id="k5a0018f6a3">
+<h2>&lt;span&gt; width: Chrome 1264px, Ladybird 300px</h2>
+<div class="meta"><span class="pill">engines disagree among themselves</span><span class="pill">on the site, pixels around it differ</span><br>seen on 3 sites (bsky.app, miit.gov.cn, nintendo.com) &middot;
+reduced from 1,985,244 to 1,099 bytes in 108.1 s with
+42 two-engine renders &middot; <a href="repros/k5a0018f6a3/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+audio, canvas, embed, iframe, img, object, svg, video { display: block }
+&lt;/style&gt;
+&lt;span data-spotdiff-target&gt;
+&lt;svg&gt;
+&lt;/svg&gt;
+&lt;/span&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k5a0018f6a3/chrome.png);background-size:518px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:3.2px;top:3.2px;width:511.4px;height:60.7px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 1264, 150</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k5a0018f6a3/ladybird.png);background-size:518px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:3.2px;top:3.2px;width:121.4px;height:60.7px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 8, 300, 150</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k5a0018f6a3/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:-0.10%;top:43.64%;width:7.00%;height:7.14%"></div></div><div class="tag"><b>Chrome on nintendo.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k5a0018f6a3/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:-0.10%;top:43.64%;width:5.16%;height:7.14%"></div></div><div class="tag"><b>Ladybird on nintendo.com</b></div></div></div></div>
+</section><section class="card" id="k7b27c14aef">
+<h2>&lt;a&gt; width: Chrome 821px, Ladybird 243px</h2>
+<div class="meta"><span class="pill">Chrome is the odd one out (Ladybird, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it differ</span><br>seen on 2 sites (dyndns.org, ubuntu.com) &middot;
+reduced from 127,690 to 1,606 bytes in 482.4 s with
+360 two-engine renders &middot; <a href="repros/k7b27c14aef/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+#rfooter { width: 1000px }
+#rfooter span { margin-right: 5px; margin-left: 5px }
+#rfooter p { letter-spacing: 1.5px; font: 12px / 18px -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Helvetica Neue&quot;, sans-serif; padding: 5px 140px }
+@media screen and (max-width: 960px), screen and (max-device-width: 960px) {
+  #header, #rfooter { width: 100% !important }
+}
+&lt;/style&gt;
+&lt;div id=&quot;rfooter&quot;&gt;
+&lt;p&gt;
+&lt;span&gt;
 &lt;/span&gt;
-&lt;/a&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/ka854408aa9/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:8.0px;top:8.0px;width:2.0px;height:16.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 0, 16</div></div><div class="shot"><div class="crop" style="background-image:url(repros/ka854408aa9/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:8.0px;top:10.7px;width:2.0px;height:16.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 10.7188, 0, 16</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/ka854408aa9/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:39.14%;top:134.74%;width:13.83%;height:4.05%"></div></div><div class="tag"><b>Chrome on facebook.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/ka854408aa9/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:39.14%;top:135.36%;width:13.83%;height:3.57%"></div></div><div class="tag"><b>Ladybird on facebook.com</b></div></div></div></div>
+&lt;span&gt;
+&lt;/span&gt;
+&lt;span&gt;
+&lt;/span&gt;Community Forum&lt;span&gt;//&lt;/span&gt;
+            xxxxx xxxxxxx
+            &lt;span&gt;//&lt;/span&gt;
+            xxxxxxx xxxxxx
+            &lt;span&gt;
+&lt;/span&gt;
+&lt;span&gt;
+&lt;a data-spotdiff-target&gt;Cookie Preferences&lt;/a&gt;
+&lt;/span&gt;
+&lt;/p&gt;
+&lt;/div&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k7b27c14aef/chrome.png);background-size:762px auto;background-position:-52.4px -0.0px"><div class="box c" style="left:35.7px;top:11.9px;width:488.6px;height:17.9px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 148, 20, 821, 30</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k7b27c14aef/ladybird.png);background-size:762px auto;background-position:-52.4px -0.0px"><div class="box l" style="left:44.6px;top:22.6px;width:144.6px;height:7.1px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 163, 38, 243, 12</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k7b27c14aef/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:44.00%;top:66.26%;width:39.00%;height:7.14%"></div></div><div class="tag"><b>Chrome on dyndns.org (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k7b27c14aef/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:44.00%;top:61.91%;width:33.73%;height:7.14%"></div></div><div class="tag"><b>Ladybird on dyndns.org</b></div></div></div></div>
+</section><section class="card" id="kdf638ecc89">
+<h2>&lt;path&gt; width: Chrome 149.563px, Ladybird 153px</h2>
+<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">quirks mode (the site has no doctype)</span><br>seen on 119 sites (3lift.com, addtoany.com, amazontrust.com, amplitude.com, arcgis.com, atlassian.net +113) &middot;
+reduced from 10,665 to 1,106 bytes in 59 s with
+15 two-engine renders &middot; <a href="repros/kdf638ecc89/repro.html">repro.html</a> &middot; same difference, other repros: <a href="repros/k461149e48b/repro.html">k461149e48b</a>, <a href="repros/k35a5c72b02/repro.html">k35a5c72b02</a></div>
+<div class="grid"><pre>&lt;svg&gt;
+&lt;path d=&quot;M431 232c3 15 21 19 34 11 15-9 14-30 5-43-12-17-38-25-59-10-23 18-27 53-21 97s1 92-63 108&quot; data-spotdiff-target&gt;
+&lt;/path&gt;
+&lt;/svg&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/kdf638ecc89/chrome.png);background-size:1280px auto;background-position:-275.0px -193.0px"><div class="box c" style="left:60.0px;top:-2.9px;width:149.6px;height:212.9px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 335, 190.087, 149.563, 212.913</div></div><div class="shot"><div class="crop" style="background-image:url(repros/kdf638ecc89/ladybird.png);background-size:1280px auto;background-position:-275.0px -193.0px"><div class="box l" style="left:60.0px;top:-10.0px;width:153.0px;height:220.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 335, 183, 153, 220</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kdf638ecc89/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:53.66%;top:35.73%;width:6.68%;height:28.97%"></div></div><div class="tag"><b>Chrome on youtube-nocookie.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kdf638ecc89/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:53.12%;top:33.59%;width:7.90%;height:33.20%"></div></div><div class="tag"><b>Ladybird on youtube-nocookie.com</b></div></div></div></div>
+</section><section class="card" id="k040a724e0c">
+<h2>&lt;div&gt; height: Chrome 0px, Ladybird 16px</h2>
+<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><br>seen on 15 sites (3lift.com, azure.com, b-cdn.net, capcut.com, debian.org, gitlab.com +9) &middot;
+reduced from 48,974 to 1,151 bytes in 730.5 s with
+123 two-engine renders &middot; <a href="repros/k040a724e0c/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+.column { display: flex }
+.project-news-content { margin-top: -40px }
+&lt;/style&gt;
+&lt;div class=&quot;column&quot;&gt;
+&lt;div data-spotdiff-target&gt;x&lt;div class=&quot;project-news-content&quot;&gt;x&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k040a724e0c/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:8.0px;top:8.0px;width:16.0px;height:2.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 16, 0</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k040a724e0c/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:8.0px;top:8.0px;width:16.0px;height:16.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 8, 16, 16</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k040a724e0c/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:16.15%;top:40.66%;width:82.21%;height:18.75%"></div></div><div class="tag"><b>Chrome on debian.org (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k040a724e0c/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:16.15%;top:39.02%;width:82.21%;height:22.38%"></div></div><div class="tag"><b>Ladybird on debian.org</b></div></div></div></div>
+</section><section class="card" id="k83a1015ffe">
+<h2>&lt;span&gt; width: Chrome 453.328px, Ladybird 455.375px</h2>
+<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it are identical (box only)</span><br>seen on 11 sites (adjust.com, b-cdn.net, kick.com, kwai.com, kwai.net, nasa.gov +5) &middot;
+reduced from 344,786 to 1,734 bytes in 634.5 s with
+288 two-engine renders &middot; <a href="repros/k83a1015ffe/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+.foryou .foryou-content .video-content[data-v-592a1adc] { width: 38.5417vw }
+.video-card .header[data-v-6ce5288e] { display: flex }
+.video-card .header .avatar[data-v-6ce5288e] { width: 3.125vw; height: 3.125vw }
+.video-card .header .content .text[data-v-6ce5288e] { display: flex; flex-direction: column }
+&lt;/style&gt;
+&lt;div class=&quot;foryou&quot;&gt;
+&lt;div class=&quot;foryou-content&quot;&gt;
+&lt;div data-v-592a1adc class=&quot;video-content&quot;&gt;
+&lt;div class=&quot;video-card&quot;&gt;
+&lt;div data-v-6ce5288e class=&quot;header&quot;&gt;
+&lt;img data-v-6ce5288e class=&quot;avatar&quot; src=&quot;data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7&quot;&gt;
+&lt;div class=&quot;content&quot;&gt;
+&lt;div data-v-6ce5288e class=&quot;text&quot;&gt;
+&lt;span data-spotdiff-target&gt;
+&lt;/span&gt;
+&lt;span&gt;#desenhosanimados #NarraStarsx&lt;/span&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k83a1015ffe/chrome.png);background-size:1246px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:46.7px;top:7.8px;width:441.2px;height:2.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 48, 8, 453.328, 0</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k83a1015ffe/ladybird.png);background-size:1246px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:44.7px;top:7.8px;width:443.2px;height:2.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 45.9531, 8, 455.375, 0</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k83a1015ffe/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:41.40%;top:429.67%;width:28.07%;height:2.86%"></div></div><div class="tag"><b>Chrome on kwai.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k83a1015ffe/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:41.12%;top:429.67%;width:28.36%;height:2.86%"></div></div><div class="tag"><b>Ladybird on kwai.com</b></div></div></div></div>
+</section><section class="card" id="k82849e5e36">
+<h2>&lt;p&gt; height: Chrome 28px, Ladybird 24px</h2>
+<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it are identical (box only)</span><br>seen on 6 sites (eset.com, googleblog.com, inkuai.com, stripchat.com, whatsapp.com, whatsapp.net) &middot;
+reduced from 48,568 to 1,272 bytes in 222.5 s with
+86 two-engine renders &middot; <a href="repros/k82849e5e36/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+.com-footer-wrap .com-footer .info { line-height: 24px; font-size: 0px }
+.com-footer-wrap .com-footer .info a, .com-footer-wrap .com-footer .info span { font-size: 12px }
+&lt;/style&gt;
+&lt;div class=&quot;com-footer-wrap&quot;&gt;
+&lt;div class=&quot;com-footer&quot;&gt;
+&lt;p class=&quot;info&quot; data-spotdiff-target&gt;
+&lt;span&gt;x&lt;/span&gt;
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k82849e5e36/chrome.png);background-size:518px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:3.2px;top:3.2px;width:511.4px;height:11.3px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 1264, 28</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k82849e5e36/ladybird.png);background-size:518px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:3.2px;top:3.2px;width:511.4px;height:9.7px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 8, 1264, 24</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k82849e5e36/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:12.50%;top:91.19%;width:75.00%;height:6.67%"></div></div><div class="tag"><b>Chrome on inkuai.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k82849e5e36/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:12.50%;top:91.19%;width:75.00%;height:5.71%"></div></div><div class="tag"><b>Ladybird on inkuai.com</b></div></div></div></div>
+</section><section class="card" id="ka701ee75fb">
+<h2>&lt;li&gt; x: Chrome 268px, Ladybird 260px</h2>
+<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><br>seen on 6 sites (cloudinary.com, cloudns.net, cornell.edu, globalsign.com, python.org, ubuntu.com) &middot;
+reduced from 418,033 to 1,245 bytes in 292 s with
+100 two-engine renders &middot; <a href="repros/ka701ee75fb/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+@media (min-width: 60em) {
+  .ftr-utility { text-align: center }
+}
+.ftr-utility li { display: inline-block }
+&lt;/style&gt;
+&lt;ul class=&quot;ftr-utility&quot;&gt;
+&lt;li data-spotdiff-target&gt;University Relations&lt;/li&gt;xxxxx xxxxxxxx xxxxx xxxxxxxx 
+        &lt;li&gt;Web Accessibility Assistance&lt;/li&gt;
+&lt;/ul&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/ka701ee75fb/chrome.png);background-size:1280px auto;background-position:-200.0px -0.0px"><div class="box c" style="left:68.0px;top:16.0px;width:320.0px;height:16.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 268, 16, 320, 16</div></div><div class="shot"><div class="crop" style="background-image:url(repros/ka701ee75fb/ladybird.png);background-size:1280px auto;background-position:-200.0px -0.0px"><div class="box l" style="left:60.0px;top:16.0px;width:320.0px;height:16.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 260, 16, 320, 16</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/ka701ee75fb/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:11.72%;top:75.10%;width:22.50%;height:3.81%"></div></div><div class="tag"><b>Chrome on cornell.edu (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/ka701ee75fb/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:11.09%;top:75.00%;width:22.50%;height:3.81%"></div></div><div class="tag"><b>Ladybird on cornell.edu</b></div></div></div></div>
+</section><section class="card" id="kad9d2bd253">
+<h2>&lt;strong&gt; width: Chrome 176px, Ladybird 160px</h2>
+<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it are identical (box only)</span><br>seen on 6 sites (eset.com, free.fr, itch.io, linktr.ee, smartadserver.com, wyzecam.com) &middot;
+reduced from 592,331 to 1,290 bytes in 600.6 s with
+203 two-engine renders &middot; <a href="repros/kad9d2bd253/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+.hsk-topbar__inner { display: flex }
+.hsk-topbar__copy { text-overflow: ellipsis; white-space: nowrap; overflow: hidden }
+&lt;/style&gt;
+&lt;div class=&quot;hsk-topbar__inner&quot;&gt;NEW INTERACTIVE GAMEOperation Holidaymaxxing&lt;p class=&quot;hsk-topbar__copy&quot;&gt;Four Missions, One goal. &lt;strong data-spotdiff-target&gt;xxx xxx xxx&lt;/strong&gt;
+&lt;/p&gt;
+&lt;/div&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/kad9d2bd253/chrome.png);background-size:1280px auto;background-position:-1043.2px -0.0px"><div class="box c" style="left:60.0px;top:24.0px;width:176.0px;height:16.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 1103.2, 24, 176, 16</div></div><div class="shot"><div class="crop" style="background-image:url(repros/kad9d2bd253/ladybird.png);background-size:1280px auto;background-position:-1043.2px -0.0px"><div class="box l" style="left:60.0px;top:24.0px;width:160.0px;height:16.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 1103.2, 24, 160, 16</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kad9d2bd253/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:97.79%;top:5.83%;width:12.89%;height:3.57%"></div></div><div class="tag"><b>Chrome on smartadserver.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kad9d2bd253/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:68.50%;top:5.83%;width:0.40%;height:3.57%"></div></div><div class="tag"><b>Ladybird on smartadserver.com</b></div></div></div></div>
+</section><section class="card" id="ke879755be5">
+<h2>&lt;ul&gt; height: Chrome 22px, Ladybird 16px</h2>
+<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><br>seen on 6 sites (3lift.com, deepl.com, duckduckgo.com, ikea.com, nic.ru, stanford.edu) &middot;
+reduced from 1,197,837 to 1,140 bytes in 318.5 s with
+123 two-engine renders &middot; <a href="repros/ke879755be5/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+._0_14_1_text__preset-textMain___DBI8G { line-height: 22px }
+&lt;/style&gt;
+&lt;ul data-spotdiff-target&gt;
+&lt;li&gt;
+&lt;span class=&quot;_0_14_1_text__preset-textMain___DBI8G&quot;&gt;
+&lt;/span&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/ke879755be5/chrome.png);background-size:518px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:3.2px;top:6.5px;width:511.4px;height:8.9px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 16, 1264, 22</div></div><div class="shot"><div class="crop" style="background-image:url(repros/ke879755be5/ladybird.png);background-size:518px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:3.2px;top:6.5px;width:511.4px;height:6.5px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 16, 1264, 16</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/ke879755be5/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:2.34%;top:25.95%;width:15.62%;height:48.10%"></div></div><div class="tag"><b>Chrome on nic.ru (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/ke879755be5/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:2.34%;top:26.31%;width:15.62%;height:47.38%"></div></div><div class="tag"><b>Ladybird on nic.ru</b></div></div></div></div>
+</section><section class="card" id="kf681a962d2">
+<h2>&lt;span&gt; x: Chrome -14385.6px, Ladybird -14391.8px</h2>
+<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it are identical (box only)</span><br>seen on 4 sites (bugsnag.com, foxnews.com, nasa.gov, rubiconproject.com) &middot;
+reduced from 432,865 to 1,186 bytes in 225.7 s with
+103 two-engine renders &middot; <a href="repros/kf681a962d2/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+.usa-sr-only { position: absolute; left: -999em }
+.hds-footer-menu &gt; li &gt; a, .hds-footer-menu * { font-size: 0.9rem }
+&lt;/style&gt;
+&lt;ul class=&quot;hds-footer-menu&quot;&gt;
+&lt;span class=&quot;usa-sr-only&quot; data-spotdiff-target&gt;
+&lt;/span&gt;
+&lt;/ul&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/kf681a962d2/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:-14385.6px;top:16.0px;width:2.0px;height:2.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box -14385.6, 16, 0, 0</div></div><div class="shot"><div class="crop" style="background-image:url(repros/kf681a962d2/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:-14391.8px;top:16.0px;width:2.0px;height:2.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box -14391.8, 16, 0, 0</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kf681a962d2/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:-1086.79%;top:48.14%;width:20.25%;height:4.11%"></div></div><div class="tag"><b>Chrome on nasa.gov (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kf681a962d2/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:-1087.28%;top:48.14%;width:20.26%;height:4.11%"></div></div><div class="tag"><b>Ladybird on nasa.gov</b></div></div></div></div>
+</section><section class="card" id="ke70111464a">
+<h2>&lt;div&gt; width: Chrome 453.328px, Ladybird 456.516px</h2>
+<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it are identical (box only)</span><br>seen on 3 sites (amazonvideo.com, flickr.com, kwai.com) &middot;
+reduced from 344,786 to 1,559 bytes in 350.3 s with
+227 two-engine renders &middot; <a href="repros/ke70111464a/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+.foryou .foryou-content .video-content[data-v-592a1adc] { width: 38.5417vw }
+.video-card .header[data-v-6ce5288e] { display: flex }
+.video-card .header .avatar[data-v-6ce5288e] { width: 3.125vw; height: 3.125vw }
+&lt;/style&gt;
+&lt;div class=&quot;foryou&quot;&gt;
+&lt;div class=&quot;foryou-content&quot;&gt;
+&lt;div data-v-592a1adc class=&quot;video-content&quot;&gt;
+&lt;div class=&quot;video-card&quot;&gt;
+&lt;div data-v-6ce5288e class=&quot;header&quot;&gt;
+&lt;img data-v-6ce5288e class=&quot;avatar&quot; src=&quot;data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7&quot;&gt;
+&lt;div data-spotdiff-target&gt;xxxxxxxx xx xxxxxxxx#vidanaroça&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/ke70111464a/chrome.png);background-size:1243px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:46.6px;top:7.8px;width:440.3px;height:38.9px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 48, 8, 453.328, 40</div></div><div class="shot"><div class="crop" style="background-image:url(repros/ke70111464a/ladybird.png);background-size:1243px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:43.5px;top:7.8px;width:443.4px;height:38.9px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 44.8125, 8, 456.516, 40</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/ke70111464a/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:41.40%;top:807.21%;width:34.74%;height:9.52%"></div></div><div class="tag"><b>Chrome on kwai.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/ke70111464a/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:41.12%;top:807.21%;width:35.03%;height:9.52%"></div></div><div class="tag"><b>Ladybird on kwai.com</b></div></div></div></div>
+</section><section class="card" id="k3624720d50">
+<h2>&lt;a&gt; height: Chrome 153px, Ladybird 169px</h2>
+<div class="meta"><span class="pill">Ladybird is the odd one out (Chrome, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it are identical (box only)</span><br>seen on 2 sites (appsflyer.com, onelink.me) &middot;
+reduced from 1,942,954 to 1,373 bytes in 373.3 s with
+203 two-engine renders &middot; <a href="repros/k3624720d50/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+.mega-menu__column-title .no-link-title, .mega-menu__column-title a { display: inline-block }
+.mega-menu__column-title .no-link-title svg, .mega-menu__column-title a svg { margin-right: -2.5rem }
+.mega-menu__column-title-end { white-space: nowrap }
+&lt;/style&gt;
+&lt;span class=&quot;mega-menu__column-title&quot;&gt;
+&lt;a data-spotdiff-target&gt;xxxxxxx xx&lt;span class=&quot;mega-menu__column-title-end&quot;&gt;
+&lt;svg&gt;
+&lt;/svg&gt;
+&lt;/span&gt;
+&lt;/a&gt;
+&lt;/span&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k3624720d50/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:8.0px;top:8.0px;width:420.0px;height:153.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 420, 153</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k3624720d50/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:8.0px;top:8.0px;width:420.0px;height:169.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 8, 420, 169</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k3624720d50/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:58.60%;top:40.95%;width:10.58%;height:10.84%"></div></div><div class="tag"><b>Chrome on onelink.me (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k3624720d50/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:58.60%;top:40.95%;width:10.58%;height:16.00%"></div></div><div class="tag"><b>Ladybird on onelink.me</b></div></div></div></div>
 </section><section class="card" id="kbba911aa4e">
 <h2>&lt;use&gt; width: Chrome 0px, Ladybird 300px</h2>
-<div class="meta"><span class="pill">engines disagree among themselves</span><span class="pill">box only: no pixel change on the page</span><br>seen on 8 sites (android.com, doubleclick.net, dzen.ru, google-analytics.com, samsung.com, shopify.com +2) &middot;
-reduced from 447,920 to 750 bytes in 51.7 s with
-69 two-engine renders &middot; <a href="repros/kbba911aa4e/repro.html">repro.html</a></div>
+<div class="meta"><span class="pill">engines disagree among themselves</span><span class="pill">on the site, pixels around it are identical (box only)</span><br>seen on 31 sites (adtrafficquality.google, afternic.com, android.com, biblegateway.com, binance.com, bitrix24.ru +25) &middot;
+reduced from 1,461,711 to 1,126 bytes in 191.2 s with
+62 two-engine renders &middot; <a href="repros/kbba911aa4e/repro.html">repro.html</a> &middot; same difference, other repros: <a href="repros/k47384d623e/repro.html">k47384d623e</a>, <a href="repros/k5cc7012a94/repro.html">k5cc7012a94</a></div>
 <div class="grid"><pre>&lt;svg&gt;
-&lt;use xlink:href=&quot;#h-burger&quot; data-spotdiff-target&gt;
+&lt;use xlink:href=&quot;#svg-container-chevron-down&quot; data-spotdiff-target&gt;
 &lt;/use&gt;
 &lt;/svg&gt;
 &lt;svg&gt;
-&lt;symbol id=&quot;h-burger&quot;&gt;
+&lt;symbol id=&quot;svg-container-chevron-down&quot;&gt;
 &lt;/symbol&gt;
-&lt;/svg&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/kbba911aa4e/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:8.0px;top:8.0px;width:2.0px;height:2.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 0, 0</div></div><div class="shot"><div class="crop" style="background-image:url(repros/kbba911aa4e/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:8.0px;top:8.0px;width:300.0px;height:150.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 8, 300, 150</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kbba911aa4e/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:1.48%;top:5.24%;width:1.41%;height:2.86%"></div></div><div class="tag"><b>Chrome on doubleclick.net (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kbba911aa4e/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:1.25%;top:3.81%;width:1.88%;height:5.71%"></div></div><div class="tag"><b>Ladybird on doubleclick.net</b></div></div></div></div>
-</section><section class="card" id="k2b77cfa9ac">
-<h2>&lt;span&gt; y: Chrome 72px, Ladybird 8px</h2>
-<div class="meta"><span class="pill">engines disagree among themselves</span><span class="pill">box only: no pixel change on the page</span><br>seen on 2 sites (google.com, googlesyndication.com) &middot;
-reduced from 192,897 to 978 bytes in 188.9 s with
-64 two-engine renders &middot; <a href="repros/k2b77cfa9ac/repro.html">repro.html</a></div>
-<div class="grid"><pre>&lt;span data-spotdiff-target&gt;
-&lt;/span&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k2b77cfa9ac/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:120.0px;top:72.0px;width:2.0px;height:16.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 120, 72, 0, 16</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k2b77cfa9ac/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:8.0px;top:8.0px;width:2.0px;height:16.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 8, 0, 16</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k2b77cfa9ac/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:18.75%;top:64.90%;width:62.50%;height:3.33%"></div></div><div class="tag"><b>Chrome on google.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k2b77cfa9ac/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:18.75%;top:64.40%;width:62.50%;height:3.33%"></div></div><div class="tag"><b>Ladybird on google.com</b></div></div></div></div>
+&lt;/svg&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/kbba911aa4e/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:8.0px;top:8.0px;width:2.0px;height:2.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 0, 0</div></div><div class="shot"><div class="crop" style="background-image:url(repros/kbba911aa4e/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:8.0px;top:8.0px;width:300.0px;height:150.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 8, 300, 150</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kbba911aa4e/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:93.90%;top:6.58%;width:1.23%;height:2.08%"></div></div><div class="tag"><b>Chrome on afternic.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kbba911aa4e/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:93.42%;top:4.29%;width:2.19%;height:6.67%"></div></div><div class="tag"><b>Ladybird on afternic.com</b></div></div></div></div>
+</section><section class="card" id="k8a31fe8569">
+<h2>&lt;div&gt; height: Chrome 128.484px, Ladybird 130.547px</h2>
+<div class="meta"><span class="pill">Chrome is the odd one out (Ladybird, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it are identical (box only)</span><br>seen on 9 sites (aliyun.com, appsflyer.com, booking.com, braze.com, cookielaw.org, onelink.me +3) &middot;
+reduced from 1,942,954 to 2,134 bytes in 679.5 s with
+420 two-engine renders &middot; <a href="repros/k8a31fe8569/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+html { font-size: 10px }
+body { font-size: 1.8rem; line-height: 1.68 }
+a { display: inline-block }
+.mega-menu__columns { display: flex; gap: 14.4rem }
+.mega-menu__column-link { font-size: 1.4rem; line-height: 140% }
+&lt;/style&gt;
+&lt;nav&gt;
+&lt;div&gt;
+&lt;div&gt;
+&lt;div&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;nav&gt;
+&lt;div&gt;
+&lt;div&gt;
+&lt;div class=&quot;mega-menu__columns&quot;&gt;
+&lt;div class=&quot;mega-menu__column&quot;&gt;
+&lt;ul class=&quot;mega-menu__column-list&quot;&gt;
+&lt;li&gt;
+&lt;a target=&quot;_self&quot; class=&quot;mega-menu__column-link&quot; data-af-track=&quot;Solutions - By Industry - Health and fitness&quot;&gt;
+                Health and fitness            &lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;a class=&quot;mega-menu__column-link&quot; data-af-track=&quot;Solutions - By Industry - Travel and local&quot;&gt;
+                Travel and local            &lt;/a&gt;
+&lt;/li&gt;
+&lt;li class=&quot;mega-menu__column-item&quot;&gt;
+&lt;a href=&quot;data:,&quot; target=&quot;_self&quot; class=&quot;mega-menu__column-link&quot;&gt;
+                Subscription apps            &lt;/a&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;div&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;a&gt;
+                Media selling and monetization            &lt;/a&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;div data-spotdiff-target&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;a&gt;
+                Tech and media partners            &lt;/a&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/nav&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/nav&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k8a31fe8569/chrome.png);background-size:1280px auto;background-position:-892.4px -0.0px"><div class="box c" style="left:60.0px;top:18.0px;width:319.6px;height:128.5px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 952.359, 18, 319.641, 128.484</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k8a31fe8569/ladybird.png);background-size:1280px auto;background-position:-892.4px -0.0px"><div class="box l" style="left:60.0px;top:18.0px;width:319.6px;height:130.5px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 952.359, 18, 319.641, 130.547</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k8a31fe8569/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:48.25%;top:0.95%;width:14.06%;height:98.15%"></div></div><div class="tag"><b>Chrome on onelink.me (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k8a31fe8569/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:48.24%;top:-1.43%;width:14.06%;height:103.32%"></div></div><div class="tag"><b>Ladybird on onelink.me</b></div></div></div></div>
+</section><section class="card" id="kd2a0b360da">
+<h2>&lt;div&gt; height: Chrome 48px, Ladybird 32px</h2>
+<div class="meta"><span class="pill">engines disagree among themselves</span><br>seen on 5 sites (atlassian.net, bit.ly, ca.gov, okta.com, slack.com) &middot;
+reduced from 1,592,507 to 1,535 bytes in 397.6 s with
+105 two-engine renders &middot; <a href="repros/kd2a0b360da/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+.c-nav--expanded-footer .c-nav--expanded-footer__submenu, .c-nav--expanded-footer .c-nav__legal-links, .c-nav--expanded-footer .c-nav__legal_list, .c-nav--expanded-footer .c-nav--expanded-legal-links li { display: flex }
+.c-nav--expanded-footer .c-nav--expanded-footer__submenu { align-items: baseline }
+&lt;/style&gt;
+&lt;footer class=&quot;c-nav--expanded-footer&quot;&gt;
+&lt;div class=&quot;c-nav--expanded-footer__submenu&quot; data-spotdiff-target&gt;
+&lt;img alt=&quot;Slack&quot;&gt;xxxxx xxxxx xxxxxxxx xxxx x xxxxxxxx xxxxxxxx xxx xxxxxx xxxxxxxx xxxxxxx xxxxxxxx xxxx xx xxxxx xxxxxxxx xxxxxxx&lt;/div&gt;
+&lt;/footer&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/kd2a0b360da/chrome.png);background-size:518px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:3.2px;top:3.2px;width:511.4px;height:19.4px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 1264, 48</div></div><div class="shot"><div class="crop" style="background-image:url(repros/kd2a0b360da/ladybird.png);background-size:518px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:3.2px;top:3.2px;width:511.4px;height:12.9px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 8, 1264, 32</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kd2a0b360da/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:2.50%;top:21.44%;width:95.00%;height:78.45%"></div></div><div class="tag"><b>Chrome on slack.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kd2a0b360da/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:2.50%;top:23.81%;width:95.00%;height:76.19%"></div></div><div class="tag"><b>Ladybird on slack.com</b></div></div></div></div>
+</section><section class="card" id="k78ee0ca6fb">
+<h2>&lt;img&gt; width: Chrome 16px, Ladybird 0px</h2>
+<div class="meta"><span class="pill">engines disagree among themselves</span><span class="pill">on the site, pixels around it are identical (box only)</span><br>seen on 4 sites (adjust.com, shopify.com, time.com, vungle.com) &middot;
+reduced from 832,849 to 1,095 bytes in 270.7 s with
+98 two-engine renders &middot; <a href="repros/k78ee0ca6fb/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;img src=&quot;data:,&quot; data-spotdiff-target&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k78ee0ca6fb/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:8.0px;top:8.0px;width:16.0px;height:16.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 16, 16</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k78ee0ca6fb/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:8.0px;top:21.0px;width:2.0px;height:2.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 21, 0, 0</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k78ee0ca6fb/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:407.97%;top:45.28%;width:21.56%;height:9.52%"></div></div><div class="tag"><b>Chrome on vungle.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k78ee0ca6fb/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:407.97%;top:50.24%;width:0.40%;height:0.60%"></div></div><div class="tag"><b>Ladybird on vungle.com</b></div></div></div></div>
+</section><section class="card" id="kba0e416e3d">
+<h2>&lt;div&gt; y: Chrome 21.4062px, Ladybird 19px</h2>
+<div class="meta"><span class="pill">engines disagree among themselves</span><span class="pill">on the site, pixels around it are identical (box only)</span><br>seen on 4 sites (azure.com, g.page, live.com, outlook.com) &middot;
+reduced from 639,734 to 1,239 bytes in 268.3 s with
+131 two-engine renders &middot; <a href="repros/kba0e416e3d/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+.VfPpkd-dgl2Hf-ppHlrf-sM5MNb { display: inline }
+.AeBiU-LgbsSe { vertical-align: middle; block-size: var(--gm3-button-outlined-container-height,40px) }
+&lt;/style&gt;
+&lt;div class=&quot;VfPpkd-dgl2Hf-ppHlrf-sM5MNb&quot; data-spotdiff-target&gt;
+&lt;button class=&quot;AeBiU-LgbsSe&quot;&gt;
+&lt;/button&gt;
+&lt;/div&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/kba0e416e3d/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:8.0px;top:21.4px;width:16.0px;height:16.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 21.4062, 16, 16</div></div><div class="shot"><div class="crop" style="background-image:url(repros/kba0e416e3d/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:8.0px;top:19.0px;width:18.0px;height:16.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 19, 18, 16</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kba0e416e3d/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:78.59%;top:8.91%;width:7.50%;height:3.81%"></div></div><div class="tag"><b>Chrome on g.page (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kba0e416e3d/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:78.59%;top:8.33%;width:7.50%;height:3.81%"></div></div><div class="tag"><b>Ladybird on g.page</b></div></div></div></div>
+</section><section class="card" id="ka17c58617a">
+<h2>&lt;path&gt; width: Chrome 146.18px, Ladybird 24.3125px</h2>
+<div class="meta"><span class="pill">engines disagree among themselves</span><span class="pill">on the site, pixels around it are identical (box only)</span><br>seen on 3 sites (digitalocean.com, digitaloceanspaces.com, infobae.com) &middot;
+reduced from 574,900 to 7,568 bytes in 636.3 s with
+357 two-engine renders &middot; <a href="repros/ka17c58617a/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+img, picture, video, canvas, svg { max-width: 100% }
+.dNWMka { display: grid; gap: var(--layout-spacing-size-3, 24px); grid-template-columns: repeat(6, minmax(0px, 1fr)) }
+.kNCvbu { overflow: visible }
+.JGXYR { display: inline-flex }
+.hFtORd { display: flex; gap: var(--layout-spacing-size-2, 16px) }
+@media (min-width: 768px) {
+  .hFtORd { padding: var(--layout-spacing-size-2, 16px) var(--layout-spacing-size-8, 64px) }
+}
+&lt;/style&gt;
+&lt;div&gt;
+&lt;div&gt;
+&lt;header class=&quot;Headerstyles__StyledHeader-sc-9ucsot-0 hvjxun&quot;&gt;
+&lt;div class=&quot;Headerstyles__StyledHeaderContainer-sc-9ucsot-1 hFtORd&quot;&gt;
+&lt;div class=&quot;Headerstyles__StyledHeaderLogo-sc-9ucsot-2 dTUndf&quot;&gt;
+&lt;a href=&quot;data:text/html;base64,…&quot;&gt;
+&lt;div aria-hidden=&quot;true&quot; class=&quot;DigitalOceanStyles__StyledLogo-sc-5322d8c4-1 JGXYR&quot;&gt;
+&lt;svg width=&quot;32&quot; height=&quot;32&quot; xmlns=&quot;data:,&quot; fill=&quot;none&quot; viewbox=&quot;0 0 90 90&quot; tabindex=&quot;-1&quot; class=&quot;DigitalOceanSmileyStyles__StyledSvg-sc-64ca7b97-4 kNCvbu&quot;&gt;
+&lt;/svg&gt;
+&lt;svg xmlns=&quot;data:,&quot; height=&quot;32&quot; viewbox=&quot;32 0 159 32&quot; fill=&quot;currentColor&quot; class=&quot;DigitalOceanStyles__StyledText-sc-5322d8c4-0 AvLth&quot;&gt;
+&lt;path d=&quot;M57.242 9.305c-1.835-1.254-4.129-1.9-6.806-1.9h-5.812v18.399h5.812c2.677 0 4.971-.685 6.806-2.015.994-.722 1.797-1.711 2.333-2.965.535-1.255.841-2.699.841-4.334 0-1.635-.268-3.079-.841-4.296-.536-1.254-1.3-2.242-2.333-2.889Zm-9.213 1.179h1.835c2.027 0 3.709.38 4.971 1.178 1.415.837 2.141 2.471 2.141 4.79 0 2.395-.726 4.068-2.141 4.98-1.224.798-2.868 1.217-4.933 1.217h-1.835V10.484h-.038Zm16.479-3.346c-.574 0-1.032.191-1.415.571-.382.38-.612.836-.612 1.406s.192 1.027.574 1.445c.382.38.879.57 1.453.57.574 0 1.032-.19 1.453-.57.382-.38.574-.875.574-1.445 0-.57-.192-1.026-.574-1.406-.421-.342-.918-.571-1.453-.571Zm-1.683 5.664h3.288v12.963h-3.288zm15.177 1.103c-.994-.874-2.103-1.369-3.288-1.369-1.797 0-3.327.609-4.474 1.863-1.185 1.217-1.759 2.775-1.759 4.638 0 1.825.574 3.383 1.721 4.638 1.147 1.216 2.677 1.824 4.474 1.824 1.262 0 2.332-.342 3.25-1.026v.304c0 1.064-.306 1.901-.841 2.471-.574.57-1.377.874-2.333.874-1.529 0-2.447-.608-3.632-2.128l-2.218 2.128.076.076c.498.685 1.224 1.331 2.18 1.939.956.608 2.218.95 3.633.95 1.95 0 3.517-.608 4.664-1.786 1.148-1.179 1.759-2.775 1.759-4.714V12.803h-3.212v1.102Zm-.878 7.641c-.574.646-1.3.95-2.256.95-.956 0-1.683-.304-2.218-.95-.574-.646-.841-1.483-.841-2.547s.267-1.901.841-2.547c.574-.646 1.3-.95 2.218-.95.956 0 1.682.304 2.256.95.573.646.841 1.521.841 2.547.038 1.064-.268 1.901-.841 2.547Zm6.883-8.744h3.288v12.963h-3.288zm1.685-5.664c-.574 0-1.033.191-1.415.571-.382.38-.612.836-.612 1.406s.191 1.027.574 1.445c.382.38.879.57 1.453.57.573 0 1.032-.19 1.453-.57.382-.38.573-.875.573-1.445 0-.57-.191-1.026-.573-1.406-.421-.342-.88-.571-1.453-.571Zm8.793 2.167h-3.212v3.498h-1.874v2.965h1.874v5.36c0 1.672.344 2.889.994 3.573.689.684 1.874 1.064 3.518 1.064.535 0 1.071 0 1.606-.038h.153v-2.965l-1.109.076c-.765 0-1.3-.152-1.568-.418-.267-.266-.382-.836-.382-1.71v-4.904h3.059v-2.965h-3.059V9.305Zm18.43-1.939h3.288v18.4h-3.288v-18.4Zm36.364 13.762c-.574.646-1.186 1.216-1.645 1.52-.458.304-1.032.418-1.682.418-.956 0-1.759-.342-2.371-1.064-.612-.722-.956-1.635-.956-2.737s.306-2.015.918-2.737c.612-.722 1.415-1.064 2.371-1.064 1.07 0 2.179.646 3.135 1.786l2.18-2.053c-1.415-1.824-3.212-2.661-5.354-2.661-1.797 0-3.364.647-4.626 1.939-1.262 1.293-1.912 2.889-1.912 4.828 0 1.939.65 3.573 1.912 4.828 1.262 1.292 2.829 1.939 4.626 1.939 2.371 0 4.283-1.027 5.583-2.89l-2.179-2.052Zm13.459-6.501c-.459-.646-1.109-1.178-1.874-1.558-.765-.38-1.683-.57-2.715-.57-1.835 0-3.327.684-4.435 1.976-1.109 1.331-1.645 2.965-1.645 4.866 0 1.977.612 3.574 1.797 4.828 1.186 1.216 2.792 1.863 4.742 1.863 2.218 0 4.015-.875 5.391-2.623l.077-.076-2.141-2.053c-.192.228-.498.494-.727.76-.306.304-.612.532-.956.684a3.856 3.856 0 0 1-1.644.381c-.918 0-1.644-.266-2.218-.799-.535-.494-.841-1.14-.918-1.976h8.68l.039-1.179c0-.836-.115-1.635-.345-2.395-.305-.798-.65-1.482-1.108-2.129Zm-7.15 3.042a3.28 3.28 0 0 1 .841-1.521c.459-.418 1.032-.646 1.721-.646.803 0 1.414.228 1.835.684.382.418.612.912.65 1.521h-5.047v-.038Zm19.731-3.878c-.994-.836-2.37-1.255-4.091-1.255-1.109 0-2.103.229-3.021.685a5.297 5.297 0 0 0-2.218 2.09l.039.038 2.103 2.015c.879-1.368 1.835-1.862 3.097-1.862.688 0 1.262.19 1.682.532.421.342.65.798.65 1.406v.647c-.803-.229-1.606-.381-2.409-.381-1.644 0-2.944.381-3.938 1.141-.994.76-1.491 1.863-1.491 3.231 0 1.217.42 2.205 1.262 2.927.841.722 1.911 1.065 3.173 1.065s2.409-.495 3.48-1.369v1.064h3.212V17.44c-.039-1.596-.536-2.813-1.53-3.649Zm-5.813 7.032c.383-.266.88-.38 1.568-.38a7.31 7.31 0 0 1 2.485.457v1.254c-.726.646-1.682.988-2.829.988-.574 0-.994-.114-1.3-.38-.306-.228-.459-.532-.459-.95 0-.418.153-.76.535-.989Zm19.922-6.804c-.918-1.026-2.18-1.52-3.824-1.52-1.3 0-2.37.38-3.135 1.102v-.798h-3.212v12.963h3.288v-7.147c0-.988.23-1.749.689-2.319.458-.57 1.108-.836 1.95-.836.726 0 1.3.228 1.72.722.421.494.612 1.178.612 2.053v7.489h3.288v-7.489c0-1.787-.458-3.193-1.376-4.22Zm-80.64-.228c-.994-.836-2.371-1.255-4.091-1.255-1.109 0-2.103.229-3.021.685a5.291 5.291 0 0 0-2.218 2.09l.038.038 2.103 2.015c.88-1.368 1.836-1.862 3.098-1.862.688 0 1.261.19 1.682.532.421.342.65.798.65 1.406v.647c-.803-.229-1.606-.381-2.409-.381-1.644 0-2.944.381-3.938 1.141-.994.76-1.492 1.863-1.492 3.231 0 1.217.421 2.205 1.262 2.927s1.912 1.065 3.174 1.065 2.409-.495 3.48-1.369v1.064h3.211V17.44c-.038-1.596-.535-2.813-1.529-3.649Zm-5.813 7.032c.383-.266.88-.38 1.568-.38a7.31 7.31 0 0 1 2.485.457v1.254c-.726.646-1.682.988-2.829.988-.574 0-.994-.114-1.3-.38-.306-.228-.459-.532-.459-.95 0-.418.153-.76.535-.989Zm25.082 5.209c-5.238 0-9.521-4.258-9.521-9.466 0-5.208 4.283-9.466 9.521-9.466 5.239 0 9.521 4.258 9.521 9.466 0 5.208-4.244 9.466-9.521 9.466Zm-.001-15.624c-3.403 0-6.156 2.737-6.156 6.12s2.753 6.121 6.156 6.121c3.403 0 6.156-2.738 6.156-6.121 0-3.383-2.753-6.12-6.156-6.12Z&quot; data-spotdiff-target&gt;
+&lt;/path&gt;
+&lt;/svg&gt;
+&lt;/div&gt;
+&lt;/a&gt;
+&lt;/div&gt;
+&lt;nav links=&quot;[object Object],[object Object],[object Object],[object Object],[object Object]&quot; aria-label=&quot;Main&quot; class=&quot;Navigationstyles__StyledNavigation-sc-16d688r-0&quot;&gt;
+&lt;div&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;div&gt;
+&lt;div class=&quot;Dropdownstyles__StyledDropdownContainer-sc-16wobc6-0 bParWh&quot;&gt;
+&lt;div class=&quot;Dropdownstyles__StyledDropdownContent-sc-16wobc6-8 lgLOhz&quot;&gt;
+&lt;div class=&quot;Gridstyles-sc-isu2n3-0 dNWMka&quot;&gt;
+&lt;div class=&quot;GridItemstyles-sc-eu71zi-0 iiYSqH Dropdownstyles__StyledDropdownCard-sc-16wobc6-11&quot;&gt;
+&lt;a&gt;
+&lt;div&gt;
+&lt;div&gt;
+&lt;div&gt;
+&lt;p&gt;Accelerate model training with dedicated GPU infrastructure&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/nav&gt;
+&lt;div&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;a&gt;Sign up&lt;/a&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/header&gt;
+&lt;/div&gt;
+&lt;/div&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/ka17c58617a/chrome.png);background-size:1280px auto;background-position:-19.4px -0.0px"><div class="box c" style="left:129.0px;top:31.1px;width:146.2px;height:24.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 148.374, 31.1, 146.18, 23.987</div></div><div class="shot"><div class="crop" style="background-image:url(repros/ka17c58617a/ladybird.png);background-size:1280px auto;background-position:-19.4px -0.0px"><div class="box l" style="left:60.0px;top:38.5px;width:24.3px;height:4.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 79.4062, 38.5, 24.3125, 3.98438</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/ka17c58617a/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:8.49%;top:15.50%;width:11.42%;height:5.71%"></div></div><div class="tag"><b>Chrome on digitalocean.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/ka17c58617a/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:5.00%;top:17.62%;width:0.40%;height:0.60%"></div></div><div class="tag"><b>Ladybird on digitalocean.com</b></div></div></div></div>
+</section><section class="card" id="kf0742679ce">
+<h2>&lt;i&gt; y: Chrome 16.5938px, Ladybird 18.7188px</h2>
+<div class="meta"><span class="pill">Chrome is the odd one out (Ladybird, Firefox and WebKit agree)</span><span class="pill">on the site, pixels around it are identical (box only)</span><br>seen on 3 sites (cdc.gov, crashlytics.com, uol.com.br) &middot;
+reduced from 673,708 to 1,151 bytes in 136.3 s with
+70 two-engine renders &middot; <a href="repros/kf0742679ce/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+.headlineHorizontal__content__title .uolIcons { vertical-align: middle }
+&lt;/style&gt;
+&lt;h3 class=&quot;headlineHorizontal__content__title&quot;&gt;
+&lt;i class=&quot;uolIcons&quot; data-spotdiff-target&gt;
+&lt;/i&gt;
+&lt;/h3&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/kf0742679ce/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:8.0px;top:16.6px;width:2.0px;height:2.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 16.5938, 0, 0</div></div><div class="shot"><div class="crop" style="background-image:url(repros/kf0742679ce/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:8.0px;top:18.7px;width:2.0px;height:19.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 18.7188, 0, 19</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kf0742679ce/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:84.80%;top:49.90%;width:1.56%;height:0.60%"></div></div><div class="tag"><b>Chrome on uol.com.br (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kf0742679ce/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:84.80%;top:49.87%;width:1.56%;height:0.60%"></div></div><div class="tag"><b>Ladybird on uol.com.br</b></div></div></div></div>
+</section><section class="card" id="kfe8747ced4">
+<h2>&lt;use&gt; height: Chrome 0px, Ladybird 150px</h2>
+<div class="meta"><span class="pill">engines disagree among themselves</span><span class="pill">on the site, pixels around it are identical (box only)</span><br>seen on 3 sites (erome.com, gandi.net, samsung.com) &middot;
+reduced from 449,369 to 1,113 bytes in 143 s with
+68 two-engine renders &middot; <a href="repros/kfe8747ced4/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;svg&gt;
+&lt;use xlink:href=&quot;#icon-website-simple&quot; data-spotdiff-target&gt;
+&lt;/use&gt;
+&lt;/svg&gt;
+&lt;svg&gt;
+&lt;g id=&quot;icon-website-simple&quot;&gt;
+&lt;svg&gt;
+&lt;/svg&gt;
+&lt;/g&gt;
+&lt;/svg&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/kfe8747ced4/chrome.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box c" style="left:8.0px;top:8.0px;width:2.0px;height:2.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 8, 8, 0, 0</div></div><div class="shot"><div class="crop" style="background-image:url(repros/kfe8747ced4/ladybird.png);background-size:1280px auto;background-position:-0.0px -0.0px"><div class="box l" style="left:8.0px;top:8.0px;width:300.0px;height:150.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 8, 8, 300, 150</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kfe8747ced4/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:7.89%;top:44.05%;width:5.50%;height:11.94%"></div></div><div class="tag"><b>Chrome on gandi.net (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/kfe8747ced4/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:7.89%;top:41.67%;width:5.47%;height:16.67%"></div></div><div class="tag"><b>Ladybird on gandi.net</b></div></div></div></div>
+</section><section class="card" id="k49775b4a3d">
+<h2>&lt;a&gt; x: Chrome 635.5px, Ladybird 639.203px</h2>
+<div class="meta"><span class="pill">engines disagree among themselves</span><span class="pill">on the site, pixels around it are identical (box only)</span><br>seen on 2 sites (cornell.edu, mysql.com) &middot;
+reduced from 194,027 to 1,222 bytes in 126 s with
+88 two-engine renders &middot; <a href="repros/k49775b4a3d/repro.html">repro.html</a></div>
+<div class="grid"><pre>&lt;style&gt;
+.fp-logo-header, .fp-logo-container { text-align: center }
+#fp-logos a { display: inline-block }
+&lt;/style&gt;
+&lt;div class=&quot;fp-logo-container&quot;&gt;
+&lt;div id=&quot;fp-logos&quot;&gt;
+&lt;div style=&quot;font-size: 10%&quot;&gt;
+&lt;a data-spotdiff-target&gt;
+&lt;/a&gt;
+&lt;a&gt;
+&lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;</pre><div class="shots"><div class="shot"><div class="crop" style="background-image:url(repros/k49775b4a3d/chrome.png);background-size:1280px auto;background-position:-507.4px -0.0px"><div class="box c" style="left:128.1px;top:15.0px;width:2.0px;height:2.0px"></div></div><div class="tag"><b>Chrome, repro</b> &middot; target box 635.5, 15, 0, 0</div></div><div class="shot"><div class="crop" style="background-image:url(repros/k49775b4a3d/ladybird.png);background-size:1280px auto;background-position:-507.4px -0.0px"><div class="box l" style="left:131.9px;top:9.0px;width:2.0px;height:2.0px"></div></div><div class="tag"><b>Ladybird, repro</b> &middot; target box 639.203, 9, 0, 0</div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k49775b4a3d/site-chrome.jpg);background-size:100% auto;"><div class="box c" style="left:14.26%;top:40.67%;width:9.38%;height:19.05%"></div></div><div class="tag"><b>Chrome on mysql.com (frozen, block font)</b></div></div><div class="shot"><div class="crop" style="height:auto;aspect-ratio:1280/420;background-image:url(repros/k49775b4a3d/site-ladybird.jpg);background-size:100% auto;"><div class="box l" style="left:15.41%;top:40.62%;width:9.38%;height:19.05%"></div></div><div class="tag"><b>Ladybird on mysql.com</b></div></div></div></div>
 </section>
 </main></body></html>

@@ -1,0 +1,147 @@
+{
+ "site": "pages.dev",
+ "root": 1595,
+ "symptom": {
+  "axis": "width",
+  "sign": 1,
+  "delta": 16
+ },
+ "tag": "a",
+ "site_shots": {
+  "chrome": {
+   "scroll_y": 6998,
+   "box": [
+    332,
+    7297.61,
+    418,
+    50
+   ]
+  },
+  "ladybird": {
+   "scroll_y": 6997.609375,
+   "box": [
+    316,
+    7298.19,
+    434,
+    50
+   ]
+  }
+ },
+ "status": "reduced",
+ "initial_bytes": 1531147,
+ "final_bytes": 1170,
+ "oracle_calls": 138,
+ "seconds": 332.9,
+ "lb_failures": 0,
+ "passes": [
+  {
+   "pass": "css-prune",
+   "changed": 6898,
+   "bytes": 699978
+  },
+  {
+   "pass": "skeleton",
+   "changed": 56,
+   "bytes": 141067,
+   "calls": 3,
+   "t": 21.9
+  },
+  {
+   "pass": "css-rules",
+   "changed": 884,
+   "bytes": 21487,
+   "calls": 57,
+   "t": 123.0
+  },
+  {
+   "pass": "dom",
+   "changed": 34,
+   "bytes": 18626,
+   "calls": 8,
+   "t": 134.8
+  },
+  {
+   "pass": "declarations",
+   "changed": 280,
+   "bytes": 4455,
+   "calls": 34,
+   "t": 212.8
+  },
+  {
+   "pass": "attributes",
+   "changed": 144,
+   "bytes": 1344,
+   "calls": 9,
+   "t": 232.5
+  },
+  {
+   "pass": "unwrap",
+   "changed": 12,
+   "bytes": 1170,
+   "calls": 13,
+   "t": 256.4
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 1170,
+   "calls": 3,
+   "t": 261.5
+  },
+  {
+   "pass": "css-rules",
+   "changed": 0,
+   "bytes": 1170,
+   "calls": 3,
+   "t": 267.4
+  },
+  {
+   "pass": "dom",
+   "changed": 0,
+   "bytes": 1170,
+   "calls": 4,
+   "t": 274.2
+  },
+  {
+   "pass": "declarations",
+   "changed": 0,
+   "bytes": 1170,
+   "calls": 0,
+   "t": 274.2
+  },
+  {
+   "pass": "attributes",
+   "changed": 0,
+   "bytes": 1170,
+   "calls": 1,
+   "t": 276.6
+  },
+  {
+   "pass": "unwrap",
+   "changed": 0,
+   "bytes": 1170,
+   "calls": 0,
+   "t": 276.6
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 1170,
+   "calls": 0,
+   "t": 276.6
+  }
+ ],
+ "verified": true,
+ "chrome": [
+  8,
+  8,
+  416,
+  16
+ ],
+ "ladybird": [
+  8,
+  8,
+  432,
+  16
+ ]
+}

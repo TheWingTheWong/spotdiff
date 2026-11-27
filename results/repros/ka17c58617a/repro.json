@@ -1,0 +1,105 @@
+{
+ "site": "digitalocean.com",
+ "root": 50,
+ "symptom": {
+  "axis": "width",
+  "sign": -1,
+  "delta": -146.18
+ },
+ "tag": "path",
+ "site_shots": {
+  "chrome": {
+   "scroll_y": 0,
+   "box": [
+    108.62,
+    65.1,
+    146.18,
+    23.99
+   ]
+  },
+  "ladybird": {
+   "scroll_y": 0,
+   "box": [
+    64,
+    74,
+    0,
+    0
+   ]
+  }
+ },
+ "status": "partial",
+ "initial_bytes": 574900,
+ "final_bytes": 7568,
+ "oracle_calls": 357,
+ "seconds": 636.3,
+ "lb_failures": 0,
+ "passes": [
+  {
+   "pass": "css-prune",
+   "changed": 1400,
+   "bytes": 372356
+  },
+  {
+   "pass": "skeleton",
+   "changed": 15,
+   "bytes": 205239,
+   "calls": 4,
+   "t": 12.5
+  },
+  {
+   "pass": "css-rules",
+   "changed": 589,
+   "bytes": 65914,
+   "calls": 174,
+   "t": 355.0
+  },
+  {
+   "pass": "dom",
+   "changed": 45,
+   "bytes": 9323,
+   "calls": 65,
+   "t": 452.2
+  },
+  {
+   "pass": "declarations",
+   "changed": 28,
+   "bytes": 8586,
+   "calls": 92,
+   "t": 575.7
+  },
+  {
+   "pass": "attributes",
+   "changed": 37,
+   "bytes": 7568,
+   "calls": 19,
+   "t": 600.6
+  },
+  {
+   "pass": "unwrap",
+   "changed": 0,
+   "bytes": 7568,
+   "calls": 0,
+   "t": 600.6
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 7568,
+   "calls": 0,
+   "t": 600.6
+  }
+ ],
+ "verified": true,
+ "chrome": [
+  148.37399291992188,
+  31.099998474121094,
+  146.17999267578125,
+  23.987003326416016
+ ],
+ "ladybird": [
+  79.40625,
+  38.5,
+  24.3125,
+  3.984375
+ ]
+}

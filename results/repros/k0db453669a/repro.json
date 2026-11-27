@@ -29,9 +29,9 @@
  },
  "status": "partial",
  "initial_bytes": 1735782,
- "final_bytes": 6269,
- "oracle_calls": 237,
- "seconds": 649.6,
+ "final_bytes": 1941,
+ "oracle_calls": 463,
+ "seconds": 635.4,
  "lb_failures": 0,
  "passes": [
   {
@@ -44,61 +44,103 @@
    "changed": 90,
    "bytes": 193811,
    "calls": 5,
-   "t": 22.2
+   "t": 12.7
   },
   {
    "pass": "css-rules",
    "changed": 543,
    "bytes": 13217,
    "calls": 138,
-   "t": 365.7
+   "t": 194.9
   },
   {
    "pass": "dom",
-   "changed": 113,
-   "bytes": 6273,
-   "calls": 91,
-   "t": 600.8
+   "changed": 162,
+   "bytes": 4342,
+   "calls": 179,
+   "t": 458.1
   },
   {
    "pass": "declarations",
-   "changed": 0,
-   "bytes": 6271,
-   "calls": 0,
-   "t": 600.8
+   "changed": 22,
+   "bytes": 3563,
+   "calls": 70,
+   "t": 525.9
   },
   {
    "pass": "attributes",
-   "changed": 0,
-   "bytes": 6269,
-   "calls": 0,
-   "t": 600.8
+   "changed": 48,
+   "bytes": 2138,
+   "calls": 36,
+   "t": 549.0
   },
   {
    "pass": "unwrap",
-   "changed": 0,
-   "bytes": 6269,
-   "calls": 0,
-   "t": 600.8
+   "changed": 13,
+   "bytes": 1941,
+   "calls": 22,
+   "t": 585.1
   },
   {
    "pass": "text",
    "changed": 0,
-   "bytes": 6269,
+   "bytes": 1941,
+   "calls": 6,
+   "t": 593.6
+  },
+  {
+   "pass": "css-rules",
+   "changed": 0,
+   "bytes": 1941,
+   "calls": 4,
+   "t": 600.2
+  },
+  {
+   "pass": "dom",
+   "changed": 0,
+   "bytes": 1941,
    "calls": 0,
-   "t": 600.8
+   "t": 600.2
+  },
+  {
+   "pass": "declarations",
+   "changed": 0,
+   "bytes": 1941,
+   "calls": 0,
+   "t": 600.2
+  },
+  {
+   "pass": "attributes",
+   "changed": 0,
+   "bytes": 1941,
+   "calls": 0,
+   "t": 600.2
+  },
+  {
+   "pass": "unwrap",
+   "changed": 0,
+   "bytes": 1941,
+   "calls": 0,
+   "t": 600.2
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 1941,
+   "calls": 0,
+   "t": 600.2
   }
  ],
  "verified": true,
  "chrome": [
-  448,
-  149,
+  88,
+  104,
   112,
-  40
+  32
  ],
  "ladybird": [
-  448,
-  149,
+  88,
+  104,
   176,
   16
  ]

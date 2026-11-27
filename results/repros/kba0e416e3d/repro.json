@@ -1,0 +1,147 @@
+{
+ "site": "g.page",
+ "root": 12,
+ "symptom": {
+  "axis": "y",
+  "sign": -1,
+  "delta": -2.41
+ },
+ "tag": "div",
+ "site_shots": {
+  "chrome": {
+   "scroll_y": 0,
+   "box": [
+    1006,
+    37.41,
+    96,
+    16
+   ]
+  },
+  "ladybird": {
+   "scroll_y": 0,
+   "box": [
+    1006,
+    35,
+    96,
+    16
+   ]
+  }
+ },
+ "status": "reduced",
+ "initial_bytes": 639734,
+ "final_bytes": 1239,
+ "oracle_calls": 131,
+ "seconds": 268.3,
+ "lb_failures": 0,
+ "passes": [
+  {
+   "pass": "css-prune",
+   "changed": 1941,
+   "bytes": 265029
+  },
+  {
+   "pass": "skeleton",
+   "changed": 5,
+   "bytes": 81238,
+   "calls": 3,
+   "t": 9.9
+  },
+  {
+   "pass": "css-rules",
+   "changed": 324,
+   "bytes": 10317,
+   "calls": 47,
+   "t": 88.4
+  },
+  {
+   "pass": "dom",
+   "changed": 12,
+   "bytes": 6607,
+   "calls": 3,
+   "t": 93.8
+  },
+  {
+   "pass": "declarations",
+   "changed": 35,
+   "bytes": 4333,
+   "calls": 44,
+   "t": 192.9
+  },
+  {
+   "pass": "attributes",
+   "changed": 54,
+   "bytes": 1331,
+   "calls": 13,
+   "t": 215.8
+  },
+  {
+   "pass": "unwrap",
+   "changed": 8,
+   "bytes": 1239,
+   "calls": 9,
+   "t": 230.2
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 1239,
+   "calls": 0,
+   "t": 230.2
+  },
+  {
+   "pass": "css-rules",
+   "changed": 0,
+   "bytes": 1239,
+   "calls": 3,
+   "t": 234.7
+  },
+  {
+   "pass": "dom",
+   "changed": 0,
+   "bytes": 1239,
+   "calls": 0,
+   "t": 234.7
+  },
+  {
+   "pass": "declarations",
+   "changed": 0,
+   "bytes": 1239,
+   "calls": 3,
+   "t": 239.8
+  },
+  {
+   "pass": "attributes",
+   "changed": 0,
+   "bytes": 1239,
+   "calls": 3,
+   "t": 244.8
+  },
+  {
+   "pass": "unwrap",
+   "changed": 0,
+   "bytes": 1239,
+   "calls": 0,
+   "t": 244.8
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 1239,
+   "calls": 0,
+   "t": 244.8
+  }
+ ],
+ "verified": true,
+ "chrome": [
+  8,
+  21.40625,
+  16,
+  16
+ ],
+ "ladybird": [
+  8,
+  19,
+  18,
+  16
+ ]
+}

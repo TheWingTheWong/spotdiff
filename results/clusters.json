@@ -31,13 +31,12 @@
   ],
   "initial_bytes": 441420,
   "final_bytes": 1220,
-  "seconds": 149.4,
+  "seconds": 116.5,
   "oracle_calls": 46,
   "status": "reduced",
   "fingerprint": [
    "axis:y",
    "tag:img",
-   "tag:picture",
    "target:picture",
    "vertical-align:middle"
   ],
@@ -70,15 +69,15 @@
   "quirks": false,
   "firefox": [
    8,
-   11,
-   24,
+   493.5,
+   1280,
    17
   ],
   "webkit": [
    8,
-   8,
-   0,
-   16
+   496.0999450683594,
+   1280,
+   16.000030517578125
   ],
   "vote": "split",
   "group": "g000"
@@ -131,8 +130,7 @@
    "axis:height",
    "display:flex",
    "margin-top",
-   "tag:div",
-   "target:div"
+   "tag:div"
   ],
   "crops": {
    "chrome": {
@@ -201,14 +199,12 @@
   ],
   "initial_bytes": 2898849,
   "final_bytes": 1099,
-  "seconds": 106.9,
+  "seconds": 158.9,
   "oracle_calls": 42,
   "status": "reduced",
   "fingerprint": [
    "axis:y",
-   "tag:a",
    "tag:img",
-   "target:a",
    "vertical-align:middle"
   ],
   "crops": {
@@ -240,15 +236,15 @@
   "quirks": false,
   "firefox": [
    8,
-   11,
-   24,
+   22,
+   164,
    17
   ],
   "webkit": [
    8,
-   8,
-   0,
-   16
+   24.599950790405273,
+   164,
+   16.000001907348633
   ],
   "vote": "split",
   "group": "g002"
@@ -308,9 +304,7 @@
    "font-size",
    "line-height",
    "tag:code",
-   "tag:div",
-   "tag:p",
-   "target:div"
+   "tag:p"
   ],
   "crops": {
    "chrome": {
@@ -373,57 +367,36 @@
    "delta": 64
   },
   "chrome": [
-   448,
-   149,
+   88,
+   104,
    112,
-   40
+   32
   ],
   "ladybird": [
-   448,
-   149,
+   88,
+   104,
    176,
    16
   ],
   "initial_bytes": 1735782,
-  "final_bytes": 6269,
-  "seconds": 649.6,
-  "oracle_calls": 237,
+  "final_bytes": 1941,
+  "seconds": 635.4,
+  "oracle_calls": 463,
   "status": "partial",
   "fingerprint": [
    "at:@media",
    "axis:width",
-   "box-sizing:border-box",
-   "box-sizing:inherit",
-   "color",
    "column-gap",
    "display:flex",
    "display:grid",
-   "flex",
-   "flex-direction:column",
-   "flex-direction:row",
-   "font",
    "grid-auto-columns",
    "grid-auto-flow:column",
    "grid-template-rows",
-   "justify-content:space-around",
    "margin",
-   "margin-top",
-   "max-width",
-   "min-width",
-   "outline",
    "padding",
-   "tag:a",
-   "tag:article",
-   "tag:devsite-content",
    "tag:div",
    "tag:li",
-   "tag:main",
-   "tag:section",
-   "tag:ul",
-   "target:a",
-   "text-decoration",
-   "width",
-   "word-break:break-word"
+   "tag:ul"
   ],
   "crops": {
    "chrome": {
@@ -453,14 +426,14 @@
   },
   "quirks": false,
   "firefox": [
-   448,
-   148.5,
+   88,
+   104,
    176,
    17
   ],
   "webkit": [
-   448,
-   149,
+   88,
+   104,
    176,
    16
   ],
@@ -555,8 +528,7 @@
   "status": "reduced",
   "fingerprint": [
    "axis:height",
-   "tag:h1",
-   "target:body"
+   "tag:h1"
   ],
   "crops": {
    "chrome": {
@@ -669,9 +641,7 @@
   "status": "reduced",
   "fingerprint": [
    "axis:width",
-   "tag:a",
-   "tag:details",
-   "target:a"
+   "tag:details"
   ],
   "crops": {
    "chrome": {
@@ -750,9 +720,7 @@
   "status": "reduced",
   "fingerprint": [
    "axis:x",
-   "tag:input",
-   "tag:span",
-   "target:span"
+   "tag:input"
   ],
   "crops": {
    "chrome": {
@@ -835,9 +803,7 @@
   "fingerprint": [
    "axis:height",
    "tag:svg",
-   "tag:symbol",
-   "tag:use",
-   "target:use"
+   "tag:symbol"
   ],
   "crops": {
    "chrome": {
@@ -919,8 +885,7 @@
    "display:flex",
    "flex-direction:column",
    "tag:div",
-   "tag:p",
-   "target:div"
+   "tag:p"
   ],
   "crops": {
    "chrome": {
@@ -1004,8 +969,6 @@
    "display:flex",
    "line-height",
    "tag:button",
-   "tag:span",
-   "target:span",
    "text-box-trim"
   ],
   "crops": {
@@ -1072,110 +1035,473 @@
    "vercel.app",
    "withgoogle.com"
   ],
-  "site": "cloudns.net",
+  "site": "mysql.com",
   "tag": "span",
   "symptom": {
    "axis": "y",
    "sign": 1,
-   "delta": 2.29
+   "delta": 3.27
   },
   "chrome": [
    8,
-   28045.40625,
-   204.8125,
-   13
+   42.640625,
+   0,
+   21
   ],
   "ladybird": [
    8,
-   28048.921875,
-   204.75,
-   13
+   44.65625,
+   0,
+   18.734375
   ],
-  "initial_bytes": 352458,
-  "final_bytes": 157975,
-  "seconds": 1056.3,
-  "oracle_calls": 46,
-  "status": "partial",
+  "initial_bytes": 194027,
+  "final_bytes": 1092,
+  "seconds": 138.6,
+  "oracle_calls": 113,
+  "status": "reduced",
   "fingerprint": [
    "axis:y",
-   "background",
-   "background-color",
-   "background-image",
-   "bottom",
-   "color",
-   "display:none",
    "font-size",
-   "font-weight",
-   "height",
-   "left",
    "line-height",
-   "margin",
-   "margin-left",
-   "opacity",
-   "padding",
-   "padding-bottom",
-   "position:fixed",
-   "position:relative",
-   "tag:a",
-   "tag:aside",
-   "tag:b",
-   "tag:br",
-   "tag:button",
    "tag:div",
-   "tag:em",
-   "tag:footer",
-   "tag:form",
-   "tag:h1",
-   "tag:h2",
-   "tag:h3",
-   "tag:header",
-   "tag:img",
-   "tag:input",
-   "tag:li",
-   "tag:lite-youtube",
-   "tag:nav",
-   "tag:option",
-   "tag:p",
-   "tag:path",
-   "tag:section",
-   "tag:select",
-   "tag:span",
-   "tag:strong",
-   "tag:svg",
-   "tag:ul",
-   "target:span",
-   "top",
-   "width",
-   "z-index"
+   "tag:h2"
   ],
   "crops": {
    "chrome": {
-    "top": 380,
+    "top": 103,
     "box": [
-     30,
-     226.9400000000005,
-     256,
-     16
+     110,
+     197.02999999999997,
+     35.92,
+     26
+    ]
+   },
+   "ladybird": {
+    "top": 106,
+    "box": [
+     110,
+     197.26874999999995,
+     35.94,
+     26
+    ]
+   }
+  },
+  "draws": false,
+  "page_pixels": {
+   "differing": 156,
+   "compared": 1360,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   42.51666259765625,
+   0,
+   23
+  ],
+  "webkit": [
+   8,
+   43.200626373291016,
+   0,
+   21.60000228881836
+  ],
+  "vote": "ladybird-only",
+  "group": "g011"
+ },
+ {
+  "id": "k30f2aaade1",
+  "key": "a|flex|relative|none|contents|width",
+  "sites": [
+   "cloudflare.com",
+   "pages.dev",
+   "workers.dev"
+  ],
+  "site": "pages.dev",
+  "tag": "a",
+  "symptom": {
+   "axis": "width",
+   "sign": 1,
+   "delta": 16
+  },
+  "chrome": [
+   8,
+   8,
+   416,
+   16
+  ],
+  "ladybird": [
+   8,
+   8,
+   432,
+   16
+  ],
+  "initial_bytes": 1531147,
+  "final_bytes": 1170,
+  "seconds": 332.9,
+  "oracle_calls": 138,
+  "status": "reduced",
+  "fingerprint": [
+   "at:@layer",
+   "axis:width",
+   "padding-inline",
+   "tag:span"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 114,
+    "box": [
+     332,
+     185.60999999999967,
+     418,
+     50
+    ]
+   },
+   "ladybird": {
+    "top": 115,
+    "box": [
+     316,
+     185.5806249999996,
+     434,
+     50
     ]
    }
   },
   "draws": true,
-  "page_pixels": null,
+  "page_pixels": {
+   "differing": 3207,
+   "compared": 24528,
+   "visible": true
+  },
   "quirks": false,
   "firefox": [
    8,
-   14402.283203125,
-   204.8000030517578,
-   14
+   8,
+   416,
+   17
   ],
   "webkit": [
    8,
-   14030.771484375,
-   204.80001831054688,
-   12.80078125
+   8,
+   416,
+   16
+  ],
+  "vote": "ladybird-only",
+  "group": "g012"
+ },
+ {
+  "id": "k35513680f2",
+  "key": "em|inline|static|none|block|width",
+  "sites": [
+   "bitrix24.ru",
+   "brave.com",
+   "linktr.ee"
+  ],
+  "site": "linktr.ee",
+  "tag": "em",
+  "symptom": {
+   "axis": "width",
+   "sign": -1,
+   "delta": -128
+  },
+  "chrome": [
+   8,
+   24,
+   16,
+   16
+  ],
+  "ladybird": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "initial_bytes": 6985810,
+  "final_bytes": 1032,
+  "seconds": 96.4,
+  "oracle_calls": 21,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:width",
+   "tag:details"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 97,
+    "box": [
+     410,
+     202.67000000000007,
+     128,
+     16
+    ]
+   },
+   "ladybird": {
+    "top": 0,
+    "box": [
+     0,
+     -7789.671875,
+     0,
+     0
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 3010,
+   "compared": 171720,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   27.600006103515625,
+   16,
+   17
+  ],
+  "webkit": [
+   8,
+   26.234375,
+   16,
+   16
+  ],
+  "vote": "ladybird-only",
+  "group": "g006"
+ },
+ {
+  "id": "k35a5c72b02",
+  "key": "rect|inline|static|none|inline|width|svg",
+  "sites": [
+   "addtoany.com",
+   "speedtest.net",
+   "tumblr.com"
+  ],
+  "site": "addtoany.com",
+  "tag": "rect",
+  "symptom": {
+   "axis": "width",
+   "sign": 1,
+   "delta": 3.65
+  },
+  "chrome": [
+   8,
+   8,
+   0,
+   0
+  ],
+  "ladybird": [
+   6,
+   6,
+   4,
+   4
+  ],
+  "initial_bytes": 151988,
+  "final_bytes": 1059,
+  "seconds": 48.6,
+  "oracle_calls": 21,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:width",
+   "tag:svg"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 62,
+    "box": [
+     441.66,
+     173.52,
+     72.96,
+     72.96
+    ]
+   },
+   "ladybird": {
+    "top": 62,
+    "box": [
+     439.83,
+     171.7,
+     76.61,
+     76.61
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 2,
+   "compared": 6724,
+   "visible": false
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   8,
+   0,
+   0
+  ],
+  "webkit": [
+   8,
+   8,
+   0,
+   0
+  ],
+  "vote": "ladybird-only",
+  "group": "g013"
+ },
+ {
+  "id": "k3624720d50",
+  "key": "a|block|static|none|flex|height",
+  "sites": [
+   "appsflyer.com",
+   "onelink.me"
+  ],
+  "site": "onelink.me",
+  "tag": "a",
+  "symptom": {
+   "axis": "height",
+   "sign": 1,
+   "delta": 21.7
+  },
+  "chrome": [
+   8,
+   8,
+   420,
+   153
+  ],
+  "ladybird": [
+   8,
+   8,
+   420,
+   169
+  ],
+  "initial_bytes": 1942954,
+  "final_bytes": 1373,
+  "seconds": 373.3,
+  "oracle_calls": 203,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:height",
+   "display:inline-block",
+   "margin-right",
+   "tag:span",
+   "tag:svg",
+   "white-space:nowrap"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 0,
+    "box": [
+     750.08,
+     172,
+     135.47,
+     45.52
+    ]
+   },
+   "ladybird": {
+    "top": 0,
+    "box": [
+     750.08,
+     172,
+     135.47,
+     67.22
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 0,
+   "compared": 10080,
+   "visible": false
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   8,
+   420,
+   154
+  ],
+  "webkit": [
+   8,
+   8,
+   420,
+   153.1875
+  ],
+  "vote": "ladybird-only",
+  "group": "g014"
+ },
+ {
+  "id": "k38a323874d",
+  "key": "img|block|static|none|flex|height",
+  "sites": [
+   "chess.com",
+   "shein.com",
+   "telekom.net"
+  ],
+  "site": "chess.com",
+  "tag": "img",
+  "symptom": {
+   "axis": "height",
+   "sign": -1,
+   "delta": -20
+  },
+  "chrome": [
+   8,
+   8,
+   16,
+   16
+  ],
+  "ladybird": [
+   8,
+   21,
+   0,
+   0
+  ],
+  "initial_bytes": 668614,
+  "final_bytes": 1095,
+  "seconds": 111.6,
+  "oracle_calls": 26,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:height",
+   "target:img"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 100,
+    "box": [
+     737,
+     200.40999999999985,
+     344,
+     20
+    ]
+   },
+   "ladybird": {
+    "top": 100,
+    "box": [
+     737,
+     210.07375000000002,
+     344,
+     0
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 949,
+   "compared": 8700,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   8,
+   24,
+   24
+  ],
+  "webkit": [
+   8,
+   8,
+   20,
+   20
   ],
   "vote": "split",
-  "group": "g011"
+  "group": "g015"
  },
  {
   "id": "k45e3e4a14f",
@@ -1229,10 +1555,8 @@
    "max-width",
    "tag:div",
    "tag:h2",
-   "tag:p",
    "tag:section",
    "tag:span",
-   "target:p",
    "width"
   ],
   "crops": {
@@ -1275,7 +1599,7 @@
    32
   ],
   "vote": "chrome-only",
-  "group": "g012"
+  "group": "g016"
  },
  {
   "id": "k461149e48b",
@@ -1354,9 +1678,7 @@
   "status": "reduced",
   "fingerprint": [
    "axis:width",
-   "tag:path",
-   "tag:svg",
-   "target:path"
+   "tag:svg"
   ],
   "crops": {
    "chrome": {
@@ -1443,9 +1765,7 @@
   "fingerprint": [
    "axis:width",
    "tag:svg",
-   "tag:symbol",
-   "tag:use",
-   "target:use"
+   "tag:symbol"
   ],
   "crops": {
    "chrome": {
@@ -1487,7 +1807,88 @@
    0
   ],
   "vote": "split",
-  "group": "g014"
+  "group": "g017"
+ },
+ {
+  "id": "k49775b4a3d",
+  "key": "a|inline-block|static|none|block|x",
+  "sites": [
+   "cornell.edu",
+   "mysql.com"
+  ],
+  "site": "mysql.com",
+  "tag": "a",
+  "symptom": {
+   "axis": "x",
+   "sign": 1,
+   "delta": 14.72
+  },
+  "chrome": [
+   635.5,
+   15,
+   0,
+   0
+  ],
+  "ladybird": [
+   639.203125,
+   9,
+   0,
+   0
+  ],
+  "initial_bytes": 194027,
+  "final_bytes": 1222,
+  "seconds": 126.0,
+  "oracle_calls": 88,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:x",
+   "display:inline-block",
+   "font-size",
+   "tag:a",
+   "tag:div",
+   "text-align:center"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 129,
+    "box": [
+     182.5,
+     170.80000000000018,
+     120,
+     80
+    ]
+   },
+   "ladybird": {
+    "top": 130,
+    "box": [
+     197.22,
+     170.61312499999985,
+     120,
+     80
+    ]
+   }
+  },
+  "draws": false,
+  "page_pixels": {
+   "differing": 0,
+   "compared": 12040,
+   "visible": false
+  },
+  "quirks": false,
+  "firefox": [
+   639.2000122070312,
+   10,
+   0,
+   0
+  ],
+  "webkit": [
+   635.5,
+   15.1875,
+   0,
+   0
+  ],
+  "vote": "split",
+  "group": "g018"
  },
  {
   "id": "k4c62da0d8a",
@@ -1528,9 +1929,7 @@
    "font-size",
    "line-height",
    "tag:blockquote",
-   "tag:h2",
-   "tag:span",
-   "target:h2"
+   "tag:span"
   ],
   "crops": {
    "chrome": {
@@ -1572,7 +1971,246 @@
    57.953125
   ],
   "vote": "ladybird-only",
-  "group": "g015"
+  "group": "g019"
+ },
+ {
+  "id": "k53bce3106a",
+  "key": "div|block|static|none|flex|y",
+  "sites": [
+   "cloudflareinsights.com",
+   "google-analytics.com",
+   "loc.gov"
+  ],
+  "site": "cloudflareinsights.com",
+  "tag": "div",
+  "symptom": {
+   "axis": "y",
+   "sign": -1,
+   "delta": -256.5
+  },
+  "chrome": [
+   8,
+   400,
+   0,
+   0
+  ],
+  "ladybird": [
+   8,
+   8,
+   0,
+   0
+  ],
+  "initial_bytes": 4860,
+  "final_bytes": 1042,
+  "seconds": 43.3,
+  "oracle_calls": 15,
+  "status": "reduced",
+  "fingerprint": [
+   "align-items:center",
+   "axis:y",
+   "display:flex"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 190,
+    "box": [
+     312,
+     74.5,
+     656,
+     271
+    ]
+   },
+   "ladybird": {
+    "top": 0,
+    "box": [
+     312,
+     8,
+     656,
+     271
+    ]
+   }
+  },
+  "draws": false,
+  "page_pixels": {
+   "differing": 52498,
+   "compared": 351120,
+   "visible": true
+  },
+  "quirks": true,
+  "firefox": [
+   8,
+   8,
+   0,
+   0
+  ],
+  "webkit": [
+   8,
+   400,
+   0,
+   0
+  ],
+  "vote": "split",
+  "group": "g020"
+ },
+ {
+  "id": "k5a0018f6a3",
+  "key": "span|inline|relative|none|block|width",
+  "sites": [
+   "bsky.app",
+   "miit.gov.cn",
+   "nintendo.com"
+  ],
+  "site": "nintendo.com",
+  "tag": "span",
+  "symptom": {
+   "axis": "width",
+   "sign": -1,
+   "delta": -23.61
+  },
+  "chrome": [
+   8,
+   8,
+   1264,
+   150
+  ],
+  "ladybird": [
+   8,
+   8,
+   300,
+   150
+  ],
+  "initial_bytes": 1985244,
+  "final_bytes": 1099,
+  "seconds": 108.1,
+  "oracle_calls": 42,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:width",
+   "display:block",
+   "tag:svg"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 0,
+    "box": [
+     -1.3,
+     183.28,
+     89.61,
+     30
+    ]
+   },
+   "ladybird": {
+    "top": 0,
+    "box": [
+     -1.31,
+     183.28,
+     66,
+     30
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 244,
+   "compared": 3185,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   8,
+   300,
+   150
+  ],
+  "webkit": [
+   8,
+   8,
+   1264,
+   150
+  ],
+  "vote": "split",
+  "group": "g021"
+ },
+ {
+  "id": "k5a5f862afc",
+  "key": "b|inline|static|none|inline-block|y",
+  "sites": [
+   "t.me",
+   "telegram.me",
+   "telegram.org"
+  ],
+  "site": "t.me",
+  "tag": "b",
+  "symptom": {
+   "axis": "y",
+   "sign": 1,
+   "delta": 5.5
+  },
+  "chrome": [
+   8,
+   8,
+   16,
+   16
+  ],
+  "ladybird": [
+   8,
+   11,
+   16,
+   16
+  ],
+  "initial_bytes": 218361,
+  "final_bytes": 1135,
+  "seconds": 145.5,
+  "oracle_calls": 54,
+  "status": "reduced",
+  "fingerprint": [
+   "at:@media",
+   "axis:y",
+   "display:inline-block",
+   "tag:i",
+   "vertical-align:text-top"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 97,
+    "box": [
+     366.5,
+     203.19000000000005,
+     105,
+     15
+    ]
+   },
+   "ladybird": {
+    "top": 103,
+    "box": [
+     366.5,
+     202.50250000000005,
+     105,
+     15
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 1284,
+   "compared": 2750,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   8,
+   16,
+   17
+  ],
+  "webkit": [
+   8,
+   8,
+   16,
+   16
+  ],
+  "vote": "ladybird-only",
+  "group": "g022"
  },
  {
   "id": "k5bd30066cd",
@@ -1618,9 +2256,7 @@
    "axis:width",
    "stroke",
    "stroke-width",
-   "tag:circle",
-   "tag:svg",
-   "target:circle"
+   "tag:svg"
   ],
   "crops": {
    "chrome": {
@@ -1662,7 +2298,7 @@
    0
   ],
   "vote": "ladybird-only",
-  "group": "g016"
+  "group": "g023"
  },
  {
   "id": "k5cc7012a94",
@@ -1702,9 +2338,7 @@
   "fingerprint": [
    "axis:width",
    "tag:svg",
-   "tag:symbol",
-   "tag:use",
-   "target:use"
+   "tag:symbol"
   ],
   "crops": {
    "chrome": {
@@ -1746,7 +2380,7 @@
    0
   ],
   "vote": "split",
-  "group": "g014"
+  "group": "g017"
  },
  {
   "id": "k5e208fed21",
@@ -1784,7 +2418,6 @@
   "fingerprint": [
    "at:@media",
    "axis:y",
-   "tag:img",
    "target:img",
    "vertical-align:middle"
   ],
@@ -1828,7 +2461,7 @@
    0
   ],
   "vote": "split",
-  "group": "g017"
+  "group": "g024"
  },
  {
   "id": "k63314055b7",
@@ -1869,7 +2502,7 @@
   ],
   "initial_bytes": 54194,
   "final_bytes": 1263,
-  "seconds": 598.1,
+  "seconds": 178.2,
   "oracle_calls": 115,
   "status": "reduced",
   "fingerprint": [
@@ -1877,7 +2510,6 @@
    "display:flex",
    "tag:a",
    "tag:div",
-   "tag:img",
    "target:img",
    "width"
   ],
@@ -1903,7 +2535,7 @@
   },
   "draws": true,
   "page_pixels": {
-   "differing": 2104,
+   "differing": 1205,
    "compared": 2756,
    "visible": true
   },
@@ -1917,11 +2549,91 @@
   "webkit": [
    8,
    8,
-   0,
-   32
+   37,
+   48
   ],
   "vote": "split",
-  "group": "g018"
+  "group": "g025"
+ },
+ {
+  "id": "k69f09eb3d2",
+  "key": "span|inline|static|none|-webkit-box|width",
+  "sites": [
+   "aliyun.com",
+   "kwai.com",
+   "kwai.net"
+  ],
+  "site": "kwai.com",
+  "tag": "span",
+  "symptom": {
+   "axis": "width",
+   "sign": 1,
+   "delta": 327.36
+  },
+  "chrome": [
+   8,
+   8,
+   0,
+   0
+  ],
+  "ladybird": [
+   8,
+   8,
+   1264,
+   0
+  ],
+  "initial_bytes": 344786,
+  "final_bytes": 1141,
+  "seconds": 150.8,
+  "oracle_calls": 61,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:width",
+   "box-orient",
+   "display:-webkit-box",
+   "tag:div"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 0,
+    "box": [
+     529.98,
+     101.33,
+     31.98,
+     11
+    ]
+   },
+   "ladybird": {
+    "top": 0,
+    "box": [
+     530,
+     101.33,
+     359.34,
+     12.67
+    ]
+   }
+  },
+  "draws": false,
+  "page_pixels": {
+   "differing": 96,
+   "compared": 6205,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   8,
+   0,
+   0
+  ],
+  "webkit": [
+   8,
+   8,
+   0,
+   0
+  ],
+  "vote": "ladybird-only",
+  "group": "g026"
  },
  {
   "id": "k6bb34ba34e",
@@ -1960,9 +2672,7 @@
   "fingerprint": [
    "axis:height",
    "font-size",
-   "tag:div",
    "tag:span",
-   "target:div",
    "vertical-align:middle"
   ],
   "crops": {
@@ -2005,7 +2715,7 @@
    22
   ],
   "vote": "ladybird-only",
-  "group": "g019"
+  "group": "g027"
  },
  {
   "id": "k70dbfae309",
@@ -2044,8 +2754,6 @@
   "fingerprint": [
    "axis:x",
    "tag:div",
-   "tag:span",
-   "target:span",
    "text-align:center"
   ],
   "crops": {
@@ -2088,7 +2796,7 @@
    0
   ],
   "vote": "ladybird-only",
-  "group": "g020"
+  "group": "g028"
  },
  {
   "id": "k78ee0ca6fb",
@@ -2120,12 +2828,11 @@
   ],
   "initial_bytes": 832849,
   "final_bytes": 1095,
-  "seconds": 306.8,
+  "seconds": 270.7,
   "oracle_calls": 98,
   "status": "reduced",
   "fingerprint": [
    "axis:width",
-   "tag:img",
    "target:img"
   ],
   "crops": {
@@ -2163,12 +2870,94 @@
   ],
   "webkit": [
    8,
-   20.796875,
-   0,
-   0
+   8,
+   20,
+   20
   ],
   "vote": "split",
-  "group": "g021"
+  "group": "g029"
+ },
+ {
+  "id": "k79b7e5a449",
+  "key": "span|inline-block|relative|none|block|y",
+  "sites": [
+   "baidu.com",
+   "xhamster.com",
+   "xhamster46.desi"
+  ],
+  "site": "baidu.com",
+  "tag": "span",
+  "symptom": {
+   "axis": "y",
+   "sign": -1,
+   "delta": -9
+  },
+  "chrome": [
+   48,
+   26,
+   16,
+   16
+  ],
+  "ladybird": [
+   48,
+   16,
+   1224,
+   36
+  ],
+  "initial_bytes": 760858,
+  "final_bytes": 1217,
+  "seconds": 172.9,
+  "oracle_calls": 89,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:y",
+   "display:",
+   "line-height",
+   "tag:a",
+   "tag:div",
+   "tag:ul"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 257,
+    "box": [
+     649,
+     201,
+     22,
+     18
+    ]
+   },
+   "ladybird": {
+    "top": 248,
+    "box": [
+     649,
+     201,
+     22,
+     18
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 372,
+   "compared": 806,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   48,
+   25.5,
+   16,
+   17
+  ],
+  "webkit": [
+   48,
+   26,
+   16,
+   16
+  ],
+  "vote": "ladybird-only",
+  "group": "g030"
  },
  {
   "id": "k79e50e3727",
@@ -2254,7 +3043,93 @@
    800
   ],
   "vote": "split",
-  "group": "g022"
+  "group": "g005"
+ },
+ {
+  "id": "k7b27c14aef",
+  "key": "a|inline|static|none|inline|width",
+  "sites": [
+   "dyndns.org",
+   "ubuntu.com"
+  ],
+  "site": "dyndns.org",
+  "tag": "a",
+  "symptom": {
+   "axis": "width",
+   "sign": -1,
+   "delta": -67.5
+  },
+  "chrome": [
+   148,
+   20,
+   821,
+   30
+  ],
+  "ladybird": [
+   163,
+   38,
+   243,
+   12
+  ],
+  "initial_bytes": 127690,
+  "final_bytes": 1606,
+  "seconds": 482.4,
+  "oracle_calls": 360,
+  "status": "reduced",
+  "fingerprint": [
+   "at:@media",
+   "axis:width",
+   "font",
+   "letter-spacing",
+   "margin-left",
+   "margin-right",
+   "padding",
+   "tag:div",
+   "tag:p",
+   "tag:span",
+   "width"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 380,
+    "box": [
+     563.25,
+     278.29999999999995,
+     499.25,
+     30
+    ]
+   },
+   "ladybird": {
+    "top": 380,
+    "box": [
+     563.25,
+     260.00312499999995,
+     431.75,
+     30
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 10302,
+   "compared": 26712,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   257.5,
+   37.5,
+   243,
+   13
+  ],
+  "webkit": [
+   153,
+   38,
+   243,
+   12
+  ],
+  "vote": "chrome-only",
+  "group": "g031"
  },
  {
   "id": "k8222c8103e",
@@ -2296,9 +3171,7 @@
   "fingerprint": [
    "axis:height",
    "tag:div",
-   "tag:li",
-   "tag:span",
-   "target:li"
+   "tag:span"
   ],
   "crops": {
    "chrome": {
@@ -2340,7 +3213,7 @@
    0
   ],
   "vote": "split",
-  "group": "g023"
+  "group": "g032"
  },
  {
   "id": "k82849e5e36",
@@ -2382,9 +3255,7 @@
    "font-size",
    "line-height",
    "tag:div",
-   "tag:p",
-   "tag:span",
-   "target:p"
+   "tag:span"
   ],
   "crops": {
    "chrome": {
@@ -2426,7 +3297,7 @@
    27.59375
   ],
   "vote": "ladybird-only",
-  "group": "g024"
+  "group": "g033"
  },
  {
   "id": "k83a1015ffe",
@@ -2476,7 +3347,6 @@
    "tag:div",
    "tag:img",
    "tag:span",
-   "target:span",
    "width"
   ],
   "crops": {
@@ -2519,7 +3389,7 @@
    0
   ],
   "vote": "ladybird-only",
-  "group": "g025"
+  "group": "g034"
  },
  {
   "id": "k844b2c12f6",
@@ -2557,9 +3427,7 @@
   "oracle_calls": 102,
   "status": "reduced",
   "fingerprint": [
-   "axis:height",
-   "tag:span",
-   "target:span"
+   "axis:height"
   ],
   "crops": {
    "chrome": {
@@ -2601,7 +3469,7 @@
    0
   ],
   "vote": "ladybird-only",
-  "group": "g026"
+  "group": "g035"
  },
  {
   "id": "k84a3d5c8c1",
@@ -2641,9 +3509,7 @@
    "axis:width",
    "display:flex",
    "tag:div",
-   "tag:footer",
-   "tag:p",
-   "target:p"
+   "tag:footer"
   ],
   "crops": {
    "chrome": {
@@ -2685,7 +3551,100 @@
    16
   ],
   "vote": "split",
-  "group": "g027"
+  "group": "g036"
+ },
+ {
+  "id": "k8a31fe8569",
+  "key": "div|flex|static|none|flex|height",
+  "sites": [
+   "aliyun.com",
+   "appsflyer.com",
+   "booking.com",
+   "braze.com",
+   "cookielaw.org",
+   "onelink.me",
+   "stackoverflow.com",
+   "surveymonkey.com",
+   "teamviewer.com"
+  ],
+  "site": "onelink.me",
+  "tag": "div",
+  "symptom": {
+   "axis": "height",
+   "sign": 1,
+   "delta": 21.71
+  },
+  "chrome": [
+   952.359375,
+   18,
+   319.640625,
+   128.484375
+  ],
+  "ladybird": [
+   952.359375,
+   18,
+   319.640625,
+   130.546875
+  ],
+  "initial_bytes": 1942954,
+  "final_bytes": 2134,
+  "seconds": 679.5,
+  "oracle_calls": 420,
+  "status": "partial",
+  "fingerprint": [
+   "axis:height",
+   "display:flex",
+   "display:inline-block",
+   "font-size",
+   "gap",
+   "line-height",
+   "tag:a",
+   "tag:div",
+   "tag:li",
+   "tag:nav",
+   "tag:ul"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 168,
+    "box": [
+     617.55,
+     4,
+     180,
+     412.23
+    ]
+   },
+   "ladybird": {
+    "top": 178,
+    "box": [
+     617.5,
+     -6,
+     180,
+     433.94
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 0,
+   "compared": 81030,
+   "visible": false
+  },
+  "quirks": false,
+  "firefox": [
+   952.3499755859375,
+   18,
+   319.6499938964844,
+   130.5500030517578
+  ],
+  "webkit": [
+   952.359375,
+   18,
+   319.640625,
+   129.890625
+  ],
+  "vote": "chrome-only",
+  "group": "g037"
  },
  {
   "id": "k8ac47bc6e9",
@@ -2717,9 +3676,9 @@
    83.1875
   ],
   "initial_bytes": 527725,
-  "final_bytes": 3281,
-  "seconds": 640.1,
-  "oracle_calls": 339,
+  "final_bytes": 3327,
+  "seconds": 662.7,
+  "oracle_calls": 318,
   "status": "partial",
   "fingerprint": [
    "at:@layer",
@@ -2733,8 +3692,7 @@
    "tag:section",
    "tag:span",
    "tag:svg",
-   "tag:tabbed-content",
-   "target:div"
+   "tag:tabbed-content"
   ],
   "crops": {
    "chrome": {
@@ -2763,7 +3721,20 @@
    "visible": true
   },
   "quirks": false,
-  "group": "g028"
+  "firefox": [
+   640,
+   8,
+   632,
+   82.60000610351562
+  ],
+  "webkit": [
+   640,
+   8,
+   632,
+   81.59375
+  ],
+  "vote": "chrome-only",
+  "group": "g038"
  },
  {
   "id": "k8f828aee8f",
@@ -2804,7 +3775,6 @@
    "line-height",
    "tag:button",
    "tag:h6",
-   "tag:svg",
    "target:svg",
    "vertical-align:middle"
   ],
@@ -2848,7 +3818,7 @@
    0
   ],
   "vote": "split",
-  "group": "g029"
+  "group": "g039"
  },
  {
   "id": "k9152e3ea0b",
@@ -2889,9 +3859,7 @@
    "display:flex",
    "flex",
    "tag:div",
-   "tag:h2",
-   "tag:img",
-   "target:h2"
+   "tag:img"
   ],
   "crops": {
    "chrome": {
@@ -2933,7 +3901,7 @@
    0
   ],
   "vote": "chrome-only",
-  "group": "g030"
+  "group": "g040"
  },
  {
   "id": "k9f9f92f0a0",
@@ -2969,8 +3937,6 @@
   "status": "reduced",
   "fingerprint": [
    "axis:height",
-   "tag:h2",
-   "target:h2",
    "text-box"
   ],
   "crops": {
@@ -3000,7 +3966,20 @@
    "visible": true
   },
   "quirks": false,
-  "group": "g031"
+  "firefox": [
+   8,
+   19.916671752929688,
+   1264,
+   19.199996948242188
+  ],
+  "webkit": [
+   8,
+   19.90625,
+   1264,
+   19.1875
+  ],
+  "vote": "ladybird-only",
+  "group": "g041"
  },
  {
   "id": "ka03069a6eb",
@@ -3043,8 +4022,6 @@
   "fingerprint": [
    "axis:x",
    "tag:div",
-   "tag:span",
-   "target:span",
    "text-align:center"
   ],
   "crops": {
@@ -3087,7 +4064,7 @@
    0
   ],
   "vote": "ladybird-only",
-  "group": "g020"
+  "group": "g028"
  },
  {
   "id": "ka05dcbde35",
@@ -3126,8 +4103,7 @@
    "axis:x",
    "box-pack",
    "display:flex",
-   "tag:div",
-   "target:div"
+   "tag:div"
   ],
   "crops": {
    "chrome": {
@@ -3169,7 +4145,101 @@
    0
   ],
   "vote": "ladybird-only",
-  "group": "g032"
+  "group": "g042"
+ },
+ {
+  "id": "ka17c58617a",
+  "key": "path|block|static|none|flex|width|svg",
+  "sites": [
+   "digitalocean.com",
+   "digitaloceanspaces.com",
+   "infobae.com"
+  ],
+  "site": "digitalocean.com",
+  "tag": "path",
+  "symptom": {
+   "axis": "width",
+   "sign": -1,
+   "delta": -146.18
+  },
+  "chrome": [
+   148.37399291992188,
+   31.099998474121094,
+   146.17999267578125,
+   23.987003326416016
+  ],
+  "ladybird": [
+   79.40625,
+   38.5,
+   24.3125,
+   3.984375
+  ],
+  "initial_bytes": 574900,
+  "final_bytes": 7568,
+  "seconds": 636.3,
+  "oracle_calls": 357,
+  "status": "partial",
+  "fingerprint": [
+   "at:@media",
+   "axis:width",
+   "display:flex",
+   "display:grid",
+   "display:inline-flex",
+   "gap",
+   "grid-template-columns",
+   "max-width",
+   "overflow:visible",
+   "padding",
+   "tag:a",
+   "tag:div",
+   "tag:header",
+   "tag:li",
+   "tag:nav",
+   "tag:p",
+   "tag:svg",
+   "tag:ul"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 0,
+    "box": [
+     108.62,
+     65.1,
+     146.18,
+     23.99
+    ]
+   },
+   "ladybird": {
+    "top": 0,
+    "box": [
+     64,
+     74,
+     0,
+     0
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 0,
+   "compared": 5655,
+   "visible": false
+  },
+  "quirks": false,
+  "firefox": [
+   103.75,
+   24,
+   0,
+   0
+  ],
+  "webkit": [
+   148.37399291992188,
+   31.099998474121094,
+   146.17996215820312,
+   23.987003326416016
+  ],
+  "vote": "split",
+  "group": "g043"
  },
  {
   "id": "ka701ee75fb",
@@ -3212,7 +4282,6 @@
    "display:inline-block",
    "tag:li",
    "tag:ul",
-   "target:li",
    "text-align:center"
   ],
   "crops": {
@@ -3251,7 +4320,7 @@
    16
   ],
   "vote": "ladybird-only",
-  "group": "g033"
+  "group": "g044"
  },
  {
   "id": "ka854408aa9",
@@ -3299,9 +4368,7 @@
   "status": "reduced",
   "fingerprint": [
    "axis:y",
-   "tag:a",
    "tag:svg",
-   "target:a",
    "vertical-align:middle"
   ],
   "crops": {
@@ -3344,7 +4411,7 @@
    16
   ],
   "vote": "split",
-  "group": "g034"
+  "group": "g045"
  },
  {
   "id": "kaa09d0fa03",
@@ -3398,8 +4465,6 @@
    "tag:div",
    "tag:h3",
    "tag:img",
-   "tag:span",
-   "target:span",
    "width"
   ],
   "crops": {
@@ -3442,7 +4507,7 @@
    75.72000122070312
   ],
   "vote": "ladybird-only",
-  "group": "g035"
+  "group": "g046"
  },
  {
   "id": "kad9d2bd253",
@@ -3485,8 +4550,6 @@
    "overflow:hidden",
    "tag:div",
    "tag:p",
-   "tag:strong",
-   "target:strong",
    "text-overflow",
    "white-space:nowrap"
   ],
@@ -3530,7 +4593,89 @@
    16
   ],
   "vote": "ladybird-only",
-  "group": "g036"
+  "group": "g047"
+ },
+ {
+  "id": "kba0e416e3d",
+  "key": "div|inline|static|none|block|y",
+  "sites": [
+   "azure.com",
+   "g.page",
+   "live.com",
+   "outlook.com"
+  ],
+  "site": "g.page",
+  "tag": "div",
+  "symptom": {
+   "axis": "y",
+   "sign": -1,
+   "delta": -2.41
+  },
+  "chrome": [
+   8,
+   21.40625,
+   16,
+   16
+  ],
+  "ladybird": [
+   8,
+   19,
+   18,
+   16
+  ],
+  "initial_bytes": 639734,
+  "final_bytes": 1239,
+  "seconds": 268.3,
+  "oracle_calls": 131,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:y",
+   "block-size",
+   "display:inline",
+   "tag:button",
+   "vertical-align:middle"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 0,
+    "box": [
+     1006,
+     37.41,
+     96,
+     16
+    ]
+   },
+   "ladybird": {
+    "top": 0,
+    "box": [
+     1006,
+     35,
+     96,
+     16
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 10,
+   "compared": 2300,
+   "visible": false
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   19,
+   12,
+   17
+  ],
+  "webkit": [
+   8,
+   21.599950790405273,
+   16,
+   16.000001907348633
+  ],
+  "vote": "split",
+  "group": "g048"
  },
  {
   "id": "kbba911aa4e",
@@ -3587,9 +4732,7 @@
   "fingerprint": [
    "axis:width",
    "tag:svg",
-   "tag:symbol",
-   "tag:use",
-   "target:use"
+   "tag:symbol"
   ],
   "crops": {
    "chrome": {
@@ -3631,92 +4774,7 @@
    0
   ],
   "vote": "split",
-  "group": "g014"
- },
- {
-  "id": "kc12672f450",
-  "key": "div|block|static|none|block|width",
-  "sites": [
-   "alibaba.com",
-   "datadoghq.com",
-   "dyndns.org",
-   "linktr.ee",
-   "qualtrics.com",
-   "ring.com",
-   "stripchat.com"
-  ],
-  "site": "dyndns.org",
-  "tag": "div",
-  "symptom": {
-   "axis": "width",
-   "sign": -1,
-   "delta": -278
-  },
-  "chrome": [
-   8,
-   8,
-   1200.796875,
-   0
-  ],
-  "ladybird": [
-   8,
-   8,
-   938,
-   0
-  ],
-  "initial_bytes": 127693,
-  "final_bytes": 1212,
-  "seconds": 70.4,
-  "oracle_calls": 67,
-  "status": "reduced",
-  "fingerprint": [
-   "at:@media",
-   "axis:width",
-   "tag:div",
-   "target:div",
-   "width"
-  ],
-  "crops": {
-   "chrome": {
-    "top": 0,
-    "box": [
-     46,
-     163.38,
-     1187,
-     13.19
-    ]
-   },
-   "ladybird": {
-    "top": 0,
-    "box": [
-     185,
-     163.38,
-     909,
-     13.2
-    ]
-   }
-  },
-  "draws": false,
-  "page_pixels": {
-   "differing": 0,
-   "compared": 21438,
-   "visible": false
-  },
-  "quirks": false,
-  "firefox": [
-   8,
-   8,
-   938,
-   0
-  ],
-  "webkit": [
-   8,
-   8,
-   938,
-   0
-  ],
-  "vote": "chrome-only",
-  "group": "g037"
+  "group": "g017"
  },
  {
   "id": "kc2ab4b07a5",
@@ -3757,7 +4815,6 @@
    "axis:height",
    "tag:div",
    "tag:section",
-   "target:div",
    "text-box"
   ],
   "crops": {
@@ -3800,7 +4857,7 @@
    12.796875
   ],
   "vote": "ladybird-only",
-  "group": "g038"
+  "group": "g050"
  },
  {
   "id": "kc49bfe3f7e",
@@ -3845,8 +4902,6 @@
    "axis:width",
    "overflow:hidden",
    "tag:div",
-   "tag:span",
-   "target:span",
    "text-overflow",
    "white-space:nowrap",
    "width"
@@ -3891,7 +4946,7 @@
    16
   ],
   "vote": "ladybird-only",
-  "group": "g039"
+  "group": "g051"
  },
  {
   "id": "kc70847f5e3",
@@ -3946,9 +5001,7 @@
   "oracle_calls": 14,
   "status": "reduced",
   "fingerprint": [
-   "axis:height",
-   "tag:path",
-   "target:path"
+   "axis:height"
   ],
   "crops": {
    "chrome": {
@@ -3986,7 +5039,7 @@
    0
   ],
   "vote": "ladybird-only",
-  "group": "g040"
+  "group": "g035"
  },
  {
   "id": "kcd120ebc04",
@@ -4033,7 +5086,6 @@
    "position:absolute",
    "position:relative",
    "tag:div",
-   "target:div",
    "text-box"
   ],
   "crops": {
@@ -4076,7 +5128,89 @@
    12.796875
   ],
   "vote": "ladybird-only",
-  "group": "g041"
+  "group": "g052"
+ },
+ {
+  "id": "kce1d3375a5",
+  "key": "i|inline-block|relative|none|block|y",
+  "sites": [
+   "baidu.com",
+   "tnaflix.com",
+   "tp-link.com"
+  ],
+  "site": "baidu.com",
+  "tag": "i",
+  "symptom": {
+   "axis": "y",
+   "sign": -1,
+   "delta": -8.41
+  },
+  "chrome": [
+   48,
+   26,
+   16,
+   16
+  ],
+  "ladybird": [
+   48,
+   16,
+   1224,
+   36
+  ],
+  "initial_bytes": 760858,
+  "final_bytes": 1211,
+  "seconds": 205.3,
+  "oracle_calls": 89,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:y",
+   "display:",
+   "line-height",
+   "tag:a",
+   "tag:div",
+   "tag:ul"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 253,
+    "box": [
+     261,
+     201.41000000000003,
+     18,
+     18
+    ]
+   },
+   "ladybird": {
+    "top": 245,
+    "box": [
+     261,
+     201,
+     18,
+     18
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 240,
+   "compared": 682,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   48,
+   25.5,
+   16,
+   17
+  ],
+  "webkit": [
+   48,
+   26,
+   48,
+   16
+  ],
+  "vote": "ladybird-only",
+  "group": "g030"
  },
  {
   "id": "kcffe393fbd",
@@ -4129,8 +5263,6 @@
    "tag:a",
    "tag:li",
    "tag:span",
-   "tag:ul",
-   "target:ul",
    "vertical-align:middle"
   ],
   "crops": {
@@ -4173,7 +5305,7 @@
    19.796875
   ],
   "vote": "ladybird-only",
-  "group": "g042"
+  "group": "g053"
  },
  {
   "id": "kd2a0b360da",
@@ -4213,10 +5345,8 @@
    "align-items:baseline",
    "axis:height",
    "display:flex",
-   "tag:div",
    "tag:footer",
-   "tag:img",
-   "target:div"
+   "tag:img"
   ],
   "crops": {
    "chrome": {
@@ -4254,7 +5384,7 @@
    39.203125
   ],
   "vote": "split",
-  "group": "g043"
+  "group": "g054"
  },
  {
   "id": "kd57de0292b",
@@ -4292,8 +5422,6 @@
   "fingerprint": [
    "axis:y",
    "display:inline-block",
-   "tag:b",
-   "target:b",
    "vertical-align:middle"
   ],
   "crops": {
@@ -4336,7 +5464,91 @@
    0
   ],
   "vote": "split",
-  "group": "g044"
+  "group": "g055"
+ },
+ {
+  "id": "kdf5e55efce",
+  "key": "a|inline|static|none|list-item|height",
+  "sites": [
+   "crashlytics.com",
+   "stanford.edu",
+   "zoom.com",
+   "zoom.us"
+  ],
+  "site": "crashlytics.com",
+  "tag": "a",
+  "symptom": {
+   "axis": "height",
+   "sign": -1,
+   "delta": -24
+  },
+  "chrome": [
+   831.3125,
+   88,
+   176,
+   32
+  ],
+  "ladybird": [
+   831.3125,
+   88,
+   352,
+   16
+  ],
+  "initial_bytes": 1735782,
+  "final_bytes": 1444,
+  "seconds": 606.4,
+  "oracle_calls": 379,
+  "status": "reduced",
+  "fingerprint": [
+   "at:@media",
+   "axis:height",
+   "display:flex",
+   "margin",
+   "padding",
+   "tag:a",
+   "tag:div"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 134,
+    "box": [
+     1037.34,
+     166.22000000000025,
+     160,
+     88
+    ]
+   },
+   "ladybird": {
+    "top": 121,
+    "box": [
+     1037.34,
+     178.31124999999975,
+     160,
+     64
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 543,
+   "compared": 15510,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   831.2999877929688,
+   88,
+   352,
+   17
+  ],
+  "webkit": [
+   831.3125,
+   88,
+   352,
+   16
+  ],
+  "vote": "chrome-only",
+  "group": "g056"
  },
  {
   "id": "kdf638ecc89",
@@ -4459,9 +5671,7 @@
   "status": "reduced",
   "fingerprint": [
    "axis:width",
-   "tag:path",
-   "tag:svg",
-   "target:path"
+   "tag:svg"
   ],
   "crops": {
    "chrome": {
@@ -4555,9 +5765,7 @@
   "oracle_calls": 20,
   "status": "reduced",
   "fingerprint": [
-   "axis:height",
-   "tag:path",
-   "target:path"
+   "axis:height"
   ],
   "crops": {
    "chrome": {
@@ -4599,7 +5807,7 @@
    0
   ],
   "vote": "ladybird-only",
-  "group": "g040"
+  "group": "g035"
  },
  {
   "id": "ke70111464a",
@@ -4639,7 +5847,6 @@
    "height",
    "tag:div",
    "tag:img",
-   "target:div",
    "width"
   ],
   "crops": {
@@ -4682,7 +5889,84 @@
    40
   ],
   "vote": "ladybird-only",
-  "group": "g045"
+  "group": "g057"
+ },
+ {
+  "id": "ke8231daed7",
+  "key": "path|inline|static|none|inline-block|height|svg",
+  "sites": [
+   "booking.com",
+   "service.gov.uk",
+   "www.gov.uk"
+  ],
+  "site": "service.gov.uk",
+  "tag": "path",
+  "symptom": {
+   "axis": "height",
+   "sign": 1,
+   "delta": 4.67
+  },
+  "chrome": [
+   8,
+   8,
+   0,
+   0
+  ],
+  "ladybird": [
+   8,
+   8,
+   0,
+   16
+  ],
+  "initial_bytes": 515154,
+  "final_bytes": 1016,
+  "seconds": 64.4,
+  "oracle_calls": 19,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:height"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 380,
+    "box": [
+     160,
+     244.84000000000015,
+     41,
+     16.6
+    ]
+   },
+   "ladybird": {
+    "top": 380,
+    "box": [
+     160,
+     245.18624999999975,
+     41,
+     21.27
+    ]
+   }
+  },
+  "draws": false,
+  "page_pixels": {
+   "differing": 193,
+   "compared": 1215,
+   "visible": true
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   8,
+   0,
+   0
+  ],
+  "webkit": [
+   8,
+   8,
+   0,
+   0
+  ],
+  "vote": "ladybird-only",
+  "group": "g035"
  },
  {
   "id": "ke879755be5",
@@ -4723,9 +6007,7 @@
    "axis:height",
    "line-height",
    "tag:li",
-   "tag:span",
-   "tag:ul",
-   "target:ul"
+   "tag:span"
   ],
   "crops": {
    "chrome": {
@@ -4763,7 +6045,7 @@
    22
   ],
   "vote": "ladybird-only",
-  "group": "g046"
+  "group": "g058"
  },
  {
   "id": "kefca30e0d4",
@@ -4802,86 +6084,75 @@
    "vercel.app",
    "welt.de"
   ],
-  "site": "f5.com",
+  "site": "ovh.net",
   "tag": "span",
   "symptom": {
    "axis": "width",
    "sign": -1,
-   "delta": -20
+   "delta": -28
   },
   "chrome": [
-   38,
    8,
-   320,
-   48
+   24,
+   16,
+   16
   ],
   "ladybird": [
-   38,
-   8,
-   272,
-   64
+   0,
+   0,
+   0,
+   0
   ],
-  "initial_bytes": 481673,
-  "final_bytes": 3320,
-  "seconds": 937.3,
-  "oracle_calls": 282,
-  "status": "partial",
+  "initial_bytes": 61607,
+  "final_bytes": 1036,
+  "seconds": 51.7,
+  "oracle_calls": 22,
+  "status": "reduced",
   "fingerprint": [
-   "at:@layer",
-   "at:@media",
    "axis:width",
-   "box-sizing:border-box",
-   "display:flex",
-   "max-width",
-   "padding-inline",
-   "tag:a",
-   "tag:div",
-   "tag:main",
-   "tag:span",
-   "target:span",
-   "width"
+   "tag:details"
   ],
   "crops": {
    "chrome": {
-    "top": 137,
+    "top": 97,
     "box": [
-     479.98,
-     162.73000000000002,
-     320,
-     95
+     72,
+     203.27999999999997,
+     28,
+     14
     ]
    },
    "ladybird": {
-    "top": 150,
+    "top": 0,
     "box": [
-     479.98,
-     150.49562500000002,
-     300,
-     120
+     0,
+     -440.28125,
+     0,
+     0
     ]
    }
   },
   "draws": true,
   "page_pixels": {
-   "differing": 11098,
-   "compared": 40950,
+   "differing": 1354,
+   "compared": 32334,
    "visible": true
   },
   "quirks": false,
   "firefox": [
-   38,
    8,
-   320,
-   51
+   27.600006103515625,
+   16,
+   17
   ],
   "webkit": [
-   38,
    8,
-   320,
-   48
+   26.234375,
+   16,
+   16
   ],
   "vote": "ladybird-only",
-  "group": "g047"
+  "group": "g006"
  },
  {
   "id": "kf04b944d34",
@@ -4922,9 +6193,7 @@
   "status": "reduced",
   "fingerprint": [
    "axis:height",
-   "tag:img",
-   "tag:li",
-   "target:li"
+   "tag:img"
   ],
   "crops": {
    "chrome": {
@@ -4966,7 +6235,86 @@
    16
   ],
   "vote": "chrome-only",
-  "group": "g048"
+  "group": "g059"
+ },
+ {
+  "id": "kf0742679ce",
+  "key": "i|inline-block|static|none|block|y",
+  "sites": [
+   "cdc.gov",
+   "crashlytics.com",
+   "uol.com.br"
+  ],
+  "site": "uol.com.br",
+  "tag": "i",
+  "symptom": {
+   "axis": "y",
+   "sign": 1,
+   "delta": 3.44
+  },
+  "chrome": [
+   8,
+   16.59375,
+   0,
+   0
+  ],
+  "ladybird": [
+   8,
+   18.71875,
+   0,
+   19
+  ],
+  "initial_bytes": 673708,
+  "final_bytes": 1151,
+  "seconds": 136.3,
+  "oracle_calls": 70,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:y",
+   "tag:h3",
+   "vertical-align:middle"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 90,
+    "box": [
+     1085.5,
+     209.59000000000015,
+     20,
+     2
+    ]
+   },
+   "ladybird": {
+    "top": 94,
+    "box": [
+     1085.5,
+     209.43625000000065,
+     20,
+     2
+    ]
+   }
+  },
+  "draws": false,
+  "page_pixels": {
+   "differing": 0,
+   "compared": 275,
+   "visible": false
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   18.716659545898438,
+   0,
+   0
+  ],
+  "webkit": [
+   8,
+   18.71875,
+   0,
+   0
+  ],
+  "vote": "chrome-only",
+  "group": "g060"
  },
  {
   "id": "kf681a962d2",
@@ -5006,9 +6354,7 @@
    "font-size",
    "left",
    "position:absolute",
-   "tag:span",
-   "tag:ul",
-   "target:span"
+   "tag:ul"
   ],
   "crops": {
    "chrome": {
@@ -5037,7 +6383,20 @@
    "visible": false
   },
   "quirks": false,
-  "group": "g049"
+  "firefox": [
+   -14385.599609375,
+   16,
+   0,
+   0
+  ],
+  "webkit": [
+   -14385.59375,
+   16,
+   0,
+   0
+  ],
+  "vote": "ladybird-only",
+  "group": "g061"
  },
  {
   "id": "kfb7c069619",
@@ -5080,10 +6439,8 @@
    "display:grid",
    "grid-template-columns",
    "line-break",
-   "tag:a",
    "tag:div",
-   "tag:h3",
-   "target:a"
+   "tag:h3"
   ],
   "crops": {
    "chrome": {
@@ -5125,6 +6482,85 @@
    37.720001220703125
   ],
   "vote": "ladybird-only",
-  "group": "g050"
+  "group": "g062"
+ },
+ {
+  "id": "kfe8747ced4",
+  "key": "use|inline|static|none|inline|height|svg",
+  "sites": [
+   "erome.com",
+   "gandi.net",
+   "samsung.com"
+  ],
+  "site": "gandi.net",
+  "tag": "use",
+  "symptom": {
+   "axis": "height",
+   "sign": 1,
+   "delta": 19.84
+  },
+  "chrome": [
+   8,
+   8,
+   0,
+   0
+  ],
+  "ladybird": [
+   8,
+   8,
+   300,
+   150
+  ],
+  "initial_bytes": 449369,
+  "final_bytes": 1113,
+  "seconds": 143.0,
+  "oracle_calls": 68,
+  "status": "reduced",
+  "fingerprint": [
+   "axis:height",
+   "tag:g",
+   "tag:svg"
+  ],
+  "crops": {
+   "chrome": {
+    "top": 115,
+    "box": [
+     101,
+     185,
+     70.34,
+     50.16
+    ]
+   },
+   "ladybird": {
+    "top": 115,
+    "box": [
+     101,
+     175,
+     70,
+     70
+    ]
+   }
+  },
+  "draws": true,
+  "page_pixels": {
+   "differing": 13,
+   "compared": 5550,
+   "visible": false
+  },
+  "quirks": false,
+  "firefox": [
+   8,
+   8,
+   300,
+   150
+  ],
+  "webkit": [
+   8,
+   8,
+   0,
+   0
+  ],
+  "vote": "split",
+  "group": "g063"
  }
 ]

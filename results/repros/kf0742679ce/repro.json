@@ -1,0 +1,147 @@
+{
+ "site": "uol.com.br",
+ "root": 2527,
+ "symptom": {
+  "axis": "y",
+  "sign": 1,
+  "delta": 3.44
+ },
+ "tag": "i",
+ "site_shots": {
+  "chrome": {
+   "scroll_y": 10407,
+   "box": [
+    1085.5,
+    10706.59,
+    20,
+    2
+   ]
+  },
+  "ladybird": {
+   "scroll_y": 10406.59375,
+   "box": [
+    1085.5,
+    10710.03,
+    20,
+    2
+   ]
+  }
+ },
+ "status": "reduced",
+ "initial_bytes": 673708,
+ "final_bytes": 1151,
+ "oracle_calls": 70,
+ "seconds": 136.3,
+ "lb_failures": 0,
+ "passes": [
+  {
+   "pass": "css-prune",
+   "changed": 1106,
+   "bytes": 536630
+  },
+  {
+   "pass": "skeleton",
+   "changed": 50,
+   "bytes": 110929,
+   "calls": 4,
+   "t": 20.9
+  },
+  {
+   "pass": "css-rules",
+   "changed": 932,
+   "bytes": 8095,
+   "calls": 17,
+   "t": 43.1
+  },
+  {
+   "pass": "dom",
+   "changed": 87,
+   "bytes": 2848,
+   "calls": 1,
+   "t": 43.5
+  },
+  {
+   "pass": "declarations",
+   "changed": 4,
+   "bytes": 2754,
+   "calls": 7,
+   "t": 46.8
+  },
+  {
+   "pass": "attributes",
+   "changed": 51,
+   "bytes": 1373,
+   "calls": 15,
+   "t": 54.2
+  },
+  {
+   "pass": "unwrap",
+   "changed": 18,
+   "bytes": 1151,
+   "calls": 19,
+   "t": 65.9
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 1151,
+   "calls": 0,
+   "t": 65.9
+  },
+  {
+   "pass": "css-rules",
+   "changed": 0,
+   "bytes": 1151,
+   "calls": 1,
+   "t": 66.5
+  },
+  {
+   "pass": "dom",
+   "changed": 0,
+   "bytes": 1151,
+   "calls": 0,
+   "t": 66.5
+  },
+  {
+   "pass": "declarations",
+   "changed": 0,
+   "bytes": 1151,
+   "calls": 0,
+   "t": 66.5
+  },
+  {
+   "pass": "attributes",
+   "changed": 0,
+   "bytes": 1151,
+   "calls": 3,
+   "t": 68.3
+  },
+  {
+   "pass": "unwrap",
+   "changed": 0,
+   "bytes": 1151,
+   "calls": 0,
+   "t": 68.3
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 1151,
+   "calls": 0,
+   "t": 68.3
+  }
+ ],
+ "verified": true,
+ "chrome": [
+  8,
+  16.59375,
+  0,
+  0
+ ],
+ "ladybird": [
+  8,
+  18.71875,
+  0,
+  19
+ ]
+}

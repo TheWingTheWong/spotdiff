@@ -12,9 +12,9 @@ C = A.replace("display: flex", "display: grid")
 class ClusterTest(unittest.TestCase):
     def test_fingerprint(self):
         fp = fingerprint(A, "width")
-        for f in ["axis:width", "display:flex", "gap", "width", "margin-left", "tag:div", "tag:span",
-                  "target:span", "at:@media"]:
+        for f in ["axis:width", "display:flex", "gap", "width", "margin-left", "tag:div", "at:@media"]:
             self.assertIn(f, fp)
+        self.assertNotIn("tag:span", fp)  # the target's own tag is not a feature
 
     def test_values_matter_only_for_keywords(self):
         self.assertEqual(fingerprint(A, "x"), fingerprint(B, "x"))

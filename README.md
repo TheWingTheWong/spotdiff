@@ -3,9 +3,9 @@
 **I froze the Tranco top 1,000 domains and rendered each frozen page in Chrome and in the
 [Ladybird](https://ladybird.org) alpha. On 108 of the 458 pages that could be compared fairly
 (23.6%), every element box lands within 2 px of Chrome. On 65% of them, at least 99% of the first
-three screens line up. spotdiff then shrank the differences, automatically, to NREPRO minimal
-HTML files (median MEDBYTES bytes, down from megabytes). In NLB of them Firefox and WebKit agree with
-Chrome, which makes them likely Ladybird bugs. In NCHROME it is Chrome that disagrees with
+three screens line up. spotdiff then shrank the differences, automatically, to 75 minimal
+HTML files (median 1,155 bytes, down from a median of 450 KB). In 40 of them Firefox and WebKit agree with
+Chrome, which makes them likely Ladybird bugs. In 10 it is Chrome that disagrees with
 the other three.**
 
 [![The gallery: each card is a real difference reduced to a minimal repro](assets/hero.png)](https://thewingthewong.github.io/spotdiff/)
@@ -22,16 +22,39 @@ your own site.
 
 ![Outcome of the census](results/buckets.svg)
 
-RESULTS_TABLE
+| Outcome | Sites | Share |
+|---|---:|---:|
+| Every box within 2 px of Chrome | 108 | 14.9% |
+| At least one box differs | 350 | 48.3% |
+| Layout kept changing between measurements (excluded) | 2 | 0.3% |
+| Frozen copy did not match the live page (excluded) | 226 | 31.2% |
+| Parsers built different DOM trees from the same bytes | 0 | 0.0% |
+| Ladybird crashed | 0 | 0.0% |
+| Ladybird timed out | 38 | 5.2% |
+| **Total**: the Tranco top 1,000 domains that served a page | **724** | |
+
+| Tolerance | Sites with no author-CSS difference |
+|---|---:|
+| 1 px | 91 of 458 (19.9%) |
+| 2 px | 107 of 458 (23.4%) |
+| 5 px | 130 of 458 (28.4%) |
+
+| Snapshot fidelity threshold | Sites compared | Layout matches |
+|---|---:|---:|
+| 0.0 | 676 | 160 (23.7%) |
+| 0.8 | 501 | 113 (22.6%) |
+| 0.9 | 458 | 108 (23.6%) |
+| 0.95 | 429 | 103 (24.0%) |
+| 0.99 | 351 | 89 (25.4%) |
 
 - **Most differences are small.** On the median page that differs, 99.2% of the first three screens
   still match. The gap is mostly a few pixels in line heights, which then push everything below
   them down.
 - **The noise floor is zero.** Rendering the same frozen page twice in the same engine gave
-  identical boxes on all CONTROL control sites, in both Chrome and Ladybird.
+  identical boxes on all 39 control sites, in both Chrome and Ladybird.
 - **The headline barely depends on the thresholds.** At 1, 2 or 5 px tolerance the share is
   19.8%, 23.3% and 28.3%. Across snapshot-fidelity cut-offs from 0 to 0.99 it stays between
-  22.6% and 25.4% (tables below).
+  22.6% and 25.4% (tables above).
 - **Ladybird timed out on 38 pages (5.2%) and never crashed.**
 
 ![How much of each page lands in the same place](results/match-share.svg)
@@ -42,23 +65,30 @@ Each difference cluster (same element type, display, position and axis) was redu
 delta debugging with Chrome and Ladybird as the oracle, then re-checked on a fresh render.
 Every repro was also rendered in Firefox and WebKit:
 
-VOTE_TABLE
+| Odd engine out | Repros |
+|---|---:|
+| Ladybird (Chrome, Firefox and WebKit agree) | 40 |
+| Chrome (Ladybird, Firefox and WebKit agree) | 10 |
+| No majority (two against two, or all different) | 25 |
+| **Total** (median 450 KB page reduced to 1.2 KB) | **75** |
 
-I read AUDITN of them and wrote down what each one shows ([results/audit.csv](results/audit.csv)).
+Audit labels for the 44 read by hand: 29 Ladybird bugs, 5 Chrome outliers, 9 genuine splits, 1 harness artifact.
+
+I read 44 of them and wrote down what each one shows ([results/audit.csv](results/audit.csv)).
 The recurring themes on the Ladybird side:
 
 - **Bounding boxes of curved SVG paths** use the Bezier control points instead of the curve, so
-  `getBoundingClientRect()` on almost any icon is a few pixels too big. Seen on 90 sites, the most
-  common difference in the census.
+  `getBoundingClientRect()` on almost any icon is a few pixels too big. Seen on 119 of the
+  458 compared sites, the most common difference in the census.
 - **Empty inline elements get a line box.** An empty `<span>` or icon placeholder gets a 16 px
   line in Ladybird and zero height elsewhere, as CSS 2 requires for lines with no content. With
-  `text-align: center` it also lands at the left edge instead of the centre.
+  `text-align: center` it also lands at the left edge instead of the centre. Seen on 53 sites.
 - **`text-box: cap alphabetic` / `text-box-trim` is not implemented**, so trimmed headings and
   buttons are 3-12 px taller.
 - **Line-height details with `vertical-align: middle`, `font-size: 0` and mixed font sizes**,
   each off by 2-6 px.
 - **Content of a closed `<details>`** has no box at all, where the other three engines lay it out
-  hidden.
+  hidden. Seen on 68 sites.
 - One quirks-mode margin difference matches an issue that is already fixed upstream (#15161). One
   `-webkit-box-pack` case matches a closed issue (#15061). For the others, a search of Ladybird's
   tracker found no matching report.

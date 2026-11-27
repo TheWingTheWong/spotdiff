@@ -1,0 +1,189 @@
+{
+ "site": "dyndns.org",
+ "root": 469,
+ "symptom": {
+  "axis": "width",
+  "sign": -1,
+  "delta": -67.5
+ },
+ "tag": "a",
+ "site_shots": {
+  "chrome": {
+   "scroll_y": 521,
+   "box": [
+    563.25,
+    1179.3,
+    499.25,
+    30
+   ]
+  },
+  "ladybird": {
+   "scroll_y": 521.796875,
+   "box": [
+    563.25,
+    1161.8,
+    431.75,
+    30
+   ]
+  }
+ },
+ "status": "reduced",
+ "initial_bytes": 127690,
+ "final_bytes": 1606,
+ "oracle_calls": 360,
+ "seconds": 482.4,
+ "lb_failures": 0,
+ "passes": [
+  {
+   "pass": "css-prune",
+   "changed": 777,
+   "bytes": 55704
+  },
+  {
+   "pass": "skeleton",
+   "changed": 17,
+   "bytes": 24565,
+   "calls": 2,
+   "t": 6.4
+  },
+  {
+   "pass": "css-rules",
+   "changed": 190,
+   "bytes": 3730,
+   "calls": 56,
+   "t": 77.2
+  },
+  {
+   "pass": "dom",
+   "changed": 34,
+   "bytes": 2842,
+   "calls": 110,
+   "t": 216.5
+  },
+  {
+   "pass": "declarations",
+   "changed": 11,
+   "bytes": 2518,
+   "calls": 47,
+   "t": 273.0
+  },
+  {
+   "pass": "attributes",
+   "changed": 30,
+   "bytes": 1746,
+   "calls": 10,
+   "t": 284.9
+  },
+  {
+   "pass": "unwrap",
+   "changed": 7,
+   "bytes": 1697,
+   "calls": 16,
+   "t": 306.2
+  },
+  {
+   "pass": "text",
+   "changed": 2,
+   "bytes": 1697,
+   "calls": 12,
+   "t": 324.1
+  },
+  {
+   "pass": "css-rules",
+   "changed": 0,
+   "bytes": 1697,
+   "calls": 7,
+   "t": 332.4
+  },
+  {
+   "pass": "dom",
+   "changed": 7,
+   "bytes": 1606,
+   "calls": 51,
+   "t": 395.8
+  },
+  {
+   "pass": "declarations",
+   "changed": 0,
+   "bytes": 1606,
+   "calls": 13,
+   "t": 413.3
+  },
+  {
+   "pass": "attributes",
+   "changed": 0,
+   "bytes": 1606,
+   "calls": 1,
+   "t": 414.7
+  },
+  {
+   "pass": "unwrap",
+   "changed": 0,
+   "bytes": 1606,
+   "calls": 5,
+   "t": 421.0
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 1606,
+   "calls": 12,
+   "t": 440.6
+  },
+  {
+   "pass": "css-rules",
+   "changed": 0,
+   "bytes": 1606,
+   "calls": 4,
+   "t": 446.8
+  },
+  {
+   "pass": "dom",
+   "changed": 0,
+   "bytes": 1606,
+   "calls": 11,
+   "t": 461.6
+  },
+  {
+   "pass": "declarations",
+   "changed": 0,
+   "bytes": 1606,
+   "calls": 0,
+   "t": 461.6
+  },
+  {
+   "pass": "attributes",
+   "changed": 0,
+   "bytes": 1606,
+   "calls": 0,
+   "t": 461.6
+  },
+  {
+   "pass": "unwrap",
+   "changed": 0,
+   "bytes": 1606,
+   "calls": 0,
+   "t": 461.6
+  },
+  {
+   "pass": "text",
+   "changed": 0,
+   "bytes": 1606,
+   "calls": 0,
+   "t": 461.6
+  }
+ ],
+ "verified": true,
+ "chrome": [
+  148,
+  20,
+  821,
+  30
+ ],
+ "ladybird": [
+  163,
+  38,
+  243,
+  12
+ ]
+}

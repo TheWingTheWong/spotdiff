@@ -120,14 +120,26 @@ def cmd_site(a) -> int:
     from . import gallery
 
     results = Path(a.results)
-    items = gallery_order(json.loads((results / "clusters.json").read_text()))
+    every = json.loads((results / "clusters.json").read_text())
+    # one card per distinct difference: the repro seen on the most sites stands for its group
+    by_group: dict[str, list[dict]] = {}
+    for e in every:
+        by_group.setdefault(e["group"], []).append(e)
+    items = []
+    for members in by_group.values():
+        members.sort(key=lambda e: (-len(e["sites"]), e["id"]))
+        head = dict(members[0])
+        head["also"] = [m["id"] for m in members[1:]]
+        head["sites"] = sorted({s for m in members for s in m["sites"]})
+        items.append(head)
+    items = gallery_order(items)
     s = json.loads((results / "summary.json").read_text())
     groups = {e["group"] for e in items}
     lb_only = {e["group"] for e in items if e.get("vote") == "ladybird-only"}
     stats = [
         ("top sites compared", str(s["comparable"])),
         ("with every box within 2 px of Chrome", f"{100 * (s['layout_match_share'] or 0):.0f}%"),
-        ("reduced, verified repros", str(len(items))),
+        ("reduced, verified repros", str(len(every))),
         ("distinct differences", str(len(groups))),
         ("where Firefox and WebKit side with Chrome", str(len(lb_only))),
     ]

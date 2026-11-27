@@ -1,99 +1,189 @@
 {
- "site": "cloudns.net",
- "root": 2698,
+ "site": "mysql.com",
+ "root": 212,
  "symptom": {
   "axis": "y",
   "sign": 1,
-  "delta": 2.29
+  "delta": 3.27
  },
  "tag": "span",
  "site_shots": {
   "chrome": {
-   "scroll_y": 8028,
+   "scroll_y": 1346,
    "box": [
-    30,
-    8634.94,
-    256,
-    16
+    110,
+    1646.03,
+    35.92,
+    26
    ]
   },
   "ladybird": {
-   "error": "timeout: Navigation timed out"
+   "scroll_y": 1346.03125,
+   "box": [
+    110,
+    1649.3,
+    35.94,
+    26
+   ]
   }
  },
- "status": "partial",
- "initial_bytes": 352458,
- "final_bytes": 157975,
- "oracle_calls": 46,
- "seconds": 1056.3,
- "lb_failures": 3,
+ "status": "reduced",
+ "initial_bytes": 194027,
+ "final_bytes": 1092,
+ "oracle_calls": 113,
+ "seconds": 138.6,
+ "lb_failures": 0,
  "passes": [
   {
    "pass": "css-prune",
-   "changed": 1741,
-   "bytes": 203190
+   "changed": 1015,
+   "bytes": 95750
   },
   {
    "pass": "skeleton",
-   "changed": 1,
-   "bytes": 203188,
-   "calls": 4,
-   "t": 88.1
+   "changed": 14,
+   "bytes": 87783,
+   "calls": 5,
+   "t": 9.7
   },
   {
    "pass": "css-rules",
-   "changed": 548,
-   "bytes": 158023,
+   "changed": 449,
+   "bytes": 33705,
+   "calls": 16,
+   "t": 32.7
+  },
+  {
+   "pass": "dom",
+   "changed": 78,
+   "bytes": 1994,
    "calls": 39,
-   "t": 906.0
+   "t": 73.8
+  },
+  {
+   "pass": "declarations",
+   "changed": 9,
+   "bytes": 1728,
+   "calls": 8,
+   "t": 81.5
+  },
+  {
+   "pass": "attributes",
+   "changed": 32,
+   "bytes": 1274,
+   "calls": 9,
+   "t": 86.7
+  },
+  {
+   "pass": "unwrap",
+   "changed": 11,
+   "bytes": 1161,
+   "calls": 13,
+   "t": 94.3
+  },
+  {
+   "pass": "text",
+   "changed": 2,
+   "bytes": 1099,
+   "calls": 2,
+   "t": 95.4
+  },
+  {
+   "pass": "css-rules",
+   "changed": 0,
+   "bytes": 1099,
+   "calls": 1,
+   "t": 96.1
   },
   {
    "pass": "dom",
    "changed": 0,
-   "bytes": 158023,
-   "calls": 0,
-   "t": 906.2
+   "bytes": 1099,
+   "calls": 2,
+   "t": 97.6
   },
   {
    "pass": "declarations",
    "changed": 0,
-   "bytes": 157976,
-   "calls": 0,
-   "t": 906.3
+   "bytes": 1099,
+   "calls": 2,
+   "t": 100.1
   },
   {
    "pass": "attributes",
    "changed": 0,
-   "bytes": 157975,
-   "calls": 0,
-   "t": 908.4
+   "bytes": 1099,
+   "calls": 1,
+   "t": 101.7
   },
   {
    "pass": "unwrap",
    "changed": 0,
-   "bytes": 157975,
-   "calls": 0,
-   "t": 908.5
+   "bytes": 1099,
+   "calls": 2,
+   "t": 104.3
+  },
+  {
+   "pass": "text",
+   "changed": 2,
+   "bytes": 1092,
+   "calls": 2,
+   "t": 106.9
+  },
+  {
+   "pass": "css-rules",
+   "changed": 0,
+   "bytes": 1092,
+   "calls": 1,
+   "t": 108.0
+  },
+  {
+   "pass": "dom",
+   "changed": 0,
+   "bytes": 1092,
+   "calls": 2,
+   "t": 110.4
+  },
+  {
+   "pass": "declarations",
+   "changed": 0,
+   "bytes": 1092,
+   "calls": 2,
+   "t": 112.2
+  },
+  {
+   "pass": "attributes",
+   "changed": 0,
+   "bytes": 1092,
+   "calls": 1,
+   "t": 113.3
+  },
+  {
+   "pass": "unwrap",
+   "changed": 0,
+   "bytes": 1092,
+   "calls": 2,
+   "t": 115.6
   },
   {
    "pass": "text",
    "changed": 0,
-   "bytes": 157975,
+   "bytes": 1092,
    "calls": 0,
-   "t": 908.6
+   "t": 115.6
   }
  ],
  "verified": true,
  "chrome": [
   8,
-  28045.40625,
-  204.8125,
-  13
+  42.640625,
+  0,
+  21
  ],
  "ladybird": [
   8,
-  28048.921875,
-  204.75,
-  13
+  44.65625,
+  0,
+  18.734375
  ]
 }

@@ -191,11 +191,15 @@ def entry_card(e: dict, repro_dir: Path, rel: str) -> str:
     if px is not None:
         pills += ('<span class="pill">on the site, pixels around it differ</span>' if px["visible"]
                   else '<span class="pill">on the site, pixels around it are identical (box only)</span>')
+    also = ""
+    if e.get("also"):
+        links = ", ".join(f'<a href="repros/{x}/repro.html">{x}</a>' for x in e["also"])
+        also = f" &middot; same difference, other repros: {links}"
     return f"""<section class="card" id="{e['id']}">
 <h2>{headline(info)}</h2>
 <div class="meta">{pills}<br>seen on {len(sites)} site{'s' if len(sites) != 1 else ''} ({site_list}) &middot;
 reduced from {e.get('initial_bytes') or 0:,} to {e.get('final_bytes') or 0:,} bytes in {e.get('seconds') or 0:g} s with
-{e.get('oracle_calls') or 0} two-engine renders &middot; <a href="{rel}/repro.html">repro.html</a></div>
+{e.get('oracle_calls') or 0} two-engine renders &middot; <a href="{rel}/repro.html">repro.html</a>{also}</div>
 <div class="grid"><pre>{html.escape(src)}</pre><div class="shots">{shots}</div></div>
 </section>"""
 

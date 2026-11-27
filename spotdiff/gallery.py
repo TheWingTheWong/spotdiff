@@ -75,7 +75,7 @@ def _crop(img: str, box_c, box_l, label: str, cls: str, vw: int = 1280) -> str:
     return (f'<div class="shot"><div class="crop" style="background-image:url({img});'
             f'background-size:{vw * scale:.0f}px auto;background-position:-{ox * scale:.1f}px -{oy * scale:.1f}px">'
             f'{pos(mine, cls)}</div><div class="tag"><b>{label}</b> &middot; target box '
-            f'{", ".join(f"{v:g}" for v in mine)}</div></div>')
+            f'{", ".join(f"{round(v, 1):g}" for v in mine)}</div></div>')
 
 
 def headline(info: dict) -> str:
@@ -85,7 +85,7 @@ def headline(info: dict) -> str:
     i = {"x": 0, "y": 1, "width": 2, "height": 3}.get(axis, 0)
     tag = info.get("tag", "?")
     if c and l:
-        return f"&lt;{html.escape(tag)}&gt; {axis}: Chrome {c[i]:g}px, Ladybird {l[i]:g}px"
+        return f"&lt;{html.escape(tag)}&gt; {axis}: Chrome {round(c[i], 1):g}px, Ladybird {round(l[i], 1):g}px"
     return f"&lt;{html.escape(tag)}&gt; {axis} differs by {sym.get('delta')}px"
 
 

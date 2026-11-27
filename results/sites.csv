@@ -18,7 +18,7 @@ rank,domain,bucket,fidelity,match_share,author_roots_1px,author_roots_2px,author
 17,azure.com,snapshot-unfaithful,0.6394,0.96746,41,29,18,2091,34.2,
 18,twitter.com,crawl-failed,,,,,,,,crawl failed: net::ERR_HTTP_RESPONSE_CODE_FAILURE
 19,akadns.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
-20,appsflyersdk.com,dom-differs,0.0,,,,,5,7.6,DOM differs at element 1 (5 vs 2)
+20,appsflyersdk.com,not-html,,,,,,,,main document is application/xml
 21,domaincontrol.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
 22,googlevideo.com,layout-match,1.0,1.0,0,0,0,10,8.5,
 23,googletagmanager.com,layout-match,1.0,1.0,0,0,0,10,9.0,
@@ -99,7 +99,7 @@ rank,domain,bucket,fidelity,match_share,author_roots_1px,author_roots_2px,author
 98,cdninstagram.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
 99,wordpress.com,snapshot-unfaithful,0.4058,1.0,56,52,50,1554,20.7,
 100,t.me,layout-differs,1.0,0.38506,14,13,12,282,11.4,
-101,nginx.com,dom-differs,0.0,,,,,24,14.3,DOM differs at element 2 (24 vs 12)
+101,nginx.com,layout-differs,0.9941,0.99967,14,6,4,1014,20.7,
 102,sentry.io,layout-differs,0.9991,0.9086,183,92,47,3239,20.4,
 103,t-online.de,layout-differs,0.9996,1.0,262,245,235,4874,33.3,
 104,edgesuite.net,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
@@ -287,7 +287,7 @@ rank,domain,bucket,fidelity,match_share,author_roots_1px,author_roots_2px,author
 286,ip-api.com,layout-differs,1.0,1.0,4,4,4,157,12.3,
 287,nature.com,snapshot-unfaithful,0.8818,0.92412,58,58,35,1007,24.3,
 288,www.gov.uk,snapshot-unfaithful,0.4257,0.99953,6,6,1,411,16.0,
-289,zendesk.com,dom-differs,0.0,,,,,24,122.3,DOM differs at element 2 (24 vs 12)
+289,zendesk.com,layout-differs,1.0,0.99916,89,78,69,3451,38.9,
 290,telegram.me,layout-differs,1.0,0.38506,14,13,12,282,19.1,
 291,ozon.ru,layout-match,1.0,1.0,0,0,0,17,28.9,
 292,ggpht.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
@@ -324,7 +324,7 @@ rank,domain,bucket,fidelity,match_share,author_roots_1px,author_roots_2px,author
 323,rubiconproject.com,layout-differs,0.9991,1.0,32,20,18,1066,26.5,
 324,php.net,layout-differs,0.9848,1.0,5,3,3,906,14.6,
 325,alicdn.com,crawl-failed,,,,,,,,crawl failed: timeout waiting for Page.navigate
-326,avast.com,dom-differs,0.0,,,,,24,33.2,DOM differs at element 2 (24 vs 12)
+326,avast.com,snapshot-unfaithful,0.6672,0.98473,27,15,15,2979,33.0,
 327,espn.com,layout-differs,0.9668,0.97833,33,33,33,1524,77.3,
 328,astrumu.io,layout-match,1.0,1.0,0,0,0,9,8.7,
 329,amazon.co.uk,snapshot-unfaithful,0.0,0.78669,65,56,51,2583,48.5,
@@ -450,7 +450,7 @@ rank,domain,bucket,fidelity,match_share,author_roots_1px,author_roots_2px,author
 449,braze.com,layout-differs,0.987,0.99728,20,18,13,1495,53.3,
 450,eye4.cn,layout-match,1.0,1.0,1,0,0,101,25.9,
 451,drom.ru,layout-differs,0.9978,1.0,43,4,4,891,33.0,
-452,openstreetmap.org,dom-differs,0.0,,,,,24,25.6,DOM differs at element 2 (24 vs 12)
+452,openstreetmap.org,layout-differs,1.0,0.99512,7,3,0,368,15.9,
 453,nmrodam.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
 454,spaceweb.pro,crawl-failed,,,,,,,,crawl failed: net::ERR_CONNECTION_REFUSED
 455,featureassets.org,snapshot-unfaithful,0.0,0.0,1,1,1,3,12.4,
@@ -759,7 +759,7 @@ rank,domain,bucket,fidelity,match_share,author_roots_1px,author_roots_2px,author
 758,ovh.net,snapshot-unfaithful,0.8954,0.99344,47,18,18,296,13.0,
 759,apnews.com,snapshot-unfaithful,0.7664,1.0,0,0,0,43,51.1,
 760,agora.io,layout-differs,0.998,1.0,32,3,2,3410,191.1,
-761,eeroup.com,dom-differs,0.0,,,,,5,11.4,DOM differs at element 1 (5 vs 2)
+761,eeroup.com,not-html,,,,,,,,main document is application/xml
 762,service-now.com,layout-differs,1.0,0.0,1,1,1,5,18.7,
 763,mailchimp.com,ladybird-timeout,0.6586,,,,,1907,,timeout: Navigation timed out
 764,dbankcloud.com,layout-differs,0.9867,0.93056,2,2,2,13,20.3,
@@ -790,7 +790,7 @@ rank,domain,bucket,fidelity,match_share,author_roots_1px,author_roots_2px,author
 789,liadm.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
 790,mckinsey.com,crawl-failed,,,,,,,,crawl failed: net::ERR_HTTP2_PROTOCOL_ERROR
 791,moloco.com,snapshot-unfaithful,0.89,0.3035,183,180,177,1030,77.6,
-792,shalltry.com,dom-differs,0.0,,,,,5,11.2,DOM differs at element 1 (5 vs 2)
+792,shalltry.com,not-html,,,,,,,,main document is application/xml
 793,gpcloudservice.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
 794,instructure.com,ladybird-timeout,0.7391,,,,,2115,,timeout: Navigation timed out
 795,vtwenty.com,crawl-failed,,,,,,,,crawl failed: net::ERR_NAME_NOT_RESOLVED
@@ -938,7 +938,7 @@ rank,domain,bucket,fidelity,match_share,author_roots_1px,author_roots_2px,author
 937,mozilla.net,snapshot-unfaithful,0.119,0.98024,16,15,15,953,36.3,
 938,app-ads-services.com,layout-differs,0.9886,1.0,2,2,1,432,29.1,
 939,youku.com,layout-differs,1.0,0.99963,2,2,1,1447,87.3,
-940,leiniao.com,dom-differs,0.0,,,,,24,60.0,DOM differs at element 2 (24 vs 12)
+940,leiniao.com,snapshot-unfaithful,0.1202,1.0,1,0,0,36,51.1,
 941,curseforge.com,snapshot-unfaithful,0.7604,1.0,0,0,0,32,26.6,
 942,huffpost.com,layout-differs,1.0,0.99895,161,157,128,3313,138.1,
 943,twilio.com,layout-differs,0.9909,0.99875,76,52,44,4509,122.9,

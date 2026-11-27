@@ -18,86 +18,87 @@
  "population": 730,
  "buckets": {
   "layout-match": 107,
-  "layout-differs": 351,
-  "snapshot-unfaithful": 218,
-  "dom-differs": 8,
+  "layout-differs": 354,
+  "snapshot-unfaithful": 220,
+  "not-html": 3,
+  "dom-differs": 0,
   "render-unstable": 2,
   "ladybird-timeout": 38,
   "ladybird-crash": 0,
   "harness-error": 6
  },
- "comparable": 458,
+ "comparable": 461,
  "layout_match": 107,
- "layout_match_share": 0.2336,
+ "layout_match_share": 0.2321,
  "definition": "layout-match = no root box difference larger than the tolerance (2 px) outside UA-styled elements (UA_TAGS), after fonts are normalised",
  "fidelity_min": 0.9,
  "tolerance_px": 2.0,
- "median_match_share_of_differing": 0.9925,
+ "median_match_share_of_differing": 0.993,
  "control": {
-  "sites": 59,
+  "sites": 58,
   "tolerance_px": 2.0,
-  "chrome_vs_chrome_no_difference": 59,
-  "ladybird_vs_ladybird_no_difference": 59
+  "chrome_vs_chrome_no_difference": 58,
+  "ladybird_vs_ladybird_no_difference": 58
  },
  "sensitivity": {
   "1.0": {
-   "sites": 458,
+   "sites": 461,
    "match": 91,
-   "share": 0.1987
+   "share": 0.1974
   },
   "2.0": {
-   "sites": 458,
+   "sites": 461,
    "match": 107,
-   "share": 0.2336
+   "share": 0.2321
   },
   "5.0": {
-   "sites": 458,
-   "match": 130,
-   "share": 0.2838
+   "sites": 461,
+   "match": 131,
+   "share": 0.2842
   },
   "area_share_thresholds": {
    "0.95": {
-    "sites": 458,
-    "at_least": 346,
-    "share": 0.7555
+    "sites": 461,
+    "at_least": 349,
+    "share": 0.757
    },
    "0.99": {
-    "sites": 458,
-    "at_least": 297,
-    "share": 0.6485
+    "sites": 461,
+    "at_least": 300,
+    "share": 0.6508
    },
    "0.999": {
-    "sites": 458,
-    "at_least": 229,
-    "share": 0.5
+    "sites": 461,
+    "at_least": 231,
+    "share": 0.5011
    }
   }
  },
  "fidelity_sensitivity": {
   "0.0": {
-   "comparable": 676,
-   "match": 157,
-   "share": 0.2322
+   "comparable": 681,
+   "match": 158,
+   "share": 0.232
   },
   "0.8": {
-   "comparable": 501,
+   "comparable": 504,
    "match": 112,
-   "share": 0.2236
+   "share": 0.2222
   },
   "0.9": {
-   "comparable": 458,
+   "comparable": 461,
    "match": 107,
-   "share": 0.2336
+   "share": 0.2321
   },
   "0.95": {
-   "comparable": 429,
+   "comparable": 432,
    "match": 102,
-   "share": 0.2378
+   "share": 0.2361
   },
   "0.99": {
-   "comparable": 351,
+   "comparable": 354,
    "match": 88,
-   "share": 0.2507
+   "share": 0.2486
   }
  },
  "ua_baseline": {

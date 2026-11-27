@@ -1,0 +1,270 @@
+{
+ "SVG path bounding box": [
+  {
+   "number": 14136,
+   "title": "WebDriver: Take Element Screenshot copies the framebuffer from the viewport origin instead of the element position",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/14136"
+  }
+ ],
+ "getBoundingClientRect SVG": [
+  {
+   "number": 15754,
+   "title": "A vertical `display: -webkit-box` without `-webkit-line-clamp` puts each inline child on its own line",
+   "state": "open",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/15754"
+  },
+  {
+   "number": 15435,
+   "title": "Lines holding only a `<br>` beside a full-width float are moved below it, except the first",
+   "state": "open",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/15435"
+  },
+  {
+   "number": 15798,
+   "title": "A grid that is a flexed item of a column flexbox with only a `min-height` doesn't stretch its rows to its flexed height",
+   "state": "open",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/15798"
+  },
+  {
+   "number": 10359,
+   "title": "Geometry utils API is not supported, it should be it is in the spec",
+   "state": "open",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/10359"
+  },
+  {
+   "number": 15079,
+   "title": "Prepending content above the scrollport moves the visible rows",
+   "state": "open",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/15079"
+  }
+ ],
+ "getBBox": [
+  {
+   "number": 739,
+   "title": "Crash in `.getBBox()` when visiting https://shadows.brumm.af",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/739"
+  },
+  {
+   "number": 3366,
+   "title": "Scratch Fails to Load Big Projects",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/3366"
+  },
+  {
+   "number": 5990,
+   "title": "Null deref in SVGGraphicsElement::get_b_box()",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/5990"
+  }
+ ],
+ "stroke-width bounding box": [],
+ "empty inline element height": [
+  {
+   "number": 15754,
+   "title": "A vertical `display: -webkit-box` without `-webkit-line-clamp` puts each inline child on its own line",
+   "state": "open",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/15754"
+  },
+  {
+   "number": 14641,
+   "title": "An inline box that contains only a `<br>` does not add its line-height to the line",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/14641"
+  },
+  {
+   "number": 14882,
+   "title": "An absolutely positioned inline element that gets a child while `display: none` has no box when shown again",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/14882"
+  },
+  {
+   "number": 13729,
+   "title": "getClientRects()/getBoundingClientRect() of an inline element that contains a block leave out the block (TrueNAS: section navigation scrolls to the wrong place)",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/13729"
+  },
+  {
+   "number": 14233,
+   "title": "A transformed block inside an inline element adds its untransformed position to the scrollable overflow, so the page scrolls sideways",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/14233"
+  }
+ ],
+ "empty span line height": [
+  {
+   "number": 15754,
+   "title": "A vertical `display: -webkit-box` without `-webkit-line-clamp` puts each inline child on its own line",
+   "state": "open",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/15754"
+  },
+  {
+   "number": 15632,
+   "title": "An absolutely positioned or floating box inside a word stops the line from breaking before that word, so the text overflows",
+   "state": "open",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/15632"
+  },
+  {
+   "number": 14641,
+   "title": "An inline box that contains only a `<br>` does not add its line-height to the line",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/14641"
+  },
+  {
+   "number": 14823,
+   "title": "A box with `overflow: auto` becomes scrollable when its last child is an empty block with margins (margins counted twice in the scrollable overflow, or left out of the height)",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/14823"
+  },
+  {
+   "number": 2395,
+   "title": "Buttons with `display: inline` are empty",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/2395"
+  }
+ ],
+ "text-overflow ellipsis": [
+  {
+   "number": 15665,
+   "title": "Incorrect handling of text-overflow: ellipsis on UTF-8 Strings",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/15665"
+  },
+  {
+   "number": 15037,
+   "title": "Web compat: https://www.kooora.com/",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/15037"
+  },
+  {
+   "number": 8684,
+   "title": "Crash in `LayoutState::commit()` when `text-overflow: ellipsis` hides an atomic inline element",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/8684"
+  },
+  {
+   "number": 4048,
+   "title": "ladybird not truncating white-spaces adjacent to opening and closing html tags",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/4048"
+  },
+  {
+   "number": 13794,
+   "title": "Underlined text is rendered with wrong baseline; too high",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/13794"
+  }
+ ],
+ "content-visibility hidden": [
+  {
+   "number": 14659,
+   "title": "The wheel doesn't scroll the page over a fixed overlay that holds a `visibility: hidden` scrollable box sticking out of an `overflow: hidden` parent",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/14659"
+  },
+  {
+   "number": 14638,
+   "title": "Margins collapse through a `height: 0` block that contains a line of text, so the classic `content: \".\"` clearfix loses the last child's bottom margin",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/14638"
+  },
+  {
+   "number": 9893,
+   "title": "Removing iframe does not set visibility state to hidden",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/9893"
+  },
+  {
+   "number": 9025,
+   "title": "HLS (m3u8) video playback fails with SOURCE_HLS_STREAM_ERROR",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/9025"
+  },
+  {
+   "number": 9305,
+   "title": "iframe content not painted when setting src on click event",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/9305"
+  }
+ ],
+ "vertical-align middle line height": [
+  {
+   "number": 13411,
+   "title": "Table cell with `height: 100%` and `vertical-align: middle` in an auto-height table places its content above the row (misaligned Proxmox VE login form)",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/13411"
+  },
+  {
+   "number": 13794,
+   "title": "Underlined text is rendered with wrong baseline; too high",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/13794"
+  },
+  {
+   "number": 14149,
+   "title": "A float with a negative `margin-top` that follows an inline image pushes the image sideways",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/14149"
+  },
+  {
+   "number": 5770,
+   "title": "`::before` and `::after` pseudo-elements misaligned in inline-flex container",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/5770"
+  },
+  {
+   "number": 1166,
+   "title": "Scrollbar thumbs have no minimum size",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/1166"
+  }
+ ],
+ "webkit-box": [
+  {
+   "number": 15754,
+   "title": "A vertical `display: -webkit-box` without `-webkit-line-clamp` puts each inline child on its own line",
+   "state": "open",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/15754"
+  },
+  {
+   "number": 15648,
+   "title": "`-webkit-line-clamp` has no effect when the last line to keep is a blank line made by a newline and `<br>`",
+   "state": "open",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/15648"
+  },
+  {
+   "number": 15881,
+   "title": "-webkit-line-clamp lays Hebrew words out left to right",
+   "state": "open",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/15881"
+  },
+  {
+   "number": 15061,
+   "title": "`-webkit-box-align`, `-webkit-box-pack`, `-webkit-box-flex` and `-webkit-box-ordinal-group` change ordinary flex layout",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/15061"
+  },
+  {
+   "number": 15150,
+   "title": "LibWeb: Inline abspos box gets its static position before a line break",
+   "state": "open",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/15150"
+  }
+ ],
+ "quirks mode body margin": [
+  {
+   "number": 15161,
+   "title": "Quirks mode: the first and last child of `body`, `td` and `th` keep their default margins",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/15161"
+  },
+  {
+   "number": 2433,
+   "title": "`<li>` marker is invisible on otherwise empty page",
+   "state": "closed",
+   "url": "https://github.com/LadybirdBrowser/ladybird/issues/2433"
+  }
+ ],
+ "line-break anywhere": []
+}

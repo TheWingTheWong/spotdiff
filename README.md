@@ -1,7 +1,7 @@
 # spotdiff
 
 **I froze the Tranco top 1,000 domains and rendered each frozen page in Chrome and in the
-[Ladybird](https://ladybird.org) alpha. 458 pages could be compared fairly. On 107 of them (23.4%),
+[Ladybird](https://ladybird.org) alpha. 461 pages could be compared fairly. On 107 of them (23.2%),
 no root layout difference outside native form widgets is larger than 2 px, and on 65% at least 99%
 of the first three screens line up. spotdiff reduced the differences, automatically and verified on
 fresh renders, to 69 HTML files (median 1.2 KB of page markup, down from a median of 436 KB) that
@@ -23,12 +23,13 @@ your own site.
 
 ![Outcome of the census](results/buckets.svg)
 
-| Outcome | Sites | Share |
+| Outcome | Sites | Share of the 730 |
 |---|---:|---:|
-| No box differs by more than 2 px (outside UA-styled widgets) | 107 | 14.7% |
-| At least one box differs by more than 2 px | 351 | 48.1% |
-| Frozen copy did not match the live page (excluded) | 218 | 29.9% |
-| Parsers built different DOM trees from the same bytes (excluded) | 8 | 1.1% |
+| No root box difference over 2 px (native form widgets excluded) | 107 | 14.7% |
+| At least one root box difference over 2 px | 354 | 48.5% |
+| Frozen copy did not match the live page (excluded) | 220 | 30.1% |
+| The site served an XML or other non-HTML document (excluded) | 3 | 0.4% |
+| Parsers built different DOM trees from the same bytes (excluded) | 0 | 0.0% |
 | Layout kept changing between measurements (excluded) | 2 | 0.3% |
 | Ladybird timed out or a content process hung (excluded) | 38 | 5.2% |
 | Ladybird's WebDriver process died (excluded) | 0 | 0.0% |
@@ -38,27 +39,27 @@ your own site.
 
 | Tolerance | Sites with no author-CSS difference |
 |---|---:|
-| 1 px | 91 of 458 (19.9%) |
-| 2 px | 107 of 458 (23.4%) |
-| 5 px | 130 of 458 (28.4%) |
+| 1 px | 91 of 461 (19.7%) |
+| 2 px | 107 of 461 (23.2%) |
+| 5 px | 131 of 461 (28.4%) |
 
 | Snapshot fidelity threshold | Sites compared | Layout matches |
 |---|---:|---:|
-| 0.0 | 676 | 157 (23.2%) |
-| 0.8 | 501 | 112 (22.4%) |
-| 0.9 | 458 | 107 (23.4%) |
-| 0.95 | 429 | 102 (23.8%) |
-| 0.99 | 351 | 88 (25.1%) |
+| 0.0 | 681 | 158 (23.2%) |
+| 0.8 | 504 | 112 (22.2%) |
+| 0.9 | 461 | 107 (23.2%) |
+| 0.95 | 432 | 102 (23.6%) |
+| 0.99 | 354 | 88 (24.9%) |
 
-- **Most differences are small.** On the median page that differs, 99.2% of the first three screens
+- **Most differences are small.** On the median page that differs, 99.3% of the first three screens
   still match. The gap is mostly a few pixels in line heights, which then push everything below
   them down.
 - **The noise floor is zero.** Rendering the same frozen page twice in the same engine never
-  moved a box by more than the 2 px tolerance, on all 59 control sites, in either Chrome
-  (59/59) or Ladybird (59/59).
+  moved a box by more than the 2 px tolerance, on all 58 control sites, in either Chrome
+  (58/58) or Ladybird (58/58).
 - **The headline barely depends on the thresholds.** At 1, 2 or 5 px tolerance the share is
-  19.9%, 23.4% and 28.4%. Across snapshot-fidelity cut-offs from 0 to 0.99 it stays between
-  22.4% and 25.1% (tables above).
+  19.7%, 23.2% and 28.4%. Across snapshot-fidelity cut-offs from 0 to 0.99 it stays between
+  22.2% and 24.9% (tables above).
 - **Ladybird timed out on 38 pages (5.2%).** Its WebDriver process never died, but a crashed or
   hung content process looks like a timeout to the harness, so the 38 include those.
 
@@ -84,7 +85,8 @@ WebKit:
 
 I read every Ladybird-only repro and 24 of the others and recorded what each shows in
 [results/audit.csv](results/audit.csv): 41 look like Ladybird bugs, 2 are Chrome outliers and 20
-are genuine splits or UA-default differences. The recurring Ladybird themes, with the number of
+are genuine splits or UA-default differences. The tracker searches behind the "not found" entries
+(queries and top results) are in [results/issue-search.json](results/issue-search.json). The recurring Ladybird themes, with the number of
 compared sites whose differences fall in each group (a site can be in several):
 
 - **Bounding boxes of curved SVG paths (51 sites).** `getBoundingClientRect()` of a `<path>` or
@@ -237,10 +239,10 @@ Both engines then lay out any script with identical metrics.
   icon fonts render as squares.
 - Scripts are stripped in replay, so this measures CSS layout of a frozen DOM, not JavaScript.
   Pages whose frozen copy does not match the live page in Chrome are reported, not compared.
-- 218 of the 730 pages (30%) are excluded because their frozen copy did not match the live page
+- 220 of the 730 pages (30%) are excluded because their frozen copy did not match the live page
   in Chrome closely enough (fidelity < 0.9: video players, iframes, content that scripts keep
-  changing). Another 38 timed out in Ladybird, 8 parsed into different DOM trees, 2 never
-  settled and 6 hit a harness error twice. The headline is over the 458 that remain. Every
+  changing). Another 38 timed out in Ladybird, 3 were XML documents, 2 never settled and 6
+  hit a harness error twice. The headline is over the 461 that remain. Every
   site's bucket, fidelity and root counts are in [results/sites.csv](results/sites.csv).
 - The census ran with headless Chrome's default 800x600 screen, which makes `max-device-width`
   media queries match in Chrome only. The 28 compared pages that use such a query were re-run

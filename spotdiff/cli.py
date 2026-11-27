@@ -146,7 +146,7 @@ def cmd_site(a) -> int:
     lb_only = {e["group"] for e in every if e["group"] in lb_bug and e.get("vote") == "ladybird-only"}
     stats = [
         ("top sites compared", str(s["comparable"])),
-        ("with every box within 2 px of Chrome", f"{100 * (s['layout_match_share'] or 0):.0f}%"),
+        ("with no root box difference over 2 px", f"{100 * (s['layout_match_share'] or 0):.0f}%"),
         ("reduced, verified repros", str(len(every))),
         ("distinct differences", str(len(groups))),
         ("look like Ladybird bugs on reading", str(len(lb_bug))),

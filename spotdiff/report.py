@@ -215,8 +215,8 @@ def markdown(s: dict) -> str:
     b = s["buckets"]
     pop = s["population"]
     lines = [f"| Outcome | Sites | Share of the {pop} |", "|---|---:|---:|"]
-    names = {"layout-match": "No box differs by more than 2 px (outside UA-styled widgets)",
-             "layout-differs": "At least one box differs by more than 2 px",
+    names = {"layout-match": "No root box difference over 2 px (native form widgets excluded)",
+             "layout-differs": "At least one root box difference over 2 px",
              "snapshot-unfaithful": "Frozen copy did not match the live page (excluded)",
              "not-html": "The site served an XML or other non-HTML document (excluded)",
              "dom-differs": "Parsers built different DOM trees from the same bytes (excluded)",

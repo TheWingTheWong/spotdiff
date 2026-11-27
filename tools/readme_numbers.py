@@ -15,8 +15,7 @@ R = Path(__file__).resolve().parent.parent / "results"
 
 # README themes -> the repros that show them (from the audit)
 THEMES = {
-    "curve-bbox": ["k461149e48b", "kc70847f5e3", "ke05fd5b240", "kc2133abbee", "ke5cbceca7f"],
-    "stroke-bbox": ["kdf638ecc89", "k5bd30066cd"],
+    "curve-bbox (cluster members; README uses tools/svg_bbox_sites.py)": ["k461149e48b", "kc70847f5e3", "ke05fd5b240", "kc2133abbee", "ke5cbceca7f"],
     "ellipsis": ["k110151de6c", "kc49bfe3f7e", "kad9d2bd253"],
 }
 
@@ -73,6 +72,8 @@ def main() -> int:
     lb_only = {e["group"] for e in items if e["group"] in lb_bug and e.get("vote") == "ladybird-only"}
     for name, ks in THEMES.items():
         print(f"  theme {name}: {len({brand(x) for k in ks if k in by_id for x in by_id[k]['sites'] if x in real})} real sites")
+    bugs = {r["bug"] for r in audit if r["repro"] in ids and r["label"] == "ladybird-bug"}
+    print(f"distinct Ladybird bugs (audit bug column) {len(bugs)}: {sorted(bugs)}")
     print(f"distinct groups that look like Ladybird bugs {len(lb_bug)}; of those with a Ladybird-only vote {len(lb_only)}")
     votes = json.loads((R / "votes.json").read_text())
     dirs = {p.name for p in (R / "repros").iterdir() if p.is_dir()}

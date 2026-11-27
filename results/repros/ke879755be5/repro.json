@@ -5,7 +5,8 @@
   "axis": "height",
   "sign": 1,
   "delta": 20.03,
-  "tag": "html:ul"
+  "tag": "html:ul",
+  "drawn": true
  },
  "tag": "ul",
  "site_shots": {
@@ -30,9 +31,9 @@
  },
  "status": "reduced",
  "initial_bytes": 436368,
- "final_bytes": 1319,
- "oracle_calls": 79,
- "seconds": 238.3,
+ "final_bytes": 1328,
+ "oracle_calls": 76,
+ "seconds": 210.5,
  "lb_failures": 0,
  "passes": [
   {
@@ -45,91 +46,91 @@
    "changed": 30,
    "bytes": 124642,
    "calls": 3,
-   "t": 14.5
+   "t": 24.3
   },
   {
    "pass": "css-rules",
    "changed": 531,
    "bytes": 17411,
    "calls": 13,
-   "t": 43.3
+   "t": 61.1
   },
   {
    "pass": "dom",
-   "changed": 141,
-   "bytes": 3047,
-   "calls": 2,
-   "t": 48.0
+   "changed": 144,
+   "bytes": 3187,
+   "calls": 5,
+   "t": 74.2
   },
   {
    "pass": "declarations",
    "changed": 12,
-   "bytes": 2650,
+   "bytes": 2790,
    "calls": 7,
-   "t": 66.3
+   "t": 82.9
   },
   {
    "pass": "attributes",
-   "changed": 39,
-   "bytes": 1424,
-   "calls": 33,
-   "t": 136.7
+   "changed": 45,
+   "bytes": 1458,
+   "calls": 24,
+   "t": 123.0
   },
   {
    "pass": "unwrap",
-   "changed": 7,
-   "bytes": 1319,
-   "calls": 8,
-   "t": 154.9
+   "changed": 8,
+   "bytes": 1328,
+   "calls": 10,
+   "t": 141.3
   },
   {
    "pass": "text",
    "changed": 0,
-   "bytes": 1319,
+   "bytes": 1328,
    "calls": 0,
-   "t": 154.9
+   "t": 141.3
   },
   {
    "pass": "css-rules",
    "changed": 0,
-   "bytes": 1319,
+   "bytes": 1328,
    "calls": 1,
-   "t": 157.3
+   "t": 142.7
   },
   {
    "pass": "dom",
    "changed": 0,
-   "bytes": 1319,
+   "bytes": 1328,
    "calls": 0,
-   "t": 157.3
+   "t": 142.7
   },
   {
    "pass": "declarations",
    "changed": 0,
-   "bytes": 1319,
+   "bytes": 1328,
    "calls": 0,
-   "t": 157.3
+   "t": 142.7
   },
   {
    "pass": "attributes",
    "changed": 0,
-   "bytes": 1319,
-   "calls": 8,
-   "t": 176.4
+   "bytes": 1328,
+   "calls": 9,
+   "t": 158.6
   },
   {
    "pass": "unwrap",
    "changed": 0,
-   "bytes": 1319,
+   "bytes": 1328,
    "calls": 1,
-   "t": 179.0
+   "t": 160.6
   },
   {
    "pass": "text",
    "changed": 0,
-   "bytes": 1319,
+   "bytes": 1328,
    "calls": 0,
-   "t": 179.0
+   "t": 160.6
   }
  ],
  "verified": true,
@@ -137,12 +138,12 @@
   8,
   16,
   1264,
-  0
+  16
  ],
  "ladybird": [
   8,
   16,
   1264,
-  20
+  36
  ]
 }

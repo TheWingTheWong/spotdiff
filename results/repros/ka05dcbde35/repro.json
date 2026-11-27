@@ -5,7 +5,8 @@
   "axis": "x",
   "sign": 1,
   "delta": 400,
-  "tag": "html:div"
+  "tag": "html:div",
+  "drawn": true
  },
  "tag": "div",
  "site_shots": {
@@ -28,11 +29,11 @@
    ]
   }
  },
- "status": "reduced",
+ "status": "partial",
  "initial_bytes": 1605226,
- "final_bytes": 1179,
- "oracle_calls": 212,
- "seconds": 636.7,
+ "final_bytes": 7303,
+ "oracle_calls": 122,
+ "seconds": 500.7,
  "lb_failures": 0,
  "passes": [
   {
@@ -45,104 +46,62 @@
    "changed": 25,
    "bytes": 92597,
    "calls": 4,
-   "t": 21.0
+   "t": 18.8
   },
   {
    "pass": "css-rules",
    "changed": 494,
    "bytes": 12788,
    "calls": 51,
-   "t": 171.1
+   "t": 192.2
   },
   {
    "pass": "dom",
    "changed": 63,
    "bytes": 7305,
-   "calls": 73,
-   "t": 375.5
-  },
-  {
-   "pass": "declarations",
-   "changed": 18,
-   "bytes": 6560,
-   "calls": 21,
-   "t": 434.7
-  },
-  {
-   "pass": "attributes",
-   "changed": 96,
-   "bytes": 1449,
-   "calls": 20,
-   "t": 484.4
-  },
-  {
-   "pass": "unwrap",
-   "changed": 30,
-   "bytes": 1179,
-   "calls": 32,
-   "t": 568.2
-  },
-  {
-   "pass": "text",
-   "changed": 0,
-   "bytes": 1179,
-   "calls": 0,
-   "t": 568.2
-  },
-  {
-   "pass": "css-rules",
-   "changed": 2,
-   "bytes": 1179,
-   "calls": 1,
-   "t": 570.8
-  },
-  {
-   "pass": "dom",
-   "changed": 0,
-   "bytes": 1179,
-   "calls": 0,
-   "t": 570.8
+   "calls": 64,
+   "t": 451.2
   },
   {
    "pass": "declarations",
    "changed": 0,
-   "bytes": 1179,
-   "calls": 2,
-   "t": 577.2
+   "bytes": 7303,
+   "calls": 0,
+   "t": 451.2
   },
   {
    "pass": "attributes",
    "changed": 0,
-   "bytes": 1179,
-   "calls": 3,
-   "t": 592.1
+   "bytes": 7303,
+   "calls": 0,
+   "t": 451.2
   },
   {
    "pass": "unwrap",
    "changed": 0,
-   "bytes": 1179,
-   "calls": 2,
-   "t": 597.2
+   "bytes": 7303,
+   "calls": 0,
+   "t": 451.2
   },
   {
    "pass": "text",
    "changed": 0,
-   "bytes": 1179,
+   "bytes": 7303,
    "calls": 0,
-   "t": 597.2
+   "t": 451.2
   }
  ],
  "verified": true,
  "chrome": [
+  343,
   8,
-  8,
-  0,
-  0
+  198,
+  151
  ],
  "ladybird": [
-  640,
+  541,
   8,
-  0,
-  0
+  198,
+  151
  ]
 }

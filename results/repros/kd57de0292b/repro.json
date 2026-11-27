@@ -5,7 +5,8 @@
   "axis": "y",
   "sign": 1,
   "delta": 2.59,
-  "tag": "html:b"
+  "tag": "html:b",
+  "drawn": true
  },
  "tag": "b",
  "site_shots": {
@@ -30,9 +31,9 @@
  },
  "status": "reduced",
  "initial_bytes": 227158,
- "final_bytes": 1080,
- "oracle_calls": 71,
- "seconds": 202.9,
+ "final_bytes": 1114,
+ "oracle_calls": 82,
+ "seconds": 235.8,
  "lb_failures": 0,
  "passes": [
   {
@@ -45,104 +46,104 @@
    "changed": 38,
    "bytes": 31750,
    "calls": 3,
-   "t": 13.6
+   "t": 13.5
   },
   {
    "pass": "css-rules",
    "changed": 339,
    "bytes": 6981,
    "calls": 35,
-   "t": 100.2
+   "t": 101.3
   },
   {
    "pass": "dom",
    "changed": 118,
    "bytes": 2051,
    "calls": 1,
-   "t": 102.2
+   "t": 103.8
   },
   {
    "pass": "declarations",
-   "changed": 7,
-   "bytes": 1881,
-   "calls": 13,
-   "t": 132.7
+   "changed": 6,
+   "bytes": 1915,
+   "calls": 22,
+   "t": 160.2
   },
   {
    "pass": "attributes",
    "changed": 58,
-   "bytes": 1138,
+   "bytes": 1172,
    "calls": 6,
-   "t": 146.5
+   "t": 179.0
   },
   {
    "pass": "unwrap",
    "changed": 6,
-   "bytes": 1080,
+   "bytes": 1114,
    "calls": 6,
-   "t": 162.1
+   "t": 192.4
   },
   {
    "pass": "text",
    "changed": 0,
-   "bytes": 1080,
+   "bytes": 1114,
    "calls": 0,
-   "t": 162.1
+   "t": 192.4
   },
   {
    "pass": "css-rules",
    "changed": 0,
-   "bytes": 1080,
+   "bytes": 1114,
    "calls": 1,
-   "t": 164.7
+   "t": 194.6
   },
   {
    "pass": "dom",
    "changed": 0,
-   "bytes": 1080,
+   "bytes": 1114,
    "calls": 0,
-   "t": 164.7
+   "t": 194.6
   },
   {
    "pass": "declarations",
    "changed": 0,
-   "bytes": 1080,
-   "calls": 2,
-   "t": 169.3
+   "bytes": 1114,
+   "calls": 4,
+   "t": 203.1
   },
   {
    "pass": "attributes",
    "changed": 0,
-   "bytes": 1080,
+   "bytes": 1114,
    "calls": 1,
-   "t": 172.0
+   "t": 205.5
   },
   {
    "pass": "unwrap",
    "changed": 0,
-   "bytes": 1080,
+   "bytes": 1114,
    "calls": 0,
-   "t": 172.0
+   "t": 205.5
   },
   {
    "pass": "text",
    "changed": 0,
-   "bytes": 1080,
+   "bytes": 1114,
    "calls": 0,
-   "t": 172.0
+   "t": 205.5
   }
  ],
  "verified": true,
  "chrome": [
   8,
-  14.59375,
-  0,
-  0
+  11.59375,
+  6,
+  6
  ],
  "ladybird": [
   8,
-  17,
-  0,
-  0
+  14,
+  6,
+  6
  ]
 }

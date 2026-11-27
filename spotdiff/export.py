@@ -78,6 +78,10 @@ def export(repro_root: Path, out: Path, votes: dict | None = None) -> list[dict]
         src = Path(c["dir"])
         if c["info"].get("status") == "partial" and (src / "repro.html").stat().st_size > 64_000:
             continue  # a reduction that ran out of time on a huge page is not a usable repro
+        info = c["info"]
+        fp = fingerprint((src / "reduced.html").read_text(), info["symptom"]["axis"])
+        if _ua_only(fp):
+            continue  # what is left is a default-styled widget (an <input>'s width): not layout
         d = dest / c["id"]
         d.mkdir(exist_ok=True)
         for f in ("repro.html", "repro.json", "chrome.png", "ladybird.png"):
@@ -94,9 +98,6 @@ def export(repro_root: Path, out: Path, votes: dict | None = None) -> list[dict]
                     crops[eng] = {"top": top, "box": [s["box"][0], s["box"][1] - s["scroll_y"] - top,
                                                       s["box"][2], s["box"][3]]}
         entry_pixels = page_pixels(src, ss)
-        fp = fingerprint((src / "reduced.html").read_text(), info["symptom"]["axis"])
-        if _ua_only(fp):
-            continue  # what is left is a default-styled widget (an <input>'s width): not layout
         v = votes.get(c["id"])
         entry = {
             "id": c["id"], "key": c["key"], "sites": c["sites"], "site": info.get("site"),

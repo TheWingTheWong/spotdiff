@@ -1,10 +1,70 @@
 # spotdiff
 
-<!-- HEADLINE -->
+**I froze the Tranco top 1,000 domains and rendered each frozen page in Chrome and in the
+[Ladybird](https://ladybird.org) alpha. On 108 of the 458 pages that could be compared fairly
+(23.6%), every element box lands within 2 px of Chrome. On 65% of them, at least 99% of the first
+three screens line up. spotdiff then shrank the differences, automatically, to NREPRO minimal
+HTML files (median MEDBYTES bytes, down from megabytes). In NLB of them Firefox and WebKit agree with
+Chrome, which makes them likely Ladybird bugs. In NCHROME it is Chrome that disagrees with
+the other three.**
 
-spotdiff freezes a real web page, renders the identical bytes in Chrome and in the
-[Ladybird](https://ladybird.org) alpha, compares the position and size of every element, and then
-shrinks the page, automatically, to the smallest HTML file that still shows the same difference.
+[![The gallery: each card is a real difference reduced to a minimal repro](assets/hero.png)](https://thewingthewong.github.io/spotdiff/)
+
+**[Browse all repros in the gallery](https://thewingthewong.github.io/spotdiff/)** ·
+[results/summary.json](results/summary.json) · [results/audit.csv](results/audit.csv)
+
+spotdiff freezes a real web page, serves the identical bytes to Chrome and to Ladybird, compares
+the position and size of every element, and shrinks the page to the smallest HTML file that still
+shows the same difference. It is a census tool, a bug-report generator and a one-command check for
+your own site.
+
+## What it found
+
+![Outcome of the census](results/buckets.svg)
+
+RESULTS_TABLE
+
+- **Most differences are small.** On the median page that differs, 99.2% of the first three screens
+  still match. The gap is mostly a few pixels in line heights, which then push everything below
+  them down.
+- **The noise floor is zero.** Rendering the same frozen page twice in the same engine gave
+  identical boxes on all CONTROL control sites, in both Chrome and Ladybird.
+- **The headline barely depends on the thresholds.** At 1, 2 or 5 px tolerance the share is
+  19.8%, 23.3% and 28.3%. Across snapshot-fidelity cut-offs from 0 to 0.99 it stays between
+  22.6% and 25.4% (tables below).
+- **Ladybird timed out on 38 pages (5.2%) and never crashed.**
+
+![How much of each page lands in the same place](results/match-share.svg)
+
+### The repros
+
+Each difference cluster (same element type, display, position and axis) was reduced once, by
+delta debugging with Chrome and Ladybird as the oracle, then re-checked on a fresh render.
+Every repro was also rendered in Firefox and WebKit:
+
+VOTE_TABLE
+
+I read AUDITN of them and wrote down what each one shows ([results/audit.csv](results/audit.csv)).
+The recurring themes on the Ladybird side:
+
+- **Bounding boxes of curved SVG paths** use the Bezier control points instead of the curve, so
+  `getBoundingClientRect()` on almost any icon is a few pixels too big. Seen on 90 sites, the most
+  common difference in the census.
+- **Empty inline elements get a line box.** An empty `<span>` or icon placeholder gets a 16 px
+  line in Ladybird and zero height elsewhere, as CSS 2 requires for lines with no content. With
+  `text-align: center` it also lands at the left edge instead of the centre.
+- **`text-box: cap alphabetic` / `text-box-trim` is not implemented**, so trimmed headings and
+  buttons are 3-12 px taller.
+- **Line-height details with `vertical-align: middle`, `font-size: 0` and mixed font sizes**,
+  each off by 2-6 px.
+- **Content of a closed `<details>`** has no box at all, where the other three engines lay it out
+  hidden.
+- One quirks-mode margin difference matches an issue that is already fixed upstream (#15161). One
+  `-webkit-box-pack` case matches a closed issue (#15061). For the others, a search of Ladybird's
+  tracker found no matching report.
+
+And on Chrome's side: a few line-height and flex sizing cases where Firefox, WebKit and Ladybird
+agree to the pixel and Chrome does not.
 
 ## Quickstart
 
@@ -25,7 +85,7 @@ can open in any browser or attach to a bug report.
 To rerun the census (hours; resumable, one directory per site):
 
 ```sh
-python3 -m spotdiff census data/tranco-947P2-top1600.txt --run runs/census --control 60
+python3 -m spotdiff census data/tranco-947P2-top1600.txt --run runs/census --control 60 --limit 1000
 python3 -m spotdiff reduce-all --run runs/census          # one reduction per difference cluster
 (cd tools/vote && npm install && npx playwright-core install firefox webkit \
   && node vote.mjs ../../runs/census/repros > ../../results/votes.json)
@@ -96,8 +156,30 @@ Both engines then lay out any script with identical metrics.
   icon fonts render as squares.
 - Scripts are stripped in replay, so this measures CSS layout of a frozen DOM, not JavaScript.
   Pages whose frozen copy does not match the live page in Chrome are reported, not compared.
+- 226 of the 724 pages (31%) are excluded because their frozen copy did not match the live page
+  in Chrome closely enough (fidelity < 0.9: video players, iframes, content that scripts keep
+  changing). Another 38 timed out in Ladybird. The headline is over the 458 that remain.
+- The census ran with headless Chrome's default 800x600 screen, which makes `max-device-width`
+  media queries match in Chrome only. The 28 compared pages that use such a query were re-run
+  after the driver was fixed. One repro produced before the fix is labelled `harness-artifact`
+  in the audit.
+- Boxes are compared as `getBoundingClientRect()` reports them. Some differences (curve bounding
+  boxes, empty inline boxes) change the reported box without changing pixels. The gallery says
+  which is which, using a pixel comparison of the two engines' screenshots of the frozen page
+  around the element.
+- One alpha build (Ladybird 2026.47.8), one viewport (1280x800), one Chrome version
+  (158.0.8127.37), macOS.
 - Chrome is the reference for finding differences, not the spec. The Firefox/WebKit vote is there
   so that "Ladybird differs" is not read as "Ladybird is wrong".
+
+## References
+
+- Ladybird alpha announcement: <https://ladybird.org/posts/alpha/> (Hacker News, November 2026)
+- Tranco top sites list, list ID `947P2`: <https://tranco-list.eu/list/947P2>
+- A. Zeller and R. Hildebrandt, *Simplifying and Isolating Failure-Inducing Input* (ddmin), 2002
+- G. Misherghi and Z. Su, *HDD: Hierarchical Delta Debugging*, ICSE 2006
+- W3C Ahem font, the idea behind `SpotdiffBlock`: <https://www.w3.org/Style/CSS/Test/Fonts/Ahem/>
+- Chrome DevTools Protocol, `--remote-debugging-pipe`; W3C WebDriver
 
 ## License
 

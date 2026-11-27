@@ -17,58 +17,58 @@
  "population": 724,
  "buckets": {
   "render-unstable": 2,
-  "snapshot-unfaithful": 225,
+  "snapshot-unfaithful": 226,
   "ladybird-crash": 0,
   "ladybird-timeout": 38,
   "dom-differs": 0,
   "layout-match": 108,
-  "layout-differs": 351
+  "layout-differs": 350
  },
  "crawl_failed": 276,
- "comparable": 459,
+ "comparable": 458,
  "layout_match": 108,
- "layout_match_share": 0.2353,
+ "layout_match_share": 0.2358,
  "fidelity_min": 0.9,
  "tolerance_px": 2.0,
  "match_share_min": 0.99,
- "median_match_share_of_differing": 0.9925,
- "median_author_roots_of_differing": 7,
+ "median_match_share_of_differing": 0.9924,
+ "median_author_roots_of_differing": 7.0,
  "control": {
-  "sites": 41,
-  "chrome_vs_chrome_exact": 41,
-  "ladybird_vs_ladybird_exact": 41
+  "sites": 39,
+  "chrome_vs_chrome_exact": 39,
+  "ladybird_vs_ladybird_exact": 39
  },
  "sensitivity": {
   "1.0": {
-   "sites": 459,
+   "sites": 458,
    "match": 91,
-   "share": 0.1983
+   "share": 0.1987
   },
   "2.0": {
-   "sites": 459,
+   "sites": 458,
    "match": 107,
-   "share": 0.2331
+   "share": 0.2336
   },
   "5.0": {
-   "sites": 459,
+   "sites": 458,
    "match": 130,
-   "share": 0.2832
+   "share": 0.2838
   },
   "area_share_thresholds": {
    "0.95": {
-    "sites": 459,
+    "sites": 458,
     "at_least": 346,
-    "share": 0.7538
+    "share": 0.7555
    },
    "0.99": {
-    "sites": 459,
+    "sites": 458,
     "at_least": 297,
-    "share": 0.6471
+    "share": 0.6485
    },
    "0.999": {
-    "sites": 459,
-    "at_least": 228,
-    "share": 0.4967
+    "sites": 458,
+    "at_least": 229,
+    "share": 0.5
    }
   }
  },
@@ -84,14 +84,14 @@
    "share": 0.2255
   },
   "0.9": {
-   "comparable": 459,
+   "comparable": 458,
    "match": 108,
-   "share": 0.2353
+   "share": 0.2358
   },
   "0.95": {
-   "comparable": 430,
+   "comparable": 429,
    "match": 103,
-   "share": 0.2395
+   "share": 0.2401
   },
   "0.99": {
    "comparable": 351,
@@ -541,16 +541,16 @@
    "kind": "none"
   }
  },
- "visually_equivalent": 146,
- "visually_equivalent_share": 0.3181,
+ "visually_equivalent": 147,
+ "visually_equivalent_share": 0.321,
  "author_root_tags": [
   [
    "span",
-   375
+   360
   ],
   [
    "path",
-   309
+   317
   ],
   [
    "a",
@@ -562,31 +562,31 @@
   ],
   [
    "div",
-   199
+   195
   ],
   [
    "br",
-   191
+   186
   ],
   [
    "use",
-   142
+   144
   ],
   [
    "img",
-   50
-  ],
-  [
-   "p",
-   45
+   51
   ],
   [
    "li",
    43
   ],
   [
-   "ul",
+   "p",
    42
+  ],
+  [
+   "ul",
+   40
   ],
   [
    "body",
@@ -598,11 +598,11 @@
   ],
   [
    "h3",
-   28
+   26
   ],
   [
    "h2",
-   25
+   23
   ],
   [
    "b",
